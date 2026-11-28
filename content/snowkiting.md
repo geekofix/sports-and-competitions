@@ -33,4 +33,4 @@ Snowkiting emerged in the late 1990s–2000s in Scandinavia, North America and t
 
 - [International Snowkiting Association](https://www.snowkiting.org/) — events and safety
 - [Snowkite Masters Finland](https://www.snowkitemasters.com/)
-- Related on this site: [Power Kiting](power-kiting.html), [Kite Landboarding](kite-landboarding.html), [Kitesurfing](kitesurfing.html), [Kite Foil](kite-foil.html), [Kite Buggying](kite-buggying.html), [Cross-Country Skiing](cross-country-skiing.html), [Snowboarding](snowboarding.html) and [Skiing](skiing.html) — the kite-powered snow and water sports
+- Related on this site: [Sport Parachuting](sport-parachuting.html), [Aerobatics](aerobatics.html), [Power Kiting](power-kiting.html), [Kite Landboarding](kite-landboarding.html), [Kitesurfing](kitesurfing.html), [Kite Foil](kite-foil.html), [Kite Buggying](kite-buggying.html), [Cross-Country Skiing](cross-country-skiing.html), [Snowboarding](snowboarding.html) and [Skiing](skiing.html) — the kite-powered snow and water sports

@@ -4,7 +4,7 @@ Working list for later cross-linking passes (owner request 2026-11-25): each gro
 sports/disciplines that are closely related (same family, shared history or derivation).
 When a group is worked on, add cross-references in the texts of its members (Important Links
 "... on this site" entries and in-text mentions), e.g. the boules family or the athletics
-disciplines. Slugs were validated against data/sports.csv (1292 entries since 2026-11-27).
+disciplines. Slugs were validated against data/sports.csv (1351 entries since 2026-11-28).
 
 Cross-cutting group: `para-sports` (its members also appear in their base-sport groups).
 
@@ -19,13 +19,13 @@ All games where balls are rolled/thrown at a target ball on a defined ground: bo
 
 Ten-pin, nine-pin and the North American duckpin/candlepin variants.
 
-`bowling`, `ten-pin-bowling`, `nine-pin-bowling`, `duckpin-bowling`, `candlepin-bowling`
+`bowling`, `ten-pin-bowling`, `nine-pin-bowling`, `duckpin-bowling`, `candlepin-bowling`, `blind-bowling`
 
 ## Football (soccer) variants (`football-soccer-variants`)
 
 Association football and its small-sided, surface and format variants, incl. disability football and historic forms.
 
-`football`, `five-a-side-football`, `six-man-football`, `seven-a-side-football`, `indoor-soccer`, `beach-soccer`, `futsal`, `swamp-soccer`, `fire-ball-soccer`, `walking-football`, `amputee-football`, `blind-football`, `cerebral-palsy-football`, `powerchair-football`, `royal-shrovetide-football`, `calcio-fiorentino`, `cuju`, `la-soule`, `cnapan`
+`football`, `five-a-side-football`, `six-man-football`, `seven-a-side-football`, `indoor-soccer`, `beach-soccer`, `futsal`, `swamp-soccer`, `fire-ball-soccer`, `walking-football`, `amputee-football`, `blind-football`, `cerebral-palsy-football`, `powerchair-football`, `royal-shrovetide-football`, `calcio-fiorentino`, `cuju`, `la-soule`, `cnapan`, `cp-football`, `blind-futsal`, `deaf-football`
 
 ## Other football codes (American, Canadian, Australian, Gaelic) (`football-codes`)
 
@@ -57,7 +57,7 @@ Handball and racket games played against a wall or in a court, from Basque pelot
 
 The umbrella sport athletics plus every individual event, road and cross-country discipline; para athletics cross-links here.
 
-`athletics`, `100m-sprint`, `200m-sprint`, `400m-sprint`, `800m-run`, `1500m-run`, `5000m-run`, `10000m-run`, `half-marathon`, `marathon`, `100m-hurdles`, `110m-hurdles`, `400m-hurdles`, `4x100m-relay`, `4x400m-relay`, `20km-race-walk`, `35km-race-walk`, `50km-race-walk`, `high-jump`, `pole-vault`, `long-jump`, `triple-jump`, `shot-put`, `discus-throw`, `javelin-throw`, `hammer-throw`, `steeplechase`, `decathlon`, `heptathlon`, `cross-country-running`, `ultramarathon`, `trail-running`, `skyrunning`, `snowshoe-racing`, `skyscraper-running`, `para-athletics`, `wheelchair-racing`, `fell-running`, `vertical-kilometer`
+`athletics`, `100m-sprint`, `200m-sprint`, `400m-sprint`, `800m-run`, `1500m-run`, `5000m-run`, `10000m-run`, `half-marathon`, `marathon`, `100m-hurdles`, `110m-hurdles`, `400m-hurdles`, `4x100m-relay`, `4x400m-relay`, `20km-race-walk`, `35km-race-walk`, `50km-race-walk`, `high-jump`, `pole-vault`, `long-jump`, `triple-jump`, `shot-put`, `discus-throw`, `javelin-throw`, `hammer-throw`, `steeplechase`, `decathlon`, `heptathlon`, `cross-country-running`, `ultramarathon`, `trail-running`, `skyrunning`, `snowshoe-racing`, `skyscraper-running`, `para-athletics`, `wheelchair-racing`, `fell-running`, `vertical-kilometer`, `60m-sprint`, `frame-running`
 
 
 ## Aquatics: swimming, diving, water polo, underwater sports (`aquatics`)
@@ -71,7 +71,7 @@ Pool and open-water swimming disciplines, diving, team and underwater sports; pa
 
 All FIG disciplines incl. apparatus events, plus cheerleading, breaking and dancesport as judged performance sports.
 
-`gymnastics`, `artistic-gymnastics`, `gymnastics-floor-exercise`, `gymnastics-pommel-horse`, `gymnastics-rings`, `gymnastics-vault`, `gymnastics-parallel-bars`, `gymnastics-horizontal-bar`, `gymnastics-uneven-bars`, `gymnastics-balance-beam`, `rhythmic-gymnastics`, `acrobatic-gymnastics`, `aerobic-gymnastics`, `trampoline`, `trampoline-gymnastics`, `double-mini-trampoline`, `synchronized-trampoline`, `tumbling`, `wheel-gymnastics`, `equestrian-vaulting`, `cheerleading`, `breaking`, `dancesport`, `calisthenics`, `street-workout`, `mallakhamb`
+`gymnastics`, `artistic-gymnastics`, `gymnastics-floor-exercise`, `gymnastics-pommel-horse`, `gymnastics-rings`, `gymnastics-vault`, `gymnastics-parallel-bars`, `gymnastics-horizontal-bar`, `gymnastics-uneven-bars`, `gymnastics-balance-beam`, `rhythmic-gymnastics`, `acrobatic-gymnastics`, `aerobic-gymnastics`, `trampoline`, `trampoline-gymnastics`, `double-mini-trampoline`, `synchronized-trampoline`, `tumbling`, `wheel-gymnastics`, `equestrian-vaulting`, `cheerleading`, `breaking`, `dancesport`, `calisthenics`, `street-workout`, `mallakhamb`, `para-dance-sport`, `wheelchair-dance-sport`
 
 ## Cycling (road, track, mountain, BMX, artistic) (`cycling`)
 
@@ -109,14 +109,14 @@ All ice-channel sliding disciplines incl. doubles luge, monobob, natural track l
 
 All ISSF shooting events, archery disciplines, darts and throwing sports; para shooting/archery cross-link here.
 
-`shooting`, `10m-air-pistol-shooting`, `10m-air-rifle-shooting`, `25m-pistol-shooting`, `25m-rapid-fire-pistol-shooting`, `50m-pistol-shooting`, `50m-rifle-3-positions-shooting`, `50m-rifle-prone-shooting`, `skeet-shooting`, `trap-shooting`, `double-trap-shooting`, `practical-shooting-ipsc`, `bat-and-trap`, `archery`, `recurve-archery`, `barebow-archery`, `compound-archery`, `target-archery`, `field-archery`, `3d-archery`, `mounted-archery`, `run-archery`, `para-archery`, `para-shooting`, `darts`, `axe-throwing`, `knife-throwing`, `tomahawk-throwing`, `boomerang-throwing`, `laser-tag`, `pea-shooting`, `underwater-target-shooting`, `dhanurveda`, `chaza`, `chajledab`, `flight-archery`, `clout-archery`, `popinjay`, `casting-sport`, `3-gun`, `steel-challenge`, `cowboy-action-shooting`, `benchrest-shooting`, `f-class-shooting`, `silhouette-shooting`, `running-target`, `black-powder-shooting`, `sporting-clays`, `compak-sporting`, `5-stand`, `helice`, `ball-trap`, `airsoft`, `gel-blasting`
+`shooting`, `10m-air-pistol-shooting`, `10m-air-rifle-shooting`, `25m-pistol-shooting`, `25m-rapid-fire-pistol-shooting`, `50m-pistol-shooting`, `50m-rifle-3-positions-shooting`, `50m-rifle-prone-shooting`, `skeet-shooting`, `trap-shooting`, `double-trap-shooting`, `practical-shooting-ipsc`, `bat-and-trap`, `archery`, `recurve-archery`, `barebow-archery`, `compound-archery`, `target-archery`, `field-archery`, `3d-archery`, `mounted-archery`, `run-archery`, `para-archery`, `para-shooting`, `darts`, `axe-throwing`, `knife-throwing`, `tomahawk-throwing`, `boomerang-throwing`, `laser-tag`, `pea-shooting`, `underwater-target-shooting`, `dhanurveda`, `chaza`, `chajledab`, `flight-archery`, `clout-archery`, `popinjay`, `casting-sport`, `3-gun`, `steel-challenge`, `cowboy-action-shooting`, `benchrest-shooting`, `f-class-shooting`, `silhouette-shooting`, `running-target`, `black-powder-shooting`, `sporting-clays`, `compak-sporting`, `5-stand`, `helice`, `ball-trap`, `airsoft`, `gel-blasting`, `paintball`
 
 
 ## Combat sports and martial arts (`combat-sports`)
 
 All striking, grappling and weapon martial arts plus grip-strength contests; para judo/taekwondo cross-link here.
 
-`boxing`, `bare-knuckle-boxing`, `kickboxing`, `muay-thai`, `muay-boran`, `lethwei`, `bokator`, `pankration`, `judo`, `para-judo`, `taekwondo`, `taekwondo-wt`, `taekwondo-itf`, `para-taekwondo`, `karate`, `karate-kata`, `karate-kumite`, `shotokan-karate`, `goju-ryu-karate`, `shito-ryu-karate`, `kyokushin-karate`, `wado-ryu-karate`, `aikido`, `hapkido`, `brazilian-jiu-jitsu`, `no-gi-jiu-jitsu`, `combat-ju-jitsu`, `sambo`, `combat-sambo`, `wrestling`, `freestyle-wrestling`, `greco-roman-wrestling`, `catch-wrestling`, `beach-wrestling`, `sumo`, `ssireum`, `shuai-jiao`, `kushti`, `kurash`, `khapsagay`, `bokh`, `glima`, `gouren`, `backhold-wrestling`, `oil-wrestling`, `belt-wrestling`, `belt-wrestling-alysh`, `mas-wrestling`, `lucha-leonesa`, `luta-livre`, `canarian-wrestling`, `dahi-handi`, `pradal-serey`, `schwingen`, `coreeda`, `lelo-burti`, `carjitsu`, `palin`, `vovinam`, `kyz-kuu`, `pencak-silat`, `pencak-silat-seni`, `pencak-silat-tanding`, `silambam`, `krabi-krabong`, `kalaripayattu`, `gatka`, `capoeira`, `savate`, `krav-maga`, `systema`, `eskrima`, `thang-ta`, `taekkyeon`, `tang-soo-do`, `tai-chi-chuan`, `wing-chun`, `varzesh-e-bastani`, `buhurt`, `hema`, `hema-longsword`, `hema-rapier`, `kendo`, `iaido`, `jodo`, `kenjutsu`, `kyudo`, `naginata`, `kobudo`, `wushu-sanda`, `wushu-taolu`, `haidong-gumdo`, `chess-boxing`, `arm-wrestling`, `face-slapping`, `shin-kicking`, `toe-wrestling`, `laamb`, `kokawa`, `dambe`, `evala`, `nguni-stick-fighting`, `tahtib`, `kun-khmer`, `bando`, `dumog`, `kuntao`, `larnis`, `pekiti-tirsia`, `arnis-de-mano`, `latigo-y-cadena`, `bartitsu`, `ninjutsu`, `chin-lone`, `kuresh`, `kokh`, `guresh`, `cornish-wrestling`, `cumberland-westmorland-wrestling`, `lancashire-wrestling`, `dorset-wrestling`, `para-karate`
+`boxing`, `bare-knuckle-boxing`, `kickboxing`, `muay-thai`, `muay-boran`, `lethwei`, `bokator`, `pankration`, `judo`, `para-judo`, `taekwondo`, `taekwondo-wt`, `taekwondo-itf`, `para-taekwondo`, `karate`, `karate-kata`, `karate-kumite`, `shotokan-karate`, `goju-ryu-karate`, `shito-ryu-karate`, `kyokushin-karate`, `wado-ryu-karate`, `aikido`, `hapkido`, `brazilian-jiu-jitsu`, `no-gi-jiu-jitsu`, `combat-ju-jitsu`, `sambo`, `combat-sambo`, `wrestling`, `freestyle-wrestling`, `greco-roman-wrestling`, `catch-wrestling`, `beach-wrestling`, `sumo`, `ssireum`, `shuai-jiao`, `kushti`, `kurash`, `khapsagay`, `bokh`, `glima`, `gouren`, `backhold-wrestling`, `oil-wrestling`, `belt-wrestling`, `belt-wrestling-alysh`, `mas-wrestling`, `lucha-leonesa`, `luta-livre`, `canarian-wrestling`, `dahi-handi`, `pradal-serey`, `schwingen`, `coreeda`, `lelo-burti`, `carjitsu`, `palin`, `vovinam`, `kyz-kuu`, `pencak-silat`, `pencak-silat-seni`, `pencak-silat-tanding`, `silambam`, `krabi-krabong`, `kalaripayattu`, `gatka`, `capoeira`, `savate`, `krav-maga`, `systema`, `eskrima`, `thang-ta`, `taekkyeon`, `tang-soo-do`, `tai-chi-chuan`, `wing-chun`, `varzesh-e-bastani`, `buhurt`, `hema`, `hema-longsword`, `hema-rapier`, `kendo`, `iaido`, `jodo`, `kenjutsu`, `kyudo`, `naginata`, `kobudo`, `wushu-sanda`, `wushu-taolu`, `haidong-gumdo`, `chess-boxing`, `arm-wrestling`, `face-slapping`, `shin-kicking`, `toe-wrestling`, `laamb`, `kokawa`, `dambe`, `evala`, `nguni-stick-fighting`, `tahtib`, `kun-khmer`, `bando`, `dumog`, `kuntao`, `larnis`, `pekiti-tirsia`, `arnis-de-mano`, `latigo-y-cadena`, `bartitsu`, `ninjutsu`, `chin-lone`, `kuresh`, `kokh`, `guresh`, `cornish-wrestling`, `cumberland-westmorland-wrestling`, `lancashire-wrestling`, `dorset-wrestling`, `para-karate`, `jugger`, `bicycle-jousting`, `cholita-wrestling`
 
 ## Fencing (swords) (`fencing`)
 
@@ -128,7 +128,7 @@ Olympic fencing and its three weapons; wheelchair fencing cross-links via para-s
 
 Volleyball, handball, netball/korfball and related court games, incl. beach/snow/water variants.
 
-`volleyball`, `beach-volleyball`, `beach-volleyball-4x4`, `snow-volleyball`, `snow-volleyball-3x3`, `water-volleyball`, `sitting-volleyball`, `standing-volleyball`, `wallyball`, `handball`, `field-handball`, `beach-handball`, `czech-handball`, `netball`, `korfball`, `beach-korfball`, `kin-ball`, `tchoukball`, `fistball`, `fistball-beach`, `fistball-indoor`, `indiaca`, `sepak-takraw`, `sepak-takraw-doubles`, `sepak-takraw-regu`, `tamburello`, `newcomb-ball`, `throwball`, `dodgeball`, `trampoline-dodgeball`, `prisonball`, `dodge-juggle`, `bossaball`, `omegaball`, `slamball`, `tejo`, `panna`, `jorkyball`, `quadball`, `360ball`, `crossnet`, `omniball`
+`volleyball`, `beach-volleyball`, `beach-volleyball-4x4`, `snow-volleyball`, `snow-volleyball-3x3`, `water-volleyball`, `sitting-volleyball`, `standing-volleyball`, `wallyball`, `handball`, `field-handball`, `beach-handball`, `czech-handball`, `netball`, `korfball`, `beach-korfball`, `kin-ball`, `tchoukball`, `fistball`, `fistball-beach`, `fistball-indoor`, `indiaca`, `sepak-takraw`, `sepak-takraw-doubles`, `sepak-takraw-regu`, `tamburello`, `newcomb-ball`, `throwball`, `dodgeball`, `trampoline-dodgeball`, `prisonball`, `dodge-juggle`, `bossaball`, `omegaball`, `slamball`, `tejo`, `panna`, `jorkyball`, `quadball`, `360ball`, `crossnet`, `omniball`, `jugger`, `beach-paravolleyball`, `torball`
 
 
 ## Basketball family (`basketball-family`)
@@ -141,20 +141,20 @@ Basketball, 3x3, beach and wheelchair variants.
 
 All hockey codes on ice, field, roller and street, plus bandy, floorball and ringette; para/powerchair variants cross-link here.
 
-`ice-hockey`, `field-hockey`, `indoor-field-hockey`, `roller-hockey`, `street-hockey`, `ball-hockey`, `broomball`, `broom-hockey`, `pond-hockey`, `fire-hockey`, `underwater-ice-hockey`, `unicycle-hockey`, `ringette`, `bandy`, `hockey5s`, `floorball`, `rinkball`, `sledge-hockey`, `powerchair-hockey`, `genna`, `sand-hockey`, `shinny`, `rink-hockey`, `blind-hockey`, `deaf-hockey`
+`ice-hockey`, `field-hockey`, `indoor-field-hockey`, `roller-hockey`, `street-hockey`, `ball-hockey`, `broomball`, `broom-hockey`, `pond-hockey`, `fire-hockey`, `underwater-ice-hockey`, `unicycle-hockey`, `ringette`, `bandy`, `hockey5s`, `floorball`, `rinkball`, `sledge-hockey`, `powerchair-hockey`, `genna`, `sand-hockey`, `shinny`, `rink-hockey`, `blind-hockey`, `deaf-hockey`, `powerchair-floorball`
 
 
 ## Lacrosse and Gaelic/Celtic stick games (`lacrosse-hurling-family`)
 
 Lacrosse formats plus hurling, camogie, shinty, Cornish hurling and cammag.
 
-`lacrosse`, `field-lacrosse`, `box-lacrosse`, `sixes-lacrosse`, `hurling`, `camogie`, `shinty`, `intercrosse`, `cornish-hurling`, `cammag`
+`lacrosse`, `field-lacrosse`, `box-lacrosse`, `sixes-lacrosse`, `hurling`, `camogie`, `shinty`, `intercrosse`, `cornish-hurling`, `cammag`, `wheelchair-lacrosse`
 
 ## Cricket, baseball and bat-and-ball relatives (`cricket-baseball-family`)
 
 Cricket formats, baseball/softball and the many bat-and-ball folk games.
 
-`cricket`, `cricket-odi`, `cricket-t20`, `test-cricket`, `indoor-cricket`, `baseball`, `baseball5`, `british-baseball`, `softball`, `fastpitch-softball`, `slowpitch-softball`, `kickball`, `rounders`, `fives`, `stickball`, `lapta`, `oina`, `schlagball`, `brannboll`, `stoolball`, `pesapallo`, `gillidanda`, `wiffle-ball`, `beach-cricket`
+`cricket`, `cricket-odi`, `cricket-t20`, `test-cricket`, `indoor-cricket`, `baseball`, `baseball5`, `british-baseball`, `softball`, `fastpitch-softball`, `slowpitch-softball`, `kickball`, `rounders`, `fives`, `stickball`, `lapta`, `oina`, `schlagball`, `brannboll`, `stoolball`, `pesapallo`, `gillidanda`, `wiffle-ball`, `beach-cricket`, `blind-cricket`, `blind-baseball`, `wheelchair-softball`
 
 
 ## Polo family (horse, bike, unicycle) (`polo-family`)
@@ -179,7 +179,7 @@ Kabaddi, kho kho and chase-tag formats.
 
 Stroke play golf and its foot and miniature variants.
 
-`golf`, `footgolf`, `minigolf`
+`golf`, `footgolf`, `minigolf`, `para-golf`, `blind-golf`
 
 ## Croquet family (mallet-and-ball lawn games) (`croquet-family`)
 
@@ -198,13 +198,13 @@ Curling and mixed doubles; wheelchair curling cross-links via para-sports.
 
 Surfing family, kite/wind sports, wake and water-ski disciplines, SUP, powerboat and sandboarding.
 
-`surfing`, `bodyboarding`, `bodysurfing`, `skimboarding`, `river-surfing`, `surf-lifesaving`, `kitesurfing`, `windsurfing`, `wing-foiling`, `kite-foil`, `kite-buggying`, `land-sailing`, `wakesurfing`, `wakeboarding`, `wakeskating`, `cable-wakeboarding`, `water-skiing`, `water-ski-slalom`, `barefoot-water-skiing`, `jet-ski-racing`, `stand-up-paddleboarding`, `powerboat-racing`, `sandboarding`, `surf-ski`
+`surfing`, `bodyboarding`, `bodysurfing`, `skimboarding`, `river-surfing`, `surf-lifesaving`, `kitesurfing`, `windsurfing`, `wing-foiling`, `kite-foil`, `kite-buggying`, `land-sailing`, `wakesurfing`, `wakeboarding`, `wakeskating`, `cable-wakeboarding`, `water-skiing`, `water-ski-slalom`, `barefoot-water-skiing`, `jet-ski-racing`, `stand-up-paddleboarding`, `powerboat-racing`, `sandboarding`, `surf-ski`, `para-surfing`
 
 ## Paddling, rowing and sailing (`canoeing-rowing-sailing`)
 
 Canoe/kayak disciplines, rowing formats, dragon boat and sailing; para canoe/rowing cross-link here.
 
-`canoeing`, `canoe-sprint`, `canoe-slalom`, `kayak-cross`, `canoe-marathon`, `canoe-ocean-racing`, `canoe-polo`, `canoe-freestyle`, `wildwater-canoeing`, `outrigger-canoeing`, `dragon-boat-racing`, `snake-boat-racing`, `paracanoe`, `rowing`, `coastal-rowing`, `beach-sprint-rowing`, `indoor-rowing`, `para-rowing`, `sailing`, `kayaking`, `rafting`, `va-a`, `para-va-a`, `waka-ama`, `freestyle-kayak`, `playboating`, `whitewater-rafting-race`, `hydrospeed`, `riverboarding`, `para-canoe-marathon`
+`canoeing`, `canoe-sprint`, `canoe-slalom`, `kayak-cross`, `canoe-marathon`, `canoe-ocean-racing`, `canoe-polo`, `canoe-freestyle`, `wildwater-canoeing`, `outrigger-canoeing`, `dragon-boat-racing`, `snake-boat-racing`, `paracanoe`, `rowing`, `coastal-rowing`, `beach-sprint-rowing`, `indoor-rowing`, `para-rowing`, `sailing`, `kayaking`, `rafting`, `va-a`, `para-va-a`, `waka-ama`, `freestyle-kayak`, `playboating`, `whitewater-rafting-race`, `hydrospeed`, `riverboarding`, `para-canoe-marathon`, `para-sailing`, `para-canoe-sprint`
 
 ## Motorsport and racing (`motorsport`)
 
@@ -217,7 +217,7 @@ All four-wheeled and two-wheeled racing series and disciplines incl. rally, rall
 
 All horse sports incl. rodeo events and racing disciplines.
 
-`dressage`, `show-jumping`, `eventing`, `cross-country-equestrian`, `combined-driving`, `reining`, `endurance-riding`, `mounted-games`, `tent-pegging`, `working-cow-horse`, `para-equestrian-dressage`, `thoroughbred-racing`, `harness-racing`, `barrel-racing`, `rodeo`, `chariot-racing`, `camel-racing`, `reindeer-racing`, `yak-racing`, `cutting`, `baiga`, `audaryspak`
+`dressage`, `show-jumping`, `eventing`, `cross-country-equestrian`, `combined-driving`, `reining`, `endurance-riding`, `mounted-games`, `tent-pegging`, `working-cow-horse`, `para-equestrian-dressage`, `thoroughbred-racing`, `harness-racing`, `barrel-racing`, `rodeo`, `chariot-racing`, `camel-racing`, `reindeer-racing`, `yak-racing`, `cutting`, `baiga`, `audaryspak`, `man-versus-horse-marathon`, `donkey-racing`, `bull-riding`, `bareback-riding`, `saddle-bronc-riding`, `steer-wrestling`, `team-roping`, `calf-roping`, `breakaway-roping`, `western-pleasure`
 
 ## Dog sports (`dog-sports`)
 
@@ -235,21 +235,21 @@ Rock, ice, competition climbing disciplines, free solo, tree climbing, slacklini
 
 Paragliding, hang gliding, skydiving, wingsuit, ballooning, gliding, aeromodelling, air and drone racing.
 
-`paragliding`, `powered-paragliding`, `hang-gliding`, `skydiving`, `indoor-skydiving`, `base-jumping`, `wingsuit-flying`, `hot-air-ballooning`, `gliding`, `canopy-piloting`, `aeromodelling`, `air-racing`, `drone-racing`, `airbadminton`, `power-kiting`, `kite-fighting`, `kite-landboarding`, `snowkiting`, `paramotoring`, `microlight-trike`, `gyrocopter`, `speed-flying`, `speed-riding`, `gordon-bennett-cup`, `gas-ballooning`, `airship-racing`, `control-line-speed`, `radio-control-combat`, `free-flight-model-aircraft`, `model-rocketry`, `high-power-rocketry`
+`paragliding`, `powered-paragliding`, `hang-gliding`, `skydiving`, `indoor-skydiving`, `base-jumping`, `wingsuit-flying`, `hot-air-ballooning`, `gliding`, `canopy-piloting`, `aeromodelling`, `air-racing`, `drone-racing`, `airbadminton`, `power-kiting`, `kite-fighting`, `kite-landboarding`, `snowkiting`, `paramotoring`, `microlight-trike`, `gyrocopter`, `speed-flying`, `speed-riding`, `gordon-bennett-cup`, `gas-ballooning`, `airship-racing`, `control-line-speed`, `radio-control-combat`, `free-flight-model-aircraft`, `model-rocketry`, `high-power-rocketry`, `sport-parachuting`, `aerobatics`
 
 
 ## Orienteering and adventure racing (`orienteering-adventure`)
 
 All orienteering disciplines, rogaining, coasteering, canyoning and adventure racing.
 
-`orienteering`, `foot-orienteering`, `ski-orienteering`, `mountain-bike-orienteering`, `trail-orienteering`, `rogaining`, `adventure-racing`, `hare-and-hounds`, `coasteering`, `canyoning`, `fell-running`, `warrior-dash`
+`orienteering`, `foot-orienteering`, `ski-orienteering`, `mountain-bike-orienteering`, `trail-orienteering`, `rogaining`, `adventure-racing`, `hare-and-hounds`, `coasteering`, `canyoning`, `fell-running`, `warrior-dash`, `geocaching`, `letterboxing`
 
 
 ## Multisport and endurance races (`multisport-races`)
 
 Triathlon family, modern pentathlon, military pentathlon, swimrun and obstacle/endurance race formats; decathlon/heptathlon sit in the athletics group.
 
-`triathlon`, `duathlon`, `aquathlon`, `winter-triathlon`, `cross-triathlon`, `swimrun`, `aquabike`, `biathle`, `triathle`, `quadrathlon`, `modern-pentathlon`, `pentathlon`, `mondioring`, `laser-run`, `hyrox`, `obstacle-course-racing`, `ninja-sport`, `para-triathlon`, `warrior-dash`
+`triathlon`, `duathlon`, `aquathlon`, `winter-triathlon`, `cross-triathlon`, `swimrun`, `aquabike`, `biathle`, `triathle`, `quadrathlon`, `modern-pentathlon`, `pentathlon`, `mondioring`, `laser-run`, `hyrox`, `obstacle-course-racing`, `ninja-sport`, `para-triathlon`, `warrior-dash`, `man-versus-horse-marathon`
 
 
 ## Strength and lifting sports (`strength-sports`)
@@ -300,7 +300,7 @@ Juggling, sport stacking and tricking.
 
 Chess variants, abstract strategy games, card games and word/memory competitions.
 
-`chess`, `go`, `shogi`, `xiangqi`, `janggi`, `makruk`, `draughts`, `backgammon`, `othello`, `carrom`, `mahjong`, `riichi-mahjong`, `scrabble`, `contract-bridge`, `duplicate-bridge`, `texas-hold-em-poker`, `mancala`, `memory-sport`, `speedcubing`, `rock-paper-scissors`, `debate`, `public-speaking`, `spelling-bee`, `poetry-slam`, `excel-world-championship`, `oware`, `kalah`, `bao`, `toguzkumalak`, `sungka`, `congkak`, `omweso`, `dara`, `ayoayo`, `morabaraba`, `dash-guti`, `seega`, `latrones`, `chess960`, `crazyhouse`, `bughouse`, `antichess`, `atomic-chess`, `horde-chess`, `racing-kings`, `three-check-chess`, `king-of-the-hill-chess`, `losing-chess`, `kriegsspiel`, `capablanca-chess`, `grand-chess`, `glinski-hexagonal-chess`, `minishogi`, `chu-shogi`, `dai-shogi`, `tenjiku-shogi`, `dobutsu-shogi`, `kyoto-shogi`, `manchu-chess`, `minixiangqi`, `banqi`, `sittuyin`, `chaturaji`, `gomoku`, `renju`, `omok`, `pente`, `connect6`, `hex`, `havannah`, `abalone`, `quoridor`, `blokus`, `amazons`, `gipf`, `dvonn`, `tzaar`, `zertz`, `kamisado`, `onyx`, `quarto`, `konane`, `alquerque`, `nine-men-s-morris`, `latrunculi`, `tablut`, `hnefatafl`, `brandubh`, `senet`, `mehen`, `petteia`, `euchre`, `whist`, `pinochle`, `sheepshead`, `durak`, `preferans`, `belote`, `canasta`, `rummy`, `gin-rummy`, `cribbage`, `piquet`, `briscola`, `scopa`, `truco`, `schnapsen`, `sixty-six`, `bezique`, `ecarte`, `boulette`, `dou-dizhu`, `mafia-werewolf`, `avalon`, `the-resistance`, `coup`, `diplomacy`, `risk`, `stratego`, `mastermind`, `set`, `dobble`, `halli-galli`, `uno`, `codenames`, `taboo`, `twister`, `jenga`, `connect-four`, `tic-tac-toe`, `battleship`, `dots-and-boxes`, `sprouts`, `chomp`, `nim`, `wythoff-s-game`, `sudoku`, `crossword`, `kakuro`, `nonogram`, `jigsaw-speed-puzzling`, `minesweeper`, `subbuteo`
+`chess`, `go`, `shogi`, `xiangqi`, `janggi`, `makruk`, `draughts`, `backgammon`, `othello`, `carrom`, `mahjong`, `riichi-mahjong`, `scrabble`, `contract-bridge`, `duplicate-bridge`, `texas-hold-em-poker`, `mancala`, `memory-sport`, `speedcubing`, `rock-paper-scissors`, `debate`, `public-speaking`, `spelling-bee`, `poetry-slam`, `excel-world-championship`, `oware`, `kalah`, `bao`, `toguzkumalak`, `sungka`, `congkak`, `omweso`, `dara`, `ayoayo`, `morabaraba`, `dash-guti`, `seega`, `latrones`, `chess960`, `crazyhouse`, `bughouse`, `antichess`, `atomic-chess`, `horde-chess`, `racing-kings`, `three-check-chess`, `king-of-the-hill-chess`, `losing-chess`, `kriegsspiel`, `capablanca-chess`, `grand-chess`, `glinski-hexagonal-chess`, `minishogi`, `chu-shogi`, `dai-shogi`, `tenjiku-shogi`, `dobutsu-shogi`, `kyoto-shogi`, `manchu-chess`, `minixiangqi`, `banqi`, `sittuyin`, `chaturaji`, `gomoku`, `renju`, `omok`, `pente`, `connect6`, `hex`, `havannah`, `abalone`, `quoridor`, `blokus`, `amazons`, `gipf`, `dvonn`, `tzaar`, `zertz`, `kamisado`, `onyx`, `quarto`, `konane`, `alquerque`, `nine-men-s-morris`, `latrunculi`, `tablut`, `hnefatafl`, `brandubh`, `senet`, `mehen`, `petteia`, `euchre`, `whist`, `pinochle`, `sheepshead`, `durak`, `preferans`, `belote`, `canasta`, `rummy`, `gin-rummy`, `cribbage`, `piquet`, `briscola`, `scopa`, `truco`, `schnapsen`, `sixty-six`, `bezique`, `ecarte`, `boulette`, `dou-dizhu`, `mafia-werewolf`, `avalon`, `the-resistance`, `coup`, `diplomacy`, `risk`, `stratego`, `mastermind`, `set`, `dobble`, `halli-galli`, `uno`, `codenames`, `taboo`, `twister`, `jenga`, `connect-four`, `tic-tac-toe`, `battleship`, `dots-and-boxes`, `sprouts`, `chomp`, `nim`, `wythoff-s-game`, `sudoku`, `crossword`, `kakuro`, `nonogram`, `jigsaw-speed-puzzling`, `minesweeper`, `subbuteo`, `blind-chess`
 
 ## Esports and tech competitions (`esports-tech`)
 
@@ -312,19 +312,19 @@ E-sports umbrella plus individual game titles with major circuits, and robot fig
 
 All disability-sport variants; most also appear in their base-sport groups above. 'Para' prefix per project convention.
 
-`para-table-tennis`, `para-badminton`, `para-equestrian-dressage`, `paracanoe`, `powerchair-football`, `blind-football`, `blind-tennis`, `cerebral-palsy-football`, `amputee-football`, `sitting-volleyball`, `sledge-hockey`, `wheelchair-basketball`, `wheelchair-curling`, `wheelchair-fencing`, `wheelchair-handball`, `wheelchair-rugby`, `wheelchair-tennis`, `3x3-wheelchair-basketball`, `goalball`, `boccia`, `para-alpine-skiing`, `para-archery`, `para-athletics`, `para-biathlon`, `para-cross-country-skiing`, `para-cycling`, `para-judo`, `para-powerlifting`, `para-rowing`, `para-shooting`, `para-snowboard`, `para-swimming`, `para-taekwondo`, `para-triathlon`, `wheelchair-racing`, `powerchair-hockey`, `para-climbing`, `para-karate`, `para-canoe-marathon`
+`para-table-tennis`, `para-badminton`, `para-equestrian-dressage`, `paracanoe`, `powerchair-football`, `blind-football`, `blind-tennis`, `cerebral-palsy-football`, `amputee-football`, `sitting-volleyball`, `sledge-hockey`, `wheelchair-basketball`, `wheelchair-curling`, `wheelchair-fencing`, `wheelchair-handball`, `wheelchair-rugby`, `wheelchair-tennis`, `3x3-wheelchair-basketball`, `goalball`, `boccia`, `para-alpine-skiing`, `para-archery`, `para-athletics`, `para-biathlon`, `para-cross-country-skiing`, `para-cycling`, `para-judo`, `para-powerlifting`, `para-rowing`, `para-shooting`, `para-snowboard`, `para-swimming`, `para-taekwondo`, `para-triathlon`, `wheelchair-racing`, `powerchair-hockey`, `para-climbing`, `para-karate`, `para-canoe-marathon`, `cp-football`, `para-surfing`, `beach-paravolleyball`, `para-dance-sport`, `wheelchair-dance-sport`, `para-golf`, `torball`, `blind-cricket`, `blind-baseball`, `blind-golf`, `blind-bowling`, `blind-chess`, `blind-futsal`, `ibsa-world-games`, `deaflympics`, `deaf-football`, `virtus-global-games`, `special-olympics`, `world-transplant-games`, `world-dwarf-games`, `para-sailing`, `para-canoe-sprint`, `wheelchair-softball`, `wheelchair-lacrosse`, `powerchair-floorball`, `paralympic-games`, `stoke-mandeville-games`, `world-abilitysport-games`, `invictus-games`, `warrior-games`, `asian-para-games`, `parapan-american-games`, `african-para-games`, `european-para-championships`, `fespic-games`, `trisome-games`, `down-syndrome-sport`, `frame-running`, `wheelchair-slalom`
 
 ## Multi-sport events and games festivals (`multi-sport-events`)
 
 Events that bundle many sports/disciplines in one festival.
 
-`arctic-sports`, `arctic-winter-games`, `dene-games`, `firefighter-games`, `electrician-games`, `lumberjack-championships`, `wheelbarrow-olympics`, `hemp-olympics`, `finnish-sauna-olympics`, `world-eskimo-indian-olympics`, `world-nomad-games`, `world-indigenous-games`, `esports-world-cup`, `olympic-esports-games`
+`arctic-sports`, `arctic-winter-games`, `dene-games`, `firefighter-games`, `electrician-games`, `lumberjack-championships`, `wheelbarrow-olympics`, `hemp-olympics`, `finnish-sauna-olympics`, `world-eskimo-indian-olympics`, `world-nomad-games`, `world-indigenous-games`, `esports-world-cup`, `olympic-esports-games`, `ibsa-world-games`, `deaflympics`, `virtus-global-games`, `special-olympics`, `world-transplant-games`, `world-dwarf-games`, `paralympic-games`, `stoke-mandeville-games`, `world-abilitysport-games`, `invictus-games`, `warrior-games`, `asian-para-games`, `parapan-american-games`, `african-para-games`, `european-para-championships`, `fespic-games`, `trisome-games`, `down-syndrome-sport`
 
 ## Folk, festival and novelty games (`folk-festival-games`)
 
 Traditional village and festival competitions; no animal-harm formats per the ethics policy.
 
-`cheese-rolling`, `egg-tapping`, `shovel-racing`, `lawn-mower-racing`, `bed-racing`, `outhouse-racing`, `pumpkin-regatta`, `pumpkin-toss`, `wife-carrying`, `worm-charming`, `invisible-dog-show`, `rabbit-hopping`, `rabbit-show-jumping`, `camel-jumping`, `goanna-pulling`, `competitive-eating`, `competitive-sleeping`, `do-nothing-contest`, `crying-baby-festival`, `gurning`, `world-gurning-championships`, `mullet-championships`, `world-porridge-eating-championship`, `world-black-pudding-throwing-championships`, `world-stone-skimming-championships`, `cherry-pit-spitting`, `watermelon-seed-spitting`, `cow-chip-throwing`, `bottle-kicking`, `bubble-gum-blowing`, `extreme-ironing`, `extreme-speed-yodeling`, `pizza-dough-throwing`, `wine-slinging`, `bog-snorkelling`, `mud-snorkeling`, `mud-pit-belly-flop`, `t-rex-racing`, `slippery-stairs`, `canal-vaulting`, `castells`, `coffin-wars`, `dwile-flonking`, `eton-wall-game`, `kirkwall-ba-game`, `hornussen`, `bo-taoshi`, `zorbing`, `turkey-bowling`, `teddy-bear-toss`, `pillow-fighting`, `spogomi`, `knattleikr`, `fierljeppen`, `yukigassen`, `ampe`, `asafo-atwele`, `gidigbo`, `abula`, `langa`, `gilli-danda`, `kancha`, `pithoo`, `gutte`, `seven-stones`, `maram-pitti`, `chindro`, `tipcat`, `ekka-dokka`, `kathi-khela`, `atya-patya`, `xikunahati`, `corrida-de-tora`, `rustic-race`, `braemar-gathering`, `cowal-games`, `soapbox-racing`, `wok-racing`
+`cheese-rolling`, `egg-tapping`, `shovel-racing`, `lawn-mower-racing`, `bed-racing`, `outhouse-racing`, `pumpkin-regatta`, `pumpkin-toss`, `wife-carrying`, `worm-charming`, `invisible-dog-show`, `rabbit-hopping`, `rabbit-show-jumping`, `camel-jumping`, `goanna-pulling`, `competitive-eating`, `competitive-sleeping`, `do-nothing-contest`, `crying-baby-festival`, `gurning`, `world-gurning-championships`, `mullet-championships`, `world-porridge-eating-championship`, `world-black-pudding-throwing-championships`, `world-stone-skimming-championships`, `cherry-pit-spitting`, `watermelon-seed-spitting`, `cow-chip-throwing`, `bottle-kicking`, `bubble-gum-blowing`, `extreme-ironing`, `extreme-speed-yodeling`, `pizza-dough-throwing`, `wine-slinging`, `bog-snorkelling`, `mud-snorkeling`, `mud-pit-belly-flop`, `t-rex-racing`, `slippery-stairs`, `canal-vaulting`, `castells`, `coffin-wars`, `dwile-flonking`, `eton-wall-game`, `kirkwall-ba-game`, `hornussen`, `bo-taoshi`, `zorbing`, `turkey-bowling`, `teddy-bear-toss`, `pillow-fighting`, `spogomi`, `knattleikr`, `fierljeppen`, `yukigassen`, `ampe`, `asafo-atwele`, `gidigbo`, `abula`, `langa`, `gilli-danda`, `kancha`, `pithoo`, `gutte`, `seven-stones`, `maram-pitti`, `chindro`, `tipcat`, `ekka-dokka`, `kathi-khela`, `atya-patya`, `xikunahati`, `corrida-de-tora`, `rustic-race`, `braemar-gathering`, `cowal-games`, `soapbox-racing`, `wok-racing`, `gasing`
 
 
 ## Arctic & Indigenous North American sports (`arctic-indigenous-sports`)

@@ -1051,7 +1051,7 @@ trontza,Two-man crosscut sawing: pairs saw through a log of set diameter; fastes
 truco,South American trick-taking/bluffing game with a Spanish 40-card deck (values envido/truco); extremely popular in Argentina/Brazil/Uruguay.,mind
 tug-of-war,Team rope-pull strength contest of eight per side; TWIF world championships and former Olympic sport.,traditional;strength
 tumbling,Acrobatic gymnastics along a sprung track; world championship and World Games discipline.,gymnastics
-tuna-throwing,Australian festival event where teams throw a frozen tuna over a bar at the Tunarama in Port Lincoln.,traditional
+tuna-throwing,Australian festival event where teams throw a 10-kg rubber replica fish over a bar at the Tunarama in Port Lincoln.,traditional
 turkey-bowling,"Bowling variant using a frozen turkey as the ball, popular at US charity events.",ball;traditional;precision
 twister,"Physical party game (Charles Foley/Harold Funtime 1966): colored dots on a mat, spinner calls limbs; Guinness-record gatherings.",mind
 two-foot-high-kick,"Inuit two-foot high kick (akratcheak): leap, touch a hanging target with both feet, land on both.",traditional
@@ -1291,3 +1291,62 @@ warrior-dash,"Obstacle course race series with mud pits, fire and barbed wire; 5
 omniball,Four-team ball game played on a circular field with a central trampoline; world championships.,ball
 soapbox-racing,Gravity-powered unpowered soapbox car racing downhill; Red Bull Soapbox Race and world championships.,motorsport
 wok-racing,Racing down an ice track lying in a wok (or wok-like sled) at up to 80 km/h; European and world championships on ice tracks.,winter
+jugger,"Foam-weapon five-a-side team sport inspired by the 1989 film The Blood of Heroes; padded pompfen, one qwik carries the foam skull to the mound.",ball;combat
+bicycle-jousting,Jousting on bicycles (often tall bikes) with padded PVC or balsa lances; animal-free modern variant of jousting.,combat
+man-versus-horse-marathon,"Annual ~35 km cross-country race in Llanwrtyd Wells, Wales, where runners compete against horse and rider with vet checks.",equestrian;athletics
+cp-football,Football 7-a-side for players with cerebral palsy under IFCPF rules; Paralympic sport 1984-2016.,ball
+para-surfing,"Surfing for athletes with disabilities in nine ISA classes (stand, kneel, sit, prone, visual impairment); ISA world championships since 2015.",water
+beach-paravolleyball,"Beach volleyball for athletes with disabilities under World ParaVolley, in sitting and standing formats on sand.",ball
+para-dance-sport,"Competitive ballroom and Latin dancing for athletes with disabilities (combi, duo, formation); governed by World Abilitysport since 2024.",gymnastics
+wheelchair-dance-sport,"Ballroom dancing for wheelchair users in combi, duo and formation classes with LWD1/LWD2 point classes; first world championship 1998.",gymnastics
+para-golf,"Golf for players with disabilities in EDGA sport classes (standing, seated, visual, intellectual); WR4GD rankings and the G4D Open.",ball;precision
+torball,"IBSA team ball for blind athletes: three a side, bell ball passed under three cords on a 16 x 7 m court.",ball
+60m-sprint,Sprint over 60 metres on the indoor track; the only sprint on the World Athletics Indoor Championships programme.,athletics
+bull-riding,PRCA roughstock event: ride a bucking bull for eight seconds holding a flat rope with one hand; rider and bull each scored out of 50.,equestrian
+bareback-riding,PRCA roughstock event: ride a bucking horse for eight seconds holding a rigging with one hand; the rider must mark out.,equestrian
+saddle-bronc-riding,PRCA classic roughstock event: ride a bucking horse in a bronc saddle with a single rein for eight seconds.,equestrian
+steer-wrestling,"PRCA timed event: leap from a horse onto a running steer and wrestle it to the ground, helped by a hazer.",equestrian
+team-roping,"PRCA timed event for two riders: the header ropes the steer's horns or head, the heeler catches both hind legs.",equestrian
+calf-roping,"PRCA timed event: rope a calf, dismount and tie three legs with a pigging string; the tie must hold for six seconds.",equestrian
+breakaway-roping,"Timed roping event (WPRA, PRCA since 2019): rope the calf and the rope breaks free from the saddle horn.",equestrian
+western-pleasure,"AQHA/APHA judged class evaluating a horse's manners and smooth four-beat walk, two-beat jog and three-beat lope on the rail.",equestrian
+paintball,Team tactical game with paintball markers (capped at 10.5 bps and 300 fps in tournaments) on speedball or woodsball fields; NXL and pro leagues.,precision
+sport-parachuting,"Competitive skydiving under the FAI: accuracy landing, formation skydiving, canopy piloting, wingsuit, speed and artistic events.",air
+aerobatics,"FAI CIVA competition aerobatics: judged Aresti sequences flown in a 1,000 m aerobatic box, categories from Sportsman to Unlimited.",air
+geocaching,"GPS treasure hunt: find hidden waterproof caches worldwide using coordinates on Geocaching.com, sign the logbook and trade items.",athletics
+letterboxing,Clue-based treasure hunt for hidden letterboxes containing a rubber stamp; Dartmoor tradition since 1854.,athletics
+gasing,"Malaysian spinning-top duels: whip-launched tops fight in a circle until one falls, breaks or is knocked out.",traditional
+cholita-wrestling,"Exhibition lucha libre by Aymara women in traditional pollera skirts and bowler hats in El Alto, Bolivia.",combat
+donkey-racing,Regulated donkey derbies and races (licensed in the UK with Donkey Sanctuary welfare guidelines); riders are usually children within weight limits.,equestrian
+blind-cricket,Cricket for blind and partially sighted players (B1-B3) with a larger bell ball; WBCC World Cups and IBSA World Games.,ball
+blind-baseball,"Beep baseball for visually impaired players: beeping 16-inch ball, buzzing bases, sighted pitcher and catcher; NBBA since 1976.",ball
+blind-golf,"Golf for blind and partially sighted players (B1-B3) with a sighted guide; Rules of Golf adaptations, IBSA world championships.",ball;precision
+blind-bowling,Ten-pin and nine-pin bowling for visually impaired players (B1-B3) with guide rails and sighted assistants; IBSA/IBF championships.,precision
+blind-chess,Chess for visually impaired players on adapted boards under FIDE rules; IBSA world championships since 2015.,mind
+blind-futsal,Futsal for blind (B1) and partially sighted (B2/B3) players under IBSA; FIFA futsal rules with adaptations.,ball
+ibsa-world-games,IBSA World Games: quadrennial multi-sport event for blind and partially sighted athletes since Madrid 1998; 2027 Tashkent.,traditional
+deaflympics,Deaflympics: quadrennial Summer and Winter Games for deaf athletes under the ICSD since Paris 1924; Tokyo 2025 had 21 sports.,traditional
+deaf-football,Football for deaf and hard-of-hearing players under the ICSD; visual referee signals instead of whistles; World Deaf Football Championships.,ball
+virtus-global-games,"Virtus Global Games: quadrennial world championships for elite athletes with intellectual impairment (ex-INAS, since 1986); 2027 Cairo.",traditional
+special-olympics,Special Olympics: year-round training and competitions for people with intellectual disabilities; World Games summer and winter (2027 Santiago).,traditional
+world-transplant-games,"World Transplant Games of the WTGF: biennial since 1987 for organ transplant recipients, living donors and donor families.",traditional
+world-dwarf-games,"World Dwarf Games of the IDSF: quadrennial since 1993, the largest sport event exclusively for athletes of short stature; 2027 Australia.",traditional
+para-sailing,"Sailing for athletes with disabilities under World Sailing; Paralympic 1996-2016; Hansa 303, 2.4mR and RS Venture Connect classes.",water
+para-canoe-sprint,ICF paracanoe sprint over 200 m in kayak (KL1-KL3) and va'a (VL1-VL3); Paralympic since Rio 2016.,water
+wheelchair-softball,Softball for wheelchair athletes under the NWSA since 1976; 16-inch ball on hard courts; International Wheelchair Softball World Series.,ball
+wheelchair-lacrosse,"Lacrosse for wheelchair athletes under Wheelchair Lacrosse USA and USA Lacrosse; 7v7 on a rink with a no-bounce ball, or non-contact 3v3.",ball
+powerchair-floorball,Floorball played by power wheelchair users; SPFA Sweden and the International Committee of Wheelchair Floorball run World Cups.,ball
+paralympic-games,"Summer and Winter Paralympic Games of the IPC since Rome 1960, forerunner Stoke Mandeville 1948; LA28 Los Angeles.",traditional
+stoke-mandeville-games,"1948 archery contest of Sir Ludwig Guttmann at Stoke Mandeville Hospital, forerunner of the Paralympic Games.",traditional
+world-abilitysport-games,"World Abilitysport Games (ex-IWAS World Games, rooted in the 1948 Stoke Mandeville Games) for wheelchair users and amputees; 2023 Nakhon Ratchasima.",traditional
+invictus-games,"Invictus Games founded by Prince Harry in 2014 for wounded, injured and sick service personnel and veterans; 2027 Birmingham.",traditional
+warrior-games,"US Department of Defense Warrior Games since 2010 for wounded, ill and injured US service members and veterans; 2026 San Antonio.",traditional
+asian-para-games,Asian Para Games of the Asian Paralympic Committee since 2010 Guangzhou; Aichi-Nagoya 2026; plus Asian Youth Para Games since 2009.,traditional
+parapan-american-games,Parapan American Games held alongside the Pan American Games since 1999; 2027 Lima.,traditional
+african-para-games,"African Para Games of the African Paralympic Committee; inaugural Accra 2023, Cairo 2027.",traditional
+european-para-championships,European Para Championships: combined European championships of para sports since 2023 Rotterdam; Geneva 2027.,traditional
+fespic-games,FESPIC Games (Far East and South Pacific Games for the Disabled) from 1975 Oita to 2006 Kuala Lumpur; predecessor of the Asian Para Games.,traditional
+trisome-games,Trisome Games: international multi-sport event for athletes with Down syndrome since 2016; 2024 Antalya.,traditional
+down-syndrome-sport,"Sports for athletes with Down syndrome coordinated by SUDS: DSISO swimming, IBA21 football, JUDOWN judo, DSIGO gymnastics, SKIDS skiing.",traditional
+frame-running,CP running discipline on a three-wheeled frame without pedals (RR1-RR3 classes); World Para Athletics discipline since 2017.,athletics
+wheelchair-slalom,"Timed wheelchair slalom through a cone course, a World Abilitysport developing sport and former Paralympic demonstration event.",athletics

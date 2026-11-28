@@ -36,4 +36,4 @@ Hurling is one of the oldest field sports in the world — the Irish epic *Táin
 - [Gaelic Football](gaelic-football.html) on this site — the other GAA field sport
 - [Gaelic Handball](gaelic-handball.html) on this site — GAA's indoor wall game
 - [Field Hockey](field-hockey.html) on this site — stick-and-ball team sport
-- Related on this site: [Lacrosse](lacrosse.html), [Field Lacrosse](field-lacrosse.html), [Box Lacrosse](box-lacrosse.html), [Sixes Lacrosse](sixes-lacrosse.html), [Camogie](camogie.html), [Shinty](shinty.html), [Intercrosse](intercrosse.html), [Cornish Hurling](cornish-hurling.html) and [Cammag](cammag.html) — the lacrosse and Gaelic/Celtic stick games
+- Related on this site: [Wheelchair Lacrosse](wheelchair-lacrosse.html), [Lacrosse](lacrosse.html), [Field Lacrosse](field-lacrosse.html), [Box Lacrosse](box-lacrosse.html), [Sixes Lacrosse](sixes-lacrosse.html), [Camogie](camogie.html), [Shinty](shinty.html), [Intercrosse](intercrosse.html), [Cornish Hurling](cornish-hurling.html) and [Cammag](cammag.html) — the lacrosse and Gaelic/Celtic stick games

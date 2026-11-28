@@ -33,4 +33,4 @@ Power kiting developed from Rogallo's flexible-wing research (1940s–60s, NASA 
 
 - [International Kiteboarding Association (IKA)](https://www.kiteworldmag.com/) — safety standards
 - [Kiteforum](https://www.kiteforum.com/) — power kiting community and records
-- Related on this site: [Kite Landboarding](kite-landboarding.html), [Snowkiting](snowkiting.html), [Kite Buggying](kite-buggying.html), [Kitesurfing](kitesurfing.html), [Kite Foil](kite-foil.html), [Kite Fighting](kite-fighting.html), [Landboarding](landboarding.html), [Paragliding](paragliding.html) and [Windsurfing](windsurfing.html) — the kite and wind-powered sports
+- Related on this site: [Sport Parachuting](sport-parachuting.html), [Aerobatics](aerobatics.html), [Kite Landboarding](kite-landboarding.html), [Snowkiting](snowkiting.html), [Kite Buggying](kite-buggying.html), [Kitesurfing](kitesurfing.html), [Kite Foil](kite-foil.html), [Kite Fighting](kite-fighting.html), [Landboarding](landboarding.html), [Paragliding](paragliding.html) and [Windsurfing](windsurfing.html) — the kite and wind-powered sports

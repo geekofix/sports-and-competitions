@@ -40,7 +40,7 @@ Footgolf emerged independently around 2008–2009 in Hungary and the United Stat
 - [FIFG World Cup](https://footgolf.sport/world-cup/) — 5th edition 2026 in Acapulco, Mexico (May 27 – June 7, 2026); editions 2012 Budapest, 2016 Pilar, 2018 Marrakesh, 2023 Orlando
 - [FIFG Rules of Footgolf](https://footgolf.sport/rules/) — official rulebook
 - [AFGL — American FootGolf League](https://www.afgl.com/) — leading North American tour and course operator
-- Related on this site: [Golf](golf.html) and [Minigolf](minigolf.html) — the golf family
+- Related on this site: [Para Golf](para-golf.html), [Blind Golf](blind-golf.html), [Golf](golf.html) and [Minigolf](minigolf.html) — the golf family
 - [Disc Golf](disc-golf.html) on this site
 - [Football](football.html) on this site
 - [Soccer Tennis](soccer-tennis.html) on this site

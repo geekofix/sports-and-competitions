@@ -34,4 +34,4 @@ Soapbox derbies date to the 1930s — the first "soapbox derby" was held in Dayt
 
 - [Red Bull Soapbox Race](https://www.redbull.com/)
 - [Wikipedia — Gravity racer](https://en.wikipedia.org/wiki/Gravity_racer)
-- Related on this site: [Cheese Rolling](cheese-rolling.html), [Competitive Eating](competitive-eating.html), [World Stone Skimming Championships](world-stone-skimming-championships.html), [Extreme Ironing](extreme-ironing.html), [Zorbing](zorbing.html), [Yukigassen](yukigassen.html), [World Gurning Championships](world-gurning-championships.html) and [Wok Racing](wok-racing.html) — the gravity-powered novelty races
+- Related on this site: [Gasing](gasing.html), [Cheese Rolling](cheese-rolling.html), [Competitive Eating](competitive-eating.html), [World Stone Skimming Championships](world-stone-skimming-championships.html), [Extreme Ironing](extreme-ironing.html), [Zorbing](zorbing.html), [Yukigassen](yukigassen.html), [World Gurning Championships](world-gurning-championships.html) and [Wok Racing](wok-racing.html) — the gravity-powered novelty races

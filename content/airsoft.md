@@ -35,4 +35,4 @@ Airsoft was developed in Japan in the late 1970s — Tokyo Marui released the fi
 - [Wikipedia — Airsoft](https://en.wikipedia.org/wiki/Airsoft)
 - [Airsoft GI — field rules and safety](https://www.airsoftgi.com/)
 - [Airsoft Extreme — field rules](https://www.airsoftextreme.com/)
-- Related on this site: [Laser Tag](laser-tag.html), [Gel Blasting](gel-blasting.html) and [E-Sports](e-sports.html) — tactical simulation games alongside paintball and laser tag
+- Related on this site: [Paintball](paintball.html), [Laser Tag](laser-tag.html), [Gel Blasting](gel-blasting.html) and [E-Sports](e-sports.html) — tactical simulation games alongside paintball and laser tag

@@ -32,4 +32,4 @@ Gel blasting grew out of the toy "gel ball blaster" market in China in the 2010s
 ## Important Links
 
 - [Wikipedia — Gel blaster](https://en.wikipedia.org/wiki/Gel_blaster)
-- Related on this site: [Airsoft](airsoft.html) and [Laser Tag](laser-tag.html) — the gel/airsoft/laser tactical simulation family
+- Related on this site: [Paintball](paintball.html), [Airsoft](airsoft.html) and [Laser Tag](laser-tag.html) — the gel/airsoft/laser tactical simulation family

@@ -34,4 +34,4 @@ Competitive para karate was launched as a demonstration at the 2012 World Champi
 
 - [WKF — World Karate Federation](https://www.wkf.net/) — para karate rules and world championships
 - [The World Games 2029 — para karate program](https://www.theworldgames.org/)
-- Related on this site: [Karate](karate.html), [Karate Kata](karate-kata.html), [Karate Kumite](karate-kumite.html), [Shotokan Karate](shotokan-karate.html), [Kyokushin Karate](kyokushin-karate.html), [Para Judo](para-judo.html), [Para Taekwondo](para-taekwondo.html) and [Para Archery](para-archery.html) — the karate family and the combat / Para sports
+- Related on this site: [Jugger](jugger.html), [Bicycle Jousting](bicycle-jousting.html), [Cholita Wrestling](cholita-wrestling.html), [Karate](karate.html), [Karate Kata](karate-kata.html), [Karate Kumite](karate-kumite.html), [Shotokan Karate](shotokan-karate.html), [Kyokushin Karate](kyokushin-karate.html), [Para Judo](para-judo.html), [Para Taekwondo](para-taekwondo.html) and [Para Archery](para-archery.html) — the karate family and the combat / Para sports

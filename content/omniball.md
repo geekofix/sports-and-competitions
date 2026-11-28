@@ -34,4 +34,4 @@ Omniball was developed in Germany in the early 2010s as a school and club sport 
 
 - [Omniball — official site](https://www.omniball.de/)
 - [Wikipedia — Bossaball](https://en.wikipedia.org/wiki/Bossaball)
-- Related on this site: [Volleyball](volleyball.html), [Beach Volleyball](beach-volleyball.html), [Bossaball](bossaball.html), [Kin-Ball](kin-ball.html), [Roundnet](roundnet.html), [Footvolley](footvolley.html), [Sepak Takraw](sepak-takraw.html), [Netball](netball.html), [Korfball](korfball.html), [Handball](handball.html) and [Beach Handball](beach-handball.html) — the trampoline court ball games
+- Related on this site: [Jugger](jugger.html), [Beach Paravolleyball](beach-paravolleyball.html), [Torball](torball.html), [Volleyball](volleyball.html), [Beach Volleyball](beach-volleyball.html), [Bossaball](bossaball.html), [Kin-Ball](kin-ball.html), [Roundnet](roundnet.html), [Footvolley](footvolley.html), [Sepak Takraw](sepak-takraw.html), [Netball](netball.html), [Korfball](korfball.html), [Handball](handball.html) and [Beach Handball](beach-handball.html) — the trampoline court ball games

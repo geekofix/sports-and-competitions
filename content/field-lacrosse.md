@@ -37,4 +37,4 @@ Lacrosse grew out of the Indigenous ball games of North America — the Haudenos
 - [World Lacrosse events](https://worldlacrosse.sport/events/) — men's and women's World Championships, 2027 men's WC in Tokyo
 - [World Lacrosse rankings](https://worldlacrosse.sport/rankings/) — official world rankings
 - [US Lacrosse](https://www.usalacrosse.com/) — national governing body of the United States
-- Related on this site: [Lacrosse](lacrosse.html), [Box Lacrosse](box-lacrosse.html), [Sixes Lacrosse](sixes-lacrosse.html), [Hurling](hurling.html), [Camogie](camogie.html), [Shinty](shinty.html), [Intercrosse](intercrosse.html), [Cornish Hurling](cornish-hurling.html) and [Cammag](cammag.html) — the lacrosse and Gaelic/Celtic stick games
+- Related on this site: [Wheelchair Lacrosse](wheelchair-lacrosse.html), [Lacrosse](lacrosse.html), [Box Lacrosse](box-lacrosse.html), [Sixes Lacrosse](sixes-lacrosse.html), [Hurling](hurling.html), [Camogie](camogie.html), [Shinty](shinty.html), [Intercrosse](intercrosse.html), [Cornish Hurling](cornish-hurling.html) and [Cammag](cammag.html) — the lacrosse and Gaelic/Celtic stick games

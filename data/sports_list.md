@@ -29,6 +29,7 @@
 | 50m Pistol Shooting                        | https://www.youtube.com/results?search_query=50m+pistol+shooting                        |
 | 50m Rifle 3 Positions Shooting             | https://www.youtube.com/results?search_query=50m+rifle+3+positions+shooting             |
 | 50m Rifle Prone Shooting                   | https://www.youtube.com/results?search_query=50m+rifle+prone+shooting                   |
+| 60m Sprint                                 | https://www.youtube.com/results?search_query=60m+Sprint                                 |
 | 8-Ball Pool                                | https://www.youtube.com/results?search_query=8-ball+pool                                |
 | 800m Run                                   | https://www.youtube.com/results?search_query=800m+run                                   |
 | 9-Ball Pool                                | https://www.youtube.com/results?search_query=9-ball+pool                                |
@@ -38,8 +39,10 @@
 | Abula                                       | https://www.youtube.com/results?search_query=abula |
 | Acrobatic Gymnastics                       | https://www.youtube.com/results?search_query=acrobatic+gymnastics                       |
 | Adventure Racing                           | https://www.youtube.com/results?search_query=adventure+racing                           |
+| Aerobatics                                 | https://www.youtube.com/results?search_query=Aerobatics                                 |
 | Aerobic Gymnastics                         | https://www.youtube.com/results?search_query=aerobic+gymnastics                         |
 | Aeromodelling                              | https://www.youtube.com/results?search_query=aeromodelling                              |
+| African Para Games                         | https://www.youtube.com/results?search_query=African+Para+Games                         |
 | Age of Empires                               | https://www.youtube.com/results?search_query=Age+of+Empires                               |
 | Aggressive Inline Skating                  | https://www.youtube.com/results?search_query=aggressive+inline+skating                  |
 | Agility Dog Sport                          | https://www.youtube.com/results?search_query=agility+dog+sport                          |
@@ -83,6 +86,7 @@
 | Artistic Roller Skating                      | https://www.youtube.com/results?search_query=Artistic+Roller+Skating                      |
 | Artistic Swimming                          | https://www.youtube.com/results?search_query=artistic+swimming                          |
 | Asafo Atwele                                | https://www.youtube.com/results?search_query=asafo+atwele |
+| Asian Para Games                           | https://www.youtube.com/results?search_query=Asian+Para+Games                           |
 | Assetto Corsa                                | https://www.youtube.com/results?search_query=Assetto+Corsa                                |
 | Asto Probak | https://www.youtube.com/results?search_query=Asto+Probak |
 | Athletics                                  | https://www.youtube.com/results?search_query=athletics                                  |
@@ -114,6 +118,7 @@
 | Banqi | https://www.youtube.com/results?search_query=Banqi |
 | Bao                                         | https://www.youtube.com/results?search_query=bao |
 | Bare-knuckle Boxing                        | https://www.youtube.com/results?search_query=bare+knuckle+boxing                         |
+| Bareback Riding                            | https://www.youtube.com/results?search_query=Bareback+Riding                            |
 | Barebow Archery                            | https://www.youtube.com/results?search_query=barebow+archery                            |
 | Barefoot Water Skiing                      | https://www.youtube.com/results?search_query=barefoot+water+skiing                      |
 | Barrel Racing                              | https://www.youtube.com/results?search_query=barrel+racing                              |
@@ -128,6 +133,7 @@
 | Beach Cricket                                | https://www.youtube.com/results?search_query=Beach+Cricket                                |
 | Beach Handball                             | https://www.youtube.com/results?search_query=beach+handball                             |
 | Beach Korfball                             | https://www.youtube.com/results?search_query=beach+korfball                             |
+| Beach Paravolleyball                       | https://www.youtube.com/results?search_query=Beach+Paravolleyball                       |
 | Beach Rugby                                | https://www.youtube.com/results?search_query=beach+rugby                                |
 | Beach Soccer                               | https://www.youtube.com/results?search_query=beach+soccer                               |
 | Beach Sprint Rowing                        | https://www.youtube.com/results?search_query=beach+sprint+rowing                        |
@@ -143,6 +149,7 @@
 | Bezique | https://www.youtube.com/results?search_query=Bezique |
 | Biathle                                    | https://www.youtube.com/results?search_query=biathle                                    |
 | Biathlon                                   | https://www.youtube.com/results?search_query=biathlon                                   |
+| Bicycle Jousting                           | https://www.youtube.com/results?search_query=Bicycle+Jousting                           |
 | Bike Polo                                  | https://www.youtube.com/results?search_query=bike+polo                                  |
 | Bike Trial                                 | https://www.youtube.com/results?search_query=bike+trial                                 |
 | Bikejoring                                 | https://www.youtube.com/results?search_query=bikejoring                                 |
@@ -151,7 +158,13 @@
 | Blackball                                  | https://www.youtube.com/results?search_query=blackball                                  |
 | Blanket Toss                                | https://www.youtube.com/results?search_query=blanket+toss |
 | BlazBlue                                     | https://www.youtube.com/results?search_query=BlazBlue                                     |
+| Blind Baseball                             | https://www.youtube.com/results?search_query=Blind+Baseball                             |
+| Blind Bowling                              | https://www.youtube.com/results?search_query=Blind+Bowling                              |
+| Blind Chess                                | https://www.youtube.com/results?search_query=Blind+Chess                                |
+| Blind Cricket                              | https://www.youtube.com/results?search_query=Blind+Cricket                              |
 | Blind Football                             | https://www.youtube.com/results?search_query=blind+football                             |
+| Blind Futsal                               | https://www.youtube.com/results?search_query=Blind+Futsal                               |
+| Blind Golf                                 | https://www.youtube.com/results?search_query=Blind+Golf                                 |
 | Blind Hockey                                 | https://www.youtube.com/results?search_query=Blind+Hockey                                 |
 | Blind Tennis                               | https://www.youtube.com/results?search_query=blind+tennis                               |
 | Blokus | https://www.youtube.com/results?search_query=Blokus |
@@ -180,6 +193,7 @@
 | Brandubh | https://www.youtube.com/results?search_query=Brandubh |
 | Brawlhalla                                   | https://www.youtube.com/results?search_query=Brawlhalla                                   |
 | Brazilian Jiu-Jitsu                        | https://www.youtube.com/results?search_query=brazilian+jiu-jitsu                        |
+| Breakaway Roping                           | https://www.youtube.com/results?search_query=Breakaway+Roping                           |
 | Breaking                                   | https://www.youtube.com/results?search_query=breakdance                                  |
 | Breaststroke Swimming                      | https://www.youtube.com/results?search_query=breaststroke+swimming                      |
 | Briscola | https://www.youtube.com/results?search_query=Briscola |
@@ -190,12 +204,15 @@
 | Bubble Gum Blowing                         | https://www.youtube.com/results?search_query=bubble+gum+blowing                         |
 | Bughouse | https://www.youtube.com/results?search_query=Bughouse |
 | Buhurt                                     | https://www.youtube.com/results?search_query=buhurt                                     |
+| Bull Riding                                | https://www.youtube.com/results?search_query=Bull+Riding                                |
 | Bullet Racing                              | https://www.youtube.com/results?search_query=bullet+racing                              |
 | Butterfly Swimming                         | https://www.youtube.com/results?search_query=butterfly+swimming                         |
 | Bökh                                       | https://www.youtube.com/results?search_query=b%C3%B6kh                                  |
+| CP Football                                | https://www.youtube.com/results?search_query=CP+Football                                |
 | Caber Toss                                 | https://www.youtube.com/results?search_query=caber+toss                                 |
 | Cable Wakeboarding                         | https://www.youtube.com/results?search_query=cable+wakeboarding                         |
 | Calcio Fiorentino                          | https://www.youtube.com/results?search_query=calcio+fiorentino                          |
+| Calf Roping                                | https://www.youtube.com/results?search_query=Calf+Roping                                |
 | Calisthenics                               | https://www.youtube.com/results?search_query=calisthenics                               |
 | Call of Duty                                 | https://www.youtube.com/results?search_query=Call+of+Duty                                 |
 | Camel Jumping                              | https://www.youtube.com/results?search_query=camel+jumping                              |
@@ -241,6 +258,7 @@
 | Chindro                                     | https://www.youtube.com/results?search_query=chindro |
 | Chinese Eight-Ball                         | https://www.youtube.com/results?search_query=chinese+eight-ball                         |
 | Chinlone                                   | https://www.youtube.com/results?search_query=chinlone                                   |
+| Cholita Wrestling                          | https://www.youtube.com/results?search_query=Cholita+Wrestling                          |
 | Chomp | https://www.youtube.com/results?search_query=Chomp |
 | Chovgan                                    | https://www.youtube.com/results?search_query=chovgan                                    |
 | Chu Shogi | https://www.youtube.com/results?search_query=Chu+Shogi |
@@ -318,7 +336,9 @@
 | Darts                                      | https://www.youtube.com/results?search_query=darts                                      |
 | Dash Guti                                   | https://www.youtube.com/results?search_query=dash+guti |
 | Dead or Alive                                | https://www.youtube.com/results?search_query=Dead+or+Alive                                |
+| Deaf Football                              | https://www.youtube.com/results?search_query=Deaf+Football                              |
 | Deaf Hockey                                  | https://www.youtube.com/results?search_query=Deaf+Hockey                                  |
+| Deaflympics                                | https://www.youtube.com/results?search_query=Deaflympics                                |
 | Debate                                     | https://www.youtube.com/results?search_query=debate                                     |
 | Decathlon                                  | https://www.youtube.com/results?search_query=decathlon                                  |
 | Deck Tennis                                  | https://www.youtube.com/results?search_query=Deck+Tennis                                  |
@@ -340,12 +360,14 @@
 | Dog Sledding                               | https://www.youtube.com/results?search_query=dog+sledding                               |
 | Dog Surfing                                | https://www.youtube.com/results?search_query=dog+surfing                                |
 | Donkey Kong                                  | https://www.youtube.com/results?search_query=Donkey+Kong                                  |
+| Donkey Racing                              | https://www.youtube.com/results?search_query=Donkey+Racing                              |
 | Dorset Wrestling | https://www.youtube.com/results?search_query=Dorset+Wrestling |
 | Dota 2                                     | https://www.youtube.com/results?search_query=dota+2                                     |
 | Dots and Boxes | https://www.youtube.com/results?search_query=Dots+and+Boxes |
 | Dou Dizhu | https://www.youtube.com/results?search_query=Dou+Dizhu |
 | Double Mini-Trampoline                     | https://www.youtube.com/results?search_query=double+mini-trampoline                     |
 | Double Trap Shooting                       | https://www.youtube.com/results?search_query=double+trap+shooting                       |
+| Down Syndrome Sport                        | https://www.youtube.com/results?search_query=Down+Syndrome+Sport                        |
 | Downhill Mountain Biking                   | https://www.youtube.com/results?search_query=downhill+mountain+biking                   |
 | Downhill Skateboarding                     | https://www.youtube.com/results?search_query=downhill+skateboarding                     |
 | Downhill Skating                             | https://www.youtube.com/results?search_query=Downhill+Skating                             |
@@ -381,6 +403,7 @@
 | Esports World Cup                            | https://www.youtube.com/results?search_query=Esports+World+Cup                            |
 | Eton Wall Game                             | https://www.youtube.com/results?search_query=eton+wall+game                             |
 | Euchre | https://www.youtube.com/results?search_query=Euchre |
+| European Para Championships                | https://www.youtube.com/results?search_query=European+Para+Championships                |
 | Evala                                       | https://www.youtube.com/results?search_query=evala |
 | Eventing                                   | https://www.youtube.com/results?search_query=eventing                                   |
 | Excel World Championship                   | https://www.youtube.com/results?search_query=excel+world+championship                   |
@@ -390,6 +413,7 @@
 | F-Class Shooting                             | https://www.youtube.com/results?search_query=F-Class+Shooting                             |
 | F1 (video game series)                       | https://www.youtube.com/results?search_query=F1+(video+game+series)                       |
 | F1 Academy                                   | https://www.youtube.com/results?search_query=F1+Academy                                   |
+| FESPIC Games                               | https://www.youtube.com/results?search_query=FESPIC+Games                               |
 | FIFA (video game series)                     | https://www.youtube.com/results?search_query=FIFA+(video+game+series)                     |
 | Face Slapping                              | https://www.youtube.com/results?search_query=face+slapping                              |
 | Fastpitch Softball                         | https://www.youtube.com/results?search_query=fastpitch+softball                         |
@@ -438,6 +462,7 @@
 | Forza                                        | https://www.youtube.com/results?search_query=Forza                                        |
 | Four-Cross Mountain Biking                 | https://www.youtube.com/results?search_query=four-cross+mountain+biking                 |
 | Four-Man Carry                              | https://www.youtube.com/results?search_query=four-man+carry |
+| Frame Running                              | https://www.youtube.com/results?search_query=Frame+Running                              |
 | Free Flight Model Aircraft                   | https://www.youtube.com/results?search_query=Free+Flight+Model+Aircraft                   |
 | Free Solo Climbing                         | https://www.youtube.com/results?search_query=free+solo+climbing                         |
 | Freediving                                 | https://www.youtube.com/results?search_query=freediving                                 |
@@ -463,10 +488,12 @@
 | Gaelic Football                            | https://www.youtube.com/results?search_query=gaelic+football                            |
 | Gaelic Handball                            | https://www.youtube.com/results?search_query=gaelic+handball                            |
 | Gas Ballooning                               | https://www.youtube.com/results?search_query=Gas+Ballooning                               |
+| Gasing                                     | https://www.youtube.com/results?search_query=Gasing                                     |
 | Gateball                                   | https://www.youtube.com/results?search_query=gateball                                   |
 | Gatka                                      | https://www.youtube.com/results?search_query=gatka                                      |
 | Gel Blasting                                 | https://www.youtube.com/results?search_query=Gel+Blasting                                 |
 | Genna                                       | https://www.youtube.com/results?search_query=genna |
+| Geocaching                                 | https://www.youtube.com/results?search_query=Geocaching                                 |
 | Gidigbo                                     | https://www.youtube.com/results?search_query=gidigbo |
 | Gilli Danda                                 | https://www.youtube.com/results?search_query=gilli+danda |
 | Gillidanda                                 | https://www.youtube.com/results?search_query=gillidanda                                 |
@@ -551,6 +578,7 @@
 | Hurling                                    | https://www.youtube.com/results?search_query=hurling                                    |
 | Hydrospeed                                  | https://www.youtube.com/results?search_query=hydrospeed |
 | Hyrox                                      | https://www.youtube.com/results?search_query=hyrox                                      |
+| IBSA World Games                           | https://www.youtube.com/results?search_query=IBSA+World+Games                           |
 | Iaido                                      | https://www.youtube.com/results?search_query=iaido                                      |
 | Ice Climbing                               | https://www.youtube.com/results?search_query=ice+climbing                               |
 | Ice Cross Downhill                         | https://www.youtube.com/results?search_query=ice+cross+downhill                         |
@@ -573,6 +601,7 @@
 | Inline Speed Skating                       | https://www.youtube.com/results?search_query=inline+speed+skating                       |
 | Intercrosse                                | https://www.youtube.com/results?search_query=intercrosse                                |
 | International Rules Football               | https://www.youtube.com/results?search_query=international+rules+football               |
+| Invictus Games                             | https://www.youtube.com/results?search_query=Invictus+Games                             |
 | Invisible Dog Show                         | https://www.youtube.com/results?search_query=invisible+dog+show                         |
 | Irish Road Bowling                         | https://www.youtube.com/results?search_query=irish+road+bowling                         |
 | Jai Alai                                   | https://www.youtube.com/results?search_query=jai+alai                                   |
@@ -590,6 +619,7 @@
 | Jorkyball                                  | https://www.youtube.com/results?search_query=jorkyball                                  |
 | Judo                                       | https://www.youtube.com/results?search_query=judo                                       |
 | Juego del Palo | https://www.youtube.com/results?search_query=Juego+del+Palo |
+| Jugger                                     | https://www.youtube.com/results?search_query=Jugger                                     |
 | Juggling                                   | https://www.youtube.com/results?search_query=juggling                                   |
 | Jukskei                                    | https://www.youtube.com/results?search_query=jukskei                                    |
 | Kabaddi                                    | https://www.youtube.com/results?search_query=kabaddi                                    |
@@ -676,6 +706,7 @@
 | Legends of Runeterra                         | https://www.youtube.com/results?search_query=Legends+of+Runeterra                         |
 | Lelo Burti                                 | https://www.youtube.com/results?search_query=lelo+burti                                  |
 | Lethwei                                    | https://www.youtube.com/results?search_query=lethwei                                    |
+| Letterboxing                               | https://www.youtube.com/results?search_query=Letterboxing                               |
 | Lifesaving                                 | https://www.youtube.com/results?search_query=lifesaving                                 |
 | Lokotxa | https://www.youtube.com/results?search_query=Lokotxa |
 | Long Jump                                  | https://www.youtube.com/results?search_query=long+jump                                  |
@@ -697,6 +728,7 @@
 | Makruk                                     | https://www.youtube.com/results?search_query=makruk                                     |
 | Malla Khamba                               | https://www.youtube.com/results?search_query=malla+khamba                               |
 | Mallakhamb                                  | https://www.youtube.com/results?search_query=mallakhamb |
+| Man versus Horse Marathon                  | https://www.youtube.com/results?search_query=Man+versus+Horse+Marathon                  |
 | Mancala                                    | https://www.youtube.com/results?search_query=mancala                                    |
 | Manchu Chess | https://www.youtube.com/results?search_query=Manchu+Chess |
 | Maram Pitti                                 | https://www.youtube.com/results?search_query=maram+pitti |
@@ -796,6 +828,7 @@
 | Paddle Tennis                              | https://www.youtube.com/results?search_query=paddle+tennis                              |
 | Paddleball                                 | https://www.youtube.com/results?search_query=paddleball                                 |
 | Padel                                      | https://www.youtube.com/results?search_query=padel                                      |
+| Paintball                                  | https://www.youtube.com/results?search_query=Paintball                                  |
 | Palin                                      | https://www.youtube.com/results?search_query=palin+mapuche                               |
 | Pankration                                 | https://www.youtube.com/results?search_query=pankration                                 |
 | Panna                                      | https://www.youtube.com/results?search_query=panna                                      |
@@ -804,15 +837,20 @@
 | Para Athletics                             | https://www.youtube.com/results?search_query=para+athletics                             |
 | Para Biathlon                              | https://www.youtube.com/results?search_query=para+biathlon                              |
 | Para Canoe Marathon                          | https://www.youtube.com/results?search_query=Para+Canoe+Marathon                          |
+| Para Canoe Sprint                          | https://www.youtube.com/results?search_query=Para+Canoe+Sprint                          |
 | Para Climbing                                | https://www.youtube.com/results?search_query=Para+Climbing                                |
 | Para Cross-Country Skiing                  | https://www.youtube.com/results?search_query=para+cross-country+skiing                  |
 | Para Cycling                               | https://www.youtube.com/results?search_query=para+cycling                               |
+| Para Dance Sport                           | https://www.youtube.com/results?search_query=Para+Dance+Sport                           |
+| Para Golf                                  | https://www.youtube.com/results?search_query=Para+Golf                                  |
 | Para Judo                                  | https://www.youtube.com/results?search_query=para+judo                                  |
 | Para Karate                                  | https://www.youtube.com/results?search_query=Para+Karate                                  |
 | Para Powerlifting                          | https://www.youtube.com/results?search_query=para+powerlifting                          |
 | Para Rowing                                | https://www.youtube.com/results?search_query=para+rowing                                |
+| Para Sailing                               | https://www.youtube.com/results?search_query=Para+Sailing                               |
 | Para Shooting                              | https://www.youtube.com/results?search_query=para+shooting                              |
 | Para Snowboard                             | https://www.youtube.com/results?search_query=para+snowboard                             |
+| Para Surfing                               | https://www.youtube.com/results?search_query=Para+Surfing                               |
 | Para Swimming                              | https://www.youtube.com/results?search_query=para+swimming                              |
 | Para Table Tennis                          | https://www.youtube.com/results?search_query=para+table+tennis                          |
 | Para Taekwondo                             | https://www.youtube.com/results?search_query=para+taekwondo                             |
@@ -822,7 +860,9 @@
 | Para-Equestrian Dressage                   | https://www.youtube.com/results?search_query=para-equestrian+dressage                   |
 | Paracanoe                                  | https://www.youtube.com/results?search_query=paracanoe                                   |
 | Paragliding                                | https://www.youtube.com/results?search_query=paragliding                                |
+| Paralympic Games                           | https://www.youtube.com/results?search_query=Paralympic+Games                           |
 | Paramotoring                                 | https://www.youtube.com/results?search_query=Paramotoring                                 |
+| Parapan American Games                     | https://www.youtube.com/results?search_query=Parapan+American+Games                     |
 | Parkour                                    | https://www.youtube.com/results?search_query=parkour                                    |
 | Parkour Freestyle                          | https://www.youtube.com/results?search_query=parkour+freestyle                          |
 | Parkour Speed                              | https://www.youtube.com/results?search_query=parkour+speed                              |
@@ -864,6 +904,7 @@
 | Popinjay                                     | https://www.youtube.com/results?search_query=Popinjay                                     |
 | Power Kiting                                 | https://www.youtube.com/results?search_query=Power+Kiting                                 |
 | Powerboat Racing                           | https://www.youtube.com/results?search_query=powerboat+racing                            |
+| Powerchair Floorball                       | https://www.youtube.com/results?search_query=Powerchair+Floorball                       |
 | Powerchair Football                        | https://www.youtube.com/results?search_query=powerchair+football                        |
 | Powerchair Hockey                          | https://www.youtube.com/results?search_query=powerchair+hockey                          |
 | Powered Paragliding                        | https://www.youtube.com/results?search_query=powered+paragliding                        |
@@ -941,6 +982,7 @@
 | Running Target                               | https://www.youtube.com/results?search_query=Running+Target                               |
 | Russian Pyramid                            | https://www.youtube.com/results?search_query=russian+pyramid                            |
 | Rustic Race | https://www.youtube.com/results?search_query=Rustic+Race |
+| Saddle Bronc Riding                        | https://www.youtube.com/results?search_query=Saddle+Bronc+Riding                        |
 | Sailing                                    | https://www.youtube.com/results?search_query=sailing                                    |
 | Salburun                                    | https://www.youtube.com/results?search_query=salburun |
 | Sambo                                      | https://www.youtube.com/results?search_query=sambo                                      |
@@ -1042,6 +1084,7 @@
 | Soft Tennis                                | https://www.youtube.com/results?search_query=soft+tennis                                |
 | Softball                                   | https://www.youtube.com/results?search_query=softball                                   |
 | Soulcalibur                                  | https://www.youtube.com/results?search_query=Soulcalibur                                  |
+| Special Olympics                           | https://www.youtube.com/results?search_query=Special+Olympics                           |
 | Speed Climbing                             | https://www.youtube.com/results?search_query=speed+climbing                             |
 | Speed Flying                                 | https://www.youtube.com/results?search_query=Speed+Flying                                 |
 | Speed Pool                                 | https://www.youtube.com/results?search_query=speed+pool                                 |
@@ -1055,6 +1098,7 @@
 | Spelling Bee                               | https://www.youtube.com/results?search_query=spelling+bee                               |
 | SpoGomi                                    | https://www.youtube.com/results?search_query=spogomi                                    |
 | Sport Climbing                             | https://www.youtube.com/results?search_query=sport+climbing                             |
+| Sport Parachuting                          | https://www.youtube.com/results?search_query=Sport+Parachuting                          |
 | Sport Stacking                             | https://www.youtube.com/results?search_query=sport+stacking                             |
 | Sporthocking                               | https://www.youtube.com/results?search_query=sporthocking                               |
 | Sporting Clays                               | https://www.youtube.com/results?search_query=Sporting+Clays                               |
@@ -1070,10 +1114,12 @@
 | Static Apnoea                                | https://www.youtube.com/results?search_query=Static+Apnoea                                |
 | Steel Challenge                              | https://www.youtube.com/results?search_query=Steel+Challenge                              |
 | Steeplechase                               | https://www.youtube.com/results?search_query=steeplechase                               |
+| Steer Wrestling                            | https://www.youtube.com/results?search_query=Steer+Wrestling                            |
 | Steinholding                               | https://www.youtube.com/results?search_query=steinholding                               |
 | Stick Pull                                  | https://www.youtube.com/results?search_query=stick+pull |
 | Stickball                                  | https://www.youtube.com/results?search_query=stickball                                  |
 | Stock Car Racing                           | https://www.youtube.com/results?search_query=stock+car+racing                           |
+| Stoke Mandeville Games                     | https://www.youtube.com/results?search_query=Stoke+Mandeville+Games                     |
 | Stone Put                                  | https://www.youtube.com/results?search_query=stone+put                                  |
 | Stoolball                                  | https://www.youtube.com/results?search_query=stoolball                                  |
 | Straight Pool                              | https://www.youtube.com/results?search_query=straight+pool                              |
@@ -1122,6 +1168,7 @@
 | Tang Soo Do                                | https://www.youtube.com/results?search_query=tang+soo+do                                |
 | Target Archery                             | https://www.youtube.com/results?search_query=target+archery                             |
 | Tchoukball                                 | https://www.youtube.com/results?search_query=tchoukball                                 |
+| Team Roping                                | https://www.youtube.com/results?search_query=Team+Roping                                |
 | Teddy Bear Toss                            | https://www.youtube.com/results?search_query=teddy+bear+toss                            |
 | Tejo                                       | https://www.youtube.com/results?search_query=tejo                                       |
 | Tekken                                     | https://www.youtube.com/results?search_query=tekken                                     |
@@ -1148,6 +1195,7 @@
 | Toguzkumalak                                | https://www.youtube.com/results?search_query=toguzkumalak |
 | Tomahawk Throwing                          | https://www.youtube.com/results?search_query=tomahawk+throwing                          |
 | Top Fuel Drag Racing                       | https://www.youtube.com/results?search_query=top+fuel+drag+racing                       |
+| Torball                                    | https://www.youtube.com/results?search_query=Torball                                    |
 | Touch Rugby                                | https://www.youtube.com/results?search_query=touch+rugby                                |
 | Touchtennis                                | https://www.youtube.com/results?search_query=touchtennis                                |
 | Track Cycling                              | https://www.youtube.com/results?search_query=track+cycling                              |
@@ -1178,6 +1226,7 @@
 | Tricking                                   | https://www.youtube.com/results?search_query=tricking                                   |
 | Tricklining                                | https://www.youtube.com/results?search_query=tricklining                                |
 | Triple Jump                                | https://www.youtube.com/results?search_query=triple+jump                                |
+| Trisome Games                              | https://www.youtube.com/results?search_query=Trisome+Games                              |
 | Trontza | https://www.youtube.com/results?search_query=Trontza |
 | Trophy Truck                                 | https://www.youtube.com/results?search_query=Trophy+Truck                                 |
 | Truck Pulling                                | https://www.youtube.com/results?search_query=Truck+Pulling                                |
@@ -1212,6 +1261,7 @@
 | Vertical Kilometer                           | https://www.youtube.com/results?search_query=Vertical+Kilometer                           |
 | Vinkensport                                | https://www.youtube.com/results?search_query=vinkensport                                |
 | Virtua Fighter                               | https://www.youtube.com/results?search_query=Virtua+Fighter                               |
+| Virtus Global Games                        | https://www.youtube.com/results?search_query=Virtus+Global+Games                        |
 | Volata                                     | https://www.youtube.com/results?search_query=volata                                     |
 | Volleyball                                 | https://www.youtube.com/results?search_query=volleyball                                 |
 | Vovinam                                    | https://www.youtube.com/results?search_query=vovinam                                    |
@@ -1226,6 +1276,7 @@
 | Wallyball                                  | https://www.youtube.com/results?search_query=wallyball                                  |
 | Warcraft III                                 | https://www.youtube.com/results?search_query=Warcraft+III                                 |
 | Warrior Dash                                 | https://www.youtube.com/results?search_query=Warrior+Dash                                 |
+| Warrior Games                              | https://www.youtube.com/results?search_query=Warrior+Games                              |
 | Washer Toss                                | https://www.youtube.com/results?search_query=washer+toss                                |
 | Water Polo                                 | https://www.youtube.com/results?search_query=water+polo                                 |
 | Water Ski Slalom                           | https://www.youtube.com/results?search_query=water+ski+slalom                           |
@@ -1237,14 +1288,19 @@
 | Weight for Height                          | https://www.youtube.com/results?search_query=weight+for+height                          |
 | Weightlifting                              | https://www.youtube.com/results?search_query=weightlifting                              |
 | Welsh Handball                             | https://www.youtube.com/results?search_query=welsh+handball                             |
+| Western Pleasure                           | https://www.youtube.com/results?search_query=Western+Pleasure                           |
 | Wheel Gymnastics                           | https://www.youtube.com/results?search_query=wheel+gymnastics                           |
 | Wheelbarrow Olympics                       | https://www.youtube.com/results?search_query=wheelbarrow+olympics                       |
 | Wheelchair Basketball                      | https://www.youtube.com/results?search_query=wheelchair+basketball                      |
 | Wheelchair Curling                         | https://www.youtube.com/results?search_query=wheelchair+curling                         |
+| Wheelchair Dance Sport                     | https://www.youtube.com/results?search_query=Wheelchair+Dance+Sport                     |
 | Wheelchair Fencing                         | https://www.youtube.com/results?search_query=wheelchair+fencing                         |
 | Wheelchair Handball                        | https://www.youtube.com/results?search_query=wheelchair+handball                        |
+| Wheelchair Lacrosse                        | https://www.youtube.com/results?search_query=Wheelchair+Lacrosse                        |
 | Wheelchair Racing                          | https://www.youtube.com/results?search_query=wheelchair+racing                          |
 | Wheelchair Rugby                           | https://www.youtube.com/results?search_query=wheelchair+rugby                           |
+| Wheelchair Slalom                          | https://www.youtube.com/results?search_query=Wheelchair+Slalom                          |
+| Wheelchair Softball                        | https://www.youtube.com/results?search_query=Wheelchair+Softball                        |
 | Wheelchair Tennis                          | https://www.youtube.com/results?search_query=wheelchair+tennis                          |
 | Whist | https://www.youtube.com/results?search_query=Whist |
 | Whitewater Rafting Race                     | https://www.youtube.com/results?search_query=whitewater+rafting+race |
@@ -1261,8 +1317,10 @@
 | Women's Australian Rules Football          | https://www.youtube.com/results?search_query=women%27s+australian+rules+football        |
 | Woodball                                   | https://www.youtube.com/results?search_query=woodball                                   |
 | Working Cow Horse                          | https://www.youtube.com/results?search_query=working+cow+horse                          |
+| World Abilitysport Games                   | https://www.youtube.com/results?search_query=World+Abilitysport+Games                   |
 | World Black Pudding Throwing Championships | https://www.youtube.com/results?search_query=world+black+pudding+throwing+championships |
 | World Chase Tag                            | https://www.youtube.com/results?search_query=world+chase+tag                            |
+| World Dwarf Games                          | https://www.youtube.com/results?search_query=World+Dwarf+Games                          |
 | World Endurance Championship               | https://www.youtube.com/results?search_query=world+endurance+championship               |
 | World Eskimo Indian Olympics                | https://www.youtube.com/results?search_query=world+eskimo+indian+olympics |
 | World Gurning Championships                | https://www.youtube.com/results?search_query=world+gurning+championships                |
@@ -1271,6 +1329,7 @@
 | World Porridge Eating Championship         | https://www.youtube.com/results?search_query=world+porridge+eating+championship         |
 | World Rally Championship                   | https://www.youtube.com/results?search_query=world+rally+championship                   |
 | World Stone Skimming Championships         | https://www.youtube.com/results?search_query=world+stone+skimming+championships         |
+| World Transplant Games                     | https://www.youtube.com/results?search_query=World+Transplant+Games                     |
 | Worm Charming                              | https://www.youtube.com/results?search_query=worm+charming                              |
 | Wrestling                                  | https://www.youtube.com/results?search_query=wrestling                                  |
 | Wushu Sanda                                | https://www.youtube.com/results?search_query=wushu+sanda                                |

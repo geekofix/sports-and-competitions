@@ -37,4 +37,4 @@ Adaptive ice hockey for vision-impaired athletes developed in North America in t
 - [USA Hockey Rulebook — Part 1: Blind Hockey](https://www.usahockeyrulebook.com/page/7825/part-1-blind-hockey)
 - [U.S. Association of Blind Athletes — Hockey](https://www.usaba.org/clubs-sports/hockey/)
 - [Wikipedia — Sledge hockey](https://en.wikipedia.org/wiki/Sledge_hockey)
-- Related on this site: [Ice Hockey](ice-hockey.html), [Sledge Hockey](sledge-hockey.html), [Blind Football](blind-football.html), [Blind Tennis](blind-tennis.html) and [Powerchair Hockey](powerchair-hockey.html) — ice hockey and the other blind and para sports
+- Related on this site: [Powerchair Floorball](powerchair-floorball.html), [Ice Hockey](ice-hockey.html), [Sledge Hockey](sledge-hockey.html), [Blind Football](blind-football.html), [Blind Tennis](blind-tennis.html) and [Powerchair Hockey](powerchair-hockey.html) — ice hockey and the other blind and para sports

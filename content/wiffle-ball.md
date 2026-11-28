@@ -38,4 +38,4 @@ David N. Mullany, a former semi-professional baseball pitcher, created the ball 
 - [National Museum of Play — Wiffle Ball (Toy Hall of Fame 2017)](https://www.museumofplay.org/toys/wiffle-ball/)
 - [Wikipedia — Wiffle ball](https://en.wikipedia.org/wiki/Wiffle_ball)
 - [Wikipedia — Major League Wiffle Ball](https://en.wikipedia.org/wiki/Major_League_Wiffle_Ball)
-- Related on this site: [Baseball](baseball.html), [Softball](softball.html), [Slowpitch Softball](slowpitch-softball.html), [Fastpitch Softball](fastpitch-softball.html), [Stickball](stickball.html), [Rounders](rounders.html) and [Kickball](kickball.html) — baseball, softball and the backyard bat-and-ball games
+- Related on this site: [Blind Cricket](blind-cricket.html), [Blind Baseball](blind-baseball.html), [Wheelchair Softball](wheelchair-softball.html), [Baseball](baseball.html), [Softball](softball.html), [Slowpitch Softball](slowpitch-softball.html), [Fastpitch Softball](fastpitch-softball.html), [Stickball](stickball.html), [Rounders](rounders.html) and [Kickball](kickball.html) — baseball, softball and the backyard bat-and-ball games

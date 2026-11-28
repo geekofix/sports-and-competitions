@@ -42,4 +42,4 @@ Golf's origins are debated — the Dutch game *kolf* and the Scottish game of *g
 - [Rolex Women's World Golf Rankings](https://www.rolexrankings.com/) — women's world ranking
 - [The 154th Open Championship 2026](https://www.theopen.com/) — Royal Birkdale, 16–19 July 2026, won by Ryan Fox
 - [Disc Golf](disc-golf.html) on this site — see also [Golf Croquet](golf-croquet.html) and [Footgolf](footgolf.html) on this site
-- Related on this site: [Footgolf](footgolf.html) and [Minigolf](minigolf.html) — the golf family
+- Related on this site: [Para Golf](para-golf.html), [Blind Golf](blind-golf.html), [Footgolf](footgolf.html) and [Minigolf](minigolf.html) — the golf family

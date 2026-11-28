@@ -45,4 +45,4 @@ Since then the sport has grown to 65 member nations with world championships in 
 - [World Minigolf Sport Federation](https://gov.minigolfsport.com/) — founded 1963 (IMF), WMF since 1993; 65 member nations; HQ Bamberg, Germany
 - [WMF Rulebook](https://gov.minigolfsport.com/structures/official-wmf-rulebook) and [chapter 2.3 (PDF)](https://gov.minigolfsport.com/rules/2_3.pdf) — official rules: max. 7 strokes per lane, four course systems
 - [WMF international championships calendar 2026](https://gov.minigolfsport.com/events/international-championships) — Worlds, continentals, World Adventure Golf Tour
-- Related on this site: [Golf](golf.html) and [Footgolf](footgolf.html) — the golf family
+- Related on this site: [Para Golf](para-golf.html), [Blind Golf](blind-golf.html), [Golf](golf.html) and [Footgolf](footgolf.html) — the golf family

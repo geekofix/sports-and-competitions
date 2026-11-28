@@ -33,4 +33,4 @@ Kite landboarding grew out of kite buggying and landboarding in the 2000s, with 
 ## Important Links
 
 - [KLB World Championship](https://www.kite-landboarding.com/) — events and results
-- Related on this site: [Landboarding](landboarding.html), [Mountainboarding](mountainboarding.html), [Power Kiting](power-kiting.html), [Snowkiting](snowkiting.html), [Kite Buggying](kite-buggying.html), [Kitesurfing](kitesurfing.html), [Kite Foil](kite-foil.html) and [Kite Fighting](kite-fighting.html) — the kite-powered board sports
+- Related on this site: [Sport Parachuting](sport-parachuting.html), [Aerobatics](aerobatics.html), [Landboarding](landboarding.html), [Mountainboarding](mountainboarding.html), [Power Kiting](power-kiting.html), [Snowkiting](snowkiting.html), [Kite Buggying](kite-buggying.html), [Kitesurfing](kitesurfing.html), [Kite Foil](kite-foil.html) and [Kite Fighting](kite-fighting.html) — the kite-powered board sports

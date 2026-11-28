@@ -37,4 +37,4 @@ Cricket has been played informally on beaches for as long as the game has existe
 - [TopEndSports — Beach Cricket](https://www.topendsports.com/sport/list/cricket-beach.htm)
 - [CrickWick — What is Beach Cricket?](https://crickwick.com/what-is-beach-cricket-and-how-is-it-played/)
 - [Wikipedia — Cricket](https://en.wikipedia.org/wiki/Cricket)
-- Related on this site: [Cricket](cricket.html), [Test Cricket](test-cricket.html), [Cricket ODI](cricket-odi.html), [Cricket T20](cricket-t20.html), [Indoor Cricket](indoor-cricket.html), [Beach Soccer](beach-soccer.html) and [Beach Volleyball](beach-volleyball.html) — cricket and its formats, plus the other beach sports
+- Related on this site: [Blind Cricket](blind-cricket.html), [Blind Baseball](blind-baseball.html), [Wheelchair Softball](wheelchair-softball.html), [Cricket](cricket.html), [Test Cricket](test-cricket.html), [Cricket ODI](cricket-odi.html), [Cricket T20](cricket-t20.html), [Indoor Cricket](indoor-cricket.html), [Beach Soccer](beach-soccer.html) and [Beach Volleyball](beach-volleyball.html) — cricket and its formats, plus the other beach sports

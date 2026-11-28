@@ -33,4 +33,4 @@ Kite fighting has centuries of history in South Asia — the Mughal-era traditio
 
 - [Basant festival Lahore](https://www.punjab.gov.pk/) — kite flying festival
 - [Wikipedia — Basant](https://en.wikipedia.org/wiki/Basant)
-- Related on this site: [Power Kiting](power-kiting.html), [Kite Landboarding](kite-landboarding.html), [Snowkiting](snowkiting.html), [Kitesurfing](kitesurfing.html), [Kite Buggying](kite-buggying.html), [Boomerang Throwing](boomerang-throwing.html) and [Archery](archery.html) — the kite sports and the festival throwing/aiming games
+- Related on this site: [Sport Parachuting](sport-parachuting.html), [Aerobatics](aerobatics.html), [Power Kiting](power-kiting.html), [Kite Landboarding](kite-landboarding.html), [Snowkiting](snowkiting.html), [Kitesurfing](kitesurfing.html), [Kite Buggying](kite-buggying.html), [Boomerang Throwing](boomerang-throwing.html) and [Archery](archery.html) — the kite sports and the festival throwing/aiming games

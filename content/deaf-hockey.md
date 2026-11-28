@@ -37,4 +37,4 @@ Deaf ice hockey developed alongside the Deaflympics, where ice hockey has been c
 - [World Deaf Ice Hockey Championships 2025 Vancouver — official site](https://www.wdihc2025.ca/)
 - [IIHF — rulebook](https://www.iihf.com/)
 - [Wikipedia — Deaflympics](https://en.wikipedia.org/wiki/Deaflympics)
-- Related on this site: [Ice Hockey](ice-hockey.html), [Blind Hockey](blind-hockey.html), [Speed Skating](speed-skating.html), [Figure Skating](figure-skating.html) and [Short Track Speed Skating](short-track-speed-skating.html) — ice hockey and the winter ice disciplines
+- Related on this site: [Powerchair Floorball](powerchair-floorball.html), [Ice Hockey](ice-hockey.html), [Blind Hockey](blind-hockey.html), [Speed Skating](speed-skating.html), [Figure Skating](figure-skating.html) and [Short Track Speed Skating](short-track-speed-skating.html) — ice hockey and the winter ice disciplines

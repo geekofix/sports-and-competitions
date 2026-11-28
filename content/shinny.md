@@ -35,4 +35,4 @@ The name derives from the Scottish game of shinty — shinny was a common name f
 - [Wikipedia — Shinny](https://en.wikipedia.org/wiki/Shinny)
 - [City of Toronto — outdoor rinks and shinny programs](https://www.toronto.ca/services-payments/venues-permits-locations/skating-outdoor-rinks/)
 - [Ice Hockey — Wikipedia](https://en.wikipedia.org/wiki/Ice_hockey)
-- Related on this site: [Ice Hockey](ice-hockey.html), [Street Hockey](street-hockey.html), [Ball Hockey](ball-hockey.html), [Broom Hockey](broom-hockey.html), [Ringette](ringette.html), [Floorball](floorball.html) and [Bandy](bandy.html) — the hockey family and its outdoor variants
+- Related on this site: [Powerchair Floorball](powerchair-floorball.html), [Ice Hockey](ice-hockey.html), [Street Hockey](street-hockey.html), [Ball Hockey](ball-hockey.html), [Broom Hockey](broom-hockey.html), [Ringette](ringette.html), [Floorball](floorball.html) and [Bandy](bandy.html) — the hockey family and its outdoor variants

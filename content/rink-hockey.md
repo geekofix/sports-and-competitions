@@ -36,4 +36,4 @@ Organized rink hockey was played in Europe as early as 1901, and the first world
 - [World Skate Europe — Rink Hockey (CERH)](https://www.worldskate.eu/) — European championships
 - [Wikipedia — Roller hockey (quad)](https://en.wikipedia.org/wiki/Roller_hockey_(quad))
 - [Rink Hockey World Championship — Wikipedia](https://en.wikipedia.org/wiki/Rink_Hockey_World_Championship)
-- Related on this site: [Roller Hockey](roller-hockey.html), [Ice Hockey](ice-hockey.html), [Field Hockey](field-hockey.html) and [Bandy](bandy.html) — the hockey family on all surfaces
+- Related on this site: [Powerchair Floorball](powerchair-floorball.html), [Roller Hockey](roller-hockey.html), [Ice Hockey](ice-hockey.html), [Field Hockey](field-hockey.html) and [Bandy](bandy.html) — the hockey family on all surfaces

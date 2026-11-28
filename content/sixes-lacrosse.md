@@ -39,4 +39,4 @@ World Lacrosse's General Assembly began developing sixes in 2018 through the Blu
 - [LA28 — Los Angeles 2028](https://la28.org/) — Olympic lacrosse sixes
 - [Olympics.com — lacrosse](https://www.olympics.com/en/sports/lacrosse/)
 - [Lacrosse](lacrosse.html) on this site — the full field format; [Rugby sevens](rugby-sevens.html) on this site — the reduced-team parallel
-- Related on this site: [Lacrosse](lacrosse.html), [Field Lacrosse](field-lacrosse.html), [Box Lacrosse](box-lacrosse.html), [Hurling](hurling.html), [Camogie](camogie.html), [Shinty](shinty.html), [Intercrosse](intercrosse.html), [Cornish Hurling](cornish-hurling.html) and [Cammag](cammag.html) — the lacrosse and Gaelic/Celtic stick games
+- Related on this site: [Wheelchair Lacrosse](wheelchair-lacrosse.html), [Lacrosse](lacrosse.html), [Field Lacrosse](field-lacrosse.html), [Box Lacrosse](box-lacrosse.html), [Hurling](hurling.html), [Camogie](camogie.html), [Shinty](shinty.html), [Intercrosse](intercrosse.html), [Cornish Hurling](cornish-hurling.html) and [Cammag](cammag.html) — the lacrosse and Gaelic/Celtic stick games
