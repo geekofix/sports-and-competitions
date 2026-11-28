@@ -390,6 +390,7 @@
 | E1 Series                                    | https://www.youtube.com/results?search_query=E1+Series                                    |
 | Ear Pull                                    | https://www.youtube.com/results?search_query=ear+pull |
 | Ear Weight                                  | https://www.youtube.com/results?search_query=ear+weight |
+| eFootball                                    | https://www.youtube.com/results?search_query=eFootball                                    |
 | Egg Tapping                                | https://www.youtube.com/results?search_query=egg+tapping                                |
 | Ekka Dokka                                  | https://www.youtube.com/results?search_query=ekka+dokka |
 | Electrician Games                          | https://www.youtube.com/results?search_query=electrician+games                          |
@@ -410,6 +411,7 @@
 | Extreme Ironing                            | https://www.youtube.com/results?search_query=extreme+ironing                            |
 | Extreme Mountain Unicycling                | https://www.youtube.com/results?search_query=extreme+mountain+unicycling                |
 | Extreme Speed Yodeling                     | https://www.youtube.com/results?search_query=extreme+speed+yodeling                     |
+| Écarté | https://www.youtube.com/results?search_query=Écarté |
 | F-Class Shooting                             | https://www.youtube.com/results?search_query=F-Class+Shooting                             |
 | F1 (video game series)                       | https://www.youtube.com/results?search_query=F1+(video+game+series)                       |
 | F1 Academy                                   | https://www.youtube.com/results?search_query=F1+Academy                                   |
@@ -603,6 +605,7 @@
 | International Rules Football               | https://www.youtube.com/results?search_query=international+rules+football               |
 | Invictus Games                             | https://www.youtube.com/results?search_query=Invictus+Games                             |
 | Invisible Dog Show                         | https://www.youtube.com/results?search_query=invisible+dog+show                         |
+| iRacing                                      | https://www.youtube.com/results?search_query=iRacing                                      |
 | Irish Road Bowling                         | https://www.youtube.com/results?search_query=irish+road+bowling                         |
 | Jai Alai                                   | https://www.youtube.com/results?search_query=jai+alai                                   |
 | Janggi                                     | https://www.youtube.com/results?search_query=janggi                                      |
@@ -1348,6 +1351,3 @@
 | Zorbing                                    | https://www.youtube.com/results?search_query=zorbing                                    |
 | Zorhana                                     | https://www.youtube.com/results?search_query=zorhana |
 | Zwift                                        | https://www.youtube.com/results?search_query=Zwift                                        |
-| eFootball                                    | https://www.youtube.com/results?search_query=eFootball                                    |
-| iRacing                                      | https://www.youtube.com/results?search_query=iRacing                                      |
-| Écarté | https://www.youtube.com/results?search_query=Écarté |
