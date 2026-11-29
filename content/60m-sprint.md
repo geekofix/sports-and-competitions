@@ -2,7 +2,7 @@
 
 The 60 metres is the sprint contested on the indoor track — the only sprint on the World Athletics Indoor Championships programme, run on a banked or flat 200 m indoor track with a short straight (World Athletics, n.d.; Wikipedia, n.d.-a). The world indoor records, ratified since 1987, are 6.37 seconds for men (Christian Coleman, Albuquerque 2018) and 6.92 seconds for women (Irina Privalova, 1995) (Wikipedia, n.d.-b).
 
-![60 m sprint final at the 2018 World Indoor Championships in Birmingham — Christian Coleman](https://commons.wikimedia.org/wiki/Special:Redirect/file/WK3B0325_finale_60m_coleman.jpg?width=640)
+![60 m sprint final at the 2018 World Athletics Indoor Championships in Birmingham](https://commons.wikimedia.org/wiki/Special:Redirect/file/WK3B0325_finale_60m_coleman.jpg?width=640)
 
 *Figure: filip bossuyt. (2018, March 3). WK3B0325 finale 60m coleman.jpg [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:WK3B0325_finale_60m_coleman.jpg*
 

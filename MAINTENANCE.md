@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (audit layer 2 tier 1 batch 1: 12 newest pages audited, report in .vibe/AUDIT_LAYER2_TIER1_BATCH1.md; repaired repo-wide cite corruption left by layer-1 batch 3 C3: 364 interleaved cites + 34 stacked + 21 broken link targets + 8 glued word cites + 467 spurious suffixes; QS now 0 High / 70 Medium / 222 Low; 1351 entries, build idempotent).
+Last updated: 2026-11-29 (layer 2 tier 1 batch 1 fixes applied: aerobatics CIVA source added, 3x3-wcb 2025 Sun City inaugural, asian-para-games APC abbr removed, beach-paravolleyball duplicate Torball related-link removed, 60m-sprint alt text generalized after visual check (Coleman not identifiable), bicycle-jousting BBC source added, blind-cricket first blind Test match wording; women’s T20 blind cricket WC 11–23 Nov 2025 verified via ICC; 1351 entries, build idempotent).
 
 ## Project intent — where suggestions come from
 
