@@ -1,6 +1,6 @@
 ## Basic Information
 
-Para sailing is sailing for athletes with physical or visual impairments under World Sailing; it was a Paralympic sport from Atlanta 1996 to Rio 2016, with classes based on a points system, and was not selected for the LA28 programme (World Sailing, n.d.; Wikipedia, n.d.). The Paralympic classes used the Hansa 303 (single-handed, crew of two with points), the 2.4mR (single-handed keelboat) and, from London 2012, the RS Venture Connect (mixed-crew) (Wikipedia, n.d.).
+Para sailing is sailing for athletes with physical or visual impairments under World Sailing; it was part of the Paralympic programme from Atlanta 1996 (demonstration) to Rio 2016 (last edition as a medal sport), with classes based on a points system, and was not selected for the LA28 programme (World Sailing, n.d.; Wikipedia, n.d.). The Paralympic classes were the Sonar (three-person keelboat), the 2.4mR (single-handed keelboat, added at Sydney 2000) and, from Beijing 2008, the SKUD 18 (two-person keelboat with a mixed crew) (Wikipedia, n.d.). Outside the Paralympics, World Sailing also sanctions the Hansa 303 (two-person dinghy) and the RS Venture Connect (mixed crew) in inclusive sailing events (Wikipedia, n.d.).
 
 Today para sailing continues through World Sailing's inclusive sailing programme, national classes such as the Martin 16 and Sonar, and the World Sailing Championships inclusive events (World Sailing, n.d.).
 
@@ -10,11 +10,11 @@ Among paddling, rowing and sailing on this site, its closest relatives are [Cano
 
 ## Rules
 
-Classification assigns 1–7 points per athlete based on functional ability; crews must not exceed the maximum points for the boat (Hansa 303: 14 points for a two-person crew), and the boat with the lowest adjusted time wins (Wikipedia, n.d.).
+Classification assigns 1–7 points per athlete based on functional ability; crews must not exceed the maximum points for the boat (Sonar: 14 points for a three-person crew), and the boat with the lowest adjusted time wins (Wikipedia, n.d.).
 
 ## History
 
-Sailing for disabled athletes developed in the 1980s; it joined the Paralympics in 1996 with the 2.4mR and Sonar, the Hansa 303 joined in 2000, and the RS Venture Connect in 2012; after Rio 2016 the sport left the Paralympic programme (Wikipedia, n.d.).
+Sailing for disabled athletes developed in the 1980s; it appeared as a demonstration sport at Atlanta 1996 with the Sonar, became a full medal sport at Sydney 2000 with the addition of the 2.4mR, and the SKUD 18 was added at Beijing 2008; after Rio 2016 the sport left the Paralympic programme (Wikipedia, n.d.).
 ## Sources
 
 - Wikipedia. (n.d.). *Sailing at the Summer Paralympics*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Sailing_at_the_Summer_Paralympics

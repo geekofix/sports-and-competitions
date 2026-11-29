@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (layer 2 tier 1 batch 4: 15 pages audited, report .vibe/AUDIT_LAYER2_TIER1_BATCH4.md; 7 non-topical images removed (para-cycling Storey, para-powerlifting Azerbaijan-gym + Siamand-Rahman, para-swimming Trischa-Zorn, para-table-tennis Pęk + Mikolaschek, para-snowboard Patmore), para-rowing Eton-Dorney image caption corrected after visual check (venue, not medal ceremony), 9 cite/source repairs (incl. powerchair-hockey IPCH source, paralympic-games 168 NPCs), Figure Index headers repaired on 4 pages; QS 0 High / 69 Medium / 225 Low; 1351 entries, 1947 images, build idempotent).
+Last updated: 2026-11-29 (layer 2 tier 1 batch 5: 22 pages audited, report .vibe/AUDIT_LAYER2_TIER1_BATCH5.md; torball non-topical image removed, subbuteo weak photo removed + duplicate source entries merged + duplicate Table Football links removed, stoke-mandeville phantom cites remapped, sledge-hockey Farmer four golds verified, sport-parachuting Eloy 18-24 Oct 2026 per FAI; batch-4 Low items web-verified: MC2026 snowboard, Huntsville/Apeldoorn, Bangkok 2026, Amsterdam 2026 rowing, Palm Desert, AASP 2022, Nastola 2026 all confirmed; 2 real errors fixed: para-sailing Paralympic boat classes (Sonar/2.4mR/SKUD 18, 14-point rule = Sonar) and parapan-american-games (1999 Mexico City first edition, Santiago 2023 = 1,934 athletes/31 nations); QS 0 High / 69 Medium / 225 Low; 1351 entries, 1945 images, build idempotent).
 
 ## Project intent — where suggestions come from
 

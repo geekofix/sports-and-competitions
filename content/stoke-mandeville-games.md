@@ -1,8 +1,8 @@
 ## Basic Information
 
-The Stoke Mandeville Games were the annual wheelchair sports competition founded by Sir Ludwig Guttmann at Stoke Mandeville Hospital, Buckinghamshire, England — the first event, an archery contest on 29 July 1948 with 16 injured World War II veterans, is regarded as the birth of the Paralympic movement (Wikipedia, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-b). Guttmann, a neurosurgeon who had fled Nazi Germany in 1939, used sport as rehabilitation for spinal-cord injuries (Wikipedia, n.d.).
+The Stoke Mandeville Games were the annual wheelchair sports competition founded by Sir Ludwig Guttmann at Stoke Mandeville Hospital, Buckinghamshire, England — the first event, an archery contest on 29 July 1948 with 16 injured World War II veterans, is regarded as the birth of the Paralympic movement (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Guttmann, a neurosurgeon who had fled Nazi Germany in 1939, used sport as rehabilitation for spinal-cord injuries (Wikipedia, n.d.-b).
 
-The Games grew annually, opened to international competitors in 1952 (with the Dutch team), and became the “Parallel Olympics” of Rome 1960, which were retrospectively recognized as the first Paralympic Games (Wikipedia, n.d.).
+The Games grew annually, opened to international competitors in 1952 (with the Dutch team), and became the “Parallel Olympics” of Rome 1960, which were retrospectively recognized as the first Paralympic Games (Wikipedia, n.d.-b).
 
 
 
@@ -10,11 +10,11 @@ Among the multi-sport events and games festivals on this site, its closest relat
 
 ## Rules
 
-The early Games followed the rules of the sports contested — archery, darts, snooker, javelin, shot put and the wheelchair “pentathlon” — with medical classification of spinal-cord-injured athletes (Wikipedia, n.d.).
+The early Games followed the rules of the sports contested — archery, darts, snooker, javelin, shot put and the wheelchair “pentathlon” — with medical classification of spinal-cord-injured athletes (Wikipedia, n.d.-b).
 
 ## History
 
-1948 archery contest at Stoke Mandeville; 1952 first international edition (Netherlands); 1960 Rome “Parallel Olympics” with 400 athletes from 23 nations — retrospectively the first Paralympic Games (Wikipedia, n.d.).
+1948 archery contest at Stoke Mandeville; 1952 first international edition (Netherlands); 1960 Rome “Parallel Olympics” with 400 athletes from 23 nations — retrospectively the first Paralympic Games (Wikipedia, n.d.-b).
 ## Sources
 
 - Wikipedia. (n.d.-a). *Ludwig Guttmann*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Ludwig_Guttmann

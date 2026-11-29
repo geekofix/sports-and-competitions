@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Parapan American Games are the quadrennial multi-sport event for para-athletes from the Americas, organized by Americas Paralympic Committee (APC Americas) and held alongside the Pan American Games since 1999 (Wikipedia, n.d.; Americas Paralympic Committee, n.d.). Editions: 1999 (first, in conjunction with the Winnipeg Pan Am Games), Toronto 2015, Lima 2019, Santiago 2023; Lima hosts the 2027 edition (Wikipedia, n.d.).
+The Parapan American Games are the quadrennial multi-sport event for para-athletes from the Americas, organized by Americas Paralympic Committee (APC Americas) and held every four years after the Pan American Games — in the same host city since 2007 (Wikipedia, n.d.; Americas Paralympic Committee, n.d.). Editions: 1999 Mexico City (first), 2003 Mar del Plata, 2007 Rio de Janeiro, 2011 Guadalajara, Toronto 2015, Lima 2019, Santiago 2023; Lima hosts the 2027 edition (20–29 August 2027) (Wikipedia, n.d.).
 
 
 
@@ -12,7 +12,7 @@ The Games follow the Paralympic model with IPC classification in around 18 sport
 
 ## History
 
-The Parapan American Games began in 1999; Santiago 2023 was the largest edition with about 1,900 athletes from 33 nations in 17 sports (Wikipedia, n.d.).
+The Parapan American Games began in 1999 in Mexico City; Santiago 2023 was the largest edition with 1,934 athletes from 31 nations in 17 sports (Wikipedia, n.d.).
 ## Sources
 
 - Americas Paralympic Committee. (n.d.). *Parapan American Games*. Retrieved November 28, 2026, from https://www.americasparalympic.org/

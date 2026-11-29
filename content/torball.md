@@ -2,10 +2,6 @@
 
 Torball is a team ball game for blind and visually impaired athletes governed by the International Blind Sports Association (IBSA): three players per side defend a 7 m wide goal on a 16 m × 7 m court while the attacking team must roll a 500 g bell ball under three cords stretched across the court to score (IBSA, n.d.; Wikipedia, n.d.). Matches are played in two 5-minute halves, and the ball must be passed under all three cords — at roughly 40 cm height — before a shot on goal (IBSA, n.d.).
 
-![Torball match — players on the court with the bell ball and the cords across the court (M.E.A.N. team at the European Torball Cup, Paris 2007)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Torball_Moldova.JPG?width=640)
-
-*Figure: Liovra. (2008, July 18). Torball Moldova.JPG [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Torball_Moldova.JPG*
-
 Torball is distinct from goalball: the court is smaller, the ball is lighter and audible, and play is continuous with the cords acting as obstacles; world and European cups have been held since the 1980s, and torball is on the IBSA World Games programme (IBSA, n.d.; Wikipedia, n.d.).
 
 
@@ -23,10 +19,6 @@ Torball was developed in Germany in the 1970s as a ball game for blind players a
 
 - IBSA. (n.d.). *IBSA — Torball rules and competitions*. Retrieved November 28, 2026, from https://ibsasport.org/
 - Wikipedia. (n.d.). *Torball*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Torball
-
-### Figure Index
-
-- Liovra. (2008, July 18). *Torball Moldova.JPG* [Photograph]. Wikimedia Commons. Retrieved November 28, 2026, from https://commons.wikimedia.org/wiki/File:Torball_Moldova.JPG (Public domain)
 
 ## Important Links
 

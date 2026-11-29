@@ -2,7 +2,7 @@
 
 Sport parachuting (competitive skydiving) is governed by the FAI International Skydiving Commission (ISC, renamed from the International Parachuting Commission in December 2019), which sanctions world championships and records (FAI, n.d.; Wikipedia, n.d.-a). The FAI Sporting Code (Section 5) lists the competition disciplines: accuracy landing, freefall style, formation skydiving (including vertical formation skydiving), canopy formation, canopy piloting, para-ski, artistic events (freestyle/freefly), speed skydiving and wingsuit flying (FAI, n.d.).
 
-The first World Parachuting Championships were held at Bled, Yugoslavia, in 1951, centered on landing accuracy (Wikipedia, n.d.-a). The 2026 FAI World Championships in artistic events, canopy piloting, formation skydiving and speed skydiving took place at Skydive Arizona, Eloy, 19–24 October 2026 (FAI, n.d.).
+The first World Parachuting Championships were held at Bled, Yugoslavia, in 1951, centered on landing accuracy (Wikipedia, n.d.-a). The 2026 FAI World Championships in artistic events, canopy piloting, formation skydiving and speed skydiving took place at Skydive Arizona, Eloy, 18–24 October 2026 (FAI, n.d.).
 
 
 
