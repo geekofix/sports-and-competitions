@@ -1,6 +1,6 @@
 ## Basic Information
 
-Ampe is a Ghanaian clapping and jumping game played by two people or two groups: players take turns making a move (a clap pattern plus a leg kick) and must mirror the opponent's move; a player who fails to mirror loses (Wikipedia, n.d.). It is a staple of Ghanaian schoolyards and playgrounds, played by girls and boys alike. Within the folk and festival games on this site, its closest relatives are [Asafo Atwele](asafo-atwele.html), [Gidigbo](gidigbo.html), [Abula](abula.html), [Langa](langa.html), [Rock Paper Scissors](rock-paper-scissors.html), [Hopscotch](dodgeball.html); the related pages are listed under Important Links.
+Ampe is a Ghanaian clapping and jumping game played by two people or two groups: players take turns making a move (a clap pattern plus a leg kick) and must mirror the opponent's move; a player who fails to mirror loses (Landmark Center, n.d.; Wikipedia, n.d.). It is a staple of Ghanaian schoolyards and playgrounds, played by girls and boys alike. Within the folk and festival games on this site, its closest relatives are [Asafo Atwele](asafo-atwele.html), [Gidigbo](gidigbo.html), [Abula](abula.html), [Langa](langa.html), [Rock Paper Scissors](rock-paper-scissors.html), [Dodgeball](dodgeball.html); the related pages are listed under Important Links.
 
 ![Children playing Ampe in Ghana, 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kids_playing_Ampe_01.jpg?width=560)
 
@@ -19,6 +19,7 @@ Players alternate turns; each turn consists of clapping a rhythm and kicking one
 Ampe is one of the most widespread West African children's games, known by different names across the region; it develops rhythm, memory and coordination (Wikipedia, n.d.).
 ## Sources
 
+- Landmark Center. (n.d.). *Games of Ghana — for kids! (Ampe rules and description)*. Retrieved November 29, 2026, from https://www.landmarkcenter.org/wp-content/uploads/2021/05/Ghana-Game-Ampe.pdf
 - Wikipedia. (n.d.). *Ampe*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ampe
 
 ### Figure Index

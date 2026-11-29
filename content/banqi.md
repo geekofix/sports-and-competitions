@@ -1,14 +1,10 @@
 ## Basic Information
 
-Banqi ('dark chess', also half-board chess) is a Chinese gambling/strategy game played on half a xiangqi board (4 files x 8 ranks) with pieces placed face-down; ranks are revealed only when a piece moves or captures (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Xiangqi](xiangqi.html), [Minixiangqi](minixiangqi.html), [Sittuyin](sittuyin.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
-
-![A Banqi game on half a xiangqi board](https://commons.wikimedia.org/wiki/Special:Redirect/file/BanQi.jpg?width=560)
-
-*Figure: w: Zen. , wc: User:Alton. (21 January). A Banqi game on half a xiangqi board [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:BanQi.jpg*
+Banqi ('dark chess', also half-board chess) is a Chinese gambling/strategy game played on half a xiangqi board (4 files x 8 ranks) with pieces placed face-down; ranks are revealed only when a piece moves or captures (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Xiangqi](xiangqi.html), [Minixiangqi](minixiangqi.html), [Sittuyin](sittuyin.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ## Rules
 
-32 pieces (16 per side, xiangqi types) placed face-down on a 4x8 grid; a piece may capture an enemy piece of equal or lower revealed rank (kings highest); the goal is to capture the enemy general or leave the opponent without pieces (Wikipedia, n.d.-a).
+32 pieces (16 per side, xiangqi types) placed face-down on a 4x8 grid; a piece may capture an enemy piece of equal or lower revealed rank (kings highest); the goal is to capture the enemy general or leave the opponent without pieces (Mistboard, n.d.; Wikipedia, n.d.-a).
 
 ## History
 
@@ -18,13 +14,13 @@ Banqi derives from xiangqi and is played throughout China (played in Temple of H
 
 *Figure: Daniel Case. (2014-03-31). Banqi players at Temple of Heaven Park, Beijing [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Banqi_players_at_Temple_of_Heaven_Park.jpg*
 ## Sources
-- Wikipedia. (n.d.-a). Banqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Banqi
-- Wikipedia. (n.d.-b). Banqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Banqi
-- Wikipedia. (n.d.-c). Xiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Xiangqi
+
+- Mistboard. (n.d.). *Banqi rules (Chinese dark chess) — 4×8 board, 32 face-down xiangqi pieces, rank captures*. Retrieved November 29, 2026, from https://mistboard.com/rules/banqi
+- Wikipedia. (n.d.-a). *Banqi*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Banqi
+- Wikipedia. (n.d.-b). *Xiangqi*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Xiangqi
 
 ### Figure Index
 
-- w: Zen. , wc: User:Alton. (21 January). *A Banqi game on half a xiangqi board* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:BanQi.jpg (CC BY-SA 3.0)
 - Daniel Case. (2014-03-31). *Banqi players at Temple of Heaven Park, Beijing* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Banqi_players_at_Temple_of_Heaven_Park.jpg (CC BY-SA 3.0)
 
 ## Important Links

@@ -1,25 +1,18 @@
 ## Basic Information
 
-Asafo atwele is a Ghanaian rhythm game of the Fante asafo companies (warrior guilds): players clap and chant in call-and-response patterns, competing between asafo groups at festivals and funerals (Wikipedia, n.d.). Atwele combines clapping games with dance and is a signature element of Fante cultural life around Cape Coast and Accra. Within the folk and festival games on this site, its closest relatives are [Ampe](ampe.html), [Gidigbo](gidigbo.html), [Abula](abula.html), [Langa](langa.html), [Rock Paper Scissors](rock-paper-scissors.html), [Hand Clapping Games](hand-clapping games.html); the related pages are listed under Important Links.
-
-![Children playing a traditional clapping and circle game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Children_play_round_game.jpg?width=480)
-
-*Figure: Daralunga. (2016). Children playing a traditional clapping and circle game [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Children_play_round_game.jpg*
+Asafo atwele is a Ghanaian rhythm game of the Fante asafo companies (warrior guilds): players clap and chant in call-and-response patterns, competing between asafo groups at festivals and funerals (Asare-Aboagye et al., 2026; Wikipedia, n.d.). Atwele combines clapping games with dance and is a signature element of Fante cultural life around Cape Coast and Accra. Within the folk and festival games on this site, its closest relatives are [Ampe](ampe.html), [Gidigbo](gidigbo.html), [Abula](abula.html), [Langa](langa.html), [Rock Paper Scissors](rock-paper-scissors.html), [Hand Clapping Games](hand-clapping games.html); the related pages are listed under Important Links.
 
 ## Rules
 
-Two groups face each other and alternate clapping/chanting verses; the opposing group must answer correctly and in rhythm; missed or off-beat answers lose points. Performed at asafo festivals, funerals and competitions, with both adult companies and school groups (Wikipedia, n.d.).
+Two groups face each other and alternate clapping/chanting verses; the opposing group must answer correctly and in rhythm; missed or off-beat answers lose points. Performed at asafo festivals, funerals and competitions, with both adult companies and school groups (Asare-Aboagye et al., 2026; Wikipedia, n.d.).
 
 ## History
 
-The asafo companies of the Fante people date back centuries as town defence and mutual-aid societies; their atwele clapping contests remain a living tradition (Wikipedia, n.d.).
+The asafo companies of the Fante people date back centuries as town defence and mutual-aid societies; their atwele clapping contests remain a living tradition (Asare-Aboagye et al., 2026; Wikipedia, n.d.).
 ## Sources
 
+- Asare-Aboagye, I., Adom, D., & Kquofi, S. K. (2026). Cultural performance practices of Akan folk games across three Ghanaian communities (documents Asɔ/Teele among 13 Akan folk games). *Journal of African Arts and Culture, 9*(2). Retrieved November 29, 2026, from https://journals.uew.edu.gh/index.php/jaac/article/view/968
 - Wikipedia. (n.d.). *Asafo companies (Fante) and atwele*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Asafo_companies
-
-### Figure Index
-
-- Daralunga. (2016). *Children playing a traditional clapping and circle game* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Children_play_round_game.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

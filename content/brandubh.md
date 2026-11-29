@@ -1,6 +1,6 @@
 ## Basic Information
 
-Brandubh ('black prince') is the 7x7 Celtic tafl variant of Ireland, documented in medieval Irish texts: the king with 8 defenders faces 16 attackers on a 7x7 board; the king must reach the edge to win (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Hnefatafl](hnefatafl.html), [Tablut](tablut.html), [Konane](konane.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Brandubh ('black prince') is the 7x7 Celtic tafl variant of Ireland, documented in medieval Irish texts: the king with 4 defenders faces 8 attackers on a 7x7 board; the king must reach a corner square to escape and win (Masters of Games, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Hnefatafl](hnefatafl.html), [Tablut](tablut.html), [Konane](konane.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![Brandubh board diagram (7x7)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Brandubh.png?width=560)
 
@@ -8,7 +8,7 @@ Brandubh ('black prince') is the 7x7 Celtic tafl variant of Ireland, documented 
 
 ## Rules
 
-7x7 board; king starts in the center with 8 defenders vs 16 attackers; king escapes to the edge to win; attackers capture the king by four-side surround (two on the throne) (Wikipedia, n.d.-a).
+7x7 board; the king starts in the center with 4 defenders against 8 attackers; the king escapes to a corner square to win; attackers capture the king by surrounding him on all four sides (Masters of Games, n.d.; Wikipedia, n.d.-a).
 
 ## History
 
@@ -18,9 +18,10 @@ Brandubh is described in medieval Irish literature (e.g. the 12th–14th century
 
 *Figure: Mrund. (2005-09-01). Amber gaming pieces from the Kuddby boat burial [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Aska_in_Kuddby,_amber_gaming_pieces_from_a_9th_century_AD_boat_burial.jpg*
 ## Sources
-- Wikipedia. (n.d.-a). Brandubh. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Brandubh
-- Wikipedia. (n.d.-b). Brandubh. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Brandubh
-- Wikipedia. (n.d.-c). Tafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tafl
+
+- Masters of Games. (n.d.). *Rules for Brandubh — 7×7 Irish tafl* (king + 4 defenders vs 8 attackers; king escapes to a corner). Retrieved November 29, 2026, from https://www.mastersofgames.com/rules/Tafl-Brandubh-Rules.pdf
+- Wikipedia. (n.d.-a). *Brandubh*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Brandubh
+- Wikipedia. (n.d.-b). *Tafl*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tafl
 
 ### Figure Index
 
