@@ -4,10 +4,6 @@ Blind tennis — also called blind and low-vision (BLV) tennis or sound tennis �
 
 At the 2026 IBTA World Championships at the SEB Arena in Vilnius, Lithuania (August 24–29, 2026), more than 120 athletes from over 20 countries played about 320 matches across the B1–B4 classes, and Australia defended its team title; the first world women's BLV tennis tournament followed in Benidorm, Spain (September 3–5, 2026) (IBTA, n.d.-a). On the women's side, national federations such as the United States Blind Tennis Association (founded 2022) are building the first permanently lined blind tennis courts, and the 2026 Benidorm event marked the first standalone world women's championship (IBTA, n.d.-b).
 
-![A tennis ball](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tennis_ball_01.jpg?width=400)
-
-*Figure: Fcb981. (2007, May 25). Tennis ball 01 — Tennis ball — in blind and low vision tennis the ball is larger and contains bearings so it makes a sound when moving or bouncing [Photograph]. Wikimedia Commons. GFDL / CC BY 2.5. https://commons.wikimedia.org/wiki/File:Tennis_ball_01.jpg*
-
  Within the Para sports family on this site, its closest relatives are [Para Table Tennis](para-table-tennis.html), [Para Badminton](para-badminton.html), [Wheelchair Tennis](wheelchair-tennis.html), [Para Equestrian Dressage](para-equestrian-dressage.html), [Paracanoe](paracanoe.html); the related pages are listed under Important Links.
 
 ## Rules
@@ -17,22 +13,19 @@ BLV tennis keeps normal tennis scoring, though sets may be shortened or timed; b
 
 ## History
 
-Blind tennis was created in 1984 in Japan by Miyoshi Takei (c. 1942–2011), who went on to win the Japanese national championship sixteen times in its first 21 years; the sport now has IBTA member countries across Africa, the Americas, Asia, Europe and Oceania. The International Blind Tennis Association was founded in 2014 and has organized world championships since, with Australia dominating the team event, notably at the IBSA World Games in Birmingham 2023, where BLV tennis was one of ten sports (IBTA, n.d.-a). In 2023, blind tennis was also showcased in exhibition matches at the Australian Open to raise its profile. The 2025 MoUs with IBSA and the ITF marked the sport's integration into the international sports movement, culminating in the IBSA Blind Tennis Committee formed in August 2026 (ITF, n.d.-a).
+Blind tennis was created in 1984 in Japan by Miyoshi Takei (c. 1942–2011), who went on to win the Japanese national championship sixteen times in its first 21 years; the sport now has IBTA member countries across Africa, the Americas, Asia, Europe and Oceania. The International Blind Tennis Association was founded in 2014 and has organized world championships since, with Australia dominating the team event, notably at the IBSA World Games in Birmingham 2023, where BLV tennis was one of ten sports (IBTA, n.d.-a). In 2023, blind tennis was also showcased in exhibition matches at the Australian Open to raise its profile. The 2025 MoUs with IBSA and the ITF marked the sport's integration into the international sports movement, culminating in the IBSA Blind Tennis Committee formed in August 2026 (ITF, n.d.).
 ## Sources
 
-- International Blind Tennis Association. (n.d.-a). *IBTA World Championships 2026, Vilnius — classes and rules*. Retrieved November 21, 2026, from https://www.ibsasports.org/
-- International Blind Tennis Association. (n.d.-b). *World women's blind tennis tournament 2026, Benidorm*. Retrieved November 21, 2026, from https://www.ibsasports.org/
+- International Blind Tennis Association. (n.d.-a). *IBTA World Championships 2026, Vilnius — classes and rules*. Retrieved November 21, 2026, from https://www.internationalblindtennis.org/
+- International Blind Tennis Association. (n.d.-b). *World women's blind tennis tournament 2026, Benidorm*. Retrieved November 21, 2026, from https://www.internationalblindtennis.org/
 - International Tennis Federation. (n.d.). *Blind tennis governance and IBTA–ITF cooperation*. Retrieved November 21, 2026, from https://www.itftennis.com/
-
-### Figure Index
-
-- Fcb981. (2007, May 25). *Tennis ball 01* [Photograph]. Wikimedia Commons. Retrieved November 24, 2026, from https://commons.wikimedia.org/wiki/File:Tennis_ball_01.jpg (GFDL / CC BY 2.5)
 
 
 
 ## Important Links
 
-- [International Blind Sports Federation (IBSA)](https://www.ibsasports.org/) — blind tennis committee and world games programme
+- [International Blind Tennis Association (IBTA)](https://www.internationalblindtennis.org/) — world governing body of blind tennis
+- [International Blind Sports Federation (IBSA)](https://www.ibsasports.org/) — blind tennis committee (since Aug 2026) and world games programme
 - [International Tennis Federation (ITF)](https://www.itftennis.com/) — cooperation agreement with the IBTA since October 2025
 - Related on this site: [Tennis](tennis.html), [Real Tennis](real-tennis.html), [Jeu de Paume](jeu-de-paume.html), [Rackets](rackets.html), [Squash](squash.html), [Squash Tennis](squash-tennis.html), [Racquetball](racquetball.html), [Hardball Squash](hardball-squash.html), [Table Tennis](table-tennis.html), [Para Table Tennis](para-table-tennis.html), [Badminton](badminton.html), [Para-Badminton](para-badminton.html), [Crossminton](crossminton.html), [Pickleball](pickleball.html), [Padel](padel.html), [Platform Tennis](platform-tennis.html), [Paddle Tennis](paddle-tennis.html), [Pop Tennis](pop-tennis.html), [Beach Tennis](beach-tennis.html), [Soft Tennis](soft-tennis.html), [Mini Tennis](mini-tennis.html), [Touchtennis](touchtennis.html), [Racketlon](racketlon.html), [Wheelchair Tennis](wheelchair-tennis.html), [Showdown](showdown.html), [Hantis](hantis.html) and [Deck Tennis](deck-tennis.html) — the racket and paddle sports
 - Related on this site: [CP Football](cp-football.html), [Para Surfing](para-surfing.html), [Beach Paravolleyball](beach-paravolleyball.html), [Para Dance Sport](para-dance-sport.html), [Wheelchair Dance Sport](wheelchair-dance-sport.html), [Para Golf](para-golf.html), [Torball](torball.html), [Blind Cricket](blind-cricket.html), [Blind Baseball](blind-baseball.html), [Blind Golf](blind-golf.html), [Blind Bowling](blind-bowling.html), [Blind Chess](blind-chess.html), [Blind Futsal](blind-futsal.html), [IBSA World Games](ibsa-world-games.html), [Deaflympics](deaflympics.html), [Deaf Football](deaf-football.html), [Virtus Global Games](virtus-global-games.html), [Special Olympics](special-olympics.html), [World Transplant Games](world-transplant-games.html), [World Dwarf Games](world-dwarf-games.html), [Para Sailing](para-sailing.html), [Para Canoe Sprint](para-canoe-sprint.html), [Wheelchair Softball](wheelchair-softball.html) and [Wheelchair Lacrosse](wheelchair-lacrosse.html) — the Para sports (Paralympic disciplines)

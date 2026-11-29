@@ -8,9 +8,9 @@ Among the current stars, Kang Sun-hee of South Korea won BC2 gold in Paris and A
 
 *Figure: Leenstra, G. (2024, September 3). Kang Sun-hee, boccia at the 2024 Summer Paralympics [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Kang_Sun-hee.jpg*
 
-![Boccia medal ceremony Paris 2024: 1. Aurélien Aubert (FRA), 2. Yee Ting Jeralyn (SGP), 3. Hiromi Endo (JPN)](https://commons.wikimedia.org/wiki/Special:Redirect/file/PARALYMPICS_GAMES_PARIS_2024_JEUX_PARALYMPIQUES_BOCCIA_%2853966137666%29.jpg?width=560)
+![Boccia court during the Paris 2024 Paralympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/PARALYMPICS_GAMES_PARIS_2024_JEUX_PARALYMPIQUES_BOCCIA_%2853966137666%29.jpg?width=560)
 
-*Figure: Salard, E. (2024, September 2). Paralympics Games Paris 2024, boccia medal ceremony: 1. Aurelie Aubert (FRA), 2. Yee Ting Jeralyn (SGP), 3. Hiromi Endo (JPN) [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:PARALYMPICS_GAMES_PARIS_2024_JEUX_PARALYMPIQUES_BOCCIA_%2853966137666%29.jpg*
+*Figure: Salard, E. (2024, September 2). Boccia match on the Paris 2024 Paralympics court at Arena Paris Sud [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:PARALYMPICS_GAMES_PARIS_2024_JEUX_PARALYMPIQUES_BOCCIA_%2853966137666%29.jpg*
 
  Within the Para sports family on this site, its closest relatives are [Blind Football](blind-football.html), [Goalball](goalball.html), [Cerebral Palsy Football](cerebral-palsy-football.html), [Amputee Football](amputee-football.html), [Para Table Tennis](para-table-tennis.html); the related pages are listed under Important Links.
 
@@ -29,7 +29,7 @@ Boccia originated in ancient Greece and Rome as a precision ball game and was re
 ### Figure Index
 
 - Leenstra, G. (2024, September 3). *Kang Sun-hee, boccia at the 2024 Summer Paralympics* [Photograph]. Wikimedia Commons. Retrieved November 21, 2026, from https://commons.wikimedia.org/wiki/File:Kang_Sun-hee.jpg (CC BY-SA 4.0)
-- Salard, E. (2024, September 2). *Paralympics Games Paris 2024, boccia medal ceremony: 1. Aurelie Aubert (FRA), 2. Yee Ting Jeralyn (SGP), 3. Hiromi Endo (JPN)* [Photograph]. Wikimedia Commons. Retrieved November 21, 2026, from https://commons.wikimedia.org/wiki/File:PARALYMPICS_GAMES_PARIS_2024_JEUX_PARALYMPIQUES_BOCCIA_%2853966137666%29.jpg (CC BY-SA 2.0)
+- Salard, E. (2024, September 2). *PARALYMPICS GAMES PARIS 2024 JEUX PARALYMPIQUES BOCCIA (53966137666)* [Photograph]. Wikimedia Commons. Retrieved November 21, 2026, from https://commons.wikimedia.org/wiki/File:PARALYMPICS_GAMES_PARIS_2024_JEUX_PARALYMPIQUES_BOCCIA_%2853966137666%29.jpg (CC BY-SA 2.0)
 
 ## Important Links
 

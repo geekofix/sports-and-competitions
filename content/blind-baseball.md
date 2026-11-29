@@ -1,6 +1,6 @@
 ## Basic Information
 
-Blind baseball (beep baseball / beep ball) is a baseball variant for visually impaired players: the ball beeps and the bases buzz, so batters and fielders can locate everything by sound; the National Beep Baseball Association (NBBA), founded in 1976 in the United States, governs the sport and runs an annual World Series (Wikipedia, n.d.; Wikipedia, n.d.; NBBA, n.d.).
+Blind baseball (beep baseball / beep ball) is a baseball variant for visually impaired players: the ball beeps and the bases buzz, so batters and fielders can locate everything by sound; the National Beep Baseball Association (NBBA), founded in 1976 in the United States, governs the sport and runs an annual World Series (Wikipedia, n.d.; NBBA, n.d.).
 
 The first beep baseball was designed in 1964 by telephone engineer Charles Fairbanks of Colorado; by 1976 about a dozen people had formed the NBBA and held the first World Series (Baseball Hall of Fame, n.d.). The 2026 NBBA World Series — the 50th — was held in Stuart, Florida, with 21 teams and over 300 blind and visually impaired athletes (Wikipedia, n.d.).
 

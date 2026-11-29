@@ -1,6 +1,6 @@
 ## Basic Information
 
-Halo is Microsoft/343 Industries' science-fiction arena shooter, the most successful console esport of the 2000s; its premier circuit is the Halo Championship Series (HCS), which ran on Halo Infinite through 2025 with the 2025 world championship won by FaZe Clan (343 Industries / Halo Waypoint, n.d.). The 2026 season marks Halo's 25th anniversary: a HCS World Championship is scheduled for the Seattle Convention Center, 23–25 October 2026, with a $1M prize pool, 16 teams and $400,000 for the winner, plus the Halo Fest invitational in Seattle (Esportsport, n.d.; 343 Industries / Halo Waypoint, n.d.; 343 Industries / Halo Waypoint, n.d.; Liquipedia, n.d.). (343 Industries / Halo Waypoint, n.d.)
+Halo is Microsoft/343 Industries' science-fiction arena shooter, the most successful console esport of the 2000s; its premier circuit is the Halo Championship Series (HCS), which ran on Halo Infinite through 2025 with the 2025 world championship won by FaZe Clan (343 Industries / Halo Waypoint, n.d.). The 2026 season marks Halo's 25th anniversary: a HCS World Championship is scheduled for the Seattle Convention Center, 23–25 October 2026, with a $1M prize pool, 16 teams and $400,000 for the winner, plus the Halo Fest invitational in Seattle (Esportsport, n.d.; 343 Industries / Halo Waypoint, n.d.; Liquipedia, n.d.). (343 Industries / Halo Waypoint, n.d.)
 
 ![Walshy (Halo pro) interview, 2013](https://commons.wikimedia.org/wiki/Special:Redirect/file/Walshy_2013_interview.jpg?width=420)
 

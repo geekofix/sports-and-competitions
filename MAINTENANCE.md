@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (layer 2 tier 1 batch 1 fixes applied: aerobatics CIVA source added, 3x3-wcb 2025 Sun City inaugural, asian-para-games APC abbr removed, beach-paravolleyball duplicate Torball related-link removed, 60m-sprint alt text generalized after visual check (Coleman not identifiable), bicycle-jousting BBC source added, blind-cricket first blind Test match wording; women’s T20 blind cricket WC 11–23 Nov 2025 verified via ICC; 1351 entries, build idempotent).
+Last updated: 2026-11-29 (layer 2 tier 1 batch 2: 15 pages audited, report .vibe/AUDIT_LAYER2_TIER1_BATCH2.md; fixes: repo-wide cite dedupe (46 files), fespic/european-para/blind-tennis/donkey-racing cite repairs, IBTA source URLs corrected to internationalblindtennis.org, Watson 2026 full APA, blind-tennis non-topical ball image removed, boccia caption corrected to actual image content; QS 0 High / 69 Medium / 223 Low; 1351 entries, 1958 images, build idempotent).
 
 ## Project intent — where suggestions come from
 
