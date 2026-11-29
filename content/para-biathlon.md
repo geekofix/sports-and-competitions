@@ -1,8 +1,8 @@
 ## Basic Information
 
-Para biathlon combines cross-country skiing with rifle shooting for athletes with a physical or visual impairment; it has been a Paralympic sport since Lillehammer 1988 (physical impairments), visual impairment was added at Albertville 1992 and women's events at Lillehammer 1994 (Wikipedia, n.d.-c; International Biathlon Union, 2026, March)). Governance passed from the IPC to the International Biathlon Union — jointly with FIS from July 2022 and solely since 2024 (International Biathlon Union, n.d.-b). (International Biathlon Union, 2026, March)
+Para biathlon combines cross-country skiing with rifle shooting for athletes with a physical or visual impairment; it has been a Paralympic sport since Lillehammer 1988 (physical impairments), visual impairment was added at Albertville 1992 and women's events at Lillehammer 1994 (Wikipedia, n.d.-c; International Biathlon Union, 2026, March). Governance passed from the IPC to the International Biathlon Union — jointly with FIS from July 2022 and solely since 2024 (International Biathlon Union, n.d.-b; International Biathlon Union, 2026, March)
 
-At the Milano Cortina 2026 Paralympics, 18 medal events were held at the Tesero Cross-Country Skiing Stadium, with China topping the table (15 medals, 8 gold) and Ukraine next; up to 180 athletes from 21 teams competed (International Biathlon Union, n.d.-c; Olympics, n.d.). Among today's stars, the women come first: Oksana Masters (pictured), competing for the United States, claimed her 10th Paralympic gold and 20th medal overall in the sitting sprint at Milano Cortina 2026, adding three cross-country golds and a bronze; on the men's side Cai Jiayun of China became only the second para biathlete ever to win all three of his starts at a single Games (2026, March; Wikipedia, n.d.-a).
+At the Milano Cortina 2026 Paralympics, 18 medal events were held at the Tesero Cross-Country Skiing Stadium, with China topping the table (15 medals, 8 gold) and Ukraine next; up to 180 athletes from 21 teams competed (International Biathlon Union, n.d.-c; Olympics, n.d.). Among today's stars, the women come first: Oksana Masters (pictured), competing for the United States, claimed her 10th Paralympic gold and 20th medal overall in the sitting sprint at Milano Cortina 2026, adding three cross-country golds and a bronze; on the men's side Cai Jiayun of China became only the second para biathlete ever to win all three of his starts at a single Games (International Biathlon Union, 2026, March; Wikipedia, n.d.-a).
 
 ![Oksana Masters at the Sochi 2014 Paralympics, rifle range in the background](https://commons.wikimedia.org/wiki/Special:Redirect/file/Oksana_Masters.JPG?width=400)
 
@@ -24,9 +24,6 @@ Para biathlon grew out of Scandinavian hunting traditions and military winter sp
 
 The dedicated Para Biathlon World Championships began in 2024 at Prince George, Canada, followed by Pokljuka 2025, while the Para Biathlon World Cup ran in 2024/25 at Vuokatti, Val di Fiemme and Torsby; Bentele and her fellow medalists are pictured on the women's vision-impaired podium at Vancouver 2010 (International Biathlon Union, n.d.-a).
 
-![Medalists of the women's visually impaired biathlon at Vancouver 2010, with their guides, who also receive medals](https://commons.wikimedia.org/wiki/Special:Redirect/file/Medalists_for_the_Women%27s_Visually_Impaired_Biathlon,_their_guides_also_get_medals%21.jpg?width=460)
-
-*Figure: smilygrl. (2010, March 17). Medalists of the women's visually impaired biathlon at Vancouver 2010, with their guides, who also receive medals [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Medalists_for_the_Women%27s_Visually_Impaired_Biathlon,_their_guides_also_get_medals%21.jpg*
 ## Sources
 
 - International Biathlon Union. (n.d.-a). *Calendar — Para Biathlon World Cup 2024/25 (Vuokatti, Val di Fiemme, Torsby finals) and Para Biathlon World Championships (Prince George 2024, Pokljuka 2025)*. Retrieved November 25, 2026, from https://www.biathlonworld.com/calendar
@@ -42,7 +39,6 @@ The dedicated Para Biathlon World Championships began in 2024 at Prince George, 
 ### Figure Index
 
 - Yakudza. (2014, March 16). *Oksana Masters at the Sochi 2014 Paralympics, rifle range in the background* [Photograph]. Wikimedia Commons. Retrieved November 25, 2026, from https://commons.wikimedia.org/wiki/File:Oksana_Masters.JPG (GFDL 1.2)
-- smilygrl. (2010, March 17). *Medalists of the women's visually impaired biathlon at Vancouver 2010, with their guides, who also receive medals* [Photograph]. Wikimedia Commons. Retrieved November 25, 2026, from https://commons.wikimedia.org/wiki/File:Medalists_for_the_Women%27s_Visually_Impaired_Biathlon,_their_guides_also_get_medals%21.jpg (CC BY-SA 2.0)
 
 ## Important Links
 

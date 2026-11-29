@@ -2,11 +2,7 @@
 
 Para alpine skiing is alpine skiing for athletes with a physical impairment or visual impairment at the Paralympic Winter Games, governed by the International Paralympic Committee (IPC) with the FIS course rules; it has been on the Paralympic programme since the first Winter Paralympics at Örnsköldsvik, Sweden, in 1976 — originally just slalom and giant slalom for amputees and visually impaired athletes (International Paralympic Committee, n.d.-b; International Paralympic Committee, n.d.-a; International Paralympic Committee, n.d.-c; Olympics, n.d.; Wikipedia, n.d.-a). The Milano Cortina 2026 Paralympics (6–15 March 2026, 79 medal events in six sports, 611 athletes from 55 nations, the 50th anniversary of Örnsköldsvik) staged 30 para alpine medal events — five disciplines (downhill, super-G, giant slalom, slalom, super combined) for men and women in three categories: standing, sitting and visually impaired — at the Tofane Alpine Skiing Centre in Cortina d'Ampezzo, 7–15 March 2026 (International Paralympic Committee, n.d.-b; Wikipedia, n.d.-b).
 
-Among the athletes defining the 2026 Games, the women lead: Austria's Veronika Aigner (pictured), a six-time Paralympic champion, won gold in the visually impaired slalom with her guide (and sister) Elisabeth Aigner and reached the podium in all five of her races; on the men's side France's Arthur Bauchet made a celebrated comeback to win gold, Canada's Kurt Oatway took bronze in the men's sitting downhill, and Kalle Eriksson bronze in the visually impaired slalom with guide Sierra Smith (Wikipedia, n.d.-b, n.d.-c).
-
-![Veronika Aigner of Austria, six-time Paralympic champion in para alpine skiing](https://commons.wikimedia.org/wiki/Special:Redirect/file/Veronika_Aigner_-_Tag_des_Sports_2026.JPG?width=480)
-
-*Figure: C.Stadler/Bwag. (2026, September 26). Veronika Aigner of Austria, six-time Paralympic champion in para alpine skiing [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Veronika_Aigner_-_Tag_des_Sports_2026.JPG*
+Among the athletes defining the 2026 Games, the women lead: Austria's Veronika Aigner, a six-time Paralympic champion, won gold in the visually impaired slalom with her guide (and sister) Elisabeth Aigner and reached the podium in all five of her races; on the men's side France's Arthur Bauchet made a celebrated comeback to win gold, Canada's Kurt Oatway took bronze in the men's sitting downhill, and Kalle Eriksson bronze in the visually impaired slalom with guide Sierra Smith (Wikipedia, n.d.-b, n.d.-c).
 
  Within the winter ski and snowboard family on this site, its closest relatives are [Skiing](skiing.html), [Alpine Skiing Downhill](alpine-skiing-downhill.html), [Para Cross-Country Skiing](para-cross-country-skiing.html), [Para Biathlon](para-biathlon.html), [Para Snowboard](para-snowboard.html); the full list of 38 related pages is under Important Links.
 
@@ -32,7 +28,7 @@ Austria is the most successful nation in Paralympic alpine skiing, and the Aigne
 - FIS. (n.d.). *FIS — alpine skiing discipline: courses, gates and equipment rules also used in para alpine*. Retrieved November 25, 2026, from https://www.fis-ski.com/discipline/alpine-skiing
 - International Paralympic Committee. (n.d.-a). *International Paralympic Committee — Paralympic Games, classification and results*. Retrieved November 25, 2026, from https://www.paralympic.org/
 - International Paralympic Committee. (n.d.-b). *Milano Cortina 2026 — everything you need to know about Para alpine skiing (IPC feature)*. Retrieved November 25, 2026, from https://www.paralympic.org/feature/milano-cortina-2026-introduction-para-alpine-skiing
-- International Paralympic Committee. (n.d.-c). *Paris 2024 Paralympic Games — cycling results archive*. Retrieved November 25, 2026, from https://www.paralympic.org/paris-2024-paralympic-games/results/cycling
+- International Paralympic Committee. (n.d.-c). *Paris 2024 Paralympic Games — alpine skiing results*. Retrieved November 25, 2026, from https://www.paralympic.org/paris-2024-paralympic-games/results/alpine-skiing
 - Olympics. (n.d.). *Para alpine skiing results — Milano Cortina 2026 Paralympic Winter Games*. Retrieved November 25, 2026, from https://www.olympics.com/en/milano-cortina-2026/paralympic-games/results/alpine-skiing
 - Wikipedia. (n.d.-a). *2026 Winter Paralympics*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/2026_Winter_Paralympics
 - Wikipedia. (n.d.-b). *Alpine skiing at the Winter Paralympics*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Alpine_skiing_at_the_Winter_Paralympics
@@ -40,7 +36,6 @@ Austria is the most successful nation in Paralympic alpine skiing, and the Aigne
 
 ### Figure Index
 
-- C.Stadler/Bwag. (2026, September 26). *Veronika Aigner of Austria, six-time Paralympic champion in para alpine skiing* [Photograph]. Wikimedia Commons. Retrieved November 25, 2026, from https://commons.wikimedia.org/wiki/File:Veronika_Aigner_-_Tag_des_Sports_2026.JPG (CC BY 4.0)
 - Kate McLoughlin. (2022, March 7). *Alpine finishing area at the Yanqing venue during the Beijing 2022 Winter Paralympics* [Photograph]. Wikimedia Commons. Retrieved November 25, 2026, from https://commons.wikimedia.org/wiki/File:Alpine_finishing_area_Yanqing_Mountain_1_of_3.jpg (CC BY-SA 3.0)
 
 ## Important Links

@@ -1,12 +1,8 @@
 ## Basic Information
 
-Para cross-country skiing is cross-country skiing for athletes with a physical impairment or visual impairment at the Paralympic Winter Games, governed by the International Paralympic Committee (IPC) on FIS courses; it has been on the Paralympic programme since the first Winter Paralympics at Örnsköldsvik 1976 (International Paralympic Committee, n.d.-a; International Paralympic Committee, n.d.-b; Olympics, 2026, March 10; International Paralympic Committee, n.d.-c; Wikipedia, n.d.-a). At the Milano Cortina 2026 Paralympics, 20 medal events were held at the Tesero Cross-Country Skiing Stadium in Val di Fiemme (pictured) from 10 to 15 March 2026 — sprint, middle- and long-distance races in classic and free technique plus 4 × 2.5 km relays (mixed and open) (Olympics, n.d.; Wikipedia, n.d.-b). (International Paralympic Committee, n.d.-b) (International Paralympic Committee, n.d.-c) (Olympics, 2026, March 10)
+Para cross-country skiing is cross-country skiing for athletes with a physical impairment or visual impairment at the Paralympic Winter Games, governed by the International Paralympic Committee (IPC) on FIS courses; it has been on the Paralympic programme since the first Winter Paralympics at Örnsköldsvik 1976 (International Paralympic Committee, n.d.-a; International Paralympic Committee, n.d.-b; Olympics, 2026, March 10; International Paralympic Committee, n.d.-c; Wikipedia, n.d.-a). At the Milano Cortina 2026 Paralympics, 20 medal events were held at the Tesero Cross-Country Skiing Stadium in Val di Fiemme from 10 to 15 March 2026 — sprint, middle- and long-distance races in classic and free technique plus 4 × 2.5 km relays (mixed and open) (Olympics, n.d.; Wikipedia, n.d.-b).
 
 Among the 2026 champions, the women lead: the United States' Oksana Masters won the women's sprint sitting in Tesero for her 21st Paralympic medal of a career total of 24, South Korea's 19-year-old Kim Yunji won the women's 20 km sitting free race as one of two golds at her debut Games, Norway's Vilde Nilsen won the women's sprint classic standing and the United States' Sydney Peterson the women's 20 km free standing; on the men's side China's Liu Zixu won the sprint sitting, Belarus' Raman Svirydzenka the sprint standing and the United States' Jake Adicoff four golds including the 20 km visually impaired with his guide (Olympics, 2026, March 10; Wikipedia, n.d.-b).
-
-![The Tesero cross-country ski stadium in Val di Fiemme during the Milano Cortina 2026 Winter Paralympics, March 2026](https://commons.wikimedia.org/wiki/Special:Redirect/file/Stadio_di_tesero_durante_olimpiadi_2026.jpg?width=480)
-
-*Figure: Olimpico2. (2026, March 11). The Tesero cross-country ski stadium in Val di Fiemme during the Milano Cortina 2026 Winter Paralympics, March 2026 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Stadio_di_tesero_durante_olimpiadi_2026.jpg*
 
  Within the winter ski and snowboard family on this site, its closest relatives are [Cross-Country Skiing](cross-country-skiing.html), [Cross-Country Skiing Sprint](cross-country-skiing-sprint.html), [Cross-Country Skiing Skiathlon](cross-country-skiing-skiathlon.html), [Para Alpine Skiing](para-alpine-skiing.html), [Para Biathlon](para-biathlon.html); the full list of 38 related pages is under Important Links.
 
@@ -27,17 +23,13 @@ The United States' Oksana Masters — a dual-sport Paralympic medallist across s
 
 - FIS. (n.d.). *FIS — cross-country skiing discipline: techniques and course rules also used in para cross-country*. Retrieved November 25, 2026, from https://www.fis-ski.com/discipline/cross-country-skiing
 - International Paralympic Committee. (n.d.-a). *International Paralympic Committee — Paralympic Games, classification and results*. Retrieved November 25, 2026, from https://www.paralympic.org/
-- International Paralympic Committee. (n.d.-b). *Milano Cortina 2026 — everything you need to know about Para alpine skiing (IPC feature)*. Retrieved November 25, 2026, from https://www.paralympic.org/feature/milano-cortina-2026-introduction-para-alpine-skiing
-- International Paralympic Committee. (n.d.-c). *Paris 2024 Paralympic Games — cycling results archive*. Retrieved November 25, 2026, from https://www.paralympic.org/paris-2024-paralympic-games/results/cycling
+- International Paralympic Committee. (n.d.-b). *Cross-country skiing — Paralympic sport page*. Retrieved November 25, 2026, from https://www.paralympic.org/cross-country-skiing
+- International Paralympic Committee. (n.d.-c). *Paris 2024 Paralympic Games — cross-country skiing results*. Retrieved November 25, 2026, from https://www.paralympic.org/paris-2024-paralympic-games/results/cross-country-skiing
 - Olympics. (n.d.). *Para cross-country skiing results — Milano Cortina 2026 Paralympic Winter Games*. Retrieved November 25, 2026, from https://www.olympics.com/en/milano-cortina-2026/paralympic-games/results/ccs
 - Olympics. (2026, March 10). *Winter Paralympics Milano Cortina 2026: Oksana Masters leads sprint gold rush in para cross-country (Tesero, 10 March)*. Retrieved November 25, 2026, from https://www.olympics.com/en/milano-cortina-2026/paralympic-games/news/winter-paralympics-2026-masters-para-cross-country-sprint
 - Wikipedia. (n.d.-a). *2026 Winter Paralympics*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/2026_Winter_Paralympics
 - Wikipedia. (n.d.-b). *Cross-country skiing at the Winter Paralympics*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Cross-country_skiing_at_the_Winter_Paralympics
 - Wikipedia. (n.d.-c). *Oksana Masters*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Oksana_Masters
-
-### Figure Index
-
-- Olimpico2. (2026, March 11). *The Tesero cross-country ski stadium in Val di Fiemme during the Milano Cortina 2026 Winter Paralympics, March 2026* [Photograph]. Wikimedia Commons. Retrieved November 25, 2026, from https://commons.wikimedia.org/wiki/File:Stadio_di_tesero_durante_olimpiadi_2026.jpg (CC BY 4.0)
 
 ## Important Links
 

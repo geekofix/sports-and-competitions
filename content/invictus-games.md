@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Invictus Games are an international multi-sport event for wounded, injured and sick service personnel and veterans, founded by Prince Harry and first held in London in May 2014 with 14 nations (Invictus Games Foundation, n.d.; Wikipedia, n.d.). Editions followed in Orlando 2016, Toronto 2017, Sydney 2018, The Hague 2022, Düsseldorf 2023 and Vancouver 2025; the 2027 Games will be held in Birmingham, England (Wikipedia, n.d.).
+The Invictus Games are an international multi-sport event for wounded, injured and sick service personnel and veterans, founded by Prince Harry and first held in London on 10–14 September 2014 with 14 nations (Invictus Games Foundation, n.d.; Wikipedia, n.d.). Editions followed in Orlando 2016, Toronto 2017, Sydney 2018, The Hague 2022, Düsseldorf 2023 and Vancouver 2025; the 2027 Games will be held in Birmingham, England (Wikipedia, n.d.).
 
 The sports programme (10–12 adaptive sports) has included sitting volleyball, wheelchair basketball, wheelchair rugby, indoor rowing, swimming, athletics, powerlifting, archery, golf, wheelchair tennis, cycling and driving (Wikipedia, n.d.).
 
@@ -14,7 +14,7 @@ Athletes must be serving or veteran military personnel who are wounded, injured 
 
 ## History
 
-Prince Harry announced the Games in July 2015 after visiting the 2013 Warrior Games in Colorado; the name “Invictus” (Latin for “unconquered”) comes from his poem of the same name (Wikipedia, n.d.).
+Prince Harry launched the Games on 6 March 2014 after his 2013 visit to the Warrior Games in Colorado; the name “Invictus” (Latin for “unconquered”) comes from William Ernest Henley’s poem of the same name, which Prince Harry quoted (Wikipedia, n.d.).
 ## Sources
 
 - Invictus Games Foundation. (n.d.). *Invictus Games — about the Games*. Retrieved November 28, 2026, from https://invictusgames.org.uk/

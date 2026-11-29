@@ -2,10 +2,6 @@
 
 Paracanoe is the Paralympic discipline of paddle sport: athletes with impairments race kayaks and va'a outrigger canoes over 200 metre sprint courses on flat water, using trunk, shoulder and arm power from fixed seats (International Canoe Federation, n.d.-b; International Canoe Federation, n.d.-a). Governed by the International Canoe Federation (ICF), it has been a Paralympic sport since Rio 2016, and world championships are held on the ICF world championship programme (International Paralympic Committee, n.d.). Classification categories KL1 to KL3 (kayak) and VL1 to VL3 (va'a) group athletes by functional trunk and leg ability, and men's and women's events are held in every class under identical rules (International Canoe Federation, n.d.-b). Among today's leading athletes is Australia's Dylan Littlehales, pictured below, the KL3 men's 200 m Paralympic champion from Tokyo 2020.
 
-![Australian paracanoe athlete Dylan Littlehales](https://commons.wikimedia.org/wiki/Special:Redirect/file/Littlehales_Dylan_1.JPG?width=400)
-
-*Figure: Explorer-Media (Australian Paralympic Committee). (2019, April). Australian paracanoe athlete Dylan Littlehales photographed at a processing session for the Australian team for the Tokyo 2020 Paralympics [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Littlehales_Dylan_1.JPG*
-
  Within the paddling, rowing and sailing family on this site, its closest relatives are [Canoeing](canoeing.html), [Kayaking](kayaking.html), [Canoe Sprint](canoe-sprint.html), [Canoe Slalom](canoe-slalom.html), [Kayak Cross](kayak-cross.html); the related pages are listed under Important Links.
 
  Within the Para sports family on this site, its closest relatives are [Para Rowing](para-rowing.html), [Para Table Tennis](para-table-tennis.html), [Para Badminton](para-badminton.html), [Para Equestrian Dressage](para-equestrian-dressage.html), [Powerchair Football](powerchair-football.html); the related pages are listed under Important Links.
@@ -23,10 +19,6 @@ Paracanoe was developed in the 2000s by the ICF as the para discipline of canoe 
 - International Canoe Federation. (n.d.-b). *Paracanoe — world championships and Paralympic program*. Retrieved November 22, 2026, from https://www.canoeicf.com/
 - International Paralympic Committee. (n.d.). *Paracanoe — Paralympic since Rio 2016, classes and events*. Retrieved November 22, 2026, from https://www.paralympic.org/paracanoe
 - Wikipedia. (n.d.). *Paracanoe*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Paracanoe
-
-### Figure Index
-
-- Explorer-Media (Australian Paralympic Committee). (2019, April). *Australian paracanoe athlete Dylan Littlehales at a processing session for the Tokyo 2020 Paralympics* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Littlehales_Dylan_1.JPG (CC BY-SA 3.0)
 
 ## Important Links
 

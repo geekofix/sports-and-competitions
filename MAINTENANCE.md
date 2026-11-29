@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (layer 2 tier 1 batch 2 fixes: deaf-football Deaflympics-football wording verified-safe (WDFC since 2008), boccia Paralympic entry since 1984 aligned + HK 3-gold Paris 2024 verified, cholita-wrestling ABC News 2019 source added, fespic-games APC our-history source added; cp-football image kept per owner decision; 1351 entries, build idempotent).
+Last updated: 2026-11-29 (layer 2 tier 1 batch 3: 15 pages audited, report .vibe/AUDIT_LAYER2_TIER1_BATCH3.md; invictus-games dates fixed (launch 6 Mar 2014, London 10-14 Sep 2014 - verified), para-biathlon/para-ccs cite repairs, 4 non-topical images removed (aigner, littlehales, vancouver2010, tesero), mislabeled IPC source entries corrected; QS 0 High / 69 Medium / 224 Low; 1351 entries, 1954 images, build idempotent).
 
 ## Project intent — where suggestions come from
 
