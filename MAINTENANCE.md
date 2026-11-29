@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-28 (para-table-tennis page expanded: bios of Flora Vautier (FRA) and Sandra Mikolaschek (GER) added at the end of Basic Information, with one visually verified Commons photo of Mikolaschek (Spekking, CC BY-SA 4.0) embedded in the prose — no Commons photo of Vautier exists, so she is prose-only; also repaired the 'Related on this site' lines on 19 multi-group pages that the groups-32-37 merge had overwritten with the wrong group's list; 1351 entries unchanged, build idempotent).
+Last updated: 2026-11-28 (AUDIT.md added: standing audit prompt for plagiarism/citation/image-license reviews, adapted to project conventions — 5-H2 structure with Sources + Figure Index, Commons-only hotlinked images with license whitelist PD/CC0/CC BY/CC BY-SA, APA-7 sources; also noted the Pages gotcha: switching the repo to private auto-disables Pages — re-enable under Settings → Pages → branch main, folder /; 1351 entries unchanged, build idempotent).
 
 ## Project intent — where suggestions come from
 
@@ -203,6 +203,8 @@ python3 tools/build_data.py && python3 tools/generate_site.py   # double build =
 node --check assets/app.js                                       # JS syntax gate
 git push origin main
 gh api repos/geekofix/sports-and-competitions/pages/builds/latest --jq '{status, commit}'
+
+Gotcha: if the repo is ever switched to private, GitHub **auto-disables Pages** and switching back to public does NOT re-enable it (GET /pages returns 404, no builds). Re-enable manually: *Settings → Pages → Source: Deploy from a branch → Branch `main`, Folder `/ (root)` → Save*; a build is then queued automatically (can take a few minutes). Verify with the pages/builds/latest command above once it returns a build again.
 ```
 
 Note: `generate_site.py` reads the image-dimension cache (offline from
