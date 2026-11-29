@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-28 (AUDIT.md added: standing audit prompt for plagiarism/citation/image-license reviews, adapted to project conventions — 5-H2 structure with Sources + Figure Index, Commons-only hotlinked images with license whitelist PD/CC0/CC BY/CC BY-SA, APA-7 sources; also noted the Pages gotcha: switching the repo to private auto-disables Pages — re-enable under Settings → Pages → branch main, folder /; 1351 entries unchanged, build idempotent).
+Last updated: 2026-11-29 (CONTRIBUTING.md image paragraph corrected to the binding practice: Commons-only hotlinked images with license whitelist PD/CC0/CC BY/CC BY-SA, caption + Figure Index, visual verification; points to AUDIT.md; AUDIT.md added 2026-11-28; 1351 entries unchanged, build idempotent).
 
 ## Project intent — where suggestions come from
 

@@ -40,7 +40,13 @@ Thanks for helping to grow the encyclopedia! Everything is in English (US).
 
    Markdown basics are supported: paragraphs, `- ` bullet lists, `**bold**`, `*italic*`, `` `code` ``, `[text](https://…)` links, bare URLs (auto-linked) and images `![alt](../assets/img/name.svg)`.
 
-   Optional: images (e.g. a diagram of the baseball field under **Rules**) go into `assets/img/<slug>-<n>.svg` (or `.png`) and are referenced in the content file with a path relative to the generated page, e.g. `![Baseball field](../assets/img/baseball-field.svg)`.
+   Optional: images are **hotlinked from Wikimedia Commons only** (never stored locally in `assets/img/`):
+
+   ```markdown
+   ![Descriptive alt text](https://commons.wikimedia.org/wiki/Special:Redirect/file/<FileName>?width=480)
+   ```
+
+   Rules: spaces as `_`, parentheses as `%28`/`%29`, non-ASCII percent-encoded in the URL; width 300–640. The license must be on the whitelist (Public Domain, CC0, CC BY, CC BY-SA) and verified on the image's Commons file page (API `extmetadata`). Add an APA 7 caption line under the image (`*Figure: Author. (Year, Month Day). Title [Photograph]. Wikimedia Commons. License. https://commons.wikimedia.org/wiki/File:<FileName>*`) and a matching entry under `### Figure Index` in Sources. The image must be visually verified to show the actual sport/person, and the Figure Index count must equal the image count. Image search may also use [Openverse](https://openverse.org/) and [CC Search](https://search.creativecommons.org/), but only Commons files may be embedded. See [AUDIT.md](AUDIT.md) for the full audit checklist.
 
 3. Rebuild the data and the site:
 
