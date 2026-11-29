@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-28 (sort fix: eFootball, iRacing and Écarté moved from the end of the list into their letter blocks — eFootball between Ear Weight and Egg Tapping, Écarté at the end of the e-block, iRacing between Invisible Dog Show and Irish Road Bowling; list order = ASCII with lowercase/accented initials folded into their letter; 1351 entries unchanged, build idempotent).
+Last updated: 2026-11-28 (para-table-tennis page expanded: bios of Flora Vautier (FRA) and Sandra Mikolaschek (GER) added at the end of Basic Information, with one visually verified Commons photo of Mikolaschek (Spekking, CC BY-SA 4.0) embedded in the prose — no Commons photo of Vautier exists, so she is prose-only; also repaired the 'Related on this site' lines on 19 multi-group pages that the groups-32-37 merge had overwritten with the wrong group's list; 1351 entries unchanged, build idempotent).
 
 ## Project intent — where suggestions come from
 
