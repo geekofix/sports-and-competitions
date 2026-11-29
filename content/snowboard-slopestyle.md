@@ -15,7 +15,6 @@ A slopestyle course consists of a sequence of jib features — rails, boxes and 
 ## History
 
 Slopestyle developed in the late 1990s and early 2000s as terrain parks with rails and jumps spread through resorts, and dedicated slopestyle contests became a fixture of the US Open and X Games; the FIS put slopestyle on the World Cup programme and added it to the Olympic programme at Sochi 2014, where Sage Kotsenburg and Jamie Anderson of the United States won the first gold medals (Wikipedia, n.d.). Retired icons include Kotsenburg and Anderson — Anderson, a four-time X Games champion and Olympic champion in 2014 and 2018, retired after the 2022 season (Wikipedia, n.d.).
-
 ## Sources
 
 - FIS. (n.d.-a). *Freestyle snowboard slopestyle — course features rails, boxes and kickers, qualification and final runs format*. Retrieved November 23, 2026, from https://www.fis-ski.com/

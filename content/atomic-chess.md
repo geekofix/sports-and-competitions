@@ -13,7 +13,6 @@ Standard moves; on a capture, the captured piece and every piece (own or enemy) 
 ## History
 
 Atomic chess appeared in the 1980s and became a standard online variant in the 2000s; lichess runs an annual atomic world championship (Wikipedia, n.d.-a).
-
 ## Sources
 - Lichess.. (n.d.). Atomic chess rules. Retrieved November 26, 2026, from https://lichess.org/variant/atomic
 - Wikipedia.. (n.d.-a). Atomic chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Atomic_chess

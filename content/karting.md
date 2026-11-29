@@ -15,7 +15,6 @@ Karting is regulated by the FIA International Karting Commission (CIK-FIA) throu
 ## History
 
 The first go-kart was built in 1956 by Art Ingels, a former pilot and hot-rod builder, in a Los Angeles parking lot; with Lou Borelli he founded Go-Kart Manufacturing Co. and the new sport spread quickly across the United States, with the first race held in 1957 (Wikipedia, n.d.-a). Karting reached Europe in 1958–1960, and in 1962 the Fédération Internationale de l'Automobile (FIA) created the Commission Internationale de Karting (CIK) in Geneva as its karting commission (Wikipedia, n.d.-b). The first CIK World Championship was held in 1964, making it the second-oldest FIA world championship; in 1968 the CIK launched the first World Cup for juniors, and in 1981 Alain Prost — winner of the 1973 junior direct-drive world cup — became the first CIK champion to win the Formula One World Drivers' Championship (Wikipedia, n.d.-b). The homologation of chassis and engines in 1981 ushered in the "Golden Era" (1981–2006); later eras moved from 100 cc direct-drive through KF to the current OK/KZ categories, and Superkart emerged as the fastest kart class (Wikipedia, n.d.-b). Among the icons are Susanna Raganelli of Italy, the only female FIA karting world champion (1966), and the graduates to Formula One Max Verstappen (KZ world champion 2013) and Lando Norris (KF world champion 2014) (Wikipedia, n.d.-b).
-
 ## Sources
 
 - FIA. (n.d.). *FIA — karting and the CIK-FIA commission*. Retrieved November 22, 2026, from https://www.fia.com/

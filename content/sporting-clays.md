@@ -10,7 +10,7 @@ In the United States the National Sporting Clays Association (NSCA), the sister 
 
 ## Rules
 
-Rules: at each station the shooter calls for the target(s), which are launched on report or following a slight delay; a broken target scores 1, a dead (unbroken) target 0; the course may include rabbits (targets rolled along the ground), battues (fast crossing targets) and towers (high overheads) (Wikipedia, n.d.). Gauge and shot-size limits (typically 12/20/28/.410, max 24–28 g shot depending on the federation) apply at major championships (NSCA, n.d.). Men and women compete in the same events, with Lady and senior/junior classes at championships; sub-gauge events exist for .410 and 28.
+Rules: at each station the shooter calls for the target(s), which are launched on report or following a slight delay; a broken target scores 1, a dead (unbroken) target 0; the course may include rabbits (targets rolled along the ground), battues (fast crossing targets) and towers (high overheads) (Wikipedia, n.d.). Gauge and shot-size limits (typically 12/20/28/.410, max 24–28 g shot depending on the federation) apply at major championships (NSSA-NSCA [NSCA], n.d.). Men and women compete in the same events, with Lady and senior/junior classes at championships; sub-gauge events exist for .410 and 28.
 
 ## History
 
@@ -19,7 +19,6 @@ Sporting clays evolved from the old "live pigeon" and driven-bird shoots of the 
 ![Sporting clays competition course with launcher and targets](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sporting_clays_competition.jpg?width=560)
 
 *Figure: 23IVAN. (2025-04-02 08:28:44). Sporting clays competition course with launcher and targets [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Sporting_clays_competition.jpg*
-
 ## Sources
 
 - FITASC. (n.d.) *FITASC — competitions and champions*. Retrieved November 27, 2026, from https://www.fitasc.com/en/competitions

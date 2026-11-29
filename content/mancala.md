@@ -25,7 +25,6 @@ In the 20th century the games reached a global audience through commercial sets 
 ![A late-19th-century mancala game board from the Brooklyn Museum collection](https://commons.wikimedia.org/wiki/Special:Redirect/file/Brooklyn_Museum_22.220_Mancala_Game_Board.jpg?width=480)
 
 *Figure: Unknown author. (late 19th century). A late-19th-century mancala game board from the Brooklyn Museum collection [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_22.220_Mancala_Game_Board.jpg*
-
 ## Sources
 
 - The Oware Society. (n.d.-a). *Oware Society events — international oware tournaments and online leagues*. Retrieved November 25, 2026, from http://www.oware.org/events.asp

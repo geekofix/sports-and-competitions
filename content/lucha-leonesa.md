@@ -19,7 +19,6 @@ A bout takes place in the corro, a circle of sand about 8–10 m across, with tw
 ## History
 
 Lucha leonesa has been practiced in the mountains of León for centuries, with written references from the Middle Ages, and it survived as a festival sport tied to transhumance and village fêtes (Wikipedia, n.d.-a). It was formally recognized as intangible cultural heritage of Spain in 2017, and modern competition is organized in league and corro formats that keep the traditional grips and fall rules intact (Wikipedia, n.d.-a). The Fiesta de la Trashumancia in Prioro has become one of the showcase events, drawing corro teams from across the region in 2026 (Wikipedia, n.d.-b). Women's participation, long present at village level, has grown into official women's competitions in recent years, with the same caída rules as the men's bouts (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Lucha leonesa (Leonese wrestling) — corro, caída, rules, Bien de Interés Cultural 2017*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Leonese_wrestling

@@ -19,7 +19,6 @@ Pajitnov created Tetris at the Soviet Academy of Sciences in 1984; it became the
 ![Classic Tetris World Championship logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Classic_Tetris_World_Championship_Logo.jpg?width=560)
 
 *Figure: Classic-Tetris-World-Championship. (7-6-2015). Classic Tetris World Championship logo [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Classic_Tetris_World_Championship_Logo.jpg*
-
 ## Sources
 
 - Classic Tetris World Championship. (n.d.) *CTWC — NES Tetris rules, hypertapping, champions (Neubauer seven titles, Saelee 2020)*. Retrieved November 27, 2026, from https://ctwc.io/

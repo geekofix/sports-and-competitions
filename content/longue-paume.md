@@ -17,7 +17,6 @@ The terrain (gagne-terrain) is a long, narrow alley about 90–100 m by 9–10 m
 ## History
 
 Longue paume descends from the medieval jeu de paume, the royal handball game of French and English courts, which reached its golden age in the 16th–18th centuries — the famous Jeu de paume oath of 20 June 1789, sworn on a Paris court, launched the French Revolution (Wikipedia, n.d.-b). The outdoor long form survived in Picardy and the north of France after the indoor game declined in the 19th century, and it was revived as an organized sport in the early 20th century under Pierre de Coubertin, the founder of the modern Olympics, who also commissioned the Bouclier de Brennus in 1892 as the trophy for the champion of France, designed by Charles Brennus, the rugby union player after whom the rugby trophy is also named (Wikipedia, n.d.-b). The concours of Saint-Quentin, documented since 1899, remains the most famous annual open tournament (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Fédération Française de Longue Paume. (n.d.). *Longue paume — terrain, teams of five, rules, championnat féminin*. Retrieved November 22, 2026, from https://www.longuepaume.fr/

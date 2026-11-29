@@ -13,7 +13,6 @@ Two piles; a move takes k>0 from one pile or k from both; last counter wins (nor
 ## History
 
 Described by W. A. Wythoff in 1907 ('Ein Spiel mit zwei Haufen'); the TwoPile diagram (2025, CC0) shows a position; it is a classic combinatorial game theory example (Wikipedia, n.d.-a).
-
 ## Sources
 - Wikipedia.. (n.d.-a). Wythoff's game. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Wythoff%27s_game
 - Wikipedia.. (n.d.-b). Wythoff's game. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Wythoff%27s_game

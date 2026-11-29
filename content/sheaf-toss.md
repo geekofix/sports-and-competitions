@@ -17,7 +17,6 @@ Competitors use a pitchfork to hurl the sheaf over a horizontal bar suspended ab
 ## History
 
 Sheaf tossing originated at country fairs and agricultural shows in Scotland and Ireland, where farm workers bet on who could throw a bundle of straw highest, and it became a fixture of the Highland Games movement from the 19th century onward; it also survives as a Basque tradition and at England's Sykehouse Show (Wikipedia, n.d.-a). The men's 20 lb world record progressed from Harry MacDonald's 9.50 m in 1997 at Alexandria, Virginia, through Karl Dodge (10.06 m in 1998, 10.34 m and 10.36 m in 1999), Ryan Vierra (10.67 m in 2001), Mike Smith (10.75 m in 2004) and Eric Frasure (11.00 m and 11.03 m in 2010) to Spencer Tyler's 11.12 m in 2018 and his current 11.15 m and 11.30 m marks of 2019 at Long Beach and Chicago (Wikipedia, n.d.-a). The 16 lb record of 12.80 m was set by Zach Riley at the 2017 Bartholomew Scottish Festival (Wikipedia, n.d.-a).
-
 ## Sources
 
 - NASGA. (n.d.). *North American Scottish Games Association — Highland Games heavy and sheaf events*. Retrieved November 23, 2026, from https://www.nasgaweb.com/

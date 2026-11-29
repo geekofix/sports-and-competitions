@@ -27,7 +27,6 @@ The first documented broomball game was played in Perdue, Saskatchewan, Canada, 
 ![Petrolia girls' broomball team, Ontario, early 1900s](https://commons.wikimedia.org/wiki/Special:Redirect/file/1900s_Girls_Broomball_Team,_Canada.jpg?width=560)
 
 *Figure: Author unknown. (1900). 1900s Girls Broomball Team, Canada — Petrolia, Ontario [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:1900s_Girls_Broomball_Team,_Canada.jpg*
-
 ## Sources
 
 - International Federation of Broomball Associations. (n.d.). *IFBA — broomball rules; 2026 world championship in Whitehorse*. Retrieved November 21, 2026, from https://internationalbroomball.org/

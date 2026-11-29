@@ -4,7 +4,7 @@
 
 ![The spade suit of a 52-card pack in the écarté ranking](https://commons.wikimedia.org/wiki/Special:Redirect/file/Suit_of_Spades-%C3%89cart%C3%A9_ranking-52-card_pack.jpg?width=560)
 
-*Figure: Bermicourt. (2019-05-05). The spade suit of a 52-card pack in the écarté ranking [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Suit_of_Spades-Écarté_ranking-52-card_pack.jpg*
+*Figure: Bermicourt. (2019-05-05). The spade suit of a 52-card pack in the écarté ranking [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Suit_of_Spades-%C3%89cart%C3%A9_ranking-52-card_pack.jpg*
 
 ## Rules
 
@@ -16,8 +16,7 @@
 
 ![The écarté spade-suit order](https://commons.wikimedia.org/wiki/Special:Redirect/file/Suit_of_Spades-%C3%89cart%C3%A9.jpg?width=420)
 
-*Figure: Bermicourt. (2019-05-05). The écarté spade-suit order [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Suit_of_Spades-Écarté.jpg*
-
+*Figure: Bermicourt. (2019-05-05). The écarté spade-suit order [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Suit_of_Spades-%C3%89cart%C3%A9.jpg*
 ## Sources
 - Pagat.com.. (n.d.). Écarté. Retrieved November 26, 2026, from https://www.pagat.com/ecarte/
 - Wikipedia.. (n.d.-a). %C3%89cart%C3%A9. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/%C3%89cart%C3%A9
@@ -25,8 +24,8 @@
 
 ### Figure Index
 
-- Bermicourt. (2019-05-05). *The spade suit of a 52-card pack in the écarté ranking* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Suit_of_Spades-Écarté_ranking-52-card_pack.jpg (CC BY-SA 4.0)
-- Bermicourt. (2019-05-05). *The écarté spade-suit order* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Suit_of_Spades-Écarté.jpg (CC BY-SA 4.0)
+- Bermicourt. (2019-05-05). *The spade suit of a 52-card pack in the écarté ranking* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Suit_of_Spades-%C3%89cart%C3%A9_ranking-52-card_pack.jpg (CC BY-SA 4.0)
+- Bermicourt. (2019-05-05). *The écarté spade-suit order* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Suit_of_Spades-%C3%89cart%C3%A9.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

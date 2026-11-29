@@ -19,7 +19,6 @@ Positions are specialized: the "rider" climbs the own pole for a height advantag
 ## History
 
 Bo-taoshi has roots in Japanese festival and military training traditions of the late 19th century and was formalized at military academies; the National Defense Academy in Yokosuka has held its bo-taoshi match at the November academy festival since the early 20th century, making it one of Japan's most photographed student traditions (NDA, n.d.-a). The women's bo-hiki variant developed alongside the spread of the sport to girls' schools in the mid-20th century. The game remains a staple of Japanese school sports days, with regional and national school tournaments, and NDA cadets still demonstrate it annually (NDA, n.d.-b).
-
 ## Sources
 
 - National Defense Academy of Japan. (n.d.-a). *Bo-taoshi — rules, positions and academy festival*. Retrieved November 21, 2026, from https://www.mod.go.jp/nda/

@@ -23,7 +23,6 @@ The floor exercise grew out of 19th-century gymnastic floor routines and became 
 ![Olga Korbut of the USSR, the “Sparrow of Minsk” and 1972 Olympic floor champion, pictured in 1972](https://commons.wikimedia.org/wiki/Special:Redirect/file/Olga_Korbut_1972.jpg?width=400)
 
 *Figure: UPI Photos. (1972, August 31). Olga Korbut of the USSR, the “Sparrow of Minsk” and 1972 Olympic floor champion, pictured in 1972 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Olga_Korbut_1972.jpg*
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Code of Points 2025–2028 (MAG and WAG) — D-score + E-score, element tables, judging*. Retrieved November 25, 2026, from https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20MAG%20Code%20of%20Points%202025-2028.pdf

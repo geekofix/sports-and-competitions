@@ -27,7 +27,6 @@ Legends include Korea's Bae "Knee" Jae-min (multiple EVO and TWT titles), Yoon "
 ![Momochi, Japanese Tekken legend, at EVO 2015](https://commons.wikimedia.org/wiki/Special:Redirect/file/Momochi_at_Evo_2015.jpg?width=400)
 
 *Figure: Vincent Samaco (vsmak). (2015, July 19). Momochi at Evo 2015 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Momochi_at_Evo_2015.jpg*
-
 ## Sources
 
 - Bandai Namco Entertainment. (n.d.). *Tekken World Tour — official circuit, tiers (Master+, Master, Challenger, Dojo), Finals qualification incl. 2026 EVO Singapore*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tekken_World_Tour

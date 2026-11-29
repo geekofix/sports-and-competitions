@@ -15,7 +15,6 @@ Beach events are seeded heats: the surf swim (swim out around buoys and back), b
 ## History
 
 Organized lifesaving began at Manly Beach, Sydney, in 1899, and the Bondi Surf Bathers' Life Saving Club was founded in February 1907 — recognized by Surf Life Saving Australia in 2005 as the first surf club; the red-and-yellow patrol flags were introduced in 1935 (Surf Life Saving Australia, n.d.). Internationally, the first pool lifesaving world championships were held in Nantes, France, in 1953, the World Life Saving organization was founded in 1956, and the 1993 merger created today's ILS (Wikipedia, n.d.-a). The Australian surf carnival tradition dates to 1915, and the modern Lifesaving World Championships ("Rescue") have run biennially since the 1990s (Wikipedia, n.d.-b).
-
 ## Sources
 
 - ILS. (n.d.). *International Life Saving Federation — formed 24 February 1993 by merger of FIS and WLS (founded 1956, disbanded 1994); Lifesaving World Championships biennial (LWC 2024 Gold Coast 20 Aug–8 Sep 2024; LWC 2026 Gqeberha, South Africa); 4000–5000 competitors; events: pool lifesaving, beach (surf swim, board, surf ski, ironman/ironwoman, beach sprint, beach flags), IRB, surfboats, SERC; men's/women's/mixed divisions*. Retrieved November 23, 2026, from https://ilsf.org/

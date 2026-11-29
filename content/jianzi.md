@@ -15,7 +15,6 @@ In competitive jianqiu, two teams of three players face each other across the ne
 ## History
 
 Jianzi grew out of cuju, the Han-dynasty football game in which players kept a feather ball aloft with their feet; by the Tang dynasty (618–907) shuttlecock kicking was a documented court pastime, and it spread through East and Southeast Asia under names such as sipa in the Philippines, capteh in Malaysia and đá cầu in Vietnam (Wikipedia, n.d.-b). It was a demonstration sport at the 1936 Berlin Olympics and entered the Southeast Asian Games program in 2003 (International Shuttlecock Federation, n.d.). The International Shuttlecock Federation was founded in 1999 and staged the first World Championship in Újszász, Hungary, in 2000, with the biennial worlds and the Southeast Asian Games driving the competitive game; the Shuttlecock Federation of Europe, founded in Újszász on 11 August 2003, governs the European scene (International Shuttlecock Federation, n.d.). Vietnam's national team won the world jianqiu title ten consecutive times, and among the icons of freestyle footbag is Jan Weber of the Czech Republic, world footbag champion in 2011–2013, whose instructional videos popularized the sport worldwide (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Shuttlecock Federation. (n.d.). *Jianzi / jianqiu — ISF founded 1999, World Championships since Újszász 2000, SEA Games 2003, rules*. Retrieved November 22, 2026, from https://www.shuttlecock.org/

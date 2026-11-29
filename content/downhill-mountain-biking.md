@@ -19,7 +19,6 @@ Downhill mountain biking emerged in the 1970s in Marin County, California, where
 ![Danny Hart leaving the start gate at the 2017 UCI Downhill World Cup at Fort William](https://commons.wikimedia.org/wiki/Special:Redirect/file/Danny_Hart_UCI_World_Cup_Fort_William_2017_starting_gate.jpg?width=560)
 
 *Figure: Wikichops. (2017, June 2). Danny Hart UCI World Cup Fort William 2017 starting gate [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Danny_Hart_UCI_World_Cup_Fort_William_2017_starting_gate.jpg*
-
 ## Sources
 
 - UCI. (n.d.-a). *2026 UCI MTB World Championships Val di Sole — results*. Retrieved November 22, 2026, from https://www.uci.org/

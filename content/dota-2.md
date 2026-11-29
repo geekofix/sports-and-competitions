@@ -21,7 +21,6 @@ A Dota 2 match is played on a square map with two bases connected by three lanes
 ## History
 
 Dota 2 grew out of the Warcraft III mod Defense of the Ancients (DotA); Valve hired the mod's lead developer, IceFrog, and released Dota 2 as a free-to-play game in July 2013 (Wikipedia, n.d.). Valve staged the first The International in 2011 at Gamescom in Cologne with a one-million-dollar prize for the champions, setting the template for crowdfunded esports prize pools (Wikipedia, n.d.). The International became an annual event with rotating host cities — Seattle, Vancouver, Beijing, Bucharest, Los Angeles, and Hamburg in 2025 — and iconic moments such as OG's comeback victory at TI8 in 2018 and Team Spirit's back-to-back titles in 2021 and 2023 (HLTV, 2026). The 2026 edition in Shanghai marked TI 15 and Team Spirit's record third Aegis (HLTV, 2026).
-
 ## Sources
 
 - HLTV. (n.d.). *Dota 2 rankings and team pages*. Retrieved November 22, 2026, from https://www.hltv.org/rankings/dota2

@@ -13,7 +13,6 @@ A large box is drawn and divided into six smaller boxes. The player places the g
 ## History
 
 Ekka-dokka is one of the traditional games of rural Bengal documented in folk-game surveys of North Bengal (alongside gollachut, hamri, agdum-bagdum and others) and reflects older ideas of land division and ownership; the same game family includes chindro/stapoo across the subcontinent. It remains a girls' schoolyard game in West Bengal and Bangladesh.
-
 ## Sources
 
 - Wikipedia. (n.d.-a). Bengali traditional games. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bengali_traditional_games

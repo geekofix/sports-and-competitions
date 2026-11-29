@@ -15,7 +15,6 @@ Yodeling arose in the Alpine regions of Switzerland, Austria, Bavaria and South 
 ![Contestants at the Harz yodeling competition (Jodlerwettstreit) in Altenbrak, 1963](https://commons.wikimedia.org/wiki/Special:Redirect/file/1963-Jodlerwettstreit-Altenbrak_Hans-Wilhelm-Vogt.jpg?width=560)
 
 *Figure: Huasichayki. (1963, September 1). 1963-Jodlerwettstreit-Altenbrak Hans-Wilhelm-Vogt [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:1963-Jodlerwettstreit-Altenbrak_Hans-Wilhelm-Vogt.jpg*
-
 ## Sources
 
 - Britannica. (n.d.). *Yodel*. Retrieved November 22, 2026, from https://www.britannica.com/art/yodel

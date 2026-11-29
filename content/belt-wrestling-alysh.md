@@ -15,7 +15,6 @@ Alysh has deep roots in Kyrgyz folk wrestling; the Epic of Gilgamesh (circa 2000
 ![Alysh depicted on a 2018 stamp of Kyrgyzstan](https://commons.wikimedia.org/wiki/Special:Redirect/file/Alysh_2018_stamp_of_Kyrgyzstan.jpg?width=300)
 
 *Figure: Kyrgyz Express Post. (2018, March 17). Alysh on a 2018 stamp of Kyrgyzstan [Photograph of stamp]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Alysh_2018_stamp_of_Kyrgyzstan.jpg*
-
 ## Sources
 
 - International Federation of Wrestling on Belts Alysh. (n.d.). *IFWA — alysh rules and international programme*. Retrieved November 21, 2026, from https://www.ifwa.org/

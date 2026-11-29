@@ -19,7 +19,6 @@ The Paris–Dakar Rally was founded by Thierry Sabine, who got lost in the Tén�
 ![Rally Dakar 2009 — bivouac and service](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rally_Dakar_2009_5.jpg?width=640)
 
 *Figure: Dakar organization. (2009-01). Rally Dakar 2009 — bivouac and service [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Rally_Dakar_2009_5.jpg*
-
 ## Sources
 
 - Dakar. (n.d.) *Dakar Rally — official site*. Retrieved November 27, 2026, from https://www.dakar.com/

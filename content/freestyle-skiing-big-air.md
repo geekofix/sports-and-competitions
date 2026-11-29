@@ -17,7 +17,6 @@ Under the FIS freestyle big air rules, the course is a single kicker — at Worl
 ## History
 
 Big air grew out of freestyle skiing's 1990s new-school era and was added to the X Games program before becoming an Olympic medal event at PyeongChang 2018, where Øystein Bråten of Norway won the men's title and Anna Gasser of Austria the women's (Wikipedia, n.d.-a; Olympics, n.d.). The progression of tricks has been driven by riders such as Sweden's Henrik Windstedt, who landed the first quad cork 1620 in competition, Switzerland's Andri Ragettli (first quad cork 1620 in a FIS event) and Canada's Max Parrot (first backside 1890); on the women's side France's Tess Ledeux became the first woman to land a double cork 1080 in competition in 2021, and Eileen Gu of China has set the standard since winning Olympic gold at Beijing 2022 (Wikipedia, n.d.-a). The 2026 Olympic titles of Tormod Frostad and Megan Oldham continue that progression (Olympics, n.d.).
-
 ## Sources
 
 - FIS. (n.d.-a). *2025–26 FIS Freestyle Ski World Cup — big air calendar, results and Crystal Globes*. Retrieved November 22, 2026, from https://www.fis.ski/discipline/freestyle-skiing

@@ -17,7 +17,6 @@ Omweso has been played in Buganda for at least four centuries — European trave
 ![Men playing omweso in East Africa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Men_playing_omweso_game%2C_a_game_mostly_players_across_East_Africa.jpg?width=420)
 
 *Figure: Olatoemma. (2019-02-12). Men playing omweso in East Africa [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Men_playing_omweso_game,_a_game_mostly_players_across_East_Africa.jpg*
-
 ## Sources
 
 - Casinos Africa. (2026). Omweso — traditional mancala game from Uganda (Uganda Mind Sports Federation rulebook). Retrieved November 26, 2026, from https://casinos-africa.com/omweso-uganda/

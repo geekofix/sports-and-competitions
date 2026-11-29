@@ -15,7 +15,6 @@ The organizers cut a trench 60 yards (about 55 m) long, roughly 4 feet deep and 
 ## History
 
 Bog snorkelling was conceived in 1976 in a conversation between regulars at the Neuadd Arms pub in Llanwrtyd Wells — among them the landlord Gordon Green and other local business owners, who were looking for a quirky event to put the tiny town on the map (Wikipedia, n.d.). The idea became a reality in the mid-1980s: a trench was dug through the Waen Rhydd peat bog, and the first World Bog Snorkelling Championships were held in 1985; the event has run every August bank holiday since and has grown into an international charity fundraiser attended by hundreds of competitors and thousands of spectators (Green Events, n.d.; Wikipedia, n.d.). The event gained national media attention through celebrity participants such as athletes Ewan Thomas, Gareth Thomas and Donovan Bailey, and was featured by the Royal Mail in a 2019 stamp collection of UK weird and wonderful customs (Wikipedia, n.d.).
-
 ## Sources
 
 - Green Events. (n.d.). *World Bog Snorkelling Championships — rules, records and event history, Llanwrtyd Wells*. Retrieved November 22, 2026, from https://www.green-events.co.uk/world-bog-snorkelling-championships

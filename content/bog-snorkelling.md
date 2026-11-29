@@ -17,7 +17,6 @@ The organizers cut a water-filled trench 60 yards (55 m) long through the peat b
 ## History
 
 The World Bog Snorkelling Championships were first held in 1985 at Llanwrtyd Wells, conceived in the Neuadd Arms pub by local enthusiasts who wanted a challenge for the village; the event has been run every year since except for cancellations, and it has grown from a handful of competitors to hundreds, drawing athletes from Australia, Belgium, Canada, China, Ireland, New Zealand, Poland, South Africa, South Korea, the US and across the UK (Green Events, n.d.-a). World records have fallen steadily from 1:44 in 1997 to Neil Rutter's 1:18.81 in 2018 (men) and Kirsty Johnson's 1:22.56 in 2014 (women). A related Bog Snorkelling Triathlon — 120 yards of snorkelling, a 19-mile bike ride and a 7.5-mile run — is also held in Wales, and the 2026 championship in Powys was again covered by the BBC, with the first professional winner taking a sixth title (BBC, 2026).
-
 ## Sources
 
 - BBC. (2026). *World Bog Snorkelling Championships 2026, Llanwrtyd Wells*. Retrieved November 21, 2026, from https://www.bbc.co.uk/news/articles/cpdzy9vqw70o

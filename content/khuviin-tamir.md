@@ -17,7 +17,6 @@ Mounted archery was the decisive weapon system of the Mongol armies of Chinggis 
 ![Ilkhanid horse archer — 15th-century miniature showing Mongol mounted archery](https://commons.wikimedia.org/wiki/Special:Redirect/file/IlkhanidHorseArcher.jpg?width=420)
 
 *Figure: Muhammad ibn Mahmudshah al-Khayyam. (15th century). Ilkhanid horse archer — 15th-century miniature showing Mongol mounted archery [Painting]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:IlkhanidHorseArcher.jpg*
-
 ## Sources
 
 - Explorer Company. (2026). Mongolian archery & horseback archery — learn on the steppe. Retrieved November 26, 2026, from https://explorer.company/mongolian-archery-horseback-archery/

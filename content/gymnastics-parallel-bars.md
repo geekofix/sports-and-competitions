@@ -23,7 +23,6 @@ The parallel bars descend from the 19th-century German *Barren* and have been an
 ![The German team on the parallel bars at the first modern Olympic Games in Athens 1896 — the first Olympic parallel bars champions](https://commons.wikimedia.org/wiki/Special:Redirect/file/German_team_at_parallel_bars_1896_Summer_Olympics.JPG?width=360)
 
 *Figure: Albert Meyer. (2007, November 7). The German team on the parallel bars at the first modern Olympic Games in Athens 1896 — the first Olympic parallel bars champions [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:German_team_at_parallel_bars_1896_Summer_Olympics.JPG*
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Code of Points 2025–2028 (MAG and WAG) — D-score + E-score, element tables, judging*. Retrieved November 25, 2026, from https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20MAG%20Code%20of%20Points%202025-2028.pdf

@@ -17,7 +17,6 @@ Congkak belongs to the Southeast Asian mancala family spread by trade — cognat
 ![Congkak (dakon) board in play, c. 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/YosriCongkak1.jpg?width=420)
 
 *Figure: Yosri. (c. 2008). Congkak (dakon) board in play, c. 2008 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:YosriCongkak1.jpg*
-
 ## Sources
 
 - Mancala World. (n.d.). Congkak rules. Retrieved November 26, 2026, from https://mancala.fandom.com/wiki/Congkak

@@ -15,7 +15,6 @@ Roque uses a soft ball and a circle drawn on the ground about 9 m across; one te
 ## History
 
 Queimada — "burnt" — is the classic Brazilian schoolyard dodgeball variant, played in streets and schoolyards across Brazil since at least the mid-20th century, with the circle version as one of its most common forms (Wikipedia, n.d.). The name roque for the circle game is used especially in parts of Brazil, and the game spread informally with Brazilian migrants; like other street games it has no single inventor or founding date, but it belongs to the same family as dodgeball variants worldwide, from England's 16th-century "court dodge" to the WDBF-organized Dodgeball World Championship held annually since 2012 (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Dodgeball — Brazilian queimada/queimado as circle variant with catch rule, roque as Brazilian street name, 9 m circle, soft ball, last player inside wins; England 16th-century court dodge; WDBF Dodgeball World Championship annually since 2012; school play in Brazil and worldwide*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Dodgeball

@@ -21,7 +21,6 @@ In heelwork to music, the dog must remain in heel position — close to the hand
 ## History
 
 Musical canine freestyle began almost simultaneously around 1989 in Canada, England, the United States and the Netherlands, inspired by the equestrian sport of musical kur; the first official organization, Musical Canine Sports International, was founded in British Columbia in 1991. In the UK, obedience handler Mary Ray first demonstrated heelwork to music at Crufts in the early 1990s, Rugby Dog Club held the first show in 1996, and the Kennel Club made HTM an officially recognized sport in 2005–2007, with the first Crufts competitions in 2005–2006; Tina Humphrey and her Border Collie "Chandi" famously won all three Crufts finals in 2009. The World Canine Freestyle Organization was founded in 1999, and the first FCI World Championships in HTM and Freestyle were held at the 2010 FCI World Dog Show in Herning, won by Kath Hardman (HTM) and Thierry Thomas (freestyle) (Wikipedia, n.d.). Today the sport has dozens of national organizations, world championships under the FCI, and a growing para/adaptive scene (WCFO, n.d.).
-
 ## Sources
 
 - The Kennel Club. (n.d.). *Heelwork to music — Crufts 2026 finals and qualifying*. Retrieved November 22, 2026, from https://www.crufts.org.uk/dog-exhibitors/heelwork-to-music

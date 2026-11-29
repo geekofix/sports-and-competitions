@@ -15,7 +15,6 @@ The clean and jerk has been part of weightlifting competitions since the late 19
 ![Tairat Bunsuk competing in the clean and jerk at Rio 2016](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tairat_Bunsuk_Rio2016.jpg?width=400)
 
 *Figure: van Ginkel, S. (2016, August 9). Tairat Bunsuk — Rio 2016, weightlifting men's 69 kg clean and jerk [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Tairat_Bunsuk_Rio2016.jpg*
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Weightlifting at the Olympic Games — men since Athens 1896, women since Sydney 2000*. Retrieved November 22, 2026, from https://www.olympics.com/en/olympic-games/olympic-sports?slug=weightlifting

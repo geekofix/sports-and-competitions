@@ -21,7 +21,6 @@ World Skate's skateboarding competition rules (street and park) apply at the Oly
 ## History
 
 Skateboarding emerged in California in the late 1940s–1950s when surfers wanted something to do when the waves were flat ("sidewalk surfing"), and the first boards were wooden planks with roller-skate wheels; the 1960s–70s brought urethane wheels and the empty-pool era that created vertical skating, pioneered by Tony Alva and the Z-Boys, while street skating was born in the late 1970s–80s with Rodney Mullen's flat-ground freestyle inventions and later Mark Gonzales and Natas Kaupas (Wikipedia, n.d.-a). Tony Hawk became the icon of vert skating with his first 900 at the 1999 X Games; the X Games (ESPN, since 1995) and the video game era globalized the sport (Wikipedia, n.d.-a). Skateboarding debuted as an Olympic sport at Tokyo 2020 — street and park, won by Yuto Horigome, Sakura Yosozumi, Keegan Palmer and Momiji Nishiya — with breaking added at Paris 2024, and the World Skate Games (Rome 2024, Asunción 2026) serve as the combined world championships for all skateboarding disciplines (Olympics, n.d.; World Skate, n.d.-b; Wikipedia, n.d.-a).
-
 ## Sources
 
 - Olympics. (n.d.). *Skateboarding at the Olympic Games*. Retrieved November 22, 2026, from https://www.olympics.com/en/olympic-games/olympic-sports/skateboarding

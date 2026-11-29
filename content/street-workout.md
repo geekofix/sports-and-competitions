@@ -17,7 +17,6 @@ WSWCF competitions run in three disciplines: Power (maximum repetitions or held 
 ## History
 
 Street workout descends from 19th-century gymnastics and military calisthenics, but its modern form grew in the 2000s in New York City parks and post-Soviet countries, where athletes trained on outdoor bars and posted videos — the 2005 YouTube era of calisthenics videos such as Hannibal For King made the sport globally visible (Wikipedia, n.d.). The WSWCF was founded on 8 April 2011 and registered in Latvia on 17 May 2011 (No. 40009178458) with its headquarters in Riga; nine countries signed the founding memorandum on 28 August 2011, the first World Championship was held in Riga later that year, and national federations have since spread the sport across Europe and beyond (WSWCF, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Street workout — origins in 19th-century calisthenics; 2000s NYC/post-Soviet park bars; YouTube era from 2005 (Hannibal For King); streetlifting barbell cousin (weighted pull-up/dip/muscle-up 1RM)*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Street_workout

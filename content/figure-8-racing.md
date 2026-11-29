@@ -19,7 +19,6 @@ Figure-8 racing began in the United States in the 1930s–40s at county fairs an
 ![Figure-8 trailer racing at the Eastern Michigan State Fair](https://commons.wikimedia.org/wiki/Special:Redirect/file/Figure_8_Trailer_Racing_at_the_Eastern_Michigan_State_Fair.jpg?width=640)
 
 *Figure: Squidington. (2026-07-30). Figure-8 trailer racing at the Eastern Michigan State Fair [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/Figure_8_Trailer_Racing_at_the_Eastern_Michigan_State_Fair.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Figure-8 racing*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Figure-8_racing

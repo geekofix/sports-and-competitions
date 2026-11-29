@@ -15,7 +15,6 @@ Sevens is played under the World Rugby Laws of the Game with published sevens va
 ## History
 
 Rugby sevens was invented in 1883 by Ned Haig, a butcher from Melrose in the Scottish Borders, who organized a seven-a-side tournament to raise money for his local rugby club; the Melrose Sevens is still played annually (Wikipedia, n.d.-a). The format spread through the Scottish Borders and exploded globally with the Hong Kong Sevens, founded in 1976, and was added to the Commonwealth Games in 1998 and the Olympics in 2016 (Wikipedia, n.d.-a). The IRB World Sevens Series ran from 1999 and the women's series from 2012; the final standalone Rugby World Cup Sevens was held in Cape Town in 2022, won by Fiji (men) and Australia (women), after which the SVNS champions are crowned world champions (Wikipedia, n.d.-b). Retired icons include New Zealand's Ben Gollings and South Africa's Cecil Afrika on the men's side, and New Zealand's Portia Woodman and Australia's Emilee Cherry — Olympic champions — on the women's side (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Rugby sevens — Ned Haig invented sevens at Melrose 1883; Hong Kong Sevens 1976; Commonwealth Games 1998; Olympics 2016; field 100x70 m; scoring 5/2/3; 7-minute halves; cup/plate/bowl/shield format*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Rugby_sevens

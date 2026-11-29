@@ -13,7 +13,6 @@ The nine pins stand in a diamond (rows of 1-2-3-2-1) at the end of the lane, wit
 ## History
 
 Nine-pin bowling developed from medieval European kegeln games played in guild halls and taverns, evolving into a lane sport in the 19th century; the standardized nine-pin diamond and the ball without holes distinguish it from the American ten-pin game derived from the same roots (Wikipedia, n.d.-a). The international governing structure was formalized with the founding of the World Ninepin Bowling Association (WNBA) in 1953 in Hamburg, which today organizes World Championships for men and women every two years within World Bowling (Wikipedia, n.d.-a; World Ninepin Bowling Association, n.d.). The sport remains strongest in Germany, Austria, the Czech Republic, the Balkan countries and South America, with professional Bundesliga leagues in Germany and a large recreational base across Central Europe (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Nine-pin bowling*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Nine-pin_bowling

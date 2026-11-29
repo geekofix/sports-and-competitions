@@ -21,7 +21,6 @@ Records of bottle-kicking date to the late 18th century, though local lore trace
 ![Bottle-kicking bottle used in Hallaton between 1850 and 1950, Harborough Museum collection](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bottle_kicking_bottle_used_between_1850_and_1950.JPG?width=400)
 
 *Figure: Geni. (2023, February). Bottle-kicking bottle used in the bottle-kicking match in Hallaton between 1850 and 1950 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Bottle_kicking_bottle_used_between_1850_and_1950.JPG*
-
 ## Sources
 
 - BBC. (2026). *Hallaton bottle kicking 2026 — Easter Monday report*. Retrieved November 21, 2026, from https://www.bbc.co.uk/news/articles/cpdzy9vqw70o

@@ -17,7 +17,6 @@ Schnapsen derives from the German Schafkopf/Skat family of the 18th–19th centu
 ![German-French schnapsen cards](https://commons.wikimedia.org/wiki/Special:Redirect/file/Schnapskarten_schnapsen.jpg?width=420)
 
 *Figure: Roland Scheicher. (12.08.2006). German-French schnapsen cards [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Schnapskarten_schnapsen.jpg*
-
 ## Sources
 - Pagat.com.. (n.d.). Schnapsen. Retrieved November 26, 2026, from https://www.pagat.com/schnapsen/
 - Wikipedia.. (n.d.-a). Schnapsen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Schnapsen

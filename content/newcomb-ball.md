@@ -16,8 +16,6 @@ Two teams of six to nine players line up on opposite sides of a net or rope, wit
 ## History
 
 Clara Gregory Baer devised Newcomb in 1895 while waiting for basketball baskets to arrive at Newcomb College, designing a game women could play in long skirts without the physical contact of basketball (Wikipedia, n.d.-a). The game spread through women's colleges and the YMCA in the United States and to England and the Commonwealth in the early 20th century, where it became a staple of women's physical education; it was played at the 1900s-1920s alongside basketball and volleyball before volleyball's hitting rules won out (Wikipedia, n.d.-a). In Israel, the catchball variant Mamanet was formalized in the 1960s-1970s and grew into an organized competitive sport with a world federation, world championships and hundreds of thousands of recreational players (Wikipedia, n.d.-b).
-
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Newcomb ball*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Newcomb_ball

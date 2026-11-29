@@ -12,12 +12,11 @@ Under the FIS freestyle moguls rules, the course is about 250 m long with a fiel
 
 ![Mikaël Kingsbury at the FIS Moguls World Cup finals in Megève 2015](https://commons.wikimedia.org/wiki/Special:Redirect/file/FIS_Moguls_World_Cup_2015_Finals_-_Meg%C3%A8ve_-_20150315_-_Mikael_Kingsbury_2.jpg?width=400)
 
-*Figure: Clément Bucco-Lechat. (2015, March 15). FIS Moguls World Cup 2015 Finals - Megève - 20150315 - Mikael Kingsbury 2 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:FIS_Moguls_World_Cup_2015_Finals_-_Megève_-_20150315_-_Mikael_Kingsbury_2.jpg*
+*Figure: Clément Bucco-Lechat. (2015, March 15). FIS Moguls World Cup 2015 Finals - Megève - 20150315 - Mikael Kingsbury 2 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:FIS_Moguls_World_Cup_2015_Finals_-_Meg%C3%A8ve_-_20150315_-_Mikael_Kingsbury_2.jpg*
 
 ## History
 
 Competitive moguls racing began in Europe and North America in the 1960s–70s and was formalized by FIS, with the first FIS Freestyle Ski World Cup in 1979–80; the discipline became an Olympic medal sport at Albertville 1992, won by France's Edgar Grospiron and the USA's Donna Weinbrecht (Wikipedia, n.d.-a). The 1990s were defined by Canada's Jean-Luc Brassard (1994 Olympic champion) and the USA's Jonny Moseley, whose 1998 Nagano victory with a new-school grab transformed the sport, and by Canada's Alexandre Bilodeau, the first skier to defend an Olympic moguls title (Vancouver 2010 and Sochi 2014) (Wikipedia, n.d.-a). On the women's side, Canada's Jenn Heil and Justine Dufour-Lapointe (2014 Olympic champion) and the USA's Hannah Kearney, an Olympic medalist, set the standard, while France's Perrine Laffont (2018 Olympic champion) and Canada's Mikaël Kingsbury — with more than 80 World Cup wins, an all-time record, and Olympic silver 2018 and 2022 — became the modern icons (Wikipedia, n.d.-a). Kingsbury retired after the 2025–26 season (FIS, n.d.-a).
-
 ## Sources
 
 - FIS. (n.d.-a). *2025–26 FIS Freestyle Ski World Cup — moguls calendar, results and Crystal Globes*. Retrieved November 22, 2026, from https://www.fis.ski/discipline/freestyle-skiing
@@ -27,7 +26,7 @@ Competitive moguls racing began in Europe and North America in the 1960s–70s a
 
 ### Figure Index
 
-- Clément Bucco-Lechat. (2015, March 15). *FIS Moguls World Cup 2015 Finals - Megève - 20150315 - Mikael Kingsbury 2* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:FIS_Moguls_World_Cup_2015_Finals_-_Megève_-_20150315_-_Mikael_Kingsbury_2.jpg (CC BY-SA 3.0)
+- Clément Bucco-Lechat. (2015, March 15). *FIS Moguls World Cup 2015 Finals - Megève - 20150315 - Mikael Kingsbury 2* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:FIS_Moguls_World_Cup_2015_Finals_-_Meg%C3%A8ve_-_20150315_-_Mikael_Kingsbury_2.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

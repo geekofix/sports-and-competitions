@@ -17,7 +17,6 @@ A ssireum match takes place in a *syrym jang*, a sand circle about 7 m in diamet
 ## History
 
 Ssireum's origins reach back to the 4th century, depicted in the Goguryeo tomb murals at Gakjeochong, and it flourished as a folk contest during the Joseon dynasty, when it was a highlight of the Dano festival; it was inscribed on UNESCO's Intangible Cultural Heritage list in 2018 (Wikipedia, n.d.-b). Professional ssireum organized under the Korea Ssireum Association peaked in the 1980s and 1990s; icons now retired include Lee Man-gi, one of the most celebrated *Baekdujangsa* of the modern era, Kang Ho-dong — seven-time *Baekdujangsa*, five-time *cheonhajangsa* and the youngest man ever to win the overall title — and Choi Hong-man, who later became a K-1 kickboxer and MMA fighter (Wikipedia, n.d.-a).
-
 ## Sources
 
 - UNESCO. (n.d.). *Ssireum, traditional Korean wrestling — inscribed on the Representative List of the Intangible Cultural Heritage of Humanity in 2018*. Retrieved November 23, 2026, from https://ich.unesco.org/en/RL/ssireum-traditional-korean-wrestling-01320

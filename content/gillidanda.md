@@ -17,7 +17,6 @@ The batter balances the *gilli* on a small hole or stone at an angle, flicks it 
 ## History
 
 Gillidanda is among the oldest known bat-and-ball games: it is depicted in Indian art and mentioned in texts from the Mauryan period (c. 322–185 BCE) and later in Sanskrit literature, and it spread through South Asia under many regional names — *gilli-danda* in Hindi/Urdu, *tipcat* in English, *dandi-biyo* in Nepal, *viti-dandu* in Maharashtra, *kitti* in Tamil country and *çelik çomak* in Turkey, where it arrived via trade routes (Wikipedia, n.d.-a). Scholars of baseball history point to gillidanda (and similar games such as the English *stoolball*) as direct ancestors of cricket and baseball, because the core mechanic — a pitched or tossed object struck by a bat, with fielders attempting catches and run-outs — is identical (Wikipedia, n.d.-a). In the 20th century the game was played by children across India, Pakistan and Bangladesh, and from the 1990s it was organized into federations — the Pakistan Gilli Danda Federation, the Traditional Games Federation of India and an international body — which now run national and international championships, including in Brazil, South Africa and Italy (Wikipedia, n.d.-a; Traditional Games Federation of India, n.d.-a).
-
 ## Sources
 
 - Traditional Games Federation of India. (n.d.). *Gillidanda — rules, equipment and national championships*. Retrieved November 22, 2026, from https://traditionalgames.in/

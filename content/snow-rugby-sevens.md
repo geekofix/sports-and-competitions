@@ -15,8 +15,6 @@ Snow rugby sevens applies the World Rugby Laws of the Game, sevens variation, wi
 ## History
 
 Rugby sevens originated at Melrose Rugby Club in Scotland, which staged the first sevens tournament in 1883 as a fundraiser, and the first international sevens match followed in 1973 at Murrayfield in Edinburgh, where England beat Ireland 22–18 (Wikipedia, n.d.-a). The Hong Kong Sevens, first held in 1976, globalised the shortened format; the Rugby World Cup Sevens began in 1993, won by England, and sevens entered the Olympic programme at Rio 2016, where Fiji's men won the inaugural gold — the nation's first Olympic medal of any kind (Wikipedia, n.d.-a). Women's sevens played its first international in 1982 and joined the Olympic programme at Rio 2016 alongside the men (Wikipedia, n.d.-c). Snow rugby sevens emerged in the 2010s in Russia, Finland and Austria as a winter offshoot of the sevens circuit, and Rugby Europe formalised the Snow Rugby Sevens European Championship from 2019 (Wikipedia, n.d.-b).
-
-
 ## Sources
 - Rugby Europe. (n.d.). *Snow Rugby Sevens European Championship — formats, entries and regulations*. Retrieved November 23, 2026, from https://rugbyeurope.eu/
 

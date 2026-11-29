@@ -16,8 +16,6 @@ Under the FIVB Snow Volleyball Rules, each team fields three starters and one su
 ## History
 
 Informal snow volleyball was played for decades in Alpine countries, but the modern sport crystallised around the Austrian promoter Martin Kaswurm, whose 2008 initiative in Wagrain led to a local Snow Volleyball Tour in 2009 and recognition by the Austrian Volleyball Federation in 2011 (Wikipedia, n.d.). The CEV adopted snow volleyball in October 2015, launched the CEV Snow Volleyball European Tour in 2016, and staged the first European Championships in March 2018 at Wagrain-Kleinarl, Austria; the sport was showcased at the PyeongChang 2018 Winter Olympics at the Austria House, and the FIVB launched the inaugural Snow Volleyball World Tour in 2019 (Wikipedia, n.d.). Kaswurm remains the founding promoter of the discipline (Wikipedia, n.d.).
-
-
 ## Sources
 
 - FIVB. (n.d.-a). *Snow Volleyball Rules — 3 starters plus 1 substitute, best of 3 sets to 15, 2 substitutions and 1 timeout per set, contact and foul rules*. Retrieved November 23, 2026, from https://www.fivb.com/snow-volleyball/

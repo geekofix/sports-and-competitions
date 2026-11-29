@@ -15,7 +15,6 @@ Enduro races are run under the UCI Mountain Bike Regulations: a competition cons
 ## History
 
 Enduro mountain biking was born in the late 2000s at Finale Ligure on the Italian Riviera, which had hosted downhill racing every year since 2008 and became the birthplace of the enduro format as it is known today (Wikipedia, n.d.-a). The Enduro World Series (EWS), launched in 2013, made the format a global championship, and the UCI adopted enduro in 2023, folding the series into the UCI Enduro World Cup and creating the first UCI Enduro World Championships (UCI, n.d.-b). Icons of the format include the French enduro pioneer Nicolas Vouilloz, a ten-time world champion across downhill and enduro, and on the women's side the British rider Tracy Moseley, a six-time downhill world champion who also won enduro titles; Finale Ligure remains the spiritual home of the discipline and hosted the first UCI Enduro World Championships in 2026 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - UCI. (n.d.-a). *2026 UCI Enduro World Cup overall and UCI Enduro World Championships Finale Ligure — results*. Retrieved November 22, 2026, from https://www.uci.org/

@@ -12,7 +12,7 @@ Among the athletes defining the current era, the women lead: Hannah Roberts of t
 
 ## Rules
 
-Under the UCI BMX freestyle regulations, the park course is built to UCI specifications with a mix of ramps, bowls, quarter pipes, rails and ledges; each rider contests two 60-second runs in qualification and in the final, and the best run counts (UCI, n.d.-b). Five judges award a score from 0 to 100 based on difficulty, execution, height, variety and flow of the tricks, and the highest-scoring rider wins; ties are broken by a count-back on the discarded runs (UCI, n.d.-b).
+Under the UCI BMX freestyle regulations, the park course is built to UCI specifications with a mix of ramps, bowls, quarter pipes, rails and ledges; each rider contests two 60-second runs in qualification and in the final, and the best run counts (Union Cycliste Internationale [UCI], n.d.-b). Five judges award a score from 0 to 100 based on difficulty, execution, height, variety and flow of the tricks, and the highest-scoring rider wins; ties are broken by a count-back on the discarded runs (UCI, n.d.-b).
 
 Bikes are 20-inch BMX machines with a steel frame, a rotor (gyro) allowing the handlebars to spin freely, and a rear brake; helmets are mandatory, and knee and elbow pads are recommended (UCI, n.d.-b). Men and women compete in separate elite categories, and junior categories exist at the World Championships and World Cup; at the Olympic Games riders must be at least 17 years old in the Olympic year, with qualification through the Olympic ranking and the World Championships (UCI, n.d.-b; UCI, n.d.-a). The flatland discipline — balance tricks on flat ground — is judged by the same system and is also part of the Urban Cycling World Championships (Wikipedia, n.d.-a).
 
@@ -25,7 +25,6 @@ Logan Martin of Australia, pictured at the 2017 Chengdu worlds, became the first
 ![Logan Martin of Australia, first Olympic BMX freestyle park champion (Tokyo 2020), at the inaugural 2017 UCI Urban Cycling World Championships in Chengdu](https://commons.wikimedia.org/wiki/Special:Redirect/file/Logan_Martin_Chengdu_2017_%28cropped%29.jpg?width=480)
 
 *Figure: Nicholas Sheard. (2017, November 12). Logan Martin of Australia, first Olympic BMX freestyle park champion (Tokyo 2020), at the inaugural 2017 UCI Urban Cycling World Championships in Chengdu [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Logan_Martin_Chengdu_2017_%28cropped%29.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Cycling at the Paris 2024 Olympic Games — results by discipline (road, track, BMX, mountain bike)*. Retrieved November 25, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling

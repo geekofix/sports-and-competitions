@@ -15,7 +15,6 @@ Two teams of four riders start simultaneously on opposite sides of the track and
 ## History
 
 Team pursuit is one of the oldest Olympic cycling events, contested by men since Rome 1964, when Italy won the first gold (Wikipedia, n.d.). Britain's teams of the 2000s and 2010s — with Sir Bradley Wiggins (retired 2016), Ed Clancy, Geraint Thomas, Jason Kenny and Andy Tennant — set the standard with Olympic golds in 2008, 2012 and 2016 and repeated world records (Wikipedia, n.d.). On the women's side, the United States won the first Olympic women's team pursuit gold at Paris 2024 with Chloe Dygert, Jennifer Valente, Lily Williams and teammates, while America's Sarah Hammer — five-time individual pursuit world champion and four-time Olympic silver medalist — retired in 2017 as the country's most decorated track athlete (Wikipedia, n.d.). At the 2025 World Championships in Santiago, Denmark's men and Italy's women took the rainbow jerseys (Union Cycliste Internationale, n.d.).
-
 ## Sources
 
 - Olympics. (n.d.). *Olympics — team pursuit on the men's Olympic programme since Rome 1964, women's since London 2012; Paris 2024 champions: men Australia, women United States (first U.S. women's track gold)*. Retrieved November 23, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling-track

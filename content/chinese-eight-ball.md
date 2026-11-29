@@ -16,8 +16,6 @@ Heyball is played under the WPA rules of eight-ball adapted to the Chinese table
 ## History
 
 Heyball emerged in China in the late 20th century as a local adaptation of American eight-ball played on snooker-sized tables with tighter pockets, and it grew into a mass-participation game played in bars and clubs across China — estimates run to more than a million tables (Wikipedia, n.d.-b). The World Pool-Billiard Association, founded in 1965 and headquartered in the United States, recognized heyball as an official discipline and began sanctioning an annual world championship in 2015, first held in Yushan, Jiangxi province, China (WPA, n.d.; Wikipedia, n.d.-b). Early editions were dominated by Chinese players; the 2018 world championship in China and the 2023 edition marked the rise of European professionals, and since 2023 England's Gareth Potts and Kelly Fisher have held the men's and women's titles — Potts winning in 2023, 2025 (Brisbane) and 2026 (Pune), Fisher winning the women's titles in 2025 and 2026 (WPA, 2026; Wikipedia, n.d.-a). The commercial boom of Chinese cue sports in the 2010s — with televised Heyball Masters events such as the 2026 Joy Cup Grand Finals in Qinhuangdao — turned the game into a professional sport with ranking points, while its rules remained close to eight-ball (Wikipedia, n.d.-b).
-
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *2026 WPA Heyball World Championship*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/2026_WPA_Heyball_World_Championship

@@ -15,7 +15,6 @@ The Games were “multi-sport, multi-disability” events with IPC-style classif
 ## History
 
 Initiated with Japanese leadership (Dr. Yutaka Nakamura, the “Father of the Paralympics in Japan”) in 1975 in Oita; editions followed across the region until Kuala Lumpur 2006 (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Asian Para Games*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Asian_Para_Games

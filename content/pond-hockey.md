@@ -15,7 +15,6 @@ Tournament pond hockey is played four-on-four with substitutes on the bench on r
 ## History
 
 Hockey itself was born outdoors on frozen ponds and rivers, and informal shinny remains the game's most accessible form across northern climates. The organized version grew up in the 2000s: the World Pond Hockey Championship was first held in 2002 in Plaster Rock, New Brunswick, created by Tom Chamberlain and Danny Braun as a fundraiser for the local recreation centre, growing from 40 teams in its first year to about 120 international teams playing on 20 rinks built on Roulston Lake; in 2007 the profits helped open the Tobique-Plex and Canadian Prime Minister Stephen Harper dropped the puck (Wikipedia, n.d.-b). Other events followed, including the Canadian National Pond Hockey Championships in Huntsville, Ontario (first held 2006) and the USA Hockey-sanctioned US Pond Hockey Championship in Minneapolis, which started in 2006 on Lake Nokomis (Wikipedia, n.d.-a).
-
 ## Sources
 
 - US Pond Hockey Championship. (n.d.). *Official rules — rink size, low goals, no-goalie rule, center-line rule, penalties*. Retrieved November 23, 2026, from https://www.uspondhockey.com/officialrules

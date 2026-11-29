@@ -13,7 +13,6 @@ Bowls is played on a flat grass or artificial green divided into up to six rinks
 ## History
 
 Bowls-like games are ancient — a ball game is depicted in an Egyptian tomb of about 5000 BC, and lawn bowling was played in medieval Europe, with the oldest surviving bowling green at Southampton, England, dating to 1299 (Wikipedia, n.d.-b). The modern sport was codified in 17th–19th century England, where the bias of the bowl was refined, and the International Bowling Board was founded in 1905 to standardize the laws internationally (World Bowls, n.d.-b). Bowls entered the Commonwealth Games in 1930 (Lawn Bowls at Hamilton, Ontario) and the women's event followed in 1982; the first World Outdoor Bowls Championship was held in 1966 in Sydney, Australia, and has been held every four years since (Wikipedia, n.d.-b). The international body was rebranded World Bowls in recent years and continues to govern outdoor, indoor and para bowls worldwide (World Bowls, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Bowls (sport)*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Bowls_(sport)

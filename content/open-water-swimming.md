@@ -15,7 +15,6 @@ Championship races are held over 5 km, 10 km and 25 km, plus a 3 km knockout spr
 ## History
 
 Long-distance swimming in open water has been practiced for centuries — the first recorded crossing of the English Channel was by Captain Matthew Webb in 1875 — and marathon swimming became an Olympic event at Beijing 2008 with the 10 km race in open water, won by Maarten van der Weijden in the men's and Britta Steffen in the women's race (International Olympic Committee, n.d.; Wikipedia, n.d.). World Aquatics (formerly FINA), founded in 1908, governs the sport and runs the World Championships and the World Cup circuit; the 25 km is the longest championship distance (World Aquatics, n.d.). Record crossings such as the Channel, the Tsugaru Strait and the Oceans Seven challenge series keep the endurance tradition alive alongside the competitive program (Wikipedia, n.d.).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Marathon swimming (open water swimming) at the Olympic Games — 10 km since Beijing 2008*. Retrieved November 22, 2026, from https://www.olympics.com/en/olympic-games/olympic-sports?slug=swimming-marathon

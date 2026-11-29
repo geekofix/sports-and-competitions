@@ -17,7 +17,6 @@ Designed by Kris Burm in 2001 as part of the GIPF project; it has a world champi
 ![DVONN game in progress](https://commons.wikimedia.org/wiki/Special:Redirect/file/DVONN_game_in_progress.jpg?width=420)
 
 *Figure: Paul2520. (2016-03-02). DVONN game in progress [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:DVONN_game_in_progress.jpg*
-
 ## Sources
 - GIPF project.. (n.d.). DVONN rules. Retrieved November 26, 2026, from https://www.gipf.com
 - Wikipedia.. (n.d.-a). DVONN. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/DVONN

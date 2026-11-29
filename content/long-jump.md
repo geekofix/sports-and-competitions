@@ -25,7 +25,6 @@ The long jump was part of the ancient Greek pentathlon; in the modern era Bob Be
 ![Bob Beamon's world record long jump of 8.90 m at the 1968 Mexico City Olympics, first prize of the 13th World Press Photo in the sport category](https://commons.wikimedia.org/wiki/Special:Redirect/file/13e_World_Press_Photo_1e_in_categorie_sport_Beamons_Long_Jump,_Bestanddeelnr_922-2039.jpg?width=520)
 
 *Figure: Anefo. (1968, October 18). Bob Beamon's world record long jump of 8.90 m at the 1968 Mexico City Olympics, first prize of the 13th World Press Photo in the sport category [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:13e_World_Press_Photo_1e_in_categorie_sport_Beamons_Long_Jump,_Bestanddeelnr_922-2039.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

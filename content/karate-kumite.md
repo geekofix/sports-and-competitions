@@ -15,7 +15,6 @@ Under the WKF Kumite Competition Rules, version 2026.01, effective 1 January 202
 ## History
 
 Kumite developed from the paired practice drills (*yakusoku kumite*) of Okinawan masters such as Chōjun Miyagi and Kenwa Mabuni in the early 20th century, with protective gear introduced so that full-contact practice could be safe (Wikipedia, n.d.-a). Gichin Funakoshi's students, including his son Yoshitaka, developed the bogu (protective armor) system that made modern kumite possible, and after World War II kumite spread with the founding of the major styles — Shotokan, Goju-ryu, Shito-ryu, Wado-ryu and Kyokushin (founded by Masutatsu Oyama in 1953) (Wikipedia, n.d.-b). The World Karate Federation, founded in 1970, established kumite as a World Championship discipline at the first World Championships in Tokyo in 1970 and introduced electronic scoring and video review in later decades (World Karate Federation, n.d.-a). Kumite debuted at the Olympic Games at Tokyo 2020, with events in three weight classes per gender (International Olympic Committee, n.d.). Icons of the discipline include Funakoshi, Oyama and Olympic medalists such as the Spanish kata/kumite champion Sandra Sánchez's generation of Spanish karate (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Karate at the Olympic Games — kumite events, Tokyo 2020*. Retrieved November 22, 2026, from https://www.olympics.com/en/olympic-games/olympic-sports?slug=karate

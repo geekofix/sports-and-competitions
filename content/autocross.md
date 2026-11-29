@@ -25,7 +25,6 @@ There are no separate women's rule sets — Ladies classes exist only to create 
 Autocross originated in the United States in the late 1940s, when sports car enthusiasts began timing runs through cone courses at airfields; the first SCCA-sanctioned Solo event is generally dated to 1948. The sport grew rapidly after World War II with the return of servicemen and the popularity of European sports cars. The SCCA Solo National Championships began in 1973 and moved to Lincoln Airpark, Nebraska, in 2010, where they have been held ever since (SCCA, n.d.-a).
 
 In Europe, autocross developed in parallel from the 1950s, particularly in Germany, Czechoslovakia, Austria and the Netherlands, where dirt and grass courses became popular; the FIA created the European Championship for Autocross Drivers in 2004, run on closed unpaved circuits with multiple cars per heat. Notable champions include multi-time SCCA national champions such as Shelly Monfort, a 15-time Ladies class champion by 2026, and top Modified-class drivers such as Andy Mohr and Mark Thornton (SCCA, n.d.-b; FIA, n.d.). The women's side has grown steadily, with dedicated Ladies classes at every national event since the 1980s.
-
 ## Sources
 
 - FIA. (n.d.). *FIA European Autocross Championship*. Retrieved November 21, 2026, from https://www.fia.com/events/fia-european-autocross-championship

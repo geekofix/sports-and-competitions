@@ -29,7 +29,6 @@ Richard Petty ("The King") holds the records with 200 wins and seven championshi
 ![Pre-race ceremonies at Daytona International Speedway before the 2008 Daytona 500](https://commons.wikimedia.org/wiki/Special:Redirect/file/Daytona_500_Pre-race_%282273710179%29.jpg?width=560)
 
 *Figure: tequilamike. (2008, February 17). Pre-race show at Daytona International Speedway before the 2008 Daytona 500 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Daytona_500_Pre-race_(2273710179).jpg*
-
 ## Sources
 
 - NASCAR. (2026). *NASCAR returns to Chase championship format for 2026 — 16 drivers, 10 races, points reset (top seed 2,100; 25-point regular-season premium), no eliminations; finale Homestead–Miami 8 November 2026*. Retrieved November 26, 2026, from https://www.nascar.com/news-media/2026/01/12/nascar-returns-to-chase-championship-format-for-2026/

@@ -17,7 +17,6 @@ Course racing uses fleet races around buoy tracks, with right-of-way borrowed fr
 ## History
 
 The handheld-wing concept is old — aeronautical engineer Jim Drake, inventor of windsurfing, and European windsurfing pioneer Uli Stanciu built the first wing in 1981 — but the modern sport ignited when hydrofoil boards matured through kitesurfing and SUP foiling in the late 2010s, with purpose-built inflatable wings taking off between 2018 and 2020 (Wikipedia, n.d.). Riders and brands from the windsurfing and kitesurfing communities drove explosive growth, national sailing federations added wing racing programmes, and World Sailing-sanctioned class racing and youth circuits emerged; wing foiling was added to the ANOC World Beach Games programme in Bali 2023, replacing kitefoil, and the IWSA and GWA began organising international tours from 2021 (International Wing Sports Association, n.d.). The first WingFoil Racing World Cup events were held from 2022, crowning Paula Novotná as the first women's world champion at Jericoacoara in December 2022 (Wikipedia, n.d.).
-
 ## Sources
 
 - International Wing Sports Association. (n.d.). *WingFoil Racing — IWSA/GWA world tours since 2021; World Sailing Special Event WingFoil Racing World Cup crowning the annual Open World Champion; first women's world champion Paula Novotná (Jericoacoara 2022); one-design Formula Wing class; first Formula Wing world champions Mathis Ghio and Maddalena Spanu (women's); ANOC World Beach Games Bali 2023*. Retrieved November 23, 2026, from https://wingfoilracing.com/

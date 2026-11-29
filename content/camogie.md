@@ -23,7 +23,6 @@ Camogie shares its roots with hurling, one of the world's oldest field games, an
 ![Lil Kirby with her camogie stick in the GAA grounds, 1934](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lil_Kirby.jpg?width=480)
 
 *Figure: GAA. (1934). Lil Kirby's camogie in the GAA [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lil_Kirby.jpg*
-
 ## Sources
 
 - GAA. (n.d.). *Camogie — rules of play*. Retrieved November 22, 2026, from https://www.gaa.ie/

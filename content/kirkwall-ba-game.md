@@ -15,7 +15,6 @@ The Kirkwall Ba' Game has no written rules and no referee — it is a form of mo
 ## History
 
 The game's origins are lost in the mists of Kirkwall's Norse past; the Uppie/Doonie split is said to derive from the old town gates, and the earliest solid records date to around 1650, with documents from 1684 and a 1797 description calling football "the principal diversion of the common people, which they practise with great dexterity" (Wikipedia, n.d.-a). A 19th-century legend about the merchant Jeremiah Tulloch losing his head at the town's boundary — the supposed origin of the game — has no historical evidence, and the modern customs provably date only from the mid-19th century (Wikipedia, n.d.-a). Immediately after World War II a Women's Ba' was established in Kirkwall: it was played exactly twice, on Christmas Day 1945 and New Year's Day 1946, and both games were won by Uppies — Barbara Yule in 1945 and Violet Couper in 1946; Yule's winning ba' is displayed in the Orkney Museum. The women's game was then abolished amid public disapproval of women in such a physical spectacle, and has never been revived (Wikipedia, n.d.-b). In recent decades the games have grown to include players from all over Orkney, with several hundred participants; at New Year 2026 the Uppies won both the Boys' and the Men's Ba' (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Visit Orkney (Orkney.com). (n.d.-a). *Christmas Day Ba'*. Retrieved November 22, 2026, from https://www.orkney.com/events/christmas-day-ba

@@ -17,7 +17,6 @@ The spear fist is wrapped in a strip of cloth covered by knotted cord; dipping t
 ## History
 
 Dambe emerged among Hausa butcher (maharba) and fisherman guilds travelling trade caravans between Kano, Katsina, Sokoto and Zaria during the trans-Saharan trade era; it served as war preparation and a rite of passage. 'Shago' (Umaru Adamu) is regarded as the most famous dambe fighter of all time (Wikipedia, n.d.; Green, 2005, via JALT).
-
 ## Sources
 
 - BBC Sport. (2020). *Dambe: The Nigerian combat sport with worldwide aspirations*. Retrieved November 26, 2026, from https://www.bbc.com/sport/football/52185587

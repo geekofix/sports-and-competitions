@@ -19,7 +19,6 @@ Dynamic apnoea grew with competitive freediving from the 1990s onward; the 200 m
 ![Freediver with monofin at the start of a competition dive, London 2009](https://commons.wikimedia.org/wiki/Special:Redirect/file/Freediver-monofin-start-london-competition-2009.jpg?width=480)
 
 *Figure: Jean-Marc Kuffer. (Taken on 31 May 2009). Freediver with monofin at the start of a competition dive, London 2009 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Freediver-monofin-start-london-competition-2009.jpg*
-
 ## Sources
 
 - AIDA. (n.d.) *AIDA world records — dynamic apnea*. Retrieved November 27, 2026, from https://www.aidainternational.org/

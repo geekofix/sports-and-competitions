@@ -15,7 +15,6 @@ Haidong Gumdo training and competition rest on the concept of shimgum — the un
 ## History
 
 Haidong Gumdo traces its roots to the sword methods of the ancient Korean kingdom of Goguryeo and the warrior class (Samurang), preserved through temple and court traditions; the modern art was revived by Grandmaster Kim Jeong-ho, who learned from the monk Jang Baek San from 1961, opened his dojang in Anyang on 24 July 1982, and founded the Korean Haidong Gumdo Association on 10 April 1984 before establishing the World Haidong Gumdo Federation on 25 November 1996 (Wikipedia, n.d.-b; World Haidong Gumdo Federation, n.d.). The first World Championship in Yongpyong on 23 July 2002 drew more than 10,000 competitors from 14 countries, and by 2004 the event had grown to 31 nations, establishing the annual world championship tradition (World Haidong Gumdo Federation, n.d.). The federation also organizes the Mulimpia demonstration games — first held in Korea in 2013 and in Europe at Cologne in October 2016 — and a related offshoot, Haedong Kumdo under Na Han-il, gained wider attention through a 1989 television drama (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Haedong Kumdo*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Haedong_Kumdo

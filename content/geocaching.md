@@ -15,7 +15,6 @@ The core rules: sign the physical logbook, log the find online, return the cache
 ## History
 
 Geocaching became possible when the US government switched off GPS selective availability on 2 May 2000 (“Blue Switch Day”); on 3 May 2000 Dave Ulmer hid the first cache — a black bucket with a logbook — near Beavercreek, Oregon, and posted the coordinates to a Usenet group (Wikipedia, n.d.). Mike Teague made the first find, the term geocaching was coined by Matt Stum on 30 May 2000, and Groundspeak (Jeremy Irish, Elias Alvord, Bryan Roth) launched Geocaching.com on 2 September 2000 (Geocaching.com, n.d.).
-
 ## Sources
 
 - Geocaching.com. (n.d.). *About geocaching — history and hiding guidelines*. Retrieved November 28, 2026, from https://www.geocaching.com/about/

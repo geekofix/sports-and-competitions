@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (audit layer 1 batch 1 executed: 16 unclearly-licensed images removed incl. their Figure Index entries — 13 UNCLEAR + 3 “No restrictions” — toguzkumalak caption repaired (translate-tool garbage removed), 22 pages got proper APA n.d.-a/-b suffixes; Flickr banned as image source in AUDIT.md + CONTRIBUTING.md; layer-1 High findings now 0; 1351 entries unchanged, build idempotent).
+Last updated: 2026-11-29 (audit layer 1 batch 2: image license whitelist extended to GFDL/OGL/GODL-India/FAL (owner decision — 20 REVIEW images stay); all Medium findings fixed: caption URLs percent-encoded, Retrieved dates added, source lists reordered, abbreviations introduced at first use per APA (1525→~56 screening hits, rest prose parentheticals/ambiguous abbrs for layer 2); laser-tag repaired; QS now 0 High / 56 Medium / 1846 Low; 1351 entries unchanged, build idempotent).
 
 ## Project intent — where suggestions come from
 

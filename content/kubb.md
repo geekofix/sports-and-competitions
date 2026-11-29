@@ -15,7 +15,6 @@ Kubb is played on a rectangular pitch of 8 × 5 m marked with four corner sticks
 ## History
 
 The game has been played on Gotland for centuries and is first documented in photographs from the island in the early 20th century; modern competitive kubb with standardized rules dates from around 1990, when the game was codified for organized play on Gotland (Wikipedia, n.d.-b). The annual Kubb World Championship (Kubb-VM) on Gotland grew from a local tournament into the de facto world championship, and the US National Kubb Championship began in 2007 in Eau Claire, Wisconsin, helping spread the game across North America, where USA Kubb now organizes national and regional tournaments (USA Kubb, n.d.-a; Kubb World Championship, n.d.-a). The name "Viking chess" reflects the Gotlandic imagery of the blocks rather than any historical Viking game (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Kubb World Championship. (n.d.). *Kubb-VM — World Championship on Gotland, rules and results*. Retrieved November 22, 2026, from https://kubbvm.com/

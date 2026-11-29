@@ -17,7 +17,6 @@ Under the WCF Rules of Golf Croquet (6th edition, 2022), a match is a contest be
 ## History
 
 Golf croquet developed from garden croquet in England around 1900 — sets of rules survive from 1902, and H. F. Crowther-Smith published "How to Win at Golf Croquet" in 1913 — and the Croquet Association formalized official rules in 1934 and instituted a golf croquet championship in 1935 (WCF, n.d.-b; Wikipedia, n.d.-a). A parallel tradition grew in Egypt, where the game was introduced in the 1920s among British officials and rest-houses, spread to schools and clubs in the 1930s, and led to the founding of the Egyptian Croquet Federation in 1967; Egyptian players such as Khaled Younis — the first WCF Golf Croquet World Champion, in Milan in 1996 — and later Salah Hassan and the Nasr family made the country the historic powerhouse of the code (WCF, n.d.-b; Wikipedia, n.d.-b). The World Croquet Federation itself was first formed in 1986 as a committee of the English Croquet Association, and its inaugural General Meeting was held at the Hurlingham Club in London on 15 July 1989 alongside the first World Championship (WCF, n.d.-b; Wikipedia, n.d.-b). Today the WCF counts 12 Full Members, 7 Associate Members and further Recognized Croquet Organisations — Mauritius and the Netherlands joined most recently — and sanctions world championships in both golf croquet and association croquet as well as world team events (WCF, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Golf croquet*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Golf_croquet

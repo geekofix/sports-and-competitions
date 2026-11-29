@@ -17,7 +17,6 @@ Whist evolved from 'triumph' in the 17th century and dominated English card room
 ![A leather whist marker, 1860](https://commons.wikimedia.org/wiki/Special:Redirect/file/Whist_marker.jpg?width=420)
 
 *Figure: Charles Goodall. (1860-01-01). A leather whist marker, 1860 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Whist_marker.jpg*
-
 ## Sources
 - Bertall. (1874). Le whist — caricature (public domain).
 - Pagat.com.. (n.d.). Whist. Retrieved November 26, 2026, from https://www.pagat.com/whist/whist.html

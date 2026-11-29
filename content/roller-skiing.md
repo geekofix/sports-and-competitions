@@ -15,7 +15,6 @@ Roller skiing follows the race formats of cross-country skiing — sprint (inclu
 ## History
 
 Roller skis were invented in the 1930s — early versions appeared in Italy and Scandinavia as summer training for cross-country skiers, and the first competitions were held in the 1980s (Wikipedia, n.d.). FIS recognized roller skiing as a distinct discipline from cross-country skiing in 1992, World Cup events soon followed, and the first FIS Roller Ski World Championships took place in Rotterdam, Netherlands, in 2001 (FIS, n.d.). The sport is now a standard summer training tool for Nordic skiers, with a World Cup circuit across Europe and world championships held roughly annually, most recently in Madona, Latvia, in September 2026 (FIS, n.d.).
-
 ## Sources
 
 - FIS. (n.d.). *FIS Roller Skiing — recognized as a discipline in 1992, first World Championships Rotterdam 2001, 2026 World Championships Madona 3–6 September 2026 (Aarekol three golds, Bergsland, Vigants), 2026 World Cup stages Trollhättan/Madona/Val di Fiemme with Hagström and Grahn sprint wins, formats sprint/classic/team sprint/mass start, no pursuit, helmet and equipment rules, senior and junior women and men*. Retrieved November 23, 2026, from https://www.fis-ski.com/

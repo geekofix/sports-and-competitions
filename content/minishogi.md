@@ -13,7 +13,6 @@ Minishogi is the 5x5 variant of shogi (Japanese chess): no piece drops, the king
 ## History
 
 Minishogi was formalized in Japan in the 20th century as an introduction to shogi; it is now a standard variant on shogi servers and in schools (Wikipedia, n.d.-a).
-
 ## Sources
 - Shogi Association.. (n.d.). Shogi variants. Retrieved November 26, 2026, from https://www.shogi.or.jp/
 - Wikipedia.. (n.d.-a). Minishogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minishogi

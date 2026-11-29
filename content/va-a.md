@@ -17,7 +17,6 @@ Races are held over 500 m (sprint championships) and longer distances up to 30 k
 ## History
 
 Polynesian outrigger canoeing has centuries of history in Tahiti, Samoa, Tonga, the Cook Islands and Hawai'i, where va'a were the principal watercraft for travel, fishing and warfare. Modern competitive va'a sprint developed in French Polynesia in the 1980s, and the IVF was founded in 1986 to standardize the V1/V6/V12 classes; the first IVF World Sprint Championships were held in 1988, and va'a became a Pacific Games medal sport in 1995. Iconic crews include the Tahitian national teams that have dominated elite V6 sprinting for decades (Wikipedia, n.d.; IVF, n.d.).
-
 ## Sources
 
 - ICF / Paddle Worldwide. (n.d.). *Canoe sprint — paracanoe and ocean racing disciplines*. Retrieved November 26, 2026, from https://www.canoeicf.com/disciplines/canoe-sprint

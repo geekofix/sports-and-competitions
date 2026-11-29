@@ -19,7 +19,6 @@ The King of the Hammers began in 2007 when Jeff Kincaid and a small group of roc
 ![Ultra4 car at full speed, qualifying at the Hammers](https://commons.wikimedia.org/wiki/Special:Redirect/file/Qualifying_Full_Throttle_%2818374263%29.jpeg?width=640)
 
 *Figure: Thom Kingston. (9 November 2012, 05:00:00 (UTC)). Ultra4 car at full speed, qualifying at the Hammers [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Qualifying_Full_Throttle_%2818374263%29.jpeg*
-
 ## Sources
 
 - Ford Racing. (2026) *Baja 1000 win Ford Racing 2026 (KOTH 2026 report)*. Retrieved November 27, 2026, from https://www.fordracing.com/articles/series/off-road-racing/2026/11/baja-1000-win-ford-racing-2026

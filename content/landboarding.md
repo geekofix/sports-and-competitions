@@ -19,7 +19,6 @@ The mountainboard was invented in the early 1990s in the United States, and land
 ![Landboarding (kite-skating) on Newgale beach, Wales](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kite-skating_%28also_called_landboarding%29_on_Newgale_beach_-_geograph.org.uk_-_1524938.jpg?width=420)
 
 *Figure: Andy F. (2009-09-25). Landboarding (kite-skating) on Newgale beach, Wales [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Kite-skating_(also_called_landboarding)_on_Newgale_beach_-_geograph.org.uk_-_1524938.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Landboarding / mountainboard — invention early 1990s, WLF, disciplines and records*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Landboarding

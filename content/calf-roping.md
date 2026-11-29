@@ -13,7 +13,6 @@ The calf gets a head start from the barrier (10-second penalty for breaking it);
 ## History
 
 Tie-down roping arose from the ranch work of catching and doctoring calves and became a formal rodeo event in the early 20th century (Wikipedia, n.d.).
-
 ## Sources
 
 - PRCA. (n.d.). *PRCA Rule Book 2026 — tie-down roping rules*. Retrieved November 28, 2026, from https://www.prorodeo.org/

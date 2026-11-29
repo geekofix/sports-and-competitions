@@ -12,12 +12,11 @@ Snow snake is a Dene game played at the Arctic Winter Games: a greased wooden st
 
 ## Rules
 
-The snake is thrown from a marked lane; it must slide (not tumble) and the throw is measured from the starting line to where the head of the snake stops. Grease (traditionally seal fat) reduces friction. Short snakes (~1 m) and long snakes (up to 3 m+) are separate events (AWG, n.d.).
+The snake is thrown from a marked lane; it must slide (not tumble) and the throw is measured from the starting line to where the head of the snake stops. Grease (traditionally seal fat) reduces friction. Short snakes (~1 m) and long snakes (up to 3 m+) are separate events (Arctic Winter Games [AWG], n.d.).
 
 ## History
 
 Snow snake comes from Dene hunting and travel culture — the game mimics sliding a spear or a sled runner over snow. It has been a Dene Games event at the Arctic Winter Games since 1990 and appears at WEIO (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

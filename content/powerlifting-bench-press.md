@@ -15,7 +15,6 @@ Under IPF technical rules, the lifter lies with head, shoulders and buttocks on 
 ## History
 
 The floor press — pressing a barbell while lying on the ground — predates the bench press, but the modern lift became possible when benches and racks became standard gym equipment in the mid-20th century and quickly became the popular measure of upper-body strength (Wikipedia, n.d.-a). As odd-lift contests were standardized into powerlifting, the bench press took the middle position between squat and deadlift and has been part of IPF world championships since 1973 (Wikipedia, n.d.-b). Equipped bench shirts added tens of kilograms to records from the 1980s, and the classic division created a separate raw record path from 2012; icons of the lift include Scot Mendelson, who pressed over 1,000 lb (454 kg) in multi-ply competition, and Liubou Bialova, ten-time world single-lift champion (Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Powerlifting Federation. (2026). *Technical rules book 2026 — bench press commands start/press/rack, pause on chest, faults, three attempts, equipped vs classic equipment*. Retrieved November 23, 2026, from https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf

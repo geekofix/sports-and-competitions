@@ -30,7 +30,7 @@ MAINTENANCE.md). They are **not** audit findings — do not flag them as errors:
   `https://commons.wikimedia.org/wiki/File:<FileName>` (raw parentheses allowed,
   non-ASCII percent-encoded). Alt text in `![alt text](url)` is required and
   must be descriptive.
-- **Image license whitelist: Public Domain, CC0, CC BY, CC BY-SA only.** The
+- **Image license whitelist: Public Domain, CC0, CC BY, CC BY-SA, plus GFDL, OGL (incl. GODL-India) and FAL** (owner decision 2026-11-29 — all recognized free licenses; attribution is already in the captions). The
   license must be verified on the image's own Commons file page (via the Commons
   API `extmetadata`), not trusted from the caption alone. Photographer/creator
   must be named in the caption **and** in the Figure Index; the license name +
@@ -96,7 +96,7 @@ The user pastes one or more pages (`content/<slug>.md`, Markdown) or a list of p
 # IMAGE AND LICENSE RULES (project terms)
 The project embeds only images from Wikimedia Commons via the hotlink format described in section 0. For every image, check:
 - A credit line (`*Figure: …*`) with title, creator/author, year (if known), source (Commons `File:` page URL), and license (e.g., CC BY-SA 4.0, CC BY 4.0, CC0, Public Domain).
-- License is on the whitelist (PD / CC0 / CC BY / CC BY-SA) and matches what the Commons file page says (verify via API if a tool is available; otherwise mark "needs manual check"). Flag any other license (e.g., CC BY-NC, CC BY-ND, unknown) as High severity.
+- License is on the whitelist (PD / CC0 / CC BY / CC BY-SA / GFDL / OGL / GODL-India / FAL) and matches what the Commons file page says (verify via API if a tool is available; otherwise mark "needs manual check"). Flag any other license (e.g., CC BY-NC, CC BY-ND, unknown) as High severity.
 - License conditions are met: attribution for CC BY, attribution + share-alike for CC BY-SA, note for any modification (crop/edit).
 - The image is listed in `### Figure Index`, count matches the number of images, and caption matches the index entry.
 - Alt text is present and descriptive.
@@ -148,7 +148,7 @@ When multiple pages are reviewed, finish with a summary table of all pages and r
 | In-text citations ↔ Sources list 1:1 | |
 | Images: count == captions == Figure Index entries | |
 | Image URLs clean Commons `Special:Redirect/file/…?width=300-640` hotlinks | |
-| Each image license whitelisted (PD/CC0/CC BY/CC BY-SA) and verified on its Commons file page | |
+| Each image license whitelisted (PD/CC0/CC BY/CC BY-SA/GFDL/OGL/GODL/FAL) and verified on its Commons file page | |
 | Photographer in caption AND Figure Index; license name+version in caption; modifications noted | |
 | Alt text present and descriptive | |
 | Images visually verified as on-topic (correct sport/person) | |
@@ -177,7 +177,7 @@ the batch in the table at the bottom.
    text; caption contains author, license and `File:` URL.
 4. Licenses: verify every unique Commons file (1908 in
    `data/image_sizes.csv`) via the Commons API (`prop=imageinfo`,
-   `iiprop=extmetadata`) against the whitelist **PD / CC0 / CC BY / CC BY-SA**;
+   `iiprop=extmetadata`) against the whitelist **PD / CC0 / CC BY / CC BY-SA / GFDL / OGL / GODL-India / FAL**;
    cache results in `data/image_licenses.csv` (resumable, 429 backoff); flag
    restriction templates (personality rights) as "needs manual check".
    Apply the owner rule: unclear license/obligations → remove the image.
@@ -210,3 +210,4 @@ Tiers by risk, alphabetical within a tier:
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | — | — | no batches yet — plan created 2026-11-29 | | | | | |
 | 1 | Layer 1 fix batch (all High + UNCLEAR licenses) | 16 pages with removed images (coreeda, curling, cycling, duck-herding, fistball-beach, gaelic-handball, goanna-pulling, hockey5s, mud-pit-belly-flop, onewheel-racing, outhouse-racing, rugby-league-sevens, slalom-skateboarding, snowshoe-biathlon, spogomi, tipcat) + toguzkumalak caption repair + 22 n.d.-suffix pages | 2026-11-29 | 27 High resolved; 16 images removed (13 UNCLEAR + 3 “No restrictions”); Flickr banned as image source | this commit (Batch 1) | built | done |
+| 2 | Layer 1 fix batch (Medium: B1–B4) + whitelist decision (A) | ~390 pages touched (abbr introductions, caption URL encoding, Retrieved dates, source ordering) + whitelist extended to GFDL/OGL/GODL-India/FAL | 2026-11-29 | B2/B3/B4 resolved; B1 1525→~56 screening hits (rest: prose parentheticals / ~8 ambiguous abbrs for layer 2) | this commit (Batch 2) | built | done |

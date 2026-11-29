@@ -11,7 +11,6 @@ Onewheel races are timed runs over closed off-road or paved courses, with riders
 ## History
 
 The Onewheel was invented by Kyle Doerksen, who launched Future Motion with a Kickstarter campaign in January 2014 that raised about 630,000 US dollars, and the first boards shipped in 2015 (Wikipedia, n.d.). Competitive racing emerged as riders gathered at events such as the GoPro Mountain Games in Vail, Colorado, where the Race for the Rail became the showcase race with a 10,000 US dollar prize from 2020 (Wikipedia, n.d.). The Onewheel Racing League (ORL) was formed in 2021 to standardize divisions, safety rules and the season standings, growing the sport into a series with races across the United States (Onewheel Racing League, n.d.).
-
 ## Sources
 
 - Onewheel Racing League. (n.d.). *ORL rules, divisions and season standings*. Retrieved November 22, 2026, from https://www.onewheelracing.com/

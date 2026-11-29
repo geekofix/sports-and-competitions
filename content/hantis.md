@@ -2,9 +2,9 @@
 
 Hantis — a mash-up of "hand" and "tennis" — is a table sport that combines table tennis with four square: four tables are arranged in a 2×2 square, teams of two play with a tennis ball (called a "Loach"), and any body part counts — hands, head, knees or feet (Hantis.net, n.d.). A team may hit the ball twice per possession and must get it onto the opponents’ side of the square; the other team tries to keep it up, and possession flips when the ball touches the opposing team or their tables (Hantis.net, n.d.). Hantis started in 2005 at Scott County High School in Georgetown, Kentucky, when students in a media class — Thaxton Marshall, Ben Fatheree and Jason Johns — got bored, first building a makeshift ping-pong table from two tables and binders, then spreading the tables apart until four tables became one game (Hantis.net, n.d.; Lexington Herald-Leader, n.d.). Today it is played in PE classes, college intramurals, backyards and beaches, from Kentucky to Western Australia (Hantis.net, n.d.).
 
-![Table tennis at the 2022 European Championships — the base sport of Hantis](https://commons.wikimedia.org/wiki/Special:Redirect/file/2022-08-19_European_Championships_2022_–_Table_Tennis_by_Sandro_Halank–007.jpg?width=640)
+![Table tennis at the 2022 European Championships — the base sport of Hantis](https://commons.wikimedia.org/wiki/Special:Redirect/file/2022-08-19_European_Championships_2022_%E2%80%93_Table_Tennis_by_Sandro_Halank%E2%80%93007.jpg%3Fwidth=640)
 
-*Figure: Sandro Halank, Wikimedia Commons. (2022-08-19). Table tennis at the 2022 European Championships — the base sport of Hantis [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2022-08-19_European_Championships_2022_–_Table_Tennis_by_Sandro_Halank–007.jpg*
+*Figure: Sandro Halank, Wikimedia Commons. (2022-08-19). Table tennis at the 2022 European Championships — the base sport of Hantis [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2022-08-19_European_Championships_2022_%E2%80%93_Table_Tennis_by_Sandro_Halank%E2%80%93007.jpg*
 
 The official rulebook at hantis.net defines two modes: freestyle, a rotation game for groups of any size, and competitive, fixed teams of two playing for points — almost every rule applies to both (Hantis.net, n.d.). The most common ball is a fresh tennis ball; other balls can be used on less bouncy tables (Hantis.net, n.d.). "X-Factors" — walls, ceilings, even the legs of the tables — are in play, and the ball may bounce off them with no penalty (Hantis.net, n.d.). Games are mixed-gender and open to all ages, and in 2010 the creators sent 250 Action Packs (brochure, two tennis balls, DVD) to K-12 schools in 15 U.S. states (Bleacher Report, 2012).
 
@@ -19,7 +19,6 @@ Hantis was born in 2005 in a media class at Scott County High School in Georgeto
 ![A table tennis table in a park — Hantis is played on four such tables in a square](https://commons.wikimedia.org/wiki/Special:Redirect/file/Table_tennis_table_in_Dentonia_Park_55.jpg?width=640)
 
 *Figure: Fabian Roudra Baroi. (2023-02-21 16:30:32). A table tennis table in a park — Hantis is played on four such tables in a square [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Table_tennis_table_in_Dentonia_Park_55.jpg*
-
 ## Sources
 
 - Bleacher Report. (2012) *Hantis: First look at an up-and-coming new sport*. Retrieved November 27, 2026, from https://bleacherreport.com/articles/475611-hantis-first-look-at-an-up-and-coming-new-sport
@@ -28,7 +27,7 @@ Hantis was born in 2005 in a media class at Scott County High School in Georgeto
 
 ### Figure Index
 
-- Sandro Halank, Wikimedia Commons. (2022-08-19). *Table tennis at the 2022 European Championships — the base sport of Hantis* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2022-08-19_European_Championships_2022_–_Table_Tennis_by_Sandro_Halank–007.jpg (CC BY-SA 4.0)
+- Sandro Halank, Wikimedia Commons. (2022-08-19). *Table tennis at the 2022 European Championships — the base sport of Hantis* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2022-08-19_European_Championships_2022_%E2%80%93_Table_Tennis_by_Sandro_Halank%E2%80%93007.jpg (CC BY-SA 4.0)
 - Fabian Roudra Baroi. (2023-02-21 16:30:32). *A table tennis table in a park — Hantis is played on four such tables in a square* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Table_tennis_table_in_Dentonia_Park_55.jpg (CC BY-SA 4.0)
 
 ## Important Links

@@ -16,8 +16,6 @@ MUni competitions are run under the IUF Rulebook: downhill races are timed runs 
 ## History
 
 Unicycling as a sport dates to the late nineteenth century, and the IUF was founded in 1982 to govern it internationally, with the first Unicon world convention and championships held in Syracuse, New York, in 1984 (Wikipedia, n.d.-a). Mountain unicycling developed in the 1990s as riders adapted unicycles to rough terrain, and disciplines such as downhill, trials and North Shore — riding wooden bridges, teeter-totters and drops — grew out of the trials and street scenes (Wikipedia, n.d.-b). Unicon has been held every two years since 1984 — interrupted only by the 2020 pandemic — and Unicon XXII in Steyr, Austria, in 2026 was the 22nd edition, with MUni among the headline disciplines (IUF, n.d.-a). Women have competed at Unicon since the early conventions and now race in every MUni discipline (IUF, n.d.-a).
-
-
 ## Sources
 
 - International Unicycling Federation. (n.d.). *Unicon 22 Steyr 2026 — MUni disciplines, rulebook and results*. Retrieved November 22, 2026, from https://unicycling.org/unicon/

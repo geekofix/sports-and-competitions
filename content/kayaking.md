@@ -15,7 +15,6 @@ Under ICF competition regulations, sprint races are contested over 200, 500, 1,0
 ## History
 
 Modern kayaking began with the Scottish lawyer John MacGregor, who toured Europe in his double kayak "Rob Roy" between 1864 and 1867, founded The Canoe Club in London in 1866 and the American Canoe Association in 1880, and published *A Thousand Miles in the Rob Roy* in 1881 (Wikipedia, n.d.-b). Canoe sprint was demonstrated at the 1924 Paris Olympics and became a full medal sport at Berlin 1936 for men, with women added at London 1948 (Wikipedia, n.d.-a). The first canoe slalom world championships were held in Geneva in 1949, slalom entered the Olympics at Munich 1972 and became permanent at Barcelona 1992 (Wikipedia, n.d.-a). The Internationaler Repräsentantschaft Kanusport was founded on 19 January 1924 in Copenhagen and renamed the International Canoe Federation in 1946 (Wikipedia, n.d.-a). Among the icons of the sport are Birgit Fischer of Germany, winner of eight Olympic gold medals across five Games (1980–2004), and Lisa Carrington of New Zealand, winner of five Olympic golds (2016–2024) and holder of the K1 200 m world record (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Canoe Federation. (n.d.-a). *2026 Canoe Sprint and Paracanoe World Championships, Poznań*. Retrieved November 22, 2026, from https://www.canoeicf.com/canoe-sprint-world-championships/poznan-2026

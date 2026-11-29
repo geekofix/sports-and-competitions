@@ -15,7 +15,6 @@ Each synchronized pair performs a routine of 10 skills on side-by-side trampolin
 ## History
 
 Trampoline gymnastics grew out of circus diving acts and the 1930s–50s American trampoline boom; the International Trampoline Federation was founded in 1965 and held the first world championships in London in 1964 (Wikipedia, n.d.-a). The discipline entered the Olympics at Sydney 2000 as individual trampoline, while synchronized trampoline — added to the world programme in the 1970s–80s — stayed non-Olympic (FIG, n.d.). The FIT merged into the FIG in 1999, unifying governance (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIG. (n.d.). *International Gymnastics Federation — trampoline since FIT (founded 1965) merged into FIG 1999; first World Trampoline Championships London 1964; individual trampoline Olympic since Sydney 2000; synchronized trampoline non-Olympic world discipline; Code of Points 2025–2028 scoring: execution + difficulty + horizontal displacement + synchronization − penalties; men's/women's/mixed sync events*. Retrieved November 23, 2026, from https://www.gymnastics.sport/

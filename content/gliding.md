@@ -17,7 +17,6 @@ In FAI/IGC competitions, pilots launch by winch, aerotow or self-launching engin
 ## History
 
 Gliding began with Otto Lilienthal's controlled flights in Germany in the 1890s, and the first gliding competitions were held in the 1920s at the Wasserkuppe in the Rhön; the FAI's International Gliding Commission has organized world championships since the first edition in 1938 at the Wasserkuppe, with European championships since 1982 (FAI, n.d.-a; Wikipedia, n.d.-a). Gliding was a demonstration sport at the 1936 Berlin Olympics and was planned for Helsinki 1940, but it has never been an Olympic medal sport (Wikipedia, n.d.-a). The post-war era saw the rise of laminar-flow sailplanes in the 1960s–70s, composite gliders from the 1980s, and today's high-performance 18 m designs such as the JS3 and AS 33; the 38th World Championships in Uvalde, Texas, in 2024 were won by Stefan Langer (18 Metre) (FAI, n.d.-c). Among the sport's icons are the multi-time world champions such as the German pilot Hans-Werner Grosse, holder of long-standing distance records, and Sebastian Kawa of Poland, 18 Metre world champion in 2017, 2019 and 2024 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FAI — Fédération Aéronautique Internationale. (n.d.-a). *Gliding — IGC competition classes, handicaps and regulations*. Retrieved November 22, 2026, from https://www.fai.org/gliding

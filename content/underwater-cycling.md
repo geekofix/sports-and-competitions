@@ -15,7 +15,6 @@ Events run on the floor of a swimming pool a few metres deep: competitors in mas
 ## History
 
 Underwater cycling is a creature of the late-20th-century novelty-sport era: its organized heart is the *Rencontre Subaquatique Antoine de Saint-Exupéry*, the diving festival in the Pays de Caux, Normandy, which has staged a world championship of underwater cycling at the bottom of a swimming pool every year since 1997, drawing dozens of divers and international media coverage (Normandie Tourisme, n.d.; Wikipedia, n.d.). Diving clubs worldwide have imitated the idea, using pool-bottom cycling as a training challenge for buoyancy control, fitness and confidence as well as a spectacle for open days and festivals (Wikipedia, n.d.). The sport remains a niche festival event — contested annually by diving enthusiasts and covered as one of the world's most unusual championships — beloved precisely for the absurdity of pedaling in full scuba gear a few metres underwater (Wikipedia, n.d.).
-
 ## Sources
 
 - Normandie Tourisme. (n.d.). *The Pays de Caux and the Rencontre Subaquatique Antoine de Saint-Exupéry — the Normandy diving festival that has hosted the world championship of underwater cycling at the bottom of a pool since 1997*. Retrieved November 23, 2026, from https://www.normandie-tourisme.fr/

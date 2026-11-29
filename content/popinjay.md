@@ -19,7 +19,6 @@ Popinjay shooting dates back to the medieval schutterijen of the Low Countries â
 ![Members of a Belgian archery guild (schutterij) on the shooting meadow](https://commons.wikimedia.org/wiki/Special:Redirect/file/Boogschutters_op_weide.jpg?width=640)
 
 *Figure: Fien Dhaene. (2026-03-20). Members of a Belgian archery guild (schutterij) on the shooting meadow [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Boogschutters_op_weide.jpg*
-
 ## Sources
 
 - Rijksmuseum. (n.d.) *Jacoba van Beieren ontvangt prijzen na het schieten op de papegaai te Goes, ca. 1430*. Retrieved November 27, 2026, from https://www.rijksmuseum.nl/en/collection/RP-P-OB-78.313

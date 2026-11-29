@@ -31,7 +31,6 @@ Basketball was invented on December 21, 1891, by Dr. James Naismith, a Canadian 
 ![Michael Jordan at the free-throw line, 1997](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jordan_Lipofsky.jpg?width=480)
 
 *Figure: Lipofsky, S. (1997). Michael Jordan at the free-throw line [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jordan_Lipofsky.jpg*
-
 ## Sources
 
 - International Basketball Federation. (n.d.-a). *FIBA Women's Basketball World Cup 2026*. Retrieved November 21, 2026, from https://www.fiba.basketball/en/womensbasketballworldcup/2026

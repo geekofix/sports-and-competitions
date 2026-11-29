@@ -17,7 +17,6 @@ Under the UCI MTB Regulations Part 4 (four-cross chapter), four riders per race 
 ## History
 
 Four-cross evolved from dual slalom, the head-to-head downhill format popular in the 1990s, and was added to the UCI Mountain Bike World Championships in 2002 in Les Gets, France, and to the World Cup the same year (Wikipedia, n.d.-a). The American Brian Lopes became the era's dominant rider with world titles in 2002, 2005 and 2007, followed by Michal Prokop of Czechia (2003, 2006, 2011), Eric Carter (USA), Roger Rinderknecht (SUI), Jared Graves (AUS), Joost Wichman (NED), Cédric Gracia (FRA), Tomáš Slavík (CZE), Quentin Derbier (FRA) and Romain Mayet (FRA, 2019) on the men's side (Wikipedia, n.d.-a). Among the women, Anneke Beerten of the Netherlands (four world titles), Jill Kintner and Melissa Buhl of the USA defined the early era (Wikipedia, n.d.-a). After the UCI removed 4X from the World Cup (2012) and from the World Championships (after Val di Sole 2021, announced in September 2022), the 4X Pro Tour took over the elite calendar, and the 2026 memo from the UCI confirmed that a UCI 4X ranking continues to be published (UCI, n.d.-b; Wikipedia, n.d.-a).
-
 ## Sources
 
 - UCI. (n.d.-a). *UCI Mountain Bike World Championships 2026 — Val di Sole*. Retrieved November 22, 2026, from https://www.uci.org/discipline/mountain-bike

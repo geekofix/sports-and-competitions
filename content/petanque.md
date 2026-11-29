@@ -13,7 +13,6 @@ Under the FIPJP Official Rules, play is from a throwing circle 50 cm in diameter
 ## History
 
 Pétanque was born in 1907 in La Ciotat near Marseille, when the former jeu provençal champion Jules Lenoir, crippled by rheumatism and unable to run, was accommodated with a shortened game thrown from a circle; Ernest and Joseph Pitiot formalized it and organized the first tournament in 1910, and the original ground survives as the Jules Lenoir Boulodrome (Wikipedia, n.d.-a). The sport spread through Provence and all of France, helped by industrially cast metal boules — Obut was established in 1955 and became the global standard — and the FIPJP was founded in 1958 with the first Men's Triplet World Championship in 1959 at Spa, Belgium; pétanque has been on the World Games programme since 1985 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIPJP. (n.d.). *Official rules of pétanque — circle, jack distance, scoring to 13, world championships categories incl. women's and mixed*. Retrieved November 23, 2026, from https://www.fipjp.com/

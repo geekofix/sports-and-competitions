@@ -23,7 +23,6 @@ The uneven bars evolved from the single high bar of the 1950s–60s, when the ap
 ![Svetlana Khorkina of Russia, the “Queen of the Bars” and 2000 Olympic uneven bars champion, pictured in 2015](https://commons.wikimedia.org/wiki/Special:Redirect/file/Svetlana_Khorkina_%282015-10-31%29_01.jpg?width=380)
 
 *Figure: Ministry of Defence of the Russian Federation. (2015, October 31). Svetlana Khorkina of Russia, the “Queen of the Bars” and 2000 Olympic uneven bars champion, pictured in 2015 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Svetlana_Khorkina_%282015-10-31%29_01.jpg*
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Code of Points 2025–2028 (MAG and WAG) — D-score + E-score, element tables, judging*. Retrieved November 25, 2026, from https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20MAG%20Code%20of%20Points%202025-2028.pdf

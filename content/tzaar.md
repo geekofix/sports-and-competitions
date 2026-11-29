@@ -17,7 +17,6 @@ Designed by Kris Burm in 2005; won the 2006 International Gamers Award; it is a 
 ![TZAAR at Essen Spiel'07](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tzaar_1.jpg?width=420)
 
 *Figure: Matěj Baťha. (2007-10-24). TZAAR at Essen Spiel'07 [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Tzaar_1.jpg*
-
 ## Sources
 - GIPF project.. (n.d.). TZAAR rules. Retrieved November 26, 2026, from https://www.gipf.com
 - Wikipedia.. (n.d.-a). TZAAR. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/TZAAR

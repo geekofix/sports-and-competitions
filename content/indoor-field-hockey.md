@@ -16,8 +16,6 @@ The indoor pitch is about 40 × 20 m, with boards forming the longer (44 m) peri
 ## History
 
 Indoor hockey developed in Europe, above all in Germany, in the 1950s and 1960s as a winter training form for outdoor field hockey, and it evolved into a fast, skilful standalone game played year-round; the FIH held the first Indoor World Cup in 2003 in Germany, and the tournament has been held every four years since — 2007, 2011, 2015, 2018 (Berlin), 2023 (Pretoria) and 2025 (Poreč) — with the next edition in 2029 (FIH, n.d.-b; Wikipedia, n.d.-a, n.d.-b). The Netherlands has been the most successful nation in the men's and women's tournaments, with Germany and Austria also multiple champions on the men's side (Wikipedia, n.d.-a).
-
-
 ## Sources
 
 - International Hockey Federation. (n.d.-a). *Rules of Indoor Hockey 2023 (in force until 1 November 2026) and Rules of Indoor Hockey 2027*. Retrieved November 22, 2026, from https://www.fih.hockey/about-fih/official-documents/rules-of-hockey

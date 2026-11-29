@@ -17,7 +17,6 @@ The West Country (Devon, Somerset, Dorset, Cornwall) was one of England's two gr
 ![Abraham Cann, the last Devon-style champion (portrait by Henry Caunter, 1846–1859)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Abraham_Cann%2C_the_Last_Champion_in_Devon_Style_Wrestling_-_Henry_Caunter_-_12_1959.png?width=420)
 
 *Figure: Henry Caunter. (1846 to 1850). Abraham Cann, the last Devon-style champion (portrait by Henry Caunter, 1846–1859) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Abraham_Cann,_the_Last_Champion_in_Devon_Style_Wrestling_-_Henry_Caunter_-_12_1959.png*
-
 ## Sources
 - Scientific Wrestling. (n.d.). Catch Hold (England) — West Country (Cornish-Devon/Dorset) style rules. Retrieved November 26, 2026, from https://www.scientificwrestling.com/public/Catch-HoldEngland.cfm
 - TraditionalSports.org. (n.d.). Catch-Hold (England). Retrieved November 26, 2026, from https://www.traditionalsports.org/traditional-sports/europe/catch-hold-england.html

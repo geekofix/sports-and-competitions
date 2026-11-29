@@ -25,7 +25,6 @@ In competition, each player completes all 18 lanes in a set order, teeing off on
 The first standardized minigolf course was laid out on 19 March 1954 by the Swiss landscape architect Paul Bongni, and national federations followed in Austria in 1962–1963; the IMF was founded in 1963 and became the WMF in 1993 (Wikipedia, n.d.-b; Wikipedia, n.d.-a).
 
 Since then the sport has grown to 65 member nations with world championships in odd years, European and Asian championships in even years, and a strong junior scene; minigolf was also a demonstration sport at the 1989 World Games in Karlsruhe (World Minigolf Sport Federation, n.d.-d; World Minigolf Sport Federation, n.d.-a; Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Miniature golf*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Miniature_golf

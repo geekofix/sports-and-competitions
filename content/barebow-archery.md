@@ -23,7 +23,6 @@ Men's and women's barebow use identical distances and target faces at World Cham
 Archery is one of the oldest sports, with the first archery competitions dating to 17th-century England (the Scorton Silver Arrow contest of 1673, still held). Modern target archery was codified with the founding of the Grand National Archery Society in Britain in 1861 and the National Archery Association of the USA in 1879; World Archery (originally FITA) was founded in 1931 in Lwów (then Poland) (World Archery, n.d.-c).
 
 Barebow as a formal division emerged in the mid-20th century, particularly in the United States (NFAA instinctive shooting) and Europe; longbow shooting has an even longer tradition, revived by the English Longbow Society founded in 1951. Archery became an Olympic sport in 1900, was dropped, and returned permanently in 1972 (Munich) with recurve; barebow and compound were added as World Championship divisions later, and compound joined the Youth Olympics. On the women's side, the first women's world archery championship was held in 1931, and legendary barebow/instinctive women include the USA's Lisa Unruh and Italy's Cinzia Noziglia, whose run of world field titles in the 2020s has made her the most decorated female barebow archer in history (World Archery, n.d.-b).
-
 ## Sources
 
 - World Archery. (n.d.-a). *Book of rules — barebow and field archery*. Retrieved November 21, 2026, from https://www.worldarchery.sport/book-of-rules

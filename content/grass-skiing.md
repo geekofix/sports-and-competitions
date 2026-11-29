@@ -25,7 +25,6 @@ The 2009 World Championships at the Rettenbachschale in Austria remain a landmar
 ![Ingrid Hirschhofer of Austria, 22-time world champion, with her grass skis at the 2009 World Championships](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ingrid_Hirschhofer_Grass_Skiing_World_Championships_2009_Grass_skis.jpg?width=420)
 
 *Figure: Christian Jansky. (2009, September 6). Ingrid Hirschhofer of Austria, 22-time world champion, with her grass skis at the 2009 World Championships [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Ingrid_Hirschhofer_Grass_Skiing_World_Championships_2009_Grass_skis.jpg*
-
 ## Sources
 
 - International Ski and Snowboard Federation. (n.d.-a). *FIS — Grass skiing, the beauty of summer: 45 years of World Championships (first 1979); legends Vincent Riewe, Ingrid Hirschhofer (22 world titles), Jan Němec (9 World Cup titles), Chisaki Maeda (13 world titles 2015–2023)*. Retrieved November 25, 2026, from https://100.fis-ski.com/moments/grass-skiing-the-beauty-of-summer

@@ -4,7 +4,7 @@ The rustic race (corrida rústica) is the 100-metre sprint of the World Indigeno
 
 ![2015 World Indigenous Games in Palmas, Brazil — the 100 m rustic race on the athletics programme](https://commons.wikimedia.org/wiki/Special:Redirect/file/I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_%2821724401984%29.jpg?width=560)
 
-*Figure: PNUD Brasil. (2015-10-20). 2015 World Indigenous Games in Palmas, Brazil — the 100 m rustic race on the athletics programme [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(21724401984).jpg*
+*Figure: PNUD Brasil. (2015-10-20). 2015 World Indigenous Games in Palmas, Brazil — the 100 m rustic race on the athletics programme [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(21724401984).jpg*
 
 ## Rules
 
@@ -13,7 +13,6 @@ Standard sprint rules adapted: 100 m on a dirt/clay track, staggered or straight
 ## History
 
 The 100 m rustic race was among the competitive events of the first World Indigenous Games (Palmas, Tocantins, 23 October–1 November 2015; ~2,000 athletes from 23 countries and ~50 ethnic groups, opened by President Dilma Rousseff), alongside canoeing, archery and the spear toss; it continued at the 2017 Games in Maskwacis, Alberta (Canada) (Wikipedia, n.d.).
-
 ## Sources
 - Cultural Survival. (n.d.). First-ever World Indigenous Games 2015 — competitive events incl. 100m rustic race, archery, canoeing, spear toss. Retrieved November 26, 2026, from https://www.culturalsurvival.org/publications/cultural-survival-quarterly/gathering-nations-first-ever-world-indigenous-games-held
 - eturbonews. (2017). World Indigenous Games programme: rustic speed race (100m), archery, tug of war, log races, xikunahati. Retrieved November 26, 2026, from https://eturbonews.com/world-indigenous-games-will-take-place-brazil-next-year/
@@ -21,7 +20,7 @@ The 100 m rustic race was among the competitive events of the first World Indige
 
 ### Figure Index
 
-- PNUD Brasil. (2015-10-20). *2015 World Indigenous Games in Palmas, Brazil — the 100 m rustic race on the athletics programme* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(21724401984).jpg (CC BY 2.0)
+- PNUD Brasil. (2015-10-20). *2015 World Indigenous Games in Palmas, Brazil — the 100 m rustic race on the athletics programme* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(21724401984).jpg (CC BY 2.0)
 
 ## Important Links
 

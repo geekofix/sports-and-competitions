@@ -17,7 +17,6 @@ Invented by Haim Shafir and published by Amigo Spiele in 1983; one of the best-s
 ![The Halli Galli cards](https://commons.wikimedia.org/wiki/Special:Redirect/file/Halli_Galli.jpg?width=420)
 
 *Figure: joho345. (18 Februar). The Halli Galli cards [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Halli_Galli.jpg*
-
 ## Sources
 - Amigo Spiele.. (n.d.). Halli Galli rules. Retrieved November 26, 2026, from https://www.amigo-spiele.de
 - Wikipedia.. (n.d.-a). Halli Galli. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Halli_Galli

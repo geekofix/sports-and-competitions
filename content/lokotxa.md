@@ -17,7 +17,6 @@ Maize (artoa) arrived in the Basque Country in the 17th century and became a sta
 ![Maize shelling in progress](https://commons.wikimedia.org/wiki/Special:Redirect/file/Shelling_of_maize.jpg?width=420)
 
 *Figure: Wencharles. (2017-08-12). Maize shelling in progress [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Shelling_of_maize.jpg*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.-a). Basque rural sports (lokotxa). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports

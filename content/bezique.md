@@ -17,7 +17,6 @@ Bezique was invented in France in the 19th century (c. 1850s) and directly inspi
 ![Lewis Carroll: 'This is harder than bezique!' (1897, PD)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rhyme_and_Reason_-_This_is_harder_than_bezique%21.jpg?width=420)
 
 *Figure: Lewis Carroll. (2019-04-30). Lewis Carroll: 'This is harder than bezique!' (1897, PD) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Rhyme_and_Reason_-_This_is_harder_than_bezique!.jpg*
-
 ## Sources
 - Caillebotte, G.. (1880). Partita a bezique (painting, CC BY-SA 4.0 via Louvre Abu Dhabi).
 - Pagat.com.. (n.d.). Bezique. Retrieved November 26, 2026, from https://www.pagat.com/bezique/

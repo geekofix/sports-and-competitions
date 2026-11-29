@@ -15,7 +15,6 @@ Street football cage games have been played in the Netherlands since the 1970s-1
 ![Edgar Davids showcasing his skills at Tiger Street Football Thailand 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tiger_Street_Football,_Thailand_2012.jpg?width=500)
 
 *Figure: Asia Pacific Breweries Limited. (2012, March 9). Edgar Davids showcasing his skills at Tiger Street Football Thailand 2012 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Tiger_Street_Football,_Thailand_2012.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Panna (ball game)*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Panna_(ball_game)

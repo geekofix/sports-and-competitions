@@ -15,8 +15,6 @@ Sprint football is played on a standard 100-yard football field with 11 players 
 ## History
 
 Organized lightweight football began in 1934 with the Eastern 150-Pound Football League in the northeastern United States, renamed the Eastern Lightweight Football League and later the Collegiate Sprint Football League, which formalized the 183-pound limit and the seven-game season (Wikipedia, n.d.). Army and Navy have dominated the modern era, and the CSFL championship game has been staged since 2017, with Navy beating Army in overtime in the 2025 final; the league expanded to nine teams for 2026 and plans thirteen by 2027 with the additions of NYIT, Bellarmine and Quincy (Collegiate Sprint Football League, n.d.). The Midwest Sprint Football League was founded in 2022 but has since lost all its teams (Wikipedia, n.d.).
-
-
 ## Sources
 
 - Collegiate Sprint Football League. (n.d.). *CSFL — history from the 1934 Eastern 150-Pound Football League; 183-pound weight cap and 5 percent body-fat minimum; nine teams 2026, thirteen by 2027; championship game since 2017; Navy beat Army in overtime 2025*. Retrieved November 23, 2026, from https://sprintfootball.com/

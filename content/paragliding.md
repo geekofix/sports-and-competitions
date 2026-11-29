@@ -15,7 +15,6 @@ Competitive paragliding is divided into disciplines (Fédération Aéronautique 
 ## History
 
 The ram-air parafoil was invented by Canadian Domina Jalbert in the 1960s, and in June 1978 three friends — Gérard Bosson, Jean-Claude Bétemps and André Bohn — flew ram-air parachutes down the slope at Mieussy in Haute-Savoie, France, effectively inventing paragliding as a sport (Wikipedia, n.d.). The first paragliding world championships were held in Kössen, Austria, in 1979, and the FAI's CIVL commission now sanctions world championships in cross-country, accuracy and acrobatics (Fédération Aéronautique Internationale, n.d.). The sport boomed in the 1980s-1990s in the Alps, with Annecy, France, becoming a world center; today paragliding is flown in more than 100 countries, with top competition sites at Annecy, Saint-Hilaire, Ölüdeniz (Turkey) and Bir-Billing (India) (Wikipedia, n.d.).
-
 ## Sources
 
 - Fédération Aéronautique Internationale. (n.d.). *Paragliding — CIVL disciplines: cross-country, accuracy, acrobatics; World Championships and World Cup*. Retrieved November 22, 2026, from https://www.fai.org/

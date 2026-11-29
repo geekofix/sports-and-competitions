@@ -23,7 +23,6 @@ The zorkhana tradition goes back to pre-Islamic Persia and is documented in Part
 ![Azerbaijani wrestler exercising in a zorkhana arena, early 20th century](https://commons.wikimedia.org/wiki/Special:Redirect/file/Azerbaijani_wrestler_in_Zorkhana.jpg?width=420)
 
 *Figure: Unknown author. (early 20th century). Azerbaijani wrestler exercising in a zorkhana arena, early 20th century [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Azerbaijani_wrestler_in_Zorkhana.jpg*
-
 ## Sources
 
 - Sports Science Journal. (n.d.). History of the development of zurkhaneh and national wrestling in Azerbaijan. Retrieved November 26, 2026, from https://sportsciencejournal.org/en/site/article/146

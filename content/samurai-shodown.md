@@ -19,7 +19,6 @@ Samurai Shodown launched in 1993 (SNK) with Nakoruru and Haohmaru; the 2019 rebo
 ![Hanzo Hattori, the Samurai Shodown protagonist, in World Heroes cosplay](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hanzo_-_World_Heroes.jpg?width=480)
 
 *Figure: FPStanleyFPStanleyFPStanley. (2013-05-17 00:17:37). Hanzo Hattori, the Samurai Shodown protagonist, in World Heroes cosplay [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Hanzo_-_World_Heroes.jpg*
-
 ## Sources
 
 - SNK. (n.d.) *Samurai Shodown (2019) — competitive scene*. Retrieved November 27, 2026, from https://www.snk.com/

@@ -15,7 +15,6 @@ Races are run over sprint distances (typically 100 m) on the track from a standi
 ## History
 
 Invented in Denmark in 1991 (Connie Hansen and Mansoor Siddiqi), the RaceRunner spread internationally in the 2010s; World Para Athletics recognized frame running as a discipline in 2017 (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Frame running*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Frame_running

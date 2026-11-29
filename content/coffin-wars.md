@@ -15,7 +15,6 @@ The racing tradition comes from Emma Crawford, a Manitou Springs, Colorado, resi
 ![Emma Crawford headstone, Crystal Valley Cemetery, Manitou Springs](https://commons.wikimedia.org/wiki/Special:Redirect/file/Emma_Crawford_Headstone_in_Crystal_Valley_Cemetery_in_Manitou_Springs.jpg?width=420)
 
 *Figure: ForgottenColorado. (2020, March 1). Emma Crawford Headstone in Crystal Valley Cemetery in Manitou Springs [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Emma_Crawford_Headstone_in_Crystal_Valley_Cemetery_in_Manitou_Springs.jpg*
-
 ## Sources
 
 - Coffin Race. (n.d.). *Emma Crawford Memorial Coffin Races — official site*. Retrieved November 22, 2026, from https://www.coffinrace.com

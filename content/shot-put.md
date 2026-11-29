@@ -27,7 +27,6 @@ Putting heavy stones was part of the ancient Greek games and of Highland games; 
 ![Natalya Lisovskaya of the Soviet Union, shot put world record holder (22.63 m, Moscow 1987), pictured in 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Natalya_Lisovskaya.jpg?width=300)
 
 *Figure: Hetman, N. (2012, July 14). Natalya Lisovskaya of the Soviet Union, shot put world record holder (22.63 m, Moscow 1987), pictured in 2012 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Natalya_Lisovskaya.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

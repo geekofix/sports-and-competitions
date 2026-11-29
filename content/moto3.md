@@ -15,7 +15,6 @@ Under the FIM Technical Regulations, a Moto3 machine must be a single-cylinder f
 ## History
 
 The 125cc class was part of the Grand Prix motorcycle racing world championship from its first season in 1949 and was replaced by Moto3 in 2012, with Germany's Sandro Cortese the inaugural Moto3 champion (Wikipedia, n.d.-b). Icons of the 125cc era include Ángel Nieto, winner of 13 world titles including the 125cc crowns of 1971 and 1972, and Valentino Rossi, the 1997 125cc world champion (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIM. (n.d.-a). *Fédération Internationale de Motocyclisme — technical regulations; gender-neutral classes*. Retrieved November 22, 2026, from https://www.fim-moto.com/

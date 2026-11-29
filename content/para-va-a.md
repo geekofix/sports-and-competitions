@@ -17,7 +17,6 @@ All international para va'a races are 200 m straight-line sprints from aligned s
 ## History
 
 Paracanoe emerged from adaptive paddling programmes in the 1990s and was first included in the ICF World Championships in 2010; it debuted at the Paralympics at Rio 2016. Curtis McGrath of Australia won the men's VL2 200 m at both Tokyo 2020 and Paris 2024, becoming one of the most decorated paracanoeists in history (Wikipedia, 2024; ICF, n.d.).
-
 ## Sources
 
 - ICF / Paddle Worldwide. (n.d.). *Paracanoe — classes, boats and rules*. Retrieved November 26, 2026, from https://www.canoeicf.com/disciplines/paracanoe

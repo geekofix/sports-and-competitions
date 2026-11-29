@@ -13,7 +13,6 @@ Coup (2012, Reformation Games) is a fast bluffing card game for 2–6 players: e
 ## History
 
 Designed by Rikki Tahta, published 2012 by Reformation Games (Indie Game Studios); became a hit at game conventions; the 2023 'Playing board game — Coup' photo shows play (Wikipedia, n.d.-a).
-
 ## Sources
 - Reformation Games.. (n.d.). Coup rules. Retrieved November 26, 2026, from https://reformationgames.com
 - Wikipedia.. (n.d.-a). Coup (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Coup_(card_game)

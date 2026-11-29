@@ -15,8 +15,6 @@ A tens match lasts 20 minutes in two halves of ten minutes, though the final at 
 ## History
 
 Rugby tens was introduced in 1967 by COBRA of Malaysia — founded in 1967 at Petaling Jaya — primarily so that Asian players could compete better against the larger players of traditional rugby nations; COBRA organized the first ten-a-side tournament, the COBRA 10s, the same year, and the event went international in 1992 with more than 40 nations represented to date (Wikipedia, n.d.-a; COBRA Rugby Club of Malaysia, n.d.). COBRA, which won the Malaysian National Sports Leadership Award in 1996 and an IOC Diploma in 2002 for its contribution to sport, conceived the tens game "on the barstools of their favourite after-match haunt" as a fast, open format retaining the character of the 15s game (COBRA Rugby Tens, n.d.). Other major tournaments include the Hong Kong Football Club Tens (since 1986), Manila 10s (since 1989), Flanders Open Rugby in Belgium (since 1993), Stockholm 10s (since 1993), Cape Town Tens (since 2009), the World Club 10s (2014–2018) and the Brisbane Global Rugby Tens (2017–2018), won by the Chiefs over the Crusaders 12–5 (Wikipedia, n.d.-a).
-
-
 ## Sources
 
 - COBRA Rugby Club of Malaysia. (n.d.). *COBRA Rugby Club — founded 1967 in Petaling Jaya; home of the 10s; first international tens tournament 1992*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/COBRA_Rugby_Club_of_Malaysia

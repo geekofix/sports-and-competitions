@@ -27,7 +27,6 @@ The 400 m individual medley has been an Olympic event for men since Tokyo 1964 �
 ![Katinka Hosszú of Hungary, 400 m individual medley world record holder (4:26.36, 2016) and three-time gold medallist at Rio 2016, pictured in 2013](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hossz%C3%BA_Katinka_2013.jpg?width=480)
 
 *Figure: Doha Stadium Plus Qatar. (2013, October 20). Katinka Hosszú of Hungary, 400 m individual medley world record holder (4:26.36, 2016) and three-time gold medallist at Rio 2016, pictured in 2013 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Hossz%C3%BA_Katinka_2013.jpg*
-
 ## Sources
 
 - BBC Sport. (2025, July 27). *World Aquatics Championships: Summer McIntosh wins fourth gold as Leon Marchand lands medley double*. Retrieved November 25, 2026, from https://www.bbc.com/sport/swimming/articles/ckgynk5pe4ro

@@ -15,7 +15,6 @@ The implement starts on the floor; the lifter grips it two-handed and must finis
 ## History
 
 Weight for height descends from the showman feats of early-twentieth-century strongmen, who pressed anvils, barrels, kegs and odd-shaped stones overhead for circus and fair crowds, and from the Highland games weight-over-bar tradition. When the World's Strongest Man circuit began in 1977, implements were standardised and overhead-lift events — including the rising-bar weight over bar introduced to WSM in 1980 — entered regular rotation, making weight-for-height a permanent fixture of professional strongman shows and heritage games alike (Wikipedia, n.d.).
-
 ## Sources
 
 - Strongman Champions League. (n.d.). *Event guide — weight for height and overhead-lift events at professional strongman competitions: lockout judging, three attempts, heaviest-lift-wins*. Retrieved November 23, 2026, from https://strongmanchampionsleague.com/

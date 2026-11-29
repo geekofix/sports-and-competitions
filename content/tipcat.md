@@ -13,7 +13,6 @@ Tip-cat is documented in English children's game books from the 1700s (for examp
 ![Indoor tip-cat variant played with a soft ball, Gonabad, Iran](https://commons.wikimedia.org/wiki/Special:Redirect/file/Indoor_Tip-Cat_Game.jpg?width=420)
 
 *Figure: Mehrabireza. (2014-07-03). Indoor tip-cat variant played with a soft ball, Gonabad, Iran [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Indoor_Tip-Cat_Game.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). Baseball. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Baseball

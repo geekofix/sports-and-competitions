@@ -16,8 +16,6 @@ The ten classical disciplines are: one-hour numbers; five-minute numbers; spoken
 ## History
 
 Trained memory has been taught since ancient Greece — the "art of memory" with method of loci, linking and chunking — but competitive memory as a sport began only in the late 20th century (Wikipedia, n.d.-b). Tony Buzan (1942–2019), the British author who popularized mind mapping and wrote *Use Your Memory* and *Master Your Memory*, and chess grandmaster Raymond Keene founded the World Memory Championships, first held in London in 1991 (Wikipedia, n.d.-a). England's Dominic O'Brien won a record eight titles (1991, 1993, 1995–1997, 1999–2001) and wrote the classic *How to Develop a Perfect Memory*; compatriots Andi Bell, Ben Pridmore and Alex Mullen each added three titles (Wikipedia, n.d.-b). Other icons include North Korea's Ryu Song I, the 2019 WMSC world champion who holds the all-time best hour-numbers (4,620 digits) and 30-minute binary (7,485 digits) marks, Mongolia's Munkhshur Narmandakh (WMSC champion 2017 and 2021), and China's Wang Feng (2010–2011) (Wikipedia, n.d.-b). After a 2016 dispute, the IAM was launched and has run its own world championship since 2017, with Andrea Muzii of Italy the 2019 IAM champion (Wikipedia, n.d.-a).
-
-
 ## Sources
 
 - Art of Memory. (n.d.). *World Memory Championships — WMSC founded by Tony Buzan and Ray Keene 1991; IAM split 2016, both worlds from 2017; 2026 editions Ho Chi Minh City 11–13 Dec and Kuta, Bali 17–19 Dec; ten disciplines*. Retrieved November 22, 2026, from https://artofmemory.com/wiki/World_Memory_Championships/

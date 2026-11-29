@@ -17,7 +17,6 @@ Invented by Dell Magazines (1950, New York); popularized in Japan by Nikoli (whi
 ![An easy cross-sum (kakuro) puzzle](https://commons.wikimedia.org/wiki/Special:Redirect/file/Crosssum.png?width=420)
 
 *Figure: ZanderZ. (2011-06-30). An easy cross-sum (kakuro) puzzle [Diagram]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Crosssum.png*
-
 ## Sources
 - Nikoli.. (n.d.). Kakuro puzzles. Retrieved November 26, 2026, from https://www.nikoli.co.jp
 - Wikipedia.. (n.d.-a). Kakuro. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kakuro

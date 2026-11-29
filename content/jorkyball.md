@@ -15,7 +15,6 @@ A jorkyball pitch is a cage roughly 9.80 × 4.80 m with a height of 2.70 m; the 
 ## History
 
 Jorkyball was invented in 1987 by Gilles Paniez in the garage of his home in Lyon, where he and friends played a 3-on-2 wall game that he refined into 2 vs 2; it was presented as an exhibition sport at the 1990 FIFA World Cup in Italy, which gave it international exposure (Jorkyball International Federation, n.d.; Wikipedia, n.d.-b). Clubs multiplied in France, Hungary, Poland and Switzerland through the 1990s and 2000s, and the Jorkyball International Federation was founded in 2014 with its seat in Rome, Gilles Paniez as president (Jorkyball International Federation, n.d.). The JIF World Cup has been held in Canada (2018), Japan (2021) and Poland (2023), the first World Female Cup in 2015, and the European Championship in France in 2021 (Jorkyball International Federation, n.d.). Among the icons is the inventor Gilles Paniez himself, still the federation president in 2026, and the French international Sébastien Picard, a leading player of the 2020s (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Jorkyball International Federation. (n.d.). *JIF — founded 2014, HQ Rome, 13 nations, World Cup 2018/2021/2023, World Female Cup 2015, rules*. Retrieved November 22, 2026, from https://worldjorkyball.com/

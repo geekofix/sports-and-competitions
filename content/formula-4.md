@@ -19,7 +19,6 @@ The FIA’s F4 plan was revealed in 2013 by the WMSC to create a standardized, a
 ![Oscar Wurz in a Jenzer Motorsport F4 at F4 CEZ 2024](https://commons.wikimedia.org/wiki/Special:Redirect/file/Oscar_Wurz_Jenzer_Motorsport_F4_CEZ_2024.jpg?width=640)
 
 *Figure: Pitstop 007. (2024-08-04 15:12:28). Oscar Wurz in a Jenzer Motorsport F4 at F4 CEZ 2024 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Oscar_Wurz_Jenzer_Motorsport_F4_CEZ_2024.jpg*
-
 ## Sources
 
 - FIA. (n.d.) *FIA single-seater pathway*. Retrieved November 27, 2026, from https://www.fia.com/

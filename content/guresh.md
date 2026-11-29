@@ -17,7 +17,6 @@ Gyulesh is rooted in the Zurkhaneh (house of strength) tradition shared with Per
 ![Traditional gulesh wrestler's trousers, Museum of History of Azerbaijan, 2013](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wrestler%27s_trousers.jpg?width=420)
 
 *Figure: Interfase. (2013-05-17). Traditional gulesh wrestler's trousers, Museum of History of Azerbaijan, 2013 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Wrestler's_trousers.jpg*
-
 ## Sources
 - Advantour. (n.d.). Traditional wrestling gulesh in Azerbaijan — rules, zorkhana, pekhlevans. Retrieved November 26, 2026, from https://www.advantour.com/azerbaijan/traditions/gulesh.htm
 - Wikipedia. (n.d.-a). Azerbaijan Wrestling Federation. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Azerbaijan_Wrestling_Federation

@@ -15,7 +15,6 @@ The course is a marked straight track with a start line and a finish line; the w
 ## History
 
 Kyz kuu belongs to the equestrian traditions of the Turkic peoples of the steppe, where it served as a courtship ritual and a demonstration of horsemanship: the young man had to prove he could catch the girl, and the girl demonstrated that she could outride him and, symbolically, discipline him with the whip if he failed (Wikipedia, n.d.-a). The game was performed at festivals and weddings for centuries and was included as a demonstration sport in the first World Nomad Games in Cholpon-Ata, Kyrgyzstan, in September 2014, becoming a full medal event at later editions including the 2026 games (Wikipedia, n.d.-b). A well-known early photograph of the game was taken by the U.S. Air Force during the CENTRASBAT 2000 gala concert in Kazakhstan on 13 September 2000 (the image above) (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Kyz kuu*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Kyz_kuu

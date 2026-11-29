@@ -16,8 +16,7 @@ Capablanca introduced Grand Chess on a 10x10 board in 1929; Christian Freeling's
 
 ![A 10x10 grand chess set in play](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gro%C3%9Fes_Schach_10x10_Bild_MG_0148.jpg?width=420)
 
-*Figure: Schach100. (2015-08-13). A 10x10 grand chess set in play [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Großes_Schach_10x10_Bild_MG_0148.jpg*
-
+*Figure: Schach100. (2015-08-13). A 10x10 grand chess set in play [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Gro%C3%9Fes_Schach_10x10_Bild_MG_0148.jpg*
 ## Sources
 - Wikipedia.. (n.d.-a). Christian Freeling. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Christian_Freeling
 - Wikipedia.. (n.d.-b). Grand chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Grand_chess
@@ -26,7 +25,7 @@ Capablanca introduced Grand Chess on a 10x10 board in 1929; Christian Freeling's
 ### Figure Index
 
 - Ihardlythinkso. (2012-02-01). *Grand chess starting position diagram* [Diagram]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Grand_Chess_init_config.PNG (CC0)
-- Schach100. (2015-08-13). *A 10x10 grand chess set in play* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Großes_Schach_10x10_Bild_MG_0148.jpg (CC BY-SA 4.0)
+- Schach100. (2015-08-13). *A 10x10 grand chess set in play* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Gro%C3%9Fes_Schach_10x10_Bild_MG_0148.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

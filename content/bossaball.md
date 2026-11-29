@@ -17,7 +17,6 @@ A team fields three to five players on an inflatable court about 18 m × 9 m (do
 ## History
 
 Filip Eyckmans, a former tennis player, conceived bossaball in 2004 in Spain and patented the inflatable court; the first official World Cup followed in 2009 in Antalya, Turkey, and the sport was showcased at festivals worldwide. The 2013 World Cup on Bonaire (Dutch Caribbean) featured the Netherlands' attacking play and marked the sport's Caribbean expansion; European Cups since 2010 have built a club scene in Belgium, the Netherlands, Spain and Germany. Brazil, with its beach-sport culture, has been the dominant nation, ahead of Belgium and the Netherlands (Bossaball, n.d.-b).
-
 ## Sources
 
 - Bossaball. (n.d.-a). *Official rules of play — court, contacts, scoring and sets*. Retrieved November 21, 2026, from https://www.bossaball.com/

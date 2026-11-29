@@ -17,7 +17,6 @@ Ayo is played by the Yoruba of Nigeria, Benin and Togo — the name simply means
 ![Three girls in traditional attire playing ayo on a field in Nigeria](https://commons.wikimedia.org/wiki/Special:Redirect/file/Girls_playing_ayo.jpg?width=420)
 
 *Figure: Dotun55. (2018-04-12). Three girls in traditional attire playing ayo on a field in Nigeria [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Girls_playing_ayo.jpg*
-
 ## Sources
 
 - Oware.org. (n.d.). Oware — abapa rules (ayo follows the same capture rules). Retrieved November 26, 2026, from http://www.oware.org/abapa.asp

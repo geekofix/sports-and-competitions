@@ -25,7 +25,6 @@ Bouts are divided into age and gender classes — cadet, junior and senior divis
 The art's roots are the fighting systems of the Philippine islands, whose names eskrima/esgrima derive from the Spanish word for fencing brought by the colonisers from 1565; legend credits the chieftain Lapu-Lapu with using kali techniques against Magellan at the Battle of Mactan in 1521, and guerrillas used stick fighting in the 1898 revolution against Spain and later against American rule, which suppressed the art in the early 1900s (Wikipedia, n.d.-c; Wikipedia, n.d.-b).
 
 Modern styles crystallised in Cebu: the Doce Pares system of the brothers Eulogio and Cacoy Cañete, taught from their Labangon Fencing Club founded in 1918, and Balintawak, organised by Anciong Bacon in 1952; WEKAF was founded at the Sacred Heart Center in Cebu on 11 August 1989 with Dionisio Cañete as charter president and staged its first World Championship the same week (Wikipedia, n.d.-f; Wikipedia, n.d.-c; World Eskrima Kali Arnis Federation, n.d.-c).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Arnis*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Arnis

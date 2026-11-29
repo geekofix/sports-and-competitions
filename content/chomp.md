@@ -17,7 +17,6 @@ Invented by David Gale in the 1970s ; the chomp position diagram shows a move; t
 ![An Australian Chomp candy bar](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chomp-Aust-Split.jpg?width=420)
 
 *Figure: Evan-Amos. (2011-06-04). An Australian Chomp candy bar [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Chomp-Aust-Split.jpg*
-
 ## Sources
 - Gale, D.. (1974). Chomp (inventor). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/David_Gale
 - Wikipedia.. (n.d.-a). Chomp. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chomp

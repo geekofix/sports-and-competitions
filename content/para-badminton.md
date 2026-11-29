@@ -15,7 +15,6 @@ Para badminton follows the standard BWF laws of badminton with court adaptations
 ## History
 
 Badminton for players with disabilities developed in the 1990s, led by Germany and England, with the first European Para Badminton Championships in 1995; the BWF took over governance of para badminton in 2011, making badminton one of the first sports governed by one federation for both able-bodied and para athletes (Badminton World Federation, n.d.-a). The sport debuted at the Tokyo 2020 Paralympics with 14 medal events and 90 athletes from 41 countries, with Egypt's Ahmed Eldakrory winning the men's SH6 singles gold (International Paralympic Committee, n.d.). The BWF Para Badminton World Championships have been held since 2011, and the Paris 2024 Games expanded the program (Badminton World Federation, n.d.-b).
-
 ## Sources
 
 - Badminton World Federation. (n.d.-a). *Para badminton — laws of badminton for para sport, classification*. Retrieved November 22, 2026, from https://bwfpara.bwfbadminton.com/

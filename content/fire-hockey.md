@@ -17,7 +17,6 @@ Uárhukua Ch'anakua is played on a rectangular earthen or grass pitch (the *canc
 ## History
 
 Ball games with sticks or rubber balls were played across Mesoamerica from antiquity — the Aztec *ōllamaliztli* and the Maya ballgame are the best known — and the Purépecha of Michoacán developed their own hockey-like variant, documented since the pre-Columbian era and described by Spanish chroniclers of the 16th century (Wikipedia, n.d.-b). The game remained a living tradition in the Purépecha heartland around Lake Pátzcuaro, played on village pitches during fiestas, and it was revived as a cultural spectacle in the 20th century; the fire-ball version *pasáratakua* was filmed for international television by Trans World Sport in the 1980s, which brought the game to a worldwide audience as "crazy fireball hockey" (Wikipedia, n.d.-a). Today the comunidad purépecha organizes tournaments of the non-fire game to preserve the language and traditions, and the fire variant survives mainly as a demonstration at cultural events (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Pelota purépecha*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Pelota_purepecha

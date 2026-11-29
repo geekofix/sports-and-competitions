@@ -19,7 +19,6 @@ The 800 m has been contested at every modern Olympics since 1896 (Wikipedia, n.d
 ![David Rudisha winning the 800m final at the London 2012 Olympics in world-record time](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rudisha_800m_final_London_2012.jpg?width=480)
 
 *Figure: Rowlett, P. (2012, August 9). David Rudisha winning the 800m final at the London 2012 Olympics in world-record time [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Rudisha_800m_final_London_2012.jpg*
-
 ## Sources
 
 - Olympics. (n.d.-a). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

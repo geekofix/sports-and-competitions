@@ -15,7 +15,6 @@ Each national body publishes its own rulebook; the BLRA and USLMRA rules are bro
 ## History
 
 Lawn mower racing grew out of informal garden races in the United Kingdom in the late 1960s and early 1970s, when enthusiasts discovered that standard ride-on mowers could be made to race safely once the blades were removed (Wikipedia, n.d.-a). The BLRA was founded in 1973 and organized the first national championships, giving the sport formal classes, insurance and scrutineering; no single inventor is credited, and the BLRA's founding year is treated as the start of organized competition (British Lawn Mower Racing Association, n.d.). The sport crossed the Atlantic in the 1990s, and the USLMRA was founded in 1999 to govern American racing, which quickly developed faster modified classes (US Lawn Mower Racing Association, n.d.). Australia has a strong club scene too — the Swifts Creek Lawnmower Races in Victoria have been a fixture since the late 1970s — and women have taken part in British and American club racing from the earliest decades of the sport (Wikipedia, n.d.-b).
-
 ## Sources
 
 - British Lawn Mower Racing Association. (n.d.). *BLRA — rules, safety equipment, classes and fixtures*. Retrieved November 22, 2026, from https://www.blra.co.uk/

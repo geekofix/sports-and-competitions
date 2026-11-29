@@ -17,7 +17,6 @@ Bodysurfing contests are judged on the best waves of a heat (typically 20–30 m
 ## History
 
 Bodysurfing predates boardsurfing by millennia — Polynesian watermen rode waves with their bodies long before boards existed. In modern times, Fred Williams was taught bodysurfing at Sydney's Coogee Beach in 1899 by Tommy Tanna, and Wally O'Conner popularized it in the United States in the 1920s; Duke Kahanamoku demonstrated it at the 1912 Olympics. The Churchill swim fin, invented in 1940, transformed performance, and the Pipeline Bodysurfing Classic began in February 1971 — the first surfing event at Pipeline — with Mike Stewart setting a record of 13–15 wins; the Oceanside World Bodysurfing Championship followed in 1977 (ISA, n.d.-b). Hazards include spinal injuries in heavy shorebreak, which is why contests enforce strict safety and medical plans.
-
 ## Sources
 
 - International Surfing Association. (n.d.-a). *Bodysurfing — competition rules and judging*. Retrieved November 21, 2026, from https://isasurf.org/

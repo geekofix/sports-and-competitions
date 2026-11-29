@@ -15,7 +15,6 @@ Taijiquan is traditionally credited to Chen Wangting (c. 1600–1680) of Chenjia
 ![Tai chi push hands at the 2019 Seattle International Martial Arts Championship](https://commons.wikimedia.org/wiki/Special:Redirect/file/Push_Hands_Competition.jpg?width=480)
 
 *Figure: ShorelineTaiji. (2019, August 18). Push Hands Competition — tai chi push hands (taijiquan tuishou) at the 2019 Seattle International Martial Arts Championship [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Push_Hands_Competition.jpg*
-
 ## Sources
 
 - International Wushu Federation. (n.d.). *IWUF — founded 3 October 1990, 164 member federations, IOC-recognized; taolu and push-hands competition rules (Taolu Competition Rules 2024; routine time 2:45–3:15 min at the 5th World Taijiquan Championships, Burgas, 23–30 April 2026, 38 gold medals, men and women in all events); first World Wushu Championships Beijing 1991*. Retrieved November 23, 2026, from https://www.iwuf.org/

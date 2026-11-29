@@ -15,7 +15,6 @@ In Xball speedball, two teams of five race a game clock of 12–15 minutes depen
 ## History
 
 Paintball was invented in 1981 by Charles Gaines, Bob Guice and Bill Cross, who worked for the Nelson Paint Company; the first game, called "Survival", was played on 27 June 1981 on Long Island, New York (Wikipedia, n.d.-a). The speedball format emerged in the late 1980s at the SC Village field in Southern California, designed to be spectator-friendly with a central open lagoon; in 1996 Brass Eagle introduced the first fully inflatable bunker field, launching the modern tournament era (Wikipedia, n.d.-b). Professional leagues followed — the PSP series ran from the early 2000s to 2014, and the NXL was revived in 2015 by Tom Cole, adding the annual World Cup in Kissimmee and NXL Europe (Wikipedia, n.d.-b).
-
 ## Sources
 
 - NXL. (n.d.-a). *Xball playing format — 5v5, 12–15 minute games, buzzer scoring at the start base, 150 × 120 ft mirrored bunker field, 2-minute staging, mercy rule, 10.2 BPS cap*. Retrieved November 23, 2026, from https://www.nxlpaintball.com/

@@ -19,7 +19,6 @@ Sand skiing began in the 1960s–70s at coastal dunes (e.g., Cronulla Beach near
 ![Sand skiing at Cronulla Beach, New South Wales, Australia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Winter_sand_skiing_Cronulla_Beach_NSW.jpg?width=640)
 
 *Figure: Ted Hood. (1934-07-07; 10 February 2014 (upload date)). Sand skiing at Cronulla Beach, New South Wales, Australia [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Winter_sand_skiing_Cronulla_Beach_NSW.jpg*
-
 ## Sources
 
 - FIS. (n.d.) *FIS sand skiing — World Cup at Monte Kaolino, competition rules*. Retrieved November 27, 2026, from https://www.fis-ski.com/en/disciplines/sand-skiing

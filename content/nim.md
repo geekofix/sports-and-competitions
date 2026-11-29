@@ -4,7 +4,7 @@ Nim is the mathematical take-away game: players alternately remove any positive 
 
 ![A Nim game exhibit at Saint-Quentin](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jeu_de_Nim_-_Village_des_m%C3%A9tiers_d%27antan_de_Saint-Quentin.jpg?width=560)
 
-*Figure: René Hourdry. (2023-03-30). A Nim game exhibit at Saint-Quentin [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jeu_de_Nim_-_Village_des_métiers_d'antan_de_Saint-Quentin.jpg*
+*Figure: René Hourdry. (2023-03-30). A Nim game exhibit at Saint-Quentin [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jeu_de_Nim_-_Village_des_m%C3%A9tiers_d'antan_de_Saint-Quentin.jpg*
 
 ## Rules
 
@@ -13,7 +13,6 @@ Several heaps of counters; a move takes 1+ from exactly one heap; normal or mis�
 ## History
 
 Nim's name and rules were the game is ancient (a Chinese ancestor, 'tsyan shid', is documented); Charles Bouton solved it mathematically in 1901 ('Nim, a game in a pile of—'); the Saint-Quentin 'village des métiers d'antan' photo shows a nim exhibit (Wikipedia, n.d.-a).
-
 ## Sources
 - Bouton, C. L.. (1901). Nim, a game in a pile of counters. Annals of Mathematics. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Charles_Bouton
 - Wikipedia.. (n.d.-a). Nim. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nim_(game)
@@ -21,7 +20,7 @@ Nim's name and rules were the game is ancient (a Chinese ancestor, 'tsyan shid',
 
 ### Figure Index
 
-- René Hourdry. (2023-03-30). *A Nim game exhibit at Saint-Quentin* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Jeu_de_Nim_-_Village_des_métiers_d'antan_de_Saint-Quentin.jpg (CC BY-SA 4.0)
+- René Hourdry. (2023-03-30). *A Nim game exhibit at Saint-Quentin* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Jeu_de_Nim_-_Village_des_m%C3%A9tiers_d'antan_de_Saint-Quentin.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

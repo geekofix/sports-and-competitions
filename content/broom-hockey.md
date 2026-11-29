@@ -20,8 +20,6 @@ Equipment: a soft ball or puck (lighter and softer than an ice hockey puck), bro
 ## History
 
 Broom hockey developed in Canada in the early 20th century as a dry-land offshoot of broomball — the first documented broomball game was played in Perdue, Saskatchewan, on March 5, 1909 — so that the game could be played in gymnasiums and on cleared snow or dirt in schools and community centres without ice skates (IFBA, n.d.). Girls' broom hockey teams were already being photographed in Ontario in the early 1900s, and the game spread through Canadian and American physical education programmes during the 20th century, later reaching British and European schools as "gym broomball" or floor hockey. Today it remains the most accessible entry point into broom sports, with millions of schoolchildren playing it worldwide each year, while organized play continues under broomball bodies such as the IFBA, which staged its 2026 world championship in Whitehorse with 24 or more teams (IFBA, n.d.) (USBA, n.d.).
-
-
 ## Sources
 
 - International Federation of Broomball Associations. (n.d.). *IFBA — broomball and broom hockey; 2026 world championship*. Retrieved November 21, 2026, from https://internationalbroomball.org/

@@ -25,7 +25,6 @@ Croke Park has hosted record crowds for the fixture — the second Test drew 82,
 ![Subiaco Oval in Perth packed for the 2008 international rules match between Australia and Ireland](https://commons.wikimedia.org/wiki/Special:Redirect/file/Subiaco_Oval_Panorama_at_the_2008_International_Rules_match.jpg?width=640)
 
 *Figure: Michael_Spencer. (2008, October 24). Subiaco Oval panorama during the 2008 international rules match between Australia and Ireland, Perth [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Subiaco_Oval_Panorama_at_the_2008_International_Rules_match.jpg*
-
 ## Sources
 
 - AFL. (n.d.). *International Rules — AFL and GAA exploring revival of the series; AFLW Australia v Ireland match 1 August 2026; 72-minute matches, four 18-minute quarters*. Retrieved November 26, 2026, from https://www.afl.com.au/international-rules

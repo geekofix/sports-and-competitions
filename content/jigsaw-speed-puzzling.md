@@ -17,7 +17,6 @@ Organized by the World Jigsaw Puzzle Federation since 2019; Alejandro Clemente w
 ![Participants competing in the WJPC 2023 individual final](https://commons.wikimedia.org/wiki/Special:Redirect/file/WJPC2023_Drone73.jpg?width=420)
 
 *Figure: World Jigsaw Puzzle Federarion. (2023-09-22). Participants competing in the WJPC 2023 individual final [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:WJPC2023_Drone73.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Jigsaw puzzle. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jigsaw_puzzle
 - Wikipedia.. (n.d.-b). Jigsaw speed puzzling. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jigsaw_puzzle#Competitive_jigsaw_puzzling

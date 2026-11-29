@@ -19,7 +19,6 @@ Under the UIPM Competition Rules, each athlete contests five disciplines and col
 ## History
 
 Modern pentathlon was created by Pierre de Coubertin, founder of the modern Olympic Games, as a test of the ideal soldier — riding, fencing, swimming, running and shooting — and debuted at the Stockholm 1912 Olympics, where the American officer George S. Patton finished fifth (Wikipedia, n.d.-a). The UIPM was founded in 1948 at Sandhurst, England, and the sport has been at every Olympics since; women joined at Sydney 2000, with Britain's Stephanie Cook the first Olympic women's champion (Wikipedia, n.d.-a). After the riding incident at Tokyo 2020, in which a horse refused the course, the UIPM Congress voted on 27 November 2021 to replace show jumping with obstacle course racing from 2025, a change confirmed for Los Angeles 2028 (Union Internationale de Pentathlon Moderne, n.d.-a). The laser run, combining running and shooting, has decided the Olympic title since London 2012 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Union Internationale de Pentathlon Moderne. (n.d.-a). *Modern pentathlon — the five disciplines; obstacle course racing replacing show jumping from 2025 (UIPM Congress 27 November 2021); UIPM founded 1948*. Retrieved November 22, 2026, from https://www.uipmworld.org/

@@ -21,7 +21,6 @@ In a heat, each dog is pushed into a wave by its handler and rides toward the sh
 ## History
 
 The first dog surfing competition is credited to Imperial Beach, California, in 2006, and the Surf City Surf Dog event was created in Huntington Beach in 2008, quickly becoming the largest annual dog-surfing contest (Wikipedia, n.d.). The World Dog Surfing Championships were established in Pacifica, Northern California, and have run annually since, with the 2026 edition held on 1 August 2026 (Associated Press, 2026). In Australia, the Noosa Festival of Surfing added a dog-surfing division that grew into the Surfing Dog Spectacular, where champion dogs such as Jonesy and Hugsley have ridden in front of large crowds since 2013 (World Dog Surfing Championships, n.d.). The sport spread through social media and charity events, and competitions are now held on both coasts of the United States as well as in Australia, the United Kingdom and elsewhere (Surf City Surf Dog, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - Associated Press. (2026). *Dogs ride the waves at annual World Dog Surfing Championships*. Retrieved November 22, 2026, from https://apnews.com/article/world-dog-surfing-championship-a16c43580b10624d2d343d59c3e94e59

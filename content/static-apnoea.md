@@ -19,7 +19,6 @@ Freediving as a sport was formalized by AIDA in 1992, inspired by the exploits o
 ![Freediver floating face-down during a static apnoea attempt](https://commons.wikimedia.org/wiki/Special:Redirect/file/%22I%27m_going_in%22_%28210768879%29.jpg?width=640)
 
 *Figure: Gerry Thomasen from Nanaimo, Canada. (2006-08-06 16:36). Freediver floating face-down during a static apnoea attempt [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/%22I%27m_going_in%22_%28210768879%29.jpg*
-
 ## Sources
 
 - AIDA. (n.d.) *AIDA world records*. Retrieved November 27, 2026, from https://www.aidainternational.org/

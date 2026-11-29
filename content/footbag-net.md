@@ -16,10 +16,9 @@ Under the IFPA Official Rules, the net footbag court is 20 ft wide by 44 ft long
 
 Footbag itself grew out of the 1970s hacky-sack fad in the United States and was organized by the International Footbag Players’ Association, which codified freestyle, net and games disciplines and has published official rules since the 1980s (Wikipedia, n.d.). Net footbag emerged as the competitive court version of the game, with world championships bringing together players from the footbag and sepak takraw communities in the U.S., Europe and Asia (International Footbag Players’ Association, n.d.; Wikipedia, n.d.). Today the Footbag World Championships include net singles and doubles alongside freestyle events (International Footbag Players’ Association, n.d.).
 
-![Polish athlete Michał Klimczak, sepak takraw and footbag net player](https://commons.wikimedia.org/wiki/Special:Redirect/file/Michał_Klimczak_-_reprezentant_Polski_w_sepak_takraw_i_footbag_net.jpg?width=560)
+![Polish athlete Michał Klimczak, sepak takraw and footbag net player](https://commons.wikimedia.org/wiki/Special:Redirect/file/Micha%C5%82_Klimczak_-_reprezentant_Polski_w_sepak_takraw_i_footbag_net.jpg%3Fwidth=560)
 
-*Figure: MANIACki. (2023-06-26). Polish athlete Michał Klimczak, sepak takraw and footbag net player [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Michał_Klimczak_-_reprezentant_Polski_w_sepak_takraw_i_footbag_net.jpg*
-
+*Figure: MANIACki. (2023-06-26). Polish athlete Michał Klimczak, sepak takraw and footbag net player [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Micha%C5%82_Klimczak_-_reprezentant_Polski_w_sepak_takraw_i_footbag_net.jpg*
 ## Sources
 
 - International Footbag Players’ Association. (n.d.) *Official Rules of Footbag Sports — footbag net chapter*. Retrieved November 27, 2026, from http://www.footbag.org/rules/chapter/300
@@ -28,7 +27,7 @@ Footbag itself grew out of the 1970s hacky-sack fad in the United States and was
 ### Figure Index
 
 - Footbag. (2005). *Footbag net game in progress over the net* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Footbagnet.jpg (Public domain)
-- MANIACki. (2023-06-26). *Polish athlete Michał Klimczak, sepak takraw and footbag net player* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Michał_Klimczak_-_reprezentant_Polski_w_sepak_takraw_i_footbag_net.jpg (CC BY-SA 4.0)
+- MANIACki. (2023-06-26). *Polish athlete Michał Klimczak, sepak takraw and footbag net player* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Micha%C5%82_Klimczak_-_reprezentant_Polski_w_sepak_takraw_i_footbag_net.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

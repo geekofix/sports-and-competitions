@@ -17,7 +17,6 @@ Senet appears in tomb paintings from c. 3100 BC (e.g. Nefertari's tomb, photogra
 ![A senet board on display at the Royal Ontario Museum](https://commons.wikimedia.org/wiki/Special:Redirect/file/Egyptian_-_%22Senet%22_Board_-_Walters_48408_-_Three_Quarter.jpg?width=420)
 
 *Figure: Anonymous ( Egypt ) Unknown author. (between 13). A senet board on display at the Royal Ontario Museum [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Egyptian_-_"Senet"_Board_-_Walters_48408_-_Three_Quarter.jpg*
-
 ## Sources
 - Walters Art Museum. (n.d.). Senet board and pieces, Egypt. Public domain.
 - Wikipedia.. (n.d.-a). History of board games. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/History_of_board_games

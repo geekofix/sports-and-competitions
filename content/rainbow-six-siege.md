@@ -15,7 +15,6 @@ Competitive Siege is played as a best-of-series of maps: each map is contested i
 ## History
 
 Siege descends from Tom Clancy's Rainbow Six (1998) and was developed by Ubisoft Montreal, first shown in 2013 as "Rainbow 6: Patriots" before being reworked into Siege and released in December 2015 (Wikipedia, n.d.). The first Six Invitational was held in Montreal in February 2017, with Continuum winning on PC and Elevate on Xbox One; the prize pool reached $3 million from 2020, and the event has since been staged in Paris (2021), Stockholm (2022), Montreal (2023), São Paulo (2024), Boston (2025) and Paris again (2026) (Wikipedia, n.d.; Liquipedia, n.d.). Champions include PENTA Sports (2018), G2 Esports (2019, 2023), Spacestation Gaming (2020), Ninjas in Pyjamas (2021), TSM (2022), w7m esports (2024) and FaZe Clan (2025, 2026) (Strafe, n.d.). The PENTA/G2 core of Pengu and Goga set the first dynasty (2018–2019), and coach Fabian holds the unique record of three Six Invitational titles — twice as a player (2018, 2019) and once as G2's head coach (2023) — while FaZe's Brazilian core added the back-to-back crowns of 2025 and 2026 (Strafe, n.d.).
-
 ## Sources
 
 - Esports Observer. (n.d.). *FaZe Clan beat Team Secret 3–1 in the Six Invitational 2026 grand final, Adidas Arena, Paris, 15 February 2026 — first back-to-back Six Invitational titles*. Retrieved November 23, 2026, from https://esports.observer/faze-clan-win-six-invitational-2026-back-to-back

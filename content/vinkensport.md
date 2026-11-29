@@ -15,7 +15,6 @@ In a vinkenzetting the cages are hung in a long row about 2.4 m (six feet) apart
 ## History
 
 Bird-song contests have been documented in Flemish and Dutch culture since the sixteenth century, with chaffinches chosen because the male's fixed song phrase allows clean counting; the organized vinkensport of today traces to the Flemish merchant culture of 1596 (some sources say 1593) (Wikipedia, n.d.). The sport survived both world wars and dramatic rule changes: blinding was outlawed in 1921, doping accusations (testosterone-treated birds) and even a CD-player cheat have marked its modern era, and a dedicated vinkensport museum operated in Hulste until 2010 (Wikipedia, n.d.). Today more than 13,000 vinkeniers breed around 10,000 birds a year (2007 estimate), contests remain strongest in Flanders and Zeeland, and the future of the sport is debated between defenders who call it living heritage and animal-welfare opponents who question the keeping of songbirds in cages (Natuurpunt, n.d.; BBC, n.d.).
-
 ## Sources
 
 - BBC. (n.d.). *Belgium's chaffinch song contests — vinkensport coverage including the blinding ban and the animal-welfare debate*. Retrieved November 23, 2026, from https://www.bbc.com/

@@ -15,7 +15,6 @@ At WJF competitions, events are scored by judges or by objective measurement dep
 ## History
 
 Juggling is one of the oldest performing skills: women jugglers are depicted in the tomb of Beni Hasan in Egypt from around 1900 BC, and juggling appears in ancient China, Greece and Rome as well as in medieval Europe (Wikipedia, n.d.-b). Modern show juggling flourished in the 19th-century circus and music hall, and the International Jugglers' Association was founded in 1947, establishing World Juggling Day on 17 June (International Jugglers' Association, n.d.). Sport juggling separated from performance in 2000 with the founding of the World Juggling Federation by Jason Garfield; its conventions from 2004 in Las Vegas were broadcast on ESPN in 2005, and records such as Anthony Gatto's seven-club endurance (4:24) and Thomas Dietz's five-club endurance (53:21) turned juggling into a quantified sport (World Juggling Federation, n.d.; Wikipedia, n.d.-b). The IJA convention tradition continues alongside the WJF, and the 2021 re-establishment of the WJF as a 501(c)(3) aims at Olympic recognition (World Juggling Federation, n.d.). Among the icons are the record holders Anthony Gatto, Thomas Dietz, Doug Sayers and Vova Galchenko, and the modern freestyle stars of the 2020s (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Jugglers' Association. (n.d.). *IJA — founded 1947, World Juggling Day 17 June, record validation*. Retrieved November 22, 2026, from https://juggling.org/

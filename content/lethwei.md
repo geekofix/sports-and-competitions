@@ -19,7 +19,6 @@ Lethwei is fought in a roped ring with corner posts, supervised by a referee (ka
 ## History
 
 Lethwei's roots stretch back centuries in Myanmar, where bare-knuckle fighting was practiced by soldiers and at village festivals, and the modern sport was codified in the mid-20th century with formal rules, weight divisions and a federation structure (Wikipedia, n.d.-a). The art was carried abroad by Burmese fighters and gained international attention in the 2000s through the World Lethwei Championship, founded in 2013, which staged events in Myanmar, Thailand, China and the United States (World Lethwei Championship, n.d.). The Canadian Dave Leduc became the sport's most decorated foreign champion with six WLC world titles between 2009 and 2016, while Myanmar's Tun Tun Min was the country's dominant stadium fighter of the 2010s (Wikipedia, n.d.-c). Women have practiced lethwei in Myanmar for generations at local level, and the growth of televised women's bouts since the late 2010s has given female fighters a professional platform for the first time (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Lethwei — bare-knuckle boxing, nine limbs, rounds, TKO and draw rules*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Lethwei

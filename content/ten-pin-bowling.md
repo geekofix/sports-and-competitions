@@ -13,7 +13,6 @@ Bowling-like games with balls and pins are documented in ancient Egypt, and the 
 ![Ten Pin Bowling on the pier at Skegness](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ten_Pin_Bowling,_Skegness_-_geograph.org.uk_-_4374068.jpg?width=480)
 
 *Figure: David P Howard. (2015, March 1). Ten Pin Bowling, Skegness - geograph.org.uk - 4374068 — ten-pin bowling venue on the pier at Skegness [Photograph]. Geograph Britain and Ireland via Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Ten_Pin_Bowling,_Skegness_-_geograph.org.uk_-_4374068.jpg*
-
 ## Sources
 
 - International Bowling Federation. (n.d.). *IBF — founded 1952 in Hamburg as FIQ, World Bowling 2014–2020, renamed IBF 2020; president Sheikh Talal M. Al-Sabah; world governing body of nine-pin and ten-pin bowling; world championships*. Retrieved November 23, 2026, from https://bowling.sport/

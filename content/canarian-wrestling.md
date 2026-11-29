@@ -19,7 +19,6 @@ Lucha canaria descends from the wrestling of the Guanches, the pre-Hispanic inha
 ![Juan Barbuzano Martín, legendary luchador of El Hierro](https://commons.wikimedia.org/wiki/Special:Redirect/file/Juan-Barbuzano-e1680247580249.webp?width=480)
 
 *Figure: Cabildo de El Hierro. (1974, January 1). Juan Barbuzano, personaje importante del deporte en las Islas Canarias [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Juan-Barbuzano-e1680247580249.webp*
-
 ## Sources
 
 - Federación de Lucha Canaria. (n.d.). *Inicio — noticias, competiciones y clasificaciones de luchadores y luchadoras*. Retrieved November 22, 2026, from https://fedluchacanaria.com/

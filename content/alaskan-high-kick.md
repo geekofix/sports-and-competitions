@@ -12,12 +12,11 @@ The Alaskan high kick is a one-legged balance variant: the athlete balances on o
 
 ## Rules
 
-Standing on one foot, the free leg is held up by the hand; the athlete kicks upward with the standing foot to strike the target and lands on both feet. Heights are raised until only one athlete succeeds (WEIO, n.d.).
+Standing on one foot, the free leg is held up by the hand; the athlete kicks upward with the standing foot to strike the target and lands on both feet. Heights are raised until only one athlete succeeds (World Eskimo Indian Olympics [WEIO], n.d.).
 
 ## History
 
 The Alaskan high kick developed among Alaska Native communities as a balance and flexibility test related to the one-foot high kick; it joined the WEIO and AWG programmes in the 20th century (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

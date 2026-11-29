@@ -15,7 +15,6 @@ Choi Hong Hi studied Shotokan karate in Japan during the Second World War and de
 ![ITF taekwondo practice in Puerto Iguazú, Argentina](https://commons.wikimedia.org/wiki/Special:Redirect/file/Taekwondo_ITF.jpg?width=480)
 
 *Figure: Regions. (2013, August 8). Taekwondo ITF — ITF taekwondo practice by sabun Horacio Cambeiro and busabunim Gustavo Almada in Puerto Iguazú, Argentina [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Taekwondo_ITF.jpg*
-
 ## Sources
 
 - International Taekwon-Do Federation. (n.d.). *ITF — founded 22 March 1966 in Seoul by Gen. Choi Hong Hi with nine founding associations; headquartered in Vienna; Official Rules of Competition; 24 patterns (tul) of the Chang Hon syllabus (Giecho Hyung 1947, Pyong Ahn 1982); semi-contact sparring, one-steps, breaking, hosin sul; weight classes; women and men compete in the same events*. Retrieved November 23, 2026, from https://itftkd.sport/

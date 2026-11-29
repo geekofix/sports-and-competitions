@@ -15,7 +15,6 @@ Kendo matches are governed by the FIK Regulations of Kendo Shiai and Shinpan and
 ## History
 
 Kendo descends from the kenjutsu schools of the samurai: from the 18th century onward, duels were fought with bamboo shinai and protective gear in Edo-period dojos (Wikipedia, n.d.-a). After the Meiji Restoration of 1868 and the Haitōrei edict of 1876 banning the carrying of swords, kendo was reorganized as a physical-education art; the first modern shinai-kyogi bouts were held in 1877, and kendo entered the police and schools in the 1880s–1890s (Wikipedia, n.d.-b). After a postwar ban, kendo returned to schools in 1950 as shinai-kyogi and the All Japan Kendo Federation (AJKF/ZNKR) was founded in 1952 (Wikipedia, n.d.-b). The International Kendo Federation was founded in 1970 and held the first World Kendo Championships in Tokyo the same year; the event has been held every three years since, with the 19th edition in Milan in July 2024, where Japan won every men's team title and Kondo Mihiro took the women's individual gold (International Kendo Federation, n.d.-a; Wikipedia, n.d.-b). Icons of the modern art include the founders of the standardized kata and the generations of Japanese and Korean champions, notably Jang Young-sook, the first non-Japanese women's individual world champion (2018) (Wikipedia, n.d.-b).
-
 ## Sources
 
 - All Japan Kendo Federation (AJKF). (n.d.). *ZNKR — kendo regulations, grades, Nihon Kendo Kata*. Retrieved November 22, 2026, from https://www.kendo.or.jp/

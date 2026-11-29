@@ -17,7 +17,6 @@ Maram pitti is one of the classic street games of South India (Telugu-speaking r
 ![Cloth-ball dodgeball — a low-equipment variant of the same game family](https://commons.wikimedia.org/wiki/Special:Redirect/file/Cloth_Dodgeball.jpg?width=420)
 
 *Figure: European Dodgeball Federation. (2016-07-21). Cloth-ball dodgeball — a low-equipment variant of the same game family [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Cloth_Dodgeball.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). Dodgeball. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dodgeball

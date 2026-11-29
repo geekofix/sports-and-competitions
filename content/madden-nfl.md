@@ -19,7 +19,6 @@ Madden's competitive scene grew from early 2000s tournaments to the official Mad
 ![Madden NFL tournament photo (2)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Madden_NFL_tournament_%283786417906%29.jpg?width=640)
 
 *Figure: John Seb Barber. (Taken on 31 January 2009, 14:01:39 (according to Exif data)). Madden NFL tournament photo (2) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Madden_NFL_tournament_(3786417906).jpg*
-
 ## Sources
 
 - EA. (n.d.) *Madden Championship Series — format, MUT, 2026 season*. Retrieved November 27, 2026, from https://www.ea.com/games/madden-nfl/madden-26/competitive

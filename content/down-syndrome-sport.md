@@ -13,7 +13,6 @@ Eligibility is Down syndrome (trisomy 21), verified medically; each sport follow
 ## History
 
 Organized sport for people with Down syndrome developed from the 1980s with national DSISO/IBA21-type federations; SUDS coordinates the world championships across disciplines (SUDS, n.d.).
-
 ## Sources
 
 - SUDS. (n.d.). *Sports Union for Athletes with Down Syndrome — DSISO, IBA21, JUDOWN, DSIGO, SKIDS*. Retrieved November 28, 2026, from https://www.sudssport.org/

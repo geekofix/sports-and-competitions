@@ -4,7 +4,7 @@ The World Indigenous Games (Jogos Mundiais dos Povos Indígenas) are the interna
 
 ![Opening of the 2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil)](https://commons.wikimedia.org/wiki/Special:Redirect/file/I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_%2822413684936%29.jpg?width=560)
 
-*Figure: PNUD Brasil. (2015-10-23). Opening of the 2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(22413684936).jpg*
+*Figure: PNUD Brasil. (2015-10-23). Opening of the 2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(22413684936).jpg*
 
 ## Rules
 
@@ -16,8 +16,7 @@ Conceived by the Intertribal Committee (Terena brothers) and the Municipality of
 
 ![2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil)](https://commons.wikimedia.org/wiki/Special:Redirect/file/I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_%2822426232742%29.jpg?width=420)
 
-*Figure: PNUD Brasil. (2015-10-23). 2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(22426232742).jpg*
-
+*Figure: PNUD Brasil. (2015-10-23). 2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(22426232742).jpg*
 ## Sources
 - Cultural Survival. (n.d.). A gathering of nations: first ever World Indigenous Games held (Palmas 2015, events). Retrieved November 26, 2026, from https://www.culturalsurvival.org/publications/cultural-survival-quarterly/gathering-nations-first-ever-world-indigenous-games-held
 - LifeGate. (2015). Brazil hosts the first World Indigenous Games (Palmas, 23 Oct–1 Nov 2015). Retrieved November 26, 2026, from https://www.lifegate.com/brazil-first-world-indigenous-games-palmas-2015
@@ -26,8 +25,8 @@ Conceived by the Intertribal Committee (Terena brothers) and the Municipality of
 
 ### Figure Index
 
-- PNUD Brasil. (2015-10-23). *Opening of the 2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(22413684936).jpg (CC BY 2.0)
-- PNUD Brasil. (2015-10-23). *2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(22426232742).jpg (CC BY 2.0)
+- PNUD Brasil. (2015-10-23). *Opening of the 2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(22413684936).jpg (CC BY 2.0)
+- PNUD Brasil. (2015-10-23). *2015 World Indigenous Games in Palmas, Brazil (PNUD Brasil)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(22426232742).jpg (CC BY 2.0)
 
 ## Important Links
 

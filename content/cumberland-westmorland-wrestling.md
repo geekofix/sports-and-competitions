@@ -17,7 +17,6 @@ The North Country style is associated with a long Celtic tradition (similarities
 ![Backhold bout at Grasmere Sports, 1900](https://commons.wikimedia.org/wiki/Special:Redirect/file/Cumberland_Wrestling_at_the_Cumberland_Show_-_June_2017_%283%29_-_geograph.org.uk_-_5431346.jpg?width=420)
 
 *Figure: The Carlisle Kid. (2017-06-17). Backhold bout at Grasmere Sports, 1900 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Cumberland_Wrestling_at_the_Cumberland_Show_-_June_2017_(3)_-_geograph.org.uk_-_5431346.jpg*
-
 ## Sources
 - ResearchGate. (n.d.). The regular re-invention of sporting tradition: Cumberland & Westmorland wrestling c. 1800–2000. Retrieved November 26, 2026, from https://www.researchgate.net/publication/239579950
 - TraditionalSports.org. (n.d.). Catch-Hold (England). Retrieved November 26, 2026, from https://www.traditionalsports.org/traditional-sports/europe/catch-hold-england.html

@@ -17,7 +17,6 @@ Patented by Howard Wexler in 1974; Milton Bradley (Hasbro) published it; the 200
 ![A Connect 4 game in progress](https://commons.wikimedia.org/wiki/Special:Redirect/file/Connect_4_game.jpg?width=420)
 
 *Figure: Bubba73. (2025-07-02). A Connect 4 game in progress [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Connect_4_game.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Connect Four. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect_Four
 - Wikipedia.. (n.d.-b). Connect Four. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect_Four

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Four-man carry is a WEIO relay-style strength event: three carriers bear a fourth teammate on their shoulders/arms and race a set course; fastest team wins (WEIO, n.d.). It is one of the traditional WEIO events alongside the blanket toss and high kicks, with men's and women's teams. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
+Four-man carry is a WEIO relay-style strength event: three carriers bear a fourth teammate on their shoulders/arms and race a set course; fastest team wins (World Eskimo Indian Olympics [WEIO], n.d.). It is one of the traditional WEIO events alongside the blanket toss and high kicks, with men's and women's teams. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
 
 ![Four-man carry at the 2009 World Eskimo Indian Olympics, Fairbanks](https://commons.wikimedia.org/wiki/Special:Redirect/file/Four_Man_Carry,_2009_World_Eskimo_Indian_Olympics.jpg?width=560)
 
@@ -13,7 +13,6 @@ The carried athlete sits on the interlocked arms of three carriers; the team rac
 ## History
 
 The four-man carry mimics transporting a hunter or an elder across rough terrain and has been a WEIO event since the early decades of the games (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

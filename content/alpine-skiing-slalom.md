@@ -21,7 +21,6 @@ Under FIS rules, each athlete makes two runs; in the second run the top 30 start
 ## History
 
 Slalom has been on the Olympic program since 1936 and the FIS World Ski Championships since 1931. Its quick-turn character produced icons such as Sweden's Ingemar Stenmark, with 86 World Cup victories, Austria's Marcel Hirscher, who won eight consecutive overall World Cup titles from 2012 to 2019, and Italy's Alberto Tomba. On the women's side, the USA's Mikaela Shiffrin and Slovakia's Petra Vlhová have defined the modern era, with Shiffrin adding Olympic slalom gold at Milano-Cortina 2026 (FIS, n.d.-a; Olympics.com, n.d.).
-
 ## Sources
 
 - International Ski and Snowboard Federation. (n.d.-a). *Alpine skiing — World Cup and results*. Retrieved November 21, 2026, from https://www.fis-ski.com/

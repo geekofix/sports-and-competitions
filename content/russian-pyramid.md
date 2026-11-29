@@ -15,7 +15,6 @@ All pyramid games begin with the fifteen numbered white balls racked in a triang
 ## History
 
 Billiards reached Russia when Tsar Peter the Great brought a billiard table home from the Netherlands in 1705, and the game became a fixture of Russian aristocratic and merchant life (WPA Pool, n.d.). Russian pyramid in its modern form crystallized in the 19th and 20th centuries across the Russian Empire and the USSR, where it became the most popular cue sport, played in every city park and "culture house" (Wikipedia, n.d.-b). The International Pyramid Confederation brought pyramid under the WPA umbrella in 1998, and WPA World Pyramid Championships have been held since the late 1990s (WPA Pool, n.d.). Retired icons include Evgeny Stalev of Russia (born 1979 in Lytkarino), WPA world pyramid champion in 1999 and 2000, and Yaroslav Vynokur of Ukraine, WPA world champion in 2003 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Russian pyramid — 12x6 ft table, 67-68 mm balls ~255 g, corner pockets 3-4 mm and side pockets 12-18 mm wider than ball; free/dynamic/combined/classical variants; first to 8 balls wins; no called shots; massé and jump shots banned*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Russian_pyramid

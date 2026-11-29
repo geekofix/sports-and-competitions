@@ -4,7 +4,7 @@ Chajledab is a javelin-like throwing game of indigenous Mexico, contested at the
 
 ![2015 World Indigenous Games in Palmas, Brazil — chajledab on the throwing programme](https://commons.wikimedia.org/wiki/Special:Redirect/file/I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_%2821724137034%29.jpg?width=560)
 
-*Figure: PNUD Brasil. (2015-10-20). 2015 World Indigenous Games in Palmas, Brazil — chajledab on the throwing programme [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(21724137034).jpg*
+*Figure: PNUD Brasil. (2015-10-20). 2015 World Indigenous Games in Palmas, Brazil — chajledab on the throwing programme [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(21724137034).jpg*
 
 ## Rules
 
@@ -13,7 +13,6 @@ At indigenous-games tournaments the javelin throw is run like a target/distance 
 ## History
 
 Throwing games (dardo/jabalina) are documented among Mesoamerican peoples from pre-Columbian times (the atlatl tradition) and were kept alive in indigenous communities; the AJDATY association of Yucatán has promoted chajledab alongside pok-ta-pok exhibitions (e.g. at the Tocati festival in Italy, 2011) since the 2010s; it was on the 2015 World Indigenous Games programme in Palmas (Wikipedia, n.d.).
-
 ## Sources
 - eturbonews. (2017). World Indigenous Games — spear throwing among the 2015 programme. Retrieved November 26, 2026, from https://eturbonews.com/world-indigenous-games-will-take-place-brazil-next-year/
 - Journal of Sport for Development. (2023). Chaaj, pok-ta-pok and chajchaay: rubber ballgames and throwing games from Middle America. Retrieved November 26, 2026, from https://jsfd.org/2023/09/13/chaaj-pok-ta-pok-and-chajchaay-rubber-ballgames-from-middle-america-to-the-world/
@@ -21,7 +20,7 @@ Throwing games (dardo/jabalina) are documented among Mesoamerican peoples from p
 
 ### Figure Index
 
-- PNUD Brasil. (2015-10-20). *2015 World Indigenous Games in Palmas, Brazil — chajledab on the throwing programme* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(21724137034).jpg (CC BY 2.0)
+- PNUD Brasil. (2015-10-20). *2015 World Indigenous Games in Palmas, Brazil — chajledab on the throwing programme* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(21724137034).jpg (CC BY 2.0)
 
 ## Important Links
 

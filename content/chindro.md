@@ -13,7 +13,6 @@ A court of squares (typically 6–8 in a row, sometimes with side branches) is d
 ## History
 
 Hopscotch-type games are ancient in the subcontinent and reflect concepts of land division and ownership; the Bengali ekka-dokka, the Nepali dhyakki and the Rajasthani variants are closely related. Chindro/stapoo remains a standard schoolyard game across South Asia, played with a flat stone or a broken pottery shard (guti).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). Bengali traditional games. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bengali_traditional_games

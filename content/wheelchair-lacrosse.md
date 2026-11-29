@@ -15,7 +15,6 @@ Game mechanics and penalties closely follow men's field/box lacrosse; adaptation
 ## History
 
 Wheelchair lacrosse started in 2009 in the United States; WLUSA held its first clinic in 2010 and now has more than a dozen programs nationwide; USA Lacrosse and WLUSA jointly standardized the rules so mainstream lacrosse officials can officiate (USA Lacrosse, n.d.).
-
 ## Sources
 
 - USA Lacrosse. (n.d.). *Wheelchair Lacrosse — rules and adaptive lacrosse programme*. Retrieved November 28, 2026, from https://www.usalacrosse.com/game/wheelchair-lacrosse

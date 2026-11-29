@@ -19,7 +19,6 @@ Skullgirls began as a fan — indie project funded via crowdfunding — launched
 ![Skullgirls soundtrack album cover (cropped)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Skullgirls_The_Complete_Soundtrack_album_cover_%28cropped%29.png?width=420)
 
 *Figure: Brady Hartel and Alex Ahad. (2017). Skullgirls soundtrack album cover (cropped) [Illustration]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Skullgirls_The_Complete_Soundtrack_album_cover_(cropped).png*
-
 ## Sources
 
 - Lab Zero Games. (n.d.) *Skullgirls 2nd Encore — competitive scene, EVO*. Retrieved November 27, 2026, from https://skullgirls.com/

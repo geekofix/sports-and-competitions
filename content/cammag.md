@@ -19,7 +19,6 @@ Because there is no standardized rulebook — the game is famously said to have 
 ## History
 
 Cammag is the Manx descendant of the Gaelic stick-and-ball games; the Manx word *cammag*, like Scottish Gaelic *camanachd* and Irish *camán*, derives from the Gaelic root *cam*, "bent". The sport may have been introduced to the Isle of Man by Irish missionaries in the fifth century, and the earliest written record dates to 1760, when three men and a boy were brought before the church court for playing cammag on a Sunday. Press references begin in 1843, when the *Manx Sun* reported an attempt to ban the game within towns, with further complaints in 1846, 1851, 1869, 1871 and 1884; on 14 March 1885 the *Isle of Man Times* reported that the "ancient game of Cammag" had been revived at Mooragh, Ramsey, and the Ramsey Cammag Club was formed that December. Cammag was gradually supplanted by hockey in the early 20th century, but revival matches were played in 1937 for the Aeglagh Vannin Hollantide festivities, a camogie exhibition took place in Noble's Park, Douglas, in July 1938 during the Celtic Congress, and a composite shinty–hurling international was played at Port-e-Chee in 1979 (Wikipedia, n.d.; Manx Hockey Association, 2015). Today the annual St John's match keeps the custom alive as one of the island's two great ancient traditions alongside Hunt the Wren Day (BBC News, n.d.).
-
 ## Sources
 
 - BBC News. (n.d.). *Isle of Man's festive sport "with no rules" returns to St John's*. Retrieved November 22, 2026, from https://www.bbc.co.uk/news/articles/clyk6dlrygdo

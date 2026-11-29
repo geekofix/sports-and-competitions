@@ -13,7 +13,6 @@ The mark-out rule applies: the rider's spurs must be above the horse's shoulders
 ## History
 
 Saddle bronc riding is the oldest formal rodeo event, derived from the bronc riding of working cowboys in the American West; the Rodeo Cowboys Association standardized it in the 1930s (Wikipedia, n.d.).
-
 ## Sources
 
 - PRCA. (n.d.). *PRCA Rule Book 2026 — saddle bronc riding rules*. Retrieved November 28, 2026, from https://www.prorodeo.org/

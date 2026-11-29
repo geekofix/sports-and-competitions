@@ -19,7 +19,6 @@ Dressage derives from classical cavalry training: the Greek Xenophon wrote the f
 ![Isabell Werth, the most decorated equestrian Olympian of all time](https://commons.wikimedia.org/wiki/Special:Redirect/file/Isabell_Werth,_2018_%28DSC_5681_cropped%29.jpg?width=360)
 
 *Figure: Zquid. (2018, December 1). Isabell Werth, 2018 (DSC 5681 cropped) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Isabell_Werth,_2018_%28DSC_5681_cropped%29.jpg*
-
 ## Sources
 
 - Fédération Equestre Internationale. (n.d.-a). *Dressage rules and competition regulations*. Retrieved November 22, 2026, from https://www.inside.fei.org/fei/disc/dressage/rules

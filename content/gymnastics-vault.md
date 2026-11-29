@@ -23,7 +23,6 @@ Vaulting evolved from the 19th-century vaulting horse — used at the first Olym
 ![Oksana Chusovitina of Uzbekistan, who competed at eight Olympic Games from 1992 to 2024, on vault in 2011](https://commons.wikimedia.org/wiki/Special:Redirect/file/Oksana_Chusovitina_%28vault%29_04-2011.JPG?width=420)
 
 *Figure: Zelda F. Scott. (2011, April 9). Oksana Chusovitina of Uzbekistan, who competed at eight Olympic Games from 1992 to 2024, on vault in 2011 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Oksana_Chusovitina_%28vault%29_04-2011.JPG*
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Code of Points 2025–2028 (MAG and WAG) — D-score + E-score, element tables, judging*. Retrieved November 25, 2026, from https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20MAG%20Code%20of%20Points%202025-2028.pdf

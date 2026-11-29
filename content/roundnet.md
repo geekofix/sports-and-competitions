@@ -15,7 +15,6 @@ Roundnet is played 2v2 (3v3 variants exist) around a round net about 3 ft (0.9 m
 ## History
 
 Jeff Knurek invented roundnet in 1989 in Hawaii but did not patent it; the game briefly sold in the 1980s and then faded until Chris Ruder bought the product and trademark rights in 2008, founding Spikeball Inc. in Chicago in 2007 with $100,000 of seed money from him and five friends (Wikipedia, n.d.-b). Ruder appeared on ABC's Shark Tank in 2014, retail chains picked up the game, the company sold its millionth net in fall 2017, and the Spikeball Roundnet Association launched a ranking system in 2016 with the first college national championship in 2017 at Clemson (Wikipedia, n.d.-b). The first Roundnet World Championship was planned for Belgium in September 2020, postponed to 2021 because of COVID-19, and held in Houthalen in September 2021; it has run annually since 2019 (Wikipedia, n.d.-a). The International Roundnet Federation now counts 44 nations (24 in Europe, 9 in the Americas, 7 in Asia, 2 in Africa, 1 in Oceania as of July 2025) (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Spikeball. (n.d.). *How to play Spikeball/Roundnet — official rules: 2v2 around a 3-ft net, 15-ft serving circle, serve onto the net, three hits maximum per possession, possession flips on net contact, rim/double-bounce/ground faults, rally scoring to 21, win by two, rotation every five points, 360° play*. Retrieved November 23, 2026, from https://www.spikeball.com/pages/spikeball-rules-how-to-play

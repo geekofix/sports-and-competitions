@@ -15,7 +15,6 @@ Amateur kickboxing is regulated by the WAKO Rules, published by WAKO and binding
 ## History
 
 Kickboxing as a sport was born around 1959 in Japan, where promoter Osamu Noguchi combined karate with Muay Thai techniques and staged the first bouts in Tokyo in the early 1960s (Wikipedia, n.d.-a). The sport spread to Europe in the late 1960s and 1970s, where the World Association of Kickboxing Organizations (WAKO) was founded in the late 1970s — with Georg Brückner among its co-founders and Ennio Falsoni instrumental in its development — and the first WAKO World Championships were held in West Berlin in 1978 (Wikipedia, n.d.-b). The professional side exploded with K-1, founded in Japan in 1993, and later GLORY (2012) and ONE Championship, while amateur WAKO grew into the Olympic-recognized world body, gaining full IOC recognition in 2021 and a place at The World Games (Wikipedia, n.d.-b; WAKO, n.d.-a). Icons of the sport include the Japanese pioneers Masato and Tenshin Nasukawa, the Thai legend Buakaw Banchamek, and the Dutch heavyweight Semmy Schilt; on the women's side, France's Elsa Capell won the WKA amateur world title in 2007 and stars such as Jorina Baars have headlined the professional scene (Wikipedia, n.d.-b).
-
 ## Sources
 
 - The World Games. (n.d.). *Kickboxing at The World Games*. Retrieved November 22, 2026, from https://theworldgames.org/

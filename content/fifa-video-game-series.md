@@ -19,7 +19,6 @@ FIFA's esport began with the FIFA Interactive World Cup (2004–2015), replaced 
 ![FC 25 logo (white variant)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Fc-25-logo.png?width=640)
 
 *Figure: Unknown authorUnknown author. (2024-04-30). FC 25 logo (white variant) [Logo]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Fc-25-logo.png*
-
 ## Sources
 
 - EA Sports. (n.d.) *FIFAe World Cup / Club World Cup — formats and 2026 calendar on EA SPORTS FC*. Retrieved November 27, 2026, from https://www.ea.com/games/ea-sports-fc/fifae

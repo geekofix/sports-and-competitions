@@ -31,7 +31,6 @@ Javelin throwing is one of the oldest athletic contests, part of the ancient Gre
 ![Barbora Špotáková of the Czech Republic, javelin throw world record holder (72.28 m, Stuttgart 2008), pictured in 2014](https://commons.wikimedia.org/wiki/Special:Redirect/file/Barbora_%C5%A0pot%C3%A1kov%C3%A1_2014.JPG?width=440)
 
 *Figure: Sedlecký, D. (2014, June 7). Barbora Špotáková of the Czech Republic, javelin throw world record holder (72.28 m, Stuttgart 2008), pictured in 2014 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Barbora_%C5%A0pot%C3%A1kov%C3%A1_2014.JPG*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

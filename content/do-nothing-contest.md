@@ -18,8 +18,6 @@ Contestants sit on chairs in a public space and must do nothing for 90 minutes: 
 ## History
 
 Woopsyang organized the first Space-Out Competition in Seoul in 2014 with 36 participants, and it quickly became an international media phenomenon because it inverted the logic of achievement culture: the prize was doing nothing at all (BBC Newsround, 2020). The format spread within a few years to other cities — editions were held in Tokyo in 2023 and in Hong Kong in 2024, each organized with local artists — and the contest has been covered by outlets such as the BBC, The Independent and the Times of India, which describe it both as performance art and as a meditation on modern stress (The Independent, 2024; Times of India, 2024). Recent Seoul editions drew more than 100 contestants each; the 2025 winner was Byung-jin Park and the 2026 winner was Kwon So-a (The Independent, 2024).
-
-
 ## Sources
 
 - BBC Newsround. (2020). *What is the Space-Out Competition?* Retrieved November 22, 2026, from https://www.bbc.co.uk/newsround/articles/cd115d12v8no

@@ -15,7 +15,6 @@ The court is 52 ft × 6 ft (about 15.85 × 1.83 m) with a 6 ft 6 in shooting are
 ## History
 
 Shuffleboard's ancestors are the Tudor-era English games shovillabourde and shove-groat — Henry VIII was an enthusiastic player — while shove-groat was banned by the 1541 Unlawful Games Act and shove ha'penny survived into the modern era (Wikipedia, n.d.). Dutch immigrants carried the game to New York in the 17th century, and in 1913 deck shuffleboard was laid out ashore at the Lyndhurst Hotel in Daytona Beach, Florida, by Robert Ball, from where it spread with the winter tourist trade to resorts across the United States (Wikipedia, n.d.). The St. Petersburg Shuffleboard Club was founded in 1924 and by 1939 the city boasted 116 courts at the height of the boom; the National Shuffleboard Association and, in 1979 in St. Petersburg, the International Shuffleboard Association were founded, and ISA world championships have been held annually since, including Hohenroda 2010 and 2025 (Wikipedia, n.d.; ISA, n.d.; NSA, n.d.).
-
 ## Sources
 
 - ISA. (n.d.). *International Shuffleboard Association — founded 1979 St. Petersburg, Florida; official rules; world championships (42nd 2025 Hohenroda, Germany: women's singles Jessica Cegiela GER, men's singles Mark Malatt USA; 43rd 2027 Brazil); women's and men's singles and doubles*. Retrieved November 23, 2026, from https://world-shuffleboard.org/

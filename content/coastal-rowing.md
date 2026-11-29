@@ -15,7 +15,6 @@ Coastal rowing is governed by the World Rowing (FISA) competition regulations an
 ## History
 
 Organized coastal rowing began in the 1990s in France and Italy, where rowers raced along the coast in traditional fixed-seat boats, and the first international coastal regatta under the name World Rowing Challenge was held in 2006; in 2007 the event became the official World Rowing Coastal Championships (World Rowing, n.d.; Wikipedia, n.d.-b). The discipline grew rapidly in Mediterranean countries — Italy, France, Spain, Greece, Turkey — and in 2015 the World Rowing Congress voted to add coastal rowing to the senior World Rowing Championships program, which happened in 2026 when the coastal championships were staged in Qingdao, China, alongside the flat-water worlds for the first time (World Rowing, 2026). Beach sprint rowing, a shorter 500 m-ish beach-to-beach sprint format, was developed in parallel and debuted as a medal event at the 2024 Paris Olympics, run under the same World Rowing umbrella (World Rowing, n.d.; Wikipedia, n.d.-a). Milestones include the first medal ceremony at the 2024 Olympics in Paris and the record entries of crews such as the Italian and French quads that dominated the 2010s; no single iconic individual dominates the young sport, but the 2026 Qingdao double titles of the USA men's pair and the Finnish mixed pair mark the current elite (World Rowing, 2026).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Coastal rowing*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Coastal_rowing

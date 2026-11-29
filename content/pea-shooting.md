@@ -16,8 +16,6 @@ The rules of the World Pea Shooting Championship are set by the Witcham Events C
 ## History
 
 The championship was created in 1971 by John Tyson, the village schoolmaster of Witcham, who is said to have caught pupils shooting peas at each other with peashooters and decided to put their skills to good use by holding a contest alongside the village fete to raise funds for the village hall (Atlas Obscura, n.d.). The event has been the central attraction of the fete ever since, and after Tyson's death in 2003 the Parish Council funded the John Tyson Shield, on which each champion's name is recorded. Notable champions include Rob Bresler of Haddenham, who won the men's title three years in a row — the BBC covered his 2014 victory — and three-times champion Ian Ashmeade, whose image was mounted on the sign of the local pub in 2018 (British Broadcasting Corporation, 2014). The 2020, 2021 and 2022 editions were cancelled due to the COVID-19 pandemic, and the championship returned on 8 July 2023 (Wikipedia, n.d.). The underlying pastime of pea shooting in England dates back centuries, when peashooters were common toys (Wikipedia, n.d.).
-
-
 ## Sources
 
 - Atlas Obscura. (n.d.). *World Pea Shooting Championship in Witcham*. Retrieved November 22, 2026, from https://www.atlasobscura.com/places/world-peashooting-championship

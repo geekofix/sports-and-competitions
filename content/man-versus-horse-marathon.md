@@ -19,7 +19,6 @@ Runners and mounted riders contest the same marked 35 km cross-country course; t
 ## History
 
 The race originated in 1980 when Gordon Green, landlord of the Neuadd Arms Hotel in Llanwrtyd Wells, bet that a horse could not beat a man over the long distance; the first Man versus Horse Marathon was run that year and has been held annually since (Wikipedia, n.d.). For decades horses dominated, until Huw Lobb became the first human to win in 2004; the event has since grown into an internationally known race with a full weekend of shorter sprint and fun races alongside the main marathon (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Man versus Horse Marathon*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Man_versus_Horse_Marathon

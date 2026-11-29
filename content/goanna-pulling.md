@@ -13,7 +13,6 @@ Two competitors lie prone facing each other on a pulling pad, propped on their a
 ## History
 
 The origins of goanna pulling are traced to 19th-century Australian bush and mining camps, where men informally tested neck and back strength in contests with a strap or belt (Oddity Central, n.d.; Wikipedia, n.d.). The first organized Australian National Goanna Pulling Championships were held in Wooli, New South Wales, in 1984–85, when the new sports ground was completed, and the event has run every October long weekend since, becoming the flagship festival of the small coastal town and attracting visitors from across Australia (Australian National Goanna Pulling Championships, n.d.; NSW Government, n.d.). By its 30th edition in 2015 the championships were firmly established on "Goanna Mountain" at the Wooli Sports Ground, and the event remains covered by regional and national media as one of Australia's most distinctive novelty sports — a pure human strength contest in which, as the organizers emphasize, no animal is ever used (Oddity Central, n.d.; Top End Sports, n.d.).
-
 ## Sources
 
 - Australian National Goanna Pulling Championships. (n.d.). *History and rules of the championships, Wooli NSW*. Retrieved November 22, 2026, from http://www.goannapulling.com.au/history.html

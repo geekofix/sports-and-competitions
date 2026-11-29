@@ -15,7 +15,6 @@ Under the WFTDA Rules of Flat Track Roller Derby (edition of 1 January 2025), a 
 ## History
 
 Roller derby originated in the United States in the 1930s as a endurance racing spectacle on banked tracks, televised in the 1960s–1970s, before the game was reimagined in 2001 in Austin, Texas, as a grassroots, women-led flat-track game; the Women's Flat Track Derby Association was founded in 2005 and grew to hundreds of leagues (Wikipedia, n.d.-a). The first Roller Derby World Cup was held in 2011 in Toronto, won by Team USA (Wikipedia, n.d.-a). Men's flat-track derby organized early through the Men's Derby Coalition, founded 2007 and renamed the Men's Roller Derby Association (MRDA), with the first MRDA Championship in 2010 (Wikipedia, n.d.-b). Since 2017 roller derby has also been part of the World Skate Games under World Skate, which published its own roller derby rulebook changes for January 2026 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - WFTDA. (n.d.). *The Rules of Flat Track Roller Derby, edition 1 January 2025 — two 30-minute periods, jams up to 2 minutes, five skaters per team (jammer, blockers, pivot), one point per opposing blocker passed after the initial trip, lead jammer and star pass, pack rules, 30-second penalties, mandatory protective gear, quad skates*. Retrieved November 23, 2026, from https://rules.wftda.com/

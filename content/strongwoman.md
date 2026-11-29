@@ -15,7 +15,6 @@ Women's feats of strength have a long circus and stage tradition — from the st
 ![Aneta Florczyk, four-time IFSA strongwoman world champion](https://commons.wikimedia.org/wiki/Special:Redirect/file/Aneta_Florczyk.JPG?width=480)
 
 *Figure: Artur Andrzej. (2009, June). Aneta Florczyk — World's Strongest Woman [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Aneta_Florczyk.JPG*
-
 ## Sources
 
 - Wikipedia. (n.d.). *Strongwoman — women's strongman division; circus strongwomen Charmion and Katie Sandwina; IFSA strongwoman worlds; weight classes and scaled loads*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Strongwoman

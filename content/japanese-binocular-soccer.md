@@ -18,8 +18,6 @@ The rules are deliberately simple: two teams play football under the ordinary La
 ## History
 
 Japanese binocular soccer was created around 2013–2014 as a segment on a Japanese television game show, in which contestants played football while wearing binoculars; the footage was uploaded online and went viral internationally in 2014, with English-language coverage by outlets such as The Roar bringing it to a global audience (The Roar, n.d.; Wikipedia, n.d.-b). Since then the format has been recreated by TV shows, YouTube channels and event organizers around the world as a comedy game, but it never developed into an organized sport with a governing body — it remains a game-show novelty (Wikipedia, n.d.-a).
-
-
 ## Sources
 
 - The Roar. (n.d.). *Japanese binocular soccer — the game where football is played wearing binoculars*. Retrieved November 22, 2026, from https://www.theroar.com.au/

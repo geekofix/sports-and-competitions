@@ -17,7 +17,6 @@ Sudoku was popularized by Nikoli in Japan from the 1980s (name from 'sūji wa do
 ![The World Sudoku Championship 2018 in Prague](https://commons.wikimedia.org/wiki/Special:Redirect/file/MS_v_sudoku_2018.jpg?width=420)
 
 *Figure: Jzverina. (2018-11-08). The World Sudoku Championship 2018 in Prague [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:MS_v_sudoku_2018.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Sudoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sudoku
 - Wikipedia.. (n.d.-b). Sudoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sudoku

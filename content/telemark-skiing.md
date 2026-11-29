@@ -25,7 +25,6 @@ Telemark appeared as a demonstration discipline at the Winter Olympics before th
 ![The statue of Sondre Norheim in Morgedal, Norway — the pioneer of the telemark turn in the 1860s](https://commons.wikimedia.org/wiki/Special:Redirect/file/Morgedal_-_Norheim-bauta.jpg?width=480)
 
 *Figure: Jan-Tore Egge. (2017, July 24). The statue of Sondre Norheim in Morgedal, Norway — the pioneer of the telemark turn in the 1860s [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Morgedal_-_Norheim-bauta.jpg*
-
 ## Sources
 
 - FIS. (n.d.-a). *Alpine skiing — discipline page: World Cup, World Championships, Olympic programme and rules*. Retrieved November 25, 2026, from https://www.fis-ski.com/discipline/alpine-skiing

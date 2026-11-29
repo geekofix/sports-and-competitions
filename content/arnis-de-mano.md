@@ -17,7 +17,6 @@ The name comes from the decorated gauntlets used in the Moro-warrior plays (moro
 ![Arnis de mano training weapons, 2005](https://commons.wikimedia.org/wiki/Special:Redirect/file/Eskrima-training-weapons.jpg?width=420)
 
 *Figure: Unknown author. (2005-04-06). Arnis de mano training weapons, 2005 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Eskrima-training-weapons.jpg*
-
 ## Sources
 - Martial Arts Culture and History. (n.d.). Arnis, Eskrima, Kali and Silat — where the terms come from (arinet de mano etymology). Retrieved November 26, 2026, from https://martialartscultureandhistory.com/en/arnis-eskrima-kali-and-silat-where-do-these-different-terminologies-come-from/
 - Wikipedia. (n.d.-a). Arnis. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Arnis

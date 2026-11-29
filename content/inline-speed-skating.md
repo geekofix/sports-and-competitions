@@ -15,7 +15,6 @@ Under the World Skate Speed Rulebook, track events are raced on a 200 m oval (mi
 ## History
 
 Organized inline speed skating began in the 1930s, with unofficial world championships from 1937 and the first official World Championships in 1966 under the international roller-skating federation that became part of World Skate in 2017 (Wikipedia, n.d.-b). Inline skates themselves date to John Joseph Merlin's demonstration in London in 1760, but racing on inlines became popular in the 1980s and 1990s, with events such as the Berlin Marathon — where Bart Swings set the 56:45 course record in 2022 — and the 24 Heures du Mans rollers drawing huge fields (Wikipedia, n.d.-b). The sport was demonstrated at the Buenos Aires 2018 Summer Youth Olympics (Wikipedia, n.d.-a). Colombia emerged as the powerhouse of the 2010s, winning 553 medals at world championships overall, and the World Skate Games, first held in 2017 in Nanjing and returning in 2026, gather all roller speed disciplines (Wikipedia, n.d.-b). Among the icons are Bart Swings of Belgium, marathon and track star, and the Colombian sprint dynasty around the world titles of the 2010s (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Inline speed skating*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Inline_speed_skating

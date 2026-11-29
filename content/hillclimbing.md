@@ -15,7 +15,6 @@ At each event, drivers take one or more timed runs — usually two to three — 
 ## History
 
 The first hillclimb is generally dated to 1898, when the Côte de la Turbie above Nice, France, hosted the first "course de côte" for automobiles, and the Pikes Peak International Hill Climb has been held since 1916 on the mountain road to the 4,302 m summit in Colorado (Wikipedia, n.d.-b). The European Hill Climb Championship has been awarded since 1957 and is run by the FIA with the Alliance of Organisers; the discipline's golden eras included factory efforts by Porsche, Ferrari and Abarth and appearances by Formula One drivers (FIA, n.d.-a; Wikipedia, n.d.-a). Among the sport's icons are Italy's Christian Merli, record winner of the European title whose Osella prototypes set course records across Europe, Spain's André Vilariño, European champion four times between 1989 and 1992, and Switzerland's Reto Meisel, multiple national champion with his own Mercedes-Benz-based cars (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Fédération Internationale de l'Automobile. (n.d.-a). *FIA European Hill Climb Championship — calendar, categories and regulations*. Retrieved November 22, 2026, from https://www.fia.com/european-hill-climb-championship

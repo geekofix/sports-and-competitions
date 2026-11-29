@@ -16,8 +16,6 @@ Omegaball is played on a circular field about 60 yards (roughly 68 m) in diamete
 ## History
 
 Omegaball was invented in the United States and first tested in 2020 in Oklahoma City, with the format refined so that three teams could attack and defend simultaneously without constant stoppages (Wikipedia, n.d.). The sport made its public debut in Irvine, California, on 10 March 2022, and the inaugural OmegaBall Championship was broadcast on Fox Sports 2 and ESPN8 (Wikipedia, n.d.). Since then, Omegaball has grown league play in the United States and internationally, with men's and women's teams competing and exhibition matches drawing former professional footballers (Wikipedia, n.d.).
-
-
 ## Sources
 
 - Omegaball. (n.d.). *Official rules and league information*. Retrieved November 22, 2026, from https://www.omegaball.com/

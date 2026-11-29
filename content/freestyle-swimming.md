@@ -27,7 +27,6 @@ Competitive swimming emerged in 19th-century Britain, where the National Swimmin
 ![Dawn Fraser of Australia, three-time Olympic 100 m freestyle champion (1956, 1960, 1964), pictured in 1960](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dawn_Fraser_1960b.jpg?width=420)
 
 *Figure: Ansa. (2020, February 8). Dawn Fraser of Australia, three-time Olympic 100 m freestyle champion (1956, 1960, 1964), pictured in 1960 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Dawn_Fraser_1960b.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Olympics — swimming programme, events and results since Athens 1896*. Retrieved November 25, 2026, from https://www.olympics.com/en/sports/swimming/

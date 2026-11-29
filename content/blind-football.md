@@ -17,7 +17,6 @@ A team fields four B1 outfield players plus one sighted (or partially sighted) g
 ## History
 
 Blind football developed in the 1920s–1930s in Europe and Latin America as a rehabilitation and leisure activity for blinded war veterans, and was first included in the Paralympic programme at Athens 2004. Brazil dominated the early Paralympic era, winning gold in 2004 (demonstration), 2008, 2012, 2016 and 2020 with stars such as Ricardinho and goal machine Jardel; China and Argentina were the other powers of the 2010s. France, bronze medalists in 2016, broke Brazil's run at a home Paris 2024 to win their first Paralympic gold in the sport (IBSA, n.d.-b). IBSA world championships (held regularly since 2010) crown world champions outside the Paralympic cycle, and the women's world championship has been held since the 2010s, with teams from Europe, Asia and South America competing (IBSA, n.d.-a).
-
 ## Sources
 
 - International Blind Sports Federation. (n.d.-a). *Football 5-a-side — rules and classifications*. Retrieved November 21, 2026, from https://www.ibsasports.org/

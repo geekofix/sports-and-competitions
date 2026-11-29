@@ -19,7 +19,6 @@ F2D combat was developed in the Soviet Union and Eastern Europe in the 1950s–6
 ![F2D combat models lined up at the 2013 world championships](https://commons.wikimedia.org/wiki/Special:Redirect/file/2013._%D0%A1%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D0%B8%D0%B0%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2_F2D_017.jpg?width=640)
 
 *Figure: Andrey Butko. (2013-05-03). F2D combat models lined up at the 2013 world championships [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/2013._%D0%A1%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D0%B8%D0%B0%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2_F2D_017.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *Sporting Code — Volume F2, class F2D combat*. Retrieved November 27, 2026, from https://www.fai.org/sites/default/files/document/file/SC4_volume_F2_ControlLine_2026_1.pdf

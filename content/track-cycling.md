@@ -15,7 +15,6 @@ UCI regulations define the velodrome — classically 250 m (tracks from 133 m to
 ## History
 
 The first track cycling world championships were held in Chicago in 1893, and the Union Cycliste Internationale was founded on 14 April 1900 in Paris by the national federations of Belgium, France, Italy, Switzerland and the United States (Wikipedia, n.d.-b). The sport boomed in the 1920s and 1930s with famous indoor six-day races at Madison Square Garden in New York and the Vélodrome d'Hiver in Paris, and track cycling has been on the Olympic programme at every Games except Stockholm 1912, with women's track events added at Seoul 1988 (Olympics, n.d.). Icons include Belgium's Eddy Merckx (b. 1945), who set the hour record twice (1972 and 1984) and dominated six-day racing; France's Jeannie Longo (b. 1958), a 13-time world champion and hour-record holder who retired in 2011; Britain's Sir Chris Hoy (b. 1976), winner of six Olympic gold medals, retired in 2013; Germany's Kristina Vogel (b. 1990), eleven-time world champion, retired after a 2018 training crash; and Australia's Anna Meares (b. 1983), 2004 Olympic sprint champion, retired in 2016 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Olympics. (n.d.). *Olympics — track cycling on the Olympic programme at every Games since 1896 except Stockholm 1912; women's track events since Seoul 1988; Paris 2024 champions incl. Ellesse Andrews (sprint, keirin)*. Retrieved November 23, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling-track

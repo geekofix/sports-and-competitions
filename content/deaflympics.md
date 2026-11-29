@@ -13,12 +13,11 @@ Competition follows the rules of the respective international federations; a def
 ## History
 
 The Games were called the International Games for the Deaf (1924–1965), World Games for the Deaf (1966–1999) and Deaflympics from 2001; the Winter Deaflympics began in 1949, and the 2021 Summer edition was postponed to 2022 in Caxias do Sul because of the pandemic (Wikipedia, n.d.-a).
-
 ## Sources
 
 - ICSD. (n.d.). *Deaflympics — official sport events Tokyo 2025 (21 sports, 223 events)*. Retrieved November 28, 2026, from https://www.deaflympics.com/
-- Wikipedia. (n.d.). *Deaflympics*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Deaflympics
 - Olympics.com. (2025). *Tokyo 2025 Deaflympics: preview, key facts and how to follow the action*. Retrieved November 28, 2026, from https://www.olympics.com/en/news/tokyo-2025-deaflympics-preview-key-facts-games
+- Wikipedia. (n.d.). *Deaflympics*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Deaflympics
 
 ## Important Links
 

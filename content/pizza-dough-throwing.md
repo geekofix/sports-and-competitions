@@ -16,8 +16,6 @@ Competitors perform a self-choreographed routine, typically two to three minutes
 ## History
 
 Spinning dough to stretch it is as old as pizza-making itself, but the performance art developed as entertainment in American pizzerias in the 1980s (Wikipedia, n.d.-a). Tony Gemignani began tossing dough at his brother's pizzeria in Castro Valley, California, in 1991, practicing with sewn-together beach towels, and between 1995 and 2007 he won eight world championships for pizza acrobatics, earning the nickname "the Michael Jordan of pizza throwing" (Wikipedia, n.d.-b). The World Pizza Championship in Salsomaggiore Terme near Parma, Italy, organized by the magazine Pizza e Pasta Italiana, has staged freestyle acrobatics since the 1990s alongside its culinary titles, and the World Pizza Games at the International Pizza Expo in Las Vegas run the largest American competitions (Wikipedia, n.d.-a). The sport remains a showcase discipline at pizza expos and championships worldwide, with routines now including multi-dough spins of four or more pizzas (Wikipedia, n.d.-a).
-
-
 ## Sources
 
 - International Pizza Expo. (n.d.). *World Pizza Games — dough tossing competitions*. Retrieved November 22, 2026, from https://www.internationalpizzaexpo.com/

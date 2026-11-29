@@ -23,7 +23,6 @@ Races are mass-start or interval-start, timed electronically; relay teams of fou
 Cross-country skiing was among the sports of the first Winter Paralympics at Örnsköldsvik, Sweden, in 1976, together with alpine skiing; the programme has grown from a handful of events to 20 medal events at Milano Cortina 2026, with sitting events added from the 1980s and visually impaired events with guides using factored times (Wikipedia, n.d.-a, n.d.-b).
 
 The United States' Oksana Masters — a dual-sport Paralympic medallist across summer and winter Games — became one of the most decorated winter Paralympians with 24 career medals after Milano Cortina 2026, while Canada's Brian McKeever won Paralympic gold as an athlete and later as a guide for visually impaired skiers (Wikipedia, n.d.-c).
-
 ## Sources
 
 - FIS. (n.d.). *FIS — cross-country skiing discipline: techniques and course rules also used in para cross-country*. Retrieved November 25, 2026, from https://www.fis-ski.com/discipline/cross-country-skiing

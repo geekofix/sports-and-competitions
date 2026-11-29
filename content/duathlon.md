@@ -15,7 +15,6 @@ Duathlon is played under the World Triathlon Competition Rules, the official rul
 ## History
 
 Duathlon developed in the 1980s when multisport athletes began dropping the swimming leg to create run–bike–run races, and the first World Duathlon Championships were held in 1990, with the American Kenny Souza taking the first men's world title and a women's world title awarded from the same first edition (Wikipedia, n.d.-a). The governing body, the International Triathlon Union, was founded in 1989 in The Hague under its first president Les McDonald of Canada — credited with bringing triathlon to the Olympic program at Sydney 2000 — and it renamed itself World Triathlon in 2020 (Wikipedia, n.d.-a). The long-distance world championship has been held since 1997, mostly jointly with Powerman Zofingen in Switzerland, billed as the toughest duathlon in the world (Wikipedia, n.d.-a). Icons of the sport include Belgium's Benny Vansteelant (1964–2007), winner of world, European and multiple Powerman long-distance titles; New Zealand's Erin Baker (born 23 May 1961 in Kaiapoi), the first ITU world champion of 1989 in triathlon, who also won the 1991 duathlon world title and paved the way for women in multisport; and Great Britain's Emma Pooley, four-time long-distance duathlon world champion from 2014 to 2017 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Duathlon*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Duathlon

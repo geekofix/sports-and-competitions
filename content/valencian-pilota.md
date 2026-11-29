@@ -23,7 +23,6 @@ Llargues, said to be the oldest form, is played only in regular streets with no 
 Pilota has been played in the streets of València for centuries — so much so that on 14 June 1391 the city council banned it inside the city walls, a date now commemorated annually as Pilota Day (Dia de la Pilota Valenciana) on 14 June (Wikipedia, n.d.-f; Wikipedia, n.d.-e).
 
 After the Confederación Española de Pelota Vasca was created in 1925 and the Valencian federation was folded into the Spanish body — whose Madrid-appointed presidents knew little of the hand-played game — a protest by former professional player Enrique Menéndez led to the independent Federació de Pilota Valenciana in 1984; among the most celebrated retired pilotaris are Genovés I, Juliet d'Alginet, Nel de Murla and Sarasol I (Wikipedia, n.d.-f; Wikipedia, n.d.-e).
-
 ## Sources
 
 - Federació de Pilota Valenciana. (n.d.-a). *Federació de Pilota Valenciana (FPV) — Valencian federation created in 1984 (decree of 5 December 1983); regulates the modalities, organises the competitions and promotes pilota valenciana; president Vicent Molines; 52 professional pilotaris and 17 trinquets with professional games*. Retrieved November 25, 2026, from https://fedpival.es/

@@ -15,8 +15,6 @@ The rider starts behind the start line and gallops along the 120 m course; at ea
 ## History
 
 Picking up objects from the ground at a gallop was a training exercise of the nomadic warriors of the Kazakh and Kyrgyz steppe, who used it to develop the balance, speed and one-handed skill needed in battle and in hunting, where a fallen enemy's belongings or spoils were picked up on the ride (World Ethnosport, n.d.-a). The game was also staged at weddings and festivals, where a rider who picked up jewelry could gift it to a chosen person as a gesture of goodwill (The Astana Times, 2024). Kumis alu became an international competition discipline when it was included in the programme of the first World Nomad Games in Cholpon-Ata, Kyrgyzstan, in 2014, and it has been contested at every edition since, including Astana 2024 and the 2026 games in Kyrgyzstan (Wikipedia, n.d.-b). The Tenge Ilu Federation of Kazakhstan has promoted the sport since the 2010s, and the International Tenge Ilu Federation was founded in June 2024 (The Astana Times, 2024).
-
-
 ## Sources
 
 - The Astana Times. (2024). *Tenge Ilu: traditional Kazakh equestrian sport*. Retrieved November 22, 2026, from https://astanatimes.com/2024/07/tenge-ilu-traditional-kazakh-equestrian-sport/

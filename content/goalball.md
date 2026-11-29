@@ -17,7 +17,6 @@ Under the IBSA Goalball Rules and Regulations 2025, a game consists of two 12-mi
 ## History
 
 Goalball was invented in 1946 by Hans Lorenzen of Germany — later a professor at the German Sport University Cologne — and Sepp Reindle of Austria, as a rehabilitation exercise for blinded World War II veterans, using a ball with bells and raised court lines; it evolved into a competitive game in the 1950s and 1960s, was demonstrated at the 1972 Heidelberg Paralympics and became a Paralympic sport at the 1976 Toronto Games (Wikipedia, n.d.-a). The first world championship was held in Vöcklamarkt, Austria, in 1978, and the IBSA Goalball Subcommittee — now part of the IBSA founded in 1981 — has organized the quadrennial World Championships ever since (IBSA, n.d.-b). Goalball was also played at the 2025 World Games in Chengdu (Wikipedia, n.d.-a). Among the icons of the sport are the long-dominant Northern European and North American teams — Finland, Sweden, Lithuania, Canada and the United States — with Brazil now the leading non-European power and China the 2026 world champion in both divisions (Inside the Games, n.d.; IBSA, n.d.-b).
-
 ## Sources
 
 - IBSA — International Blind Sports Federation. (n.d.-a). *Goalball Rules and Regulations 2025 and court layout*. Retrieved November 22, 2026, from https://ibsasport.org/sports/goalball/about/rules-and-downloads/

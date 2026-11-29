@@ -23,7 +23,6 @@ Teams carry 11 players — including a designated "King of the Ville" entertaine
 Jesse Cole founded the Savannah Bananas in 2016 in Savannah, Georgia, after buying a collegiate summer team (the Macon Bacon) and rebranding it with yellow uniforms, banana-themed entertainment and comedic in-game bits; the first exhibition game was played in 2018. The team went viral on social media in the early 2020s, sold out every game, and moved to full-time Banana Ball in 2023, playing at major league stadiums including loanDepot park and Nationals Park (Banana Ball, n.d.-a).
 
 The Banana Ball World Tour followed in 2024 and 2025, playing internationally, and the 2025 championship (before the league formalized) was won by the Party Animals, the Bananas' historic rivals. In 2026 the BBCL launched as a six-team league with the Banana Bowl as its championship game; the Texas Tailgaters won Banana Bowl I at Nationals Park on October 10, 2026. On the women's side, the Savannah Bananas organization has fielded women's exhibition teams, and the broader baseball world it parodies has seen the growth of women's professional baseball (e.g. the Women's Baseball World Cup) (Banana Ball, n.d.-b).
-
 ## Sources
 
 - Banana Ball. (n.d.-a). *Official rules of Banana Ball*. Retrieved November 21, 2026, from https://www.bananaball.com/rules/

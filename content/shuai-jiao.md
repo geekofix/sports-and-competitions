@@ -17,7 +17,6 @@ A shuai jiao bout takes place standing on the lei tai platform: the two wrestler
 ## History
 
 Jacket wrestling (jiaodi, jiaoli) is attested in China from the Zhou dynasty — the Classic of Rites describes contests — and Song-dynasty art shows wrestlers grappling; in the Qing court the Nei Wu Fu wrestlers, organised under masters such as Shan Pu Ying, codified the rules and trained the imperial guard (Wikipedia, n.d.). The six great Tianjin masters of the 1930s — Zhang Lianchen, Zhang Hongyu, Wang Wenhai, Shi Enfu, Ma Wenping and Wang Haizheng — are commemorated in a famous 1930 photograph; the modern sport name shuai jiao dates from 1928 and the first national championship was staged in 1935 (Wikipedia, n.d.). Five regional styles survive — Baoding's fast wrestling (kuai jiao), Beijing, Tianjin, Shanxi and Mongolian shuai jiao — and internationally the World Shuai Jiao Federation (a new world federation founded on 27 August 2019 by 26 national organisations) runs biennial world championships, with shuai jiao also showcased at the World Games (Wikipedia, n.d.; The World Games, n.d.).
-
 ## Sources
 
 - The World Games. (n.d.). *Shuai jiao at the World Games — traditional Chinese wrestling on the World Games programme; World Shuai Jiao Federation founded 27 August 2019 by 26 national organizations; World Shuai Jiao Games planned 16–18 October 2026; women's weight categories contested internationally*. Retrieved November 23, 2026, from https://theworldgames.org/

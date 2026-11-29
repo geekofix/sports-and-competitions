@@ -15,7 +15,6 @@ Ice speedway machines are 500 cc single-cylinder methanol-fuelled motorcycles wi
 ## History
 
 Ice speedway is generally credited to Staten Lorenz of Michigan, who in 1975 organized the first event in Huntsville, Alabama; the third event was held at Kent State University's hockey field house, where speedway rider Gary Densford — invited by his friend Bob Hetrick, who won that event — went on to promote the sport and found ICE (International Championship Events) (Wikipedia, n.d.-a). Studded tyres became mandatory in 1982: after the single-track "Ice Getter" came the dual-track "Kold Kutter", and in 1991 ICE mandated the "Silver Rockets" studs, which offered the best grip with the least ice wear (Wikipedia, n.d.-a). The FIM's individual world championship, running since 1966, was long dominated by the Soviet Union and later Russia; the sport's icons include Sweden's Per-Olof Serenius, with 22 Swedish championship titles, and Russia's Nikolai Krasnikov, seven-time world champion from 2005 to 2011 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Fédération Internationale de Motocyclisme. (n.d.). *FIM Ice Speedway World Championship — regulations, calendar and results*. Retrieved November 22, 2026, from https://www.fim-moto.com/

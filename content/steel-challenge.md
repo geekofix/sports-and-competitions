@@ -19,7 +19,6 @@ The competition was founded in 1981 by Mike Dalton and Mike Fichman; John Shaw w
 ![Competitors at the 2017 Georgia Steel Challenge State Championship](https://commons.wikimedia.org/wiki/Special:Redirect/file/2017_Georgia_Steel_Challenge_State_Championship.jpg?width=560)
 
 *Figure: Mark Lanfier. (2017-06-09). Competitors at the 2017 Georgia Steel Challenge State Championship [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/2017_Georgia_Steel_Challenge_State_Championship.jpg*
-
 ## Sources
 
 - SCSA. (n.d.-a) *Steel Challenge stages*. Retrieved November 27, 2026, from https://steelchallengestages.com/stages/

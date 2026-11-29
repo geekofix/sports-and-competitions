@@ -25,7 +25,6 @@ Until the 2020s the podium was dominated by Finland and Sweden — Marigold IceU
 ![Synchronized skating teams competing at the 2009 European Championships](https://commons.wikimedia.org/wiki/Special:Redirect/file/Synchronized_skating_teams_at_the_2009_European_Championships.jpg?width=420)
 
 *Figure: David W. Carmichael. (2009, January 25). Synchronized skating teams competing at the 2009 European Championships [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Synchronized_skating_teams_at_the_2009_European_Championships.jpg*
-
 ## Sources
 
 - International Skating Union. (n.d.-a). *ISU — International Skating Union; synchronized skating discipline, rules and regulations*. Retrieved November 25, 2026, from https://isu-skating.com/en/synchronized-skating/

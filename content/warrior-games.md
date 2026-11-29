@@ -15,7 +15,6 @@ Competitors are active-duty service members or veterans with wounds, illness or 
 ## History
 
 The first DoD Warrior Games were held in 2010 at the US Olympic Training Center in Colorado Springs after a visit by Prince Harry; editions followed annually in Colorado Springs and at military bases, with the 2026 Games in San Antonio (Wikipedia, n.d.).
-
 ## Sources
 
 - DoD Warrior Games. (n.d.). *Department of Defense Warrior Games*. Retrieved November 28, 2026, from https://www.warriorcare.org/

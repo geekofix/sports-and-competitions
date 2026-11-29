@@ -15,7 +15,6 @@ Under the FIVB rules for the 4x4 format, a team may register up to six players b
 ## History
 
 The 4x4 format was developed by the FIVB as a more social, squad-based version of beach volleyball and was showcased at the inaugural World Beach Games in Doha 2019, where the USA swept both titles; the women's final saw the Americans defeat Brazil and Canada take bronze, while in the men's final Qatar took silver behind the USA and Indonesia bronze (ANOC, n.d.). The 2021 World Beach Games in Bali were cancelled, and the 2027 edition in Da Nang, Vietnam, will again feature 4x4 alongside beach soccer, beach tennis, beach wrestling and other sand sports. On the women's side, the 2019 Doha tournament confirmed that 4x4 gives women's squads a larger on-court role than in 2x2, with six-player rosters rotating through four court spots (FIVB, n.d.-b).
-
 ## Sources
 
 - Association of National Olympic Committees. (n.d.). *World Beach Games — Doha 2019 and Da Nang 2027*. Retrieved November 21, 2026, from https://www.anocworldbeachgames.com/

@@ -19,7 +19,6 @@ The game's ancestor, cycle polo, was an unofficial demonstration sport at the 19
 ![Austria vs Hungary bike polo match at the Millenáris velodrome, Budapest, 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bike_Polo_AUT-HUN.jpg?width=480)
 
 *Figure: Hu Totya. (2008, April 20). Bike polo match Austria vs Hungary at the Millenáris velodrome, Budapest [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Bike_Polo_AUT-HUN.jpg*
-
 ## Sources
 
 - European Hardcourt Bike Polo Association. (n.d.). *EHBA — history and European scene*. Retrieved November 21, 2026, from https://www.europeanhardcourt.com/

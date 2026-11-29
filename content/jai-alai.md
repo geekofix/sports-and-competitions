@@ -13,7 +13,6 @@ In cesta punta, only right-handed players compete: the cesta is worn on the righ
 ## History
 
 Pelota vasca has been played in the Basque Country since the 13th century, originally with the palm of the hand (Wikipedia, n.d.-b). The cesta — a curved wicker basket — was invented in Guipúzcoa in the 1850s, and the name jai alai ("merry festival") was coined by the writer Serafín Baroja in 1875 (Wikipedia, n.d.-b). The first enclosed fronton with the modern dimensions was built in the late 19th century, and the game spread to Cuba, the Philippines and the United States, where the first professional fronton opened in Miami in 1926 and the great Dania Beach fronton in Florida on 23 December 1953 (Wikipedia, n.d.-b). The FIPV was founded in 1929 and has organized the Basque Pelota World Championships since 1952 (Fédération Internationale de Pelote Basque, n.d.). Women entered the professional game in the late 1980s with Becky Smith, the first female professional pelotari, who played her first match on a 33 m fronton on 22 May 2019 (Wikipedia, n.d.-b). Among the icons of the sport are the legendary cesta punta champions of the 20th century from the Basque Country and Florida, whose names fill the fronton halls of fame (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Fédération Internationale de Pelote Basque. (n.d.). *FIPV — Basque pelota disciplines, World Championships since 1952, 2026 edition in Argentina*. Retrieved November 22, 2026, from https://www.fipv.net/

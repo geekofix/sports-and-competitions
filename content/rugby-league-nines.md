@@ -15,8 +15,6 @@ Nines keeps the laws of 13-a-side rugby league with a set of exceptions: squads 
 ## History
 
 Short-sided rugby league grew out of Australian pre-season tournaments in the 1960s–1990s, when the ARL and later Super League organized sevens and nines events; nines became established in 1996 as a Super League-backed rival to sevens and was promoted during the Super League War (Rugby League Zone, n.d.; Wikipedia, n.d.-a). The Carnegie Floodlit Nines, founded in Leeds in 2005, became the biggest annual club nines tournament in England. The inaugural World Cup 9s in Sydney 2019 brought 12 nations to Parramatta's Bankwest Stadium; Australia beat New Zealand in the final (NRL, 2019; Wikipedia, n.d.-a). No further World Cup 9s has been held, but nines remains a staple of festivals, schools and corporate events worldwide (Wikipedia, n.d.-a).
-
-
 ## Sources
 
 - International Rugby League. (n.d.). *International Laws of the Game — modified formats including nines*. Retrieved November 23, 2026, from https://www.internationalrugbyleague.com/uploads/docs/International_Rugby_League_Laws_of_the_Game.pdf

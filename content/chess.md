@@ -19,7 +19,6 @@ Chess descends from the Indian game *chaturanga* (6th century AD) via the Persia
 ![Judit Polgár at the European Chess Team Championship, Warsaw 2013](https://commons.wikimedia.org/wiki/Special:Redirect/file/Judit_Polg%C3%A1r_2013.jpg?width=420)
 
 *Figure: Jahr, P. (2013, November 8). Judit Polgár 2013 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Judit_Polg%C3%A1r_2013.jpg*
-
 ## Sources
 
 - FIDE. (n.d.-a). *FIDE rating list — November 2026*. Retrieved November 22, 2026, from https://ratings.fide.com

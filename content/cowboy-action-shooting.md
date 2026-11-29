@@ -19,7 +19,6 @@ Cowboy action shooting originated in 1981 at the Coto de Caza Shooting Range in 
 ![Steel stage targets at a cowboy action shooting match](https://commons.wikimedia.org/wiki/Special:Redirect/file/Cowboy_Action_Shooting_-_stage_targets.JPG?width=640)
 
 *Figure: Kenneaal. (2012-06-30). Steel stage targets at a cowboy action shooting match [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Cowboy_Action_Shooting_-_stage_targets.JPG*
-
 ## Sources
 
 - SASS. (n.d.) *Handbooks & rules*. Retrieved November 27, 2026, from https://sassnet.com/the-shooting/cowboy-action-shooting/handbooks-rules

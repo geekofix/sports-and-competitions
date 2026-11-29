@@ -13,7 +13,6 @@ Played on a rectangular sand pitch with goals at each end, using field-hockey-st
 ## History
 
 Desert hockey at the Nomads Festival documents how field-hockey-like stick games spread along trans-Saharan routes; the Moussem des Nomades near M'Hamid el Ghizlane gathers nomadic tribes each spring for games, music and trade (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Moussem des Nomades / sand hockey of southern Morocco*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sand_hockey

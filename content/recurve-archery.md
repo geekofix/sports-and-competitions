@@ -15,7 +15,6 @@ Olympic-format recurve competition at 70 meters uses a 122 cm five-color target 
 ## History
 
 The recurve design descends from Asian horse archery, refined especially in Korea, and the 20th century brought take-down bows of laminated wood, fiberglass and carbon with aluminum-carbon arrows, making the competitive bow a precision instrument (Wikipedia, n.d.). The FITA was founded in 1931, defined the Olympic format, and recurve archery appeared at the Games of 1900, 1904, 1908 and 1920 before a 52-year hiatus and a continuous return since Munich 1972, with team events added in Seoul 1988 (Wikipedia, n.d.). South Korea's women have set the standard: Kim Soo-nyung won four Olympic medals including the 1992 individual gold, Park Sung-hyun took gold in Athens 2004, and An San became the first archer to win three golds at one Games in Tokyo 2020; on the men's side, the American Brady Ellison collected three Olympic team medals and the 2016 individual bronze (Wikipedia, n.d.). World Championships have run since 1931 and the Archery World Cup circuit since 2006 (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *World Archery — FITA founded 1931, renamed World Archery 2011; current champions table (recurve men Kim Woo-jin, women Lim Si-hyeon); 2026 Archery World Cup 20th edition 7 April–13 September; Lim Si-hyeon Paris 2024 triple gold, WR 694; An San Tokyo 2020 triple gold; Kim Soo-nyung 4 Olympic medals; Brady Ellison*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/World_Archery

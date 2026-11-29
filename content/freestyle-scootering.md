@@ -19,7 +19,6 @@ Freestyle scootering exploded in the 2000s–2010s via X Games and YouTube cultu
 ![Scootering at the World Skate Games 2022 (second angle)](https://commons.wikimedia.org/wiki/Special:Redirect/file/World_Skate_Games_2022_Scootering.jpg?width=640)
 
 *Figure: GCBA. (2022-11-02). Scootering at the World Skate Games 2022 (second angle) [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:World_Skate_Games_2022_Scootering.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Scooter (kick scooter) — freestyle scootering history, World Scooter Championship, WSG 2022*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Scooter

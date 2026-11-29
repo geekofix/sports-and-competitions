@@ -17,7 +17,6 @@ Two-man crosscut saws were the tool of Basque forestry for centuries; competitiv
 ![Soldiers at a long-saw team event](https://commons.wikimedia.org/wiki/Special:Redirect/file/Defense.gov_photo_essay_100421-D-8594F-057.jpg?width=420)
 
 *Figure: Benjamin Faske. (Taken on 2). Soldiers at a long-saw team event [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100421-D-8594F-057.jpg*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.-a). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports

@@ -29,14 +29,13 @@ Legends include Jim Shoulders (16 world championships), Ty Murray (seven all-aro
 ![A barrel racing cowgirl turning a barrel at speed in the arena](https://commons.wikimedia.org/wiki/Special:Redirect/file/Barrel_Racing_Cowgirl_%2816024312157%29.jpg?width=480)
 
 *Figure: micadew. (2012, October 14). A barrel racing cowgirl turning the first barrel at speed [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Barrel_Racing_Cowgirl_(16024312157).jpg*
-
 ## Sources
 
 - PRCA. (2025). *2025 Wrangler National Finals Rodeo results — all-around Stetson Wright ($817,088), bareback Rocker Steiner, saddle bronc Statler Wright, steer wrestling Tucker Allen, tie-down Riley Webb, team roping Ward/Long, bull riding Stetson Wright; Top Gun Tristin Gray $295,655*. Retrieved November 26, 2026, from https://prorodeo.com/result/2025/2025-wrangler-national-finals-rodeo/16655
-- WPRA. (2025). *Kassie Mowry 2025 WPRA world champion barrel racing; NFR 2025 winning runs*. Retrieved November 26, 2026, from https://wpra.com/nfr-2025-winning-runs/
 - Wikipedia. (n.d.-a). *Professional Rodeo Cowboys Association — founded 1936 Cowboys' Turtle Association, RCA 1945, PRCA 1975; seven events; 8-second rides; top-15 NFR qualification*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Professional_Rodeo_Cowboys_Association
 - Wikipedia. (n.d.-b). *National Finals Rodeo — since 1959, Thomas & Mack Center Las Vegas, contract through 2035 ($264M), ten rounds, world champions and averages*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/National_Finals_Rodeo
 - Wikipedia. (n.d.-c). *ProRodeo Hall of Fame — Shoulders, Murray, Gay, Brazile, Frost, James, steers and bulls Steamboat, Midnight, War Paint, Bodacious, Red Rock*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ProRodeo_Hall_of_Fame
+- WPRA. (2025). *Kassie Mowry 2025 WPRA world champion barrel racing; NFR 2025 winning runs*. Retrieved November 26, 2026, from https://wpra.com/nfr-2025-winning-runs/
 
 ### Figure Index
 

@@ -13,7 +13,6 @@ Under the official rules, the server stands in the service zone between the shor
 ## History
 
 Racquetball was invented in 1949–50 by Joseph Sobek, a tennis professional and handball player in Greenwich, Connecticut, who combined the rules of squash and paddleball and originally called the game "paddle rackets" before working with a sporting-goods manufacturer on a short racquet and a lively hollow rubber ball (Wikipedia, n.d.-a). The sport boomed in American fitness clubs in the 1970s — by the early 1980s more than ten million Americans were estimated to play — and the International Amateur Racquetball Federation was founded in 1968 in Memphis, becoming today's IRF (Wikipedia, n.d.-a). World championships have run since 1981, and the modern era has been defined by icons such as Rocky Carson of the USA, holder of a record five men's world singles titles, Mexico's Paola Longoria, dominant women's champion for nearly two decades, the Australian all-rounder Heather McKay, and professionals Sudsy Monchik and Michelle Gould (Wikipedia, n.d.-a).
-
 ## Sources
 
 - IRF. (n.d.). *World Championships — IRF founded 1979 with 13 national federations; first event 1981 World Games; biennial since 1984; 2026 Temuco, Chile results*. Retrieved November 23, 2026, from https://www.internationalracquetball.com/world-championships/

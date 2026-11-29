@@ -17,7 +17,6 @@ Mongol horsemanship and racing go back over two millennia — Chinese sources re
 ![Young Naadam horse racers with their horses, Mongolia 2010](https://commons.wikimedia.org/wiki/Special:Redirect/file/Young_Naadam_Horse_Racers_in_Mongolia_-_2010.jpg?width=480)
 
 *Figure: FischerFotos. (2010-07-09). Young Naadam horse racers with their horses, Mongolia 2010 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Young_Naadam_Horse_Racers_in_Mongolia_-_2010.jpg*
-
 ## Sources
 
 - Dream Mongolia. (n.d.). Naadam Festival: horse racing, wrestling & archery. Retrieved November 26, 2026, from https://dreammongolia.com/events-festivals-in-mongolia/summer-festivals-in-mongolia/naadam-festival/

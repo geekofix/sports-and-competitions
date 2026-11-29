@@ -15,7 +15,6 @@ Bouts are fought in a square ring of about six metres over five rounds of three 
 ## History
 
 The art descends from the hand-to-hand combat systems of the Khmer Empire, depicted in the bas-reliefs of Angkor Wat, the Bayon and Ta Prohm from the 9th–12th centuries; its ancestor is usually identified as the older Bokator (Wikipedia, n.d.-a). In the early 20th century the French colonial administration codified the local traditions into a ring sport with gloves, timed rounds and weight divisions — King Sisowath Monivong ordered the switch to western boxing gloves in the 1930s — giving birth to Pradal Serey. The sport was banned and nearly extinguished under the Khmer Rouge, which executed many boxers, and revived from the 1980s under surviving fighters; in 2001 the government adopted the name Kun Khmer to assert the art's Khmer identity, a dispute that flared again at the 2023 SEA Games when Thai athletes boycotted over the name (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Khmer Boxing Phnom Penh. (n.d.). *Kun Khmer: rules and rituals — ring, five three-minute rounds, clinch, scoring, Cambodian Boxing Federation*. Retrieved November 23, 2026, from https://khmerboxingphnompenh.com/guides/kun-khmer-rules-rounds-and-rituals/

@@ -12,7 +12,7 @@ At the 2026 UCI Track Cycling World Championships in Shanghai, 14–18 October 2
 
 ## Rules
 
-Under UCI Regulations Part 3, the sprint begins with a 200 m flying time trial that seeds the riders; the top 16 or 32 then race head-to-head in best-of-three matches over three laps, with lane draws decided by lot, and the winner of two races advances; a third-place race is held at major championships (UCI, n.d.-b). There is no pacing assistance, and the contact rules of track racing apply (UCI, n.d.-b).
+Under UCI Regulations Part 3, the sprint begins with a 200 m flying time trial that seeds the riders; the top 16 or 32 then race head-to-head in best-of-three matches over three laps, with lane draws decided by lot, and the winner of two races advances; a third-place race is held at major championships (Union Cycliste Internationale [UCI], n.d.-b). There is no pacing assistance, and the contact rules of track racing apply (UCI, n.d.-b).
 
 Equipment follows the track rules — fixed-gear bike, no brakes, minimum 6.8 kg, sprinters use aerodynamic bars and disc wheels, helmet mandatory; men and women compete in separate classifications, with junior and under-23 events at the World Championships (UCI, n.d.-b; Wikipedia, n.d.-a).
 
@@ -25,7 +25,6 @@ On the men's side, France's Mickaël Bourgain and the Netherlands' Theo Bos set 
 ![Victoria Pendleton of Great Britain, 2012 Olympic individual sprint champion, at the London 2012 Olympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Victoria_Pendleton_London_2012.jpg?width=520)
 
 *Figure: Robbie Dale. (2012, August 2). Victoria Pendleton of Great Britain, 2012 Olympic individual sprint champion, at the London 2012 Olympics [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Victoria_Pendleton_London_2012.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Track cycling results — Paris 2024 Olympic Games*. Retrieved November 25, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling-track

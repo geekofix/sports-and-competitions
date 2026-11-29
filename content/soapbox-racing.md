@@ -19,7 +19,6 @@ Soapbox derbies date to the 1930s — the first "soapbox derby" was held in Dayt
 ![Red Bull Soapbox Race 2017 at Alexandra Palace — carts racing downhill](https://commons.wikimedia.org/wiki/Special:Redirect/file/Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835790393181%29.jpg?width=640)
 
 *Figure: Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom. (2017-07-09 13:29). Red Bull Soapbox Race 2017 at Alexandra Palace — carts racing downhill [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835790393181%29.jpg*
-
 ## Sources
 
 - Red Bull. (2017) *Red Bull Soapbox Race 2017 — Alexandra Palace, London*. Retrieved November 27, 2026, from https://www.redbull.com/

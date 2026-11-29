@@ -13,7 +13,6 @@ Sheepshead is a three- or five-player American trick-taking/melding game with a 
 ## History
 
 Sheepshead came to America with German immigrants (Pennsylvania Dutch) in the 18th century and dominated in the 19th century (Wisconsin especially today); the 'Gradma Hand' photo shows a perfect hand (Wikipedia, n.d.-a).
-
 ## Sources
 - Pagat.com.. (n.d.). Sheepshead. Retrieved November 26, 2026, from https://www.pagat.com/sheepshead/
 - Wikipedia.. (n.d.-a). Sheepshead (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sheepshead_(card_game)

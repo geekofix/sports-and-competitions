@@ -13,7 +13,6 @@ Two groups face each other and alternate clapping/chanting verses; the opposing 
 ## History
 
 The asafo companies of the Fante people date back centuries as town defence and mutual-aid societies; their atwele clapping contests remain a living tradition (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Asafo companies (Fante) and atwele*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Asafo_companies

@@ -15,7 +15,6 @@ A regulation table is about 120 × 68 cm (tournament tables 34–36 in high), wi
 ## History
 
 The game's ancestor is the 19th-century parlor pastime of pushing coins on a table; the first foosball patent was filed in 1922 by Harold Searles Thornton in England, and the name foosball comes from the German *Tischfußball* (table football) (Wikipedia, n.d.-a). The game peaked in American bars in the 1970s after being brought to the US in the 1950s, and artist Maurizio Cattelan's 2001 work *Stadium* — a 7-metre foosball table with miniature players — became a famous art-world statement (Wikipedia, n.d.-b). Organized play revived with the WFT/IFP US world championships from 1974 in Denver (Tornado tables, biennial since 2015) and the founding of the ITSF in 2002 in Nantes, which unified the international calendar (ITSF, n.d.).
-
 ## Sources
 
 - ITSF. (n.d.). *International Table Soccer Federation — founded 2002, HQ Nantes, France; official tables Bonzini, Roberto Sport, Garlando, Tornado, Leonhart; World Cup and World Championships since 2004 (singles/doubles/mixed/women's); table ~120×68 cm, 8 rods, 5-5-3-5 figures, 1-GK European sloped corners vs 3-GK US flat corners; spin = penalty; games to 5 goals, best-of-five matches*. Retrieved November 23, 2026, from https://www.tablesoccer.org/

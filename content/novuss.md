@@ -15,7 +15,6 @@ The board is a square wooden table, roughly 100 by 100 cm, with a circular pocke
 ## History
 
 Novuss spread in the Baltic Sea region in the 1920s, when seamen from England introduced the game to ports in Latvia, Estonia and Finland, where it developed into the Latvian novuss, the Estonian koroona and the Finnish korona (Wikipedia, n.d.). The first professional competition was held in Riga, Latvia, in 1932, organized by Albert Raminsch, and the Latvian Novuss Federation was founded on 6 December 1963, making novuss an organized competitive sport with national championships (Latvian Novuss Federation, n.d.). The International Novuss Federation (FINSO) coordinates the international development of the game, and the International Novuss Championship has been held annually since 1993 (International Novuss Federation, n.d.). Today novuss is played recreationally and competitively across the Baltic states and beyond, with clubs in several European countries and North America, and it remains a symbol of Latvian national identity (Wikipedia, n.d.).
-
 ## Sources
 
 - International Novuss Federation. (n.d.). *Novuss rules and international championships*. Retrieved November 22, 2026, from https://www.novuss-sport.org/

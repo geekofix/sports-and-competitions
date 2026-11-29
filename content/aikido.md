@@ -25,7 +25,6 @@ The leadership (doshu) passed from the founder to his son Kisshomaru Ueshiba (19
 ![Morihei Ueshiba (1883–1969), founder of aikido, photographed in 1939](https://commons.wikimedia.org/wiki/Special:Redirect/file/Morihei_Ueshiba_1939.jpg?width=400)
 
 *Figure: Unknown photographer. (1939). Morihei Ueshiba (1883–1969), founder of aikido, photographed in 1939 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Morihei_Ueshiba_1939.jpg*
-
 ## Sources
 
 - International Aikido Federation. (n.d.-a). *About the IAF — history, statutes and member nations; aikido is established in over 130 countries and can be practised by anyone regardless of origin, gender or age*. Retrieved November 25, 2026, from https://www.aikido-international.org/about/

@@ -21,7 +21,6 @@ In Olympic recurve archery, individuals shoot from 70 m at a 122 cm target face 
 ## History
 
 Bow and arrow hunting and warfare date back tens of thousands of years; organized target archery revived in 19th-century Britain with the Grand National Archery Society (1844), and the international federation FITA — now World Archery — was founded in 1931 in Lwów, Poland, holding its first World Championships the same year. Archery appeared at the Olympics in 1900, 1904, 1908 and 1920, then returned in 1972 and has remained permanent since. Icons of the modern era include the USA's Brady Ellison, a three-time Olympian and field world champion, Belgium's Hubert Van Innis, who won 59 medals at the 1900 and 1920 Games, and New Zealand's Neroli Fairhall, who competed at the 1972 Paralympics with a jaw brace. On the women's side, South Korea's dominance — An San's three golds at Tokyo 2020 and Lim Si-hyeon's three at Paris 2024 — defines the modern era (WA, n.d.-b; Olympics.com, n.d.).
-
 ## Sources
 
 - Olympics.com. (n.d.). *Archery at the Olympic Games*. Retrieved November 21, 2026, from https://olympics.com/en/sports/archery/

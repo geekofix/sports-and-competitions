@@ -15,7 +15,6 @@ Competitive pinball is governed by the unified PAPA/IFPA ruleset, the baseline f
 ## History
 
 Pinball descends from the 18th-century French bagatelle and, in its modern coin-operated form, from the 1930s; early machines were pure games of chance until flippers were introduced in 1947, making skill decisive (Wikipedia, n.d.). In 1976 pinball historian Roger Sharpe demonstrated before the New York City Council that the game was one of skill rather than gambling, and the city's ban was lifted (Wikipedia, n.d.). PAPA was founded by Roger Sharpe and Steve Epstein, owner of the Broadway Arcade in Manhattan, and ran its first tournaments in New York in the 1980s; the organization passed to Kevin Martin in 2004 and its tournaments moved to the Pittsburgh area, where the Replay Foundation housed a collection of hundreds of machines (Professional and Amateur Pinball Association, n.d.). The World Pinball Championships, known as PAPA 13 in 2010 and numbered in this way since the New York years, continues today under IFPA license, alongside the Pinburgh Match-Play Championship; majors now include the IFPA World Pinball Championship, the PAPA Worlds, the European Pinball Championships, Pinburgh and The Open. The Replay Foundation discontinued events in 2020 during the pandemic before relaunching Pinburgh in 2024 (Wikipedia, n.d.).
-
 ## Sources
 
 - International Flipper Pinball Association. (n.d.). *PAPA/IFPA tournament rules and world rankings*. Retrieved November 22, 2026, from https://www.ifpapinball.com/rules/

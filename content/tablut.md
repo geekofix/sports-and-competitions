@@ -17,7 +17,6 @@ Tablut was played in Sweden until the 19th century; Linnaeus documented the rule
 ![Amber gaming pieces from a 9th-century boat burial (Kuddby)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Aska_in_Kuddby%2C_amber_gaming_pieces_from_a_9th_century_AD_boat_burial.jpg?width=420)
 
 *Figure: Mrund. (2005-09-01). Amber gaming pieces from a 9th-century boat burial (Kuddby) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Aska_in_Kuddby,_amber_gaming_pieces_from_a_9th_century_AD_boat_burial.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Tablut. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tablut
 - Wikipedia.. (n.d.-b). Tablut. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tablut

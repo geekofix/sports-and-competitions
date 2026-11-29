@@ -17,7 +17,6 @@ Archers shoot one arrow per target — two arrows per target at World Archery 3D
 ## History
 
 3D archery grew out of bowhunting practice in the United States in the 1980s and 1990s. The NFAA, founded in 1939 as the national governing body of field archery, formalized 3D as a competitive round and has run national 3D championships for decades; World Archery later added 3D to its international program and now stages a World 3D Championship (National Field Archery Association, n.d.; World Archery, n.d.-b). On the women's side, Italy's Cinzia Noziglia became one of the most successful 3D archers of her generation with three world 3D titles (2015, 2022 and 2024); well-known US professionals include Levi Morgan and Mike Slinkard (World Archery, n.d.-b).
-
 ## Sources
 
 - Archery Shooters Association. (n.d.). *ASA 3D shoot rules and classes*. Retrieved November 21, 2026, from https://www.archeryshootersassociation.com/

@@ -27,7 +27,6 @@ Water skiing was invented in 1922 by Ralph Samuelson, an 18-year-old from Minnes
 ![Rolf W. Schnyder of Switzerland, multiple world water ski champion of the 2000s, water skiing in 2006](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rolf_W._Schnyder_waterskiing,_2006.jpg?width=480)
 
 *Figure: Ulysse-nardin. (2005, December 16). Rolf W. Schnyder of Switzerland, multiple world water ski champion of the 2000s, water skiing in 2006 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Rolf_W._Schnyder_waterskiing,_2006.jpg*
-
 ## Sources
 
 - International Waterski & Wakeboard Federation. (n.d.-a). *2025 IWWF World Waterski Championships, Recetto (ITA), 26–31 August 2025*. Retrieved November 25, 2026, from https://iwwf.sport/world-title-events/iwwfopenworlds2025/

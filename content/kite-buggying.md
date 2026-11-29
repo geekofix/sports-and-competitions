@@ -15,7 +15,6 @@ Kite buggying is governed by the FISLY International Rules for Land Yachting, wi
 ## History
 
 The principle of steering kites to pull carts was promulgated by George Pocock in the United Kingdom in 1827, and kite-drawn vehicles appeared sporadically in the 20th century (Wikipedia, n.d.-a). The modern sport began when Peter Lynn of New Zealand converted a kitesailing catamaran onto wheels in 1990, creating the first true kite buggy; through the 1990s buggying spread across Europe, Australia and the Americas (Wikipedia, n.d.-a). FISLY formalized the buggy as Class 8 land yacht within its international rules, and national associations — such as the Class 8 Kite Buggy Association — organize racing and record attempts (FISLY, n.d.-a). Peter Lynn, who died on 11 April 2026, remained the sport's most influential designer, and the outright speed record of 84.10 mph (about 135 km/h) was set by Brian Holgate on a 2.7 m Peter Lynn Vapor kite (Wikipedia, n.d.-b). Icons of the sport are George Pocock, Peter Lynn and Brian Holgate (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FISLY. (n.d.-a). *Class 8 — kite buggy specifications, International Rules Appendix 2 F*. Retrieved November 22, 2026, from https://www.fisly.org/rules/class8.html

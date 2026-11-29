@@ -19,7 +19,6 @@ Each team fields three players plus substitutes; the court measures 16 m × 7 m 
 ## History
 
 Torball was developed in Germany in the 1970s as a ball game for blind players and has been an IBSA sport for decades, with European and world cup competitions since the 1980s (Wikipedia, n.d.). It has been part of the IBSA World Games programme since the 2003 edition in Quebec City (Wikipedia, n.d.).
-
 ## Sources
 
 - IBSA. (n.d.). *IBSA — Torball rules and competitions*. Retrieved November 28, 2026, from https://ibsasport.org/

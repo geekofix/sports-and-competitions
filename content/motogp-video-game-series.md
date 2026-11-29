@@ -19,7 +19,6 @@ MotoGP's game esport began in the 2000s with community cups; the official eMotoG
 ![MotoGP logo (2024, alternate)](https://commons.wikimedia.org/wiki/Special:Redirect/file/MotoGP_logo_%282024;_Alt%29.svg?width=480)
 
 *Figure: ™/®MotoGP Sports Entertainment Group/Fédération Internationale de Motocyclisme, designed by Pentagram. (2024). MotoGP logo (2024, alternate) [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:MotoGP_logo_(2024;_Alt).svg*
-
 ## Sources
 
 - Liquipedia. (n.d.) *MotoGP esports (eMotoGP) — qualifiers and world championship*. Retrieved November 27, 2026, from https://liquipedia.net/simracing/MotoGP

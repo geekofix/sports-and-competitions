@@ -17,7 +17,6 @@ Renju rules were codified in Japan in the 20th century to make gomoku fair; the 
 ![Renju professional opening diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gomoku_Pro_Opening_%28RenjuNote%29.png?width=420)
 
 *Figure: Fabi Fuu 76. (2025-02-02). Renju professional opening diagram [Diagram]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Gomoku_Pro_Opening_(RenjuNote).png*
-
 ## Sources
 - Renju International Federation.. (n.d.). Renju rules. Retrieved November 26, 2026, from https://www.renju.net
 - Wikipedia.. (n.d.-a). Renju. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Renju

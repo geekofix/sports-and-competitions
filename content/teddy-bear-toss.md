@@ -15,7 +15,6 @@ The first teddy bear toss was held on 5 December 1993 at the Kamloops Memorial A
 ![Teddy bear toss night inside the Spokane Arena](https://commons.wikimedia.org/wiki/Special:Redirect/file/Teddy_Bear_Toss.jpg?width=480)
 
 *Figure: Narfy8021. (2006, July 16). Teddy Bear Toss — inside the Spokane Arena on teddy bear toss night, 2006–07 WHL season [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Teddy_Bear_Toss.jpg*
-
 ## Sources
 
 - Hershey Bears. (n.d.). *Teddy Bear Toss — AHL record 102,343 bears on 5 January 2025; more than 566,000 collected since 2001*. Retrieved November 23, 2026, from https://www.hersheybears.com/

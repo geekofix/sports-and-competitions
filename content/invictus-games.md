@@ -15,7 +15,6 @@ Athletes must be serving or veteran military personnel who are wounded, injured 
 ## History
 
 Prince Harry announced the Games in July 2015 after visiting the 2013 Warrior Games in Colorado; the name “Invictus” (Latin for “unconquered”) comes from his poem of the same name (Wikipedia, n.d.).
-
 ## Sources
 
 - Invictus Games Foundation. (n.d.). *Invictus Games — about the Games*. Retrieved November 28, 2026, from https://invictusgames.org.uk/

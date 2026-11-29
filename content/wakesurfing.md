@@ -15,7 +15,6 @@ Boats are purpose-configured with ballast, wake plates or wake gates and surf-sp
 ## History
 
 Riding surfboards behind boats is documented from the 1950s–1960s — notably at Cypress Gardens, Florida, from 1956 — but the modern competitive sport took shape in the mid-1990s, when Rick Lee of Centurion Boats promoted wakesurfing with the bigger wakes of V-drive boats and organized the first World Championship series, prompting boat builders to engineer wake-shaping hulls and board makers to design purpose-built wakesurf boards; the first US design patent for a wakesurf board was granted to Alfonso Corona in 1997 (Wikipedia, n.d.). The Competitive Wake Surf Association (CWSA) and later the IWWF World Wakesurf Championships consolidated the professional structure, and the 2010s brought wakesurf-specific boats, surf gates and a global contest circuit, making wakesurfing the fastest-growing segment of the towed water sports industry (International Waterski and Wakeboard Federation, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - International Waterski and Wakeboard Federation. (n.d.). *World Wakesurf Championships — IWWF disciplines for towed water sports; surf-style and skim-style divisions; men's and women's classes; event rules for boat configuration, side of wake, run length and judging*. Retrieved November 23, 2026, from https://www.iwwfed.com/

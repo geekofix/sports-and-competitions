@@ -19,7 +19,6 @@ Boules games are ancient — the Greeks and Romans played versions with stone ba
 ![Ruggero Focardi: Il Gioco delle Bocce (The game of bowls), 1882](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ruggero_Focardi_-_1882_-_Il_Gioco_delle_Bocce_%282a%29.jpg?width=560)
 
 *Figure: Focardi, R. (1882). Il Gioco delle Bocce (The game of bowls) [Painting]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Ruggero_Focardi_-_1882_-_Il_Gioco_delle_Bocce_%282a%29.jpg*
-
 ## Sources
 
 - Confederazione Boccistica Internazionale. (n.d.). *World Seniors Bocce Championship 2026, Garibaldi, Brazil*. Retrieved November 21, 2026, from https://cbi-prv.org/

@@ -17,7 +17,6 @@ Durak developed in Russia in the 18th–19th centuries; it spread across the for
 ![Five persons playing durak](https://commons.wikimedia.org/wiki/Special:Redirect/file/Durak.jpg?width=420)
 
 *Figure: Iste Praetor. (2012-10-19). Five persons playing durak [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Durak.jpg*
-
 ## Sources
 - Pagat.com.. (n.d.). Durak. Retrieved November 26, 2026, from https://www.pagat.com/durak/
 - Wikipedia.. (n.d.-a). Durak. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Durak

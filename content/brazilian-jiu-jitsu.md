@@ -31,7 +31,6 @@ BJJ traces its origins to Japanese jiu-jitsu and judo: Mitsuyo Maeda, known as C
 ![Royce Gracie, wet plate collodion portrait by Shane Balkowitsch](https://commons.wikimedia.org/wiki/Special:Redirect/file/Royce_Gracie_Wet_Plate_Collodion_by_Shane_Balkowitsch.jpg?width=420)
 
 *Figure: Balkowitsch, S. (2025, September 27). Royce Gracie, wet plate collodion [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Royce_Gracie_Wet_Plate_Collodion_by_Shane_Balkowitsch.jpg*
-
 ## Sources
 
 - ADCC. (n.d.). *ADCC submission fighting world championship — rules and events*. Retrieved November 21, 2026, from https://adccofficial.com/

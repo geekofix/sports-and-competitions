@@ -15,7 +15,6 @@ A standard match is played on a map from the fixed pool in a best-of-three forma
 ## History
 
 Valorant was announced by Riot Games on October 15, 2019 under the codename "Project A" and entered a closed beta on April 7, 2020 whose Twitch launch broke concurrent-viewing records; the full release followed on June 2, 2020 (Wikipedia, n.d.). Riot built the esports structure top-down from the start: the Valorant Champions Tour was announced in November 2020 with its inaugural 2021 season of regional leagues, Masters events and a first Champions tournament — won by Acend at Berlin 2021, followed by LOUD at Istanbul 2022, Evil Geniuses at Los Angeles 2023, EDG at London 2024 (the first Chinese world champions) and NRG at Paris 2025 (Riot Games, n.d.; VLR.gg, n.d.). Alongside the open circuit, Riot launched VCT Game Changers in February 2021 as the dedicated elite competition for women and marginalized genders, with its own world championship every year (Riot Games, n.d.).
-
 ## Sources
 
 - Riot Games. (n.d.). *Valorant — released June 2, 2020 after the "Project A" announcement (October 2019) and a record-breaking closed beta (April 2020); 5v5 Spike plant/defuse rounds to 13 (win by two, overtime at 12–12); buy phase and economy with loss bonus; side switch at round 12; agents with signature abilities and ultimates; VCT announced November 2020, inaugural 2021 season; Game Changers launched February 2021*. Retrieved November 23, 2026, from https://valorant.riotgames.com/

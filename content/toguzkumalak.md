@@ -19,7 +19,6 @@ The rules were first described scientifically by the Kazakh scholar Sarsen Amanz
 ![Togyzkumalak tournament in Kazakhstan, 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/Togyzkumalak_tournament.jpg?width=420)
 
 *Figure: Higher Trade and Economic College of Kazpotrebsoyuz (Vysshiy torgovo-ekonomicheskiy kolledzh Kazpotrebsoyuza). (2019-12-19). Togyzkumalak tournament in Kazakhstan, 2019 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Togyzkumalak_tournament.jpg*
-
 ## Sources
 
 - UNESCO. (2020). Togyzkumalak/Toguz Korgool/Mangala/Göçürme. Intangible Cultural Heritage. Retrieved November 26, 2026, from https://ich.unesco.org/en/RL/togyzkumalak-toguz-korgool-mangala-gocurme-the-traditional-game-of-strategy-and-intelligence-01579

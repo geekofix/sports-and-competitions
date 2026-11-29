@@ -17,7 +17,6 @@ In competitive tahtib, two athletes face off and exchange controlled stick strik
 ## History
 
 Tahtib's roots reach the Old Kingdom of Egypt (2,700–2,200 BC temple reliefs); it evolved from warrior drill and cattle-herding stick use into a festive performance. Adel Paul Boulad drove the 2016 UNESCO inscription and the modern sport's 12 kata-like forms (UNESCO, n.d.; Arab Weekly, 2021).
-
 ## Sources
 
 - The Arab Weekly. (2021). *Egyptian pharaonic martial art seeks Olympic status*. Retrieved November 26, 2026, from https://thearabweekly.com/egyptian-pharaonic-martial-art-seeks-olympic-status

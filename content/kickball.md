@@ -25,7 +25,6 @@ A team fields 10 players (minimum 8 to start), with pitcher and catcher among th
 Kickball was likely invented around 1910–1917 in the United States and spread through public-school PE classes from the 1920s; related games include soccer baseball in Canada, football rounders in the United Kingdom and foot baseball in South Korea (Wikipedia, n.d.-b).
 
 The adult league era began when WAKA was founded in Washington, D.C., in 1998 — it was named one of America's fastest-growing private companies by Inc. magazine in 2010 — and after a 2005–2008 legal dispute with a rival league over the official rules, WAKA's rulebook became the de facto world standard, now maintained as CLUBWAKA (Wikipedia, n.d.-d; World Kickball Association, n.d.-b; World Kickball Association, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Baseball*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Baseball

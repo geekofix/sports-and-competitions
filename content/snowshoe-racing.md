@@ -15,7 +15,6 @@ Under WSSF competition rules, races run on marked, packed snow courses — point
 ## History
 
 Snowshoes are among humanity's oldest tools, invented in Central Asia roughly 4,000–6,000 years ago; Ötzi the Iceman, found in the Alps and dated to about 3300 BCE, carried a snowshoe-like frame, and Indigenous peoples of North America — documented by Samuel de Champlain in 1609 — developed many frame shapes for winter hunting (Wikipedia, n.d.-a). Competitive snowshoe running organised in twentieth-century North America: the United States Snowshoe Sports Association (USSSA) was founded in 1977 in Corinth, New York, the "Snowshoe Capital of the World", and has staged US national championships since 2001 (Wikipedia, n.d.-b). The first World Snowshoe Championships were held in 2006 at Schladming/Dachstein, Austria — won by Emanuele Manzi and Maria Grazia Roberti of Italy — followed by editions at Vancouver/Dachstein 2010 (Antonio Santi, Roberti), Myoko, Japan, 2011 (David Le Porho; sprint: Joseph Gray and Djamila Bengueche), Quebec City 2015, Vezza d'Oglio 2016 and Saranac Lake 2017 (Wikipedia, n.d.-c). The WSSF was founded in 2010 as the International Snowshoe Federation (ISSF) and renamed in 2015 (WSSF, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Snowshoe — origins 4,000–6,000 years ago in Central Asia, Ötzi about 3300 BCE, Champlain 1609, snowshoe running and the WSSF*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Snowshoe

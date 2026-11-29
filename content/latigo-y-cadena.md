@@ -17,7 +17,6 @@ Flexible weapons grew from rural and maritime tools (herding whips, fishing line
 ![Protective equipment at a modern FMA tournament, 2015](https://commons.wikimedia.org/wiki/Special:Redirect/file/Arnis_Tournament_Safety_Equipment.png?width=420)
 
 *Figure: Carlos Nazareno. (2015-08-29). Protective equipment at a modern FMA tournament, 2015 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Arnis_Tournament_Safety_Equipment.png*
-
 ## Sources
 - Traditional Filipino Weapons. (n.d.). Dumog and weapons context of FMA flexible weapons. Retrieved November 26, 2026, from https://www.traditionalfilipinoweapons.com/dumog-what-is-dumog/
 - Wikipedia. (n.d.-a). Arnis. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Arnis

@@ -15,7 +15,6 @@ The WPBSA rules of snooker are played on a table with a playing area of 11 ft 8�
 ## History
 
 Snooker was invented in 1875 in Jabalpur, India, by British Army officers stationed there, and the name is said to come from a slang term for inexperienced soldiers; Sir Neville Chamberlain, later British prime minister, formalised the rules in 1882 while stationed in India (Wikipedia, n.d.-a). The first World Championship was held in 1927 at Camkin's Hall in Birmingham, won by Joe Davis, who went on to win 15 world titles between 1927 and 1946 and was never beaten in a world final (Wikipedia, n.d.-a). His younger brother Fred Davis won eight world titles in the late 1940s and 1950s, John Pulman won the 1957 and 1964 championships, and Welshman Ray Reardon dominated the 1970s with six titles from 1970 to 1978 — all now retired or deceased icons of the Crucible era, which the championship joined in 1977 (Wikipedia, n.d.-a). Steve Davis of England, who made the first televised 147 in 1982, won six world titles in the 1980s and pioneered the modern athletic game (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Snooker — invented 1875 Jabalpur by British Army officers, Sir Neville Chamberlain 1882, first World Championship 1927, Crucible 1977, icons Joe Davis, Fred Davis, Pulman, Reardon, Steve Davis*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Snooker

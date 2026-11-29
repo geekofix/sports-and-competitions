@@ -13,7 +13,6 @@ The class works at all three gaits — a four-beat walk, a two-beat jog and a th
 ## History
 
 Western pleasure developed from the Texas cowboy tradition of showing a calm, broke ranch horse; the AQHA has run western pleasure classes since the association's founding in 1940, and the leading sire of the discipline, Zippo Pine Bar (1969–1998), was inducted into the AQHA Hall of Fame in 2000 (Wikipedia, n.d.).
-
 ## Sources
 
 - AQHA. (n.d.). *Showing Western Pleasure: the basics (AQHA rulebook guidance)*. Retrieved November 28, 2026, from https://www.aqha.com/-/showing-western-pleasure-the-basics

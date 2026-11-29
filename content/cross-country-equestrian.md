@@ -15,7 +15,6 @@ Modern eventing evolved from the cavalry test of the late 19th century, when arm
 ![William Fox-Pitt and Before Time at the Ice Pond during the 2013 Chatsworth cross-country phase](https://commons.wikimedia.org/wiki/Special:Redirect/file/William_Fox_Pitt_and_Before_Time_at_the_Ice_Pond_at_Chatsworth_2013.jpg?width=480)
 
 *Figure: Sffubs (Henry Bucklow, Lazy Photography). (2013, May 12). William Fox Pitt and Before Time at the Ice Pond at Chatsworth 2013 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:William_Fox_Pitt_and_Before_Time_at_the_Ice_Pond_at_Chatsworth_2013.jpg*
-
 ## Sources
 
 - Fédération Equestre Internationale. (n.d.-a). *2026 FEI World Championships Aachen — results and rankings*. Retrieved November 22, 2026, from https://www.fei.org/

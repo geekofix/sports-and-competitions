@@ -15,7 +15,6 @@ MotoGP machines are prototype racing motorcycles — 1000 cc four-strokes in 202
 ## History
 
 The FIM motorcycle world championship began in 1949, and the premier 500 cc class became MotoGP in 2002 when four-stroke prototypes replaced the 500 cc two-strokes; the capacity went 990 cc (2002–2006), 800 cc (2007–2011) and 1000 cc (2012–2026) (Wikipedia, n.d.-a). The most decorated rider in history is Italy's Giacomo Agostini, with 15 world titles between 1964 and 1977 including eight in the premier class; Valentino Rossi won nine premier-class titles, five of them consecutively from 2001 to 2005; Australia's Mick Doohan took five straight titles from 1994 to 1998, and Casey Stoner won the 2007 and 2011 championships (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIM. (n.d.). *Technical Regulations — MotoGP premier class; world championship since 1949; spec ECU; gender-neutral regulations*. Retrieved November 22, 2026, from https://www.fim-moto.com/

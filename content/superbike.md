@@ -15,7 +15,6 @@ WorldSBK machines are production-based: up to 1000 cc four-cylinder (or 1200 cc 
 ## History
 
 The FIM created the Superbike World Championship in 1988 to race modified production motorcycles between the two-stroke 500 cc era and the new 1000 cc superbikes; early icons include Fred Merkel, Raymond Roche, Doug Polen, Carl Fogarty (four titles, 1988–1995 era) and Troy Bayliss (three titles), followed by Troy Corser, Colin Edwards (two titles, 2000 and 2002) and Valentino Rossi, who used WorldSBK success in 2001 as a springboard to MotoGP (Wikipedia, n.d.-a). The modern era belongs to Jonathan Rea (six titles, 2015–2020), Álvaro Bautista (2022, 2023) and Toprak Razgatlıoğlu, whose 2021 title with Yamaha broke the Ducati/Kawasaki duopoly before he moved to BMW and then Yamaha again (Wikipedia, n.d.-b).
-
 ## Sources
 
 - FIM. (n.d.). *Fédération Internationale de Motocyclisme — FIM Superbike World Championship since 1988 (first race Donington, Davide Tardozzi); FIM Women's Circuit Racing World Championship as women's development series at WorldSBK rounds*. Retrieved November 23, 2026, from https://www.fim-moto.com/

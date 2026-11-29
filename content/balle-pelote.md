@@ -23,7 +23,6 @@ Age classes include youth (under 18) categories at world championships, and adap
 Basque pelota descends from the jeu de paume, the medieval European court game played in walled courts, which was brought to the Basque Country and evolved into the direct-wall game. Hand pelota was codified in the 19th century in the Basque Country and Navarre; the first frontons were built in the mid-1800s, and the professional game spread to France (Paris's Chiquito de Cambo trinquet dates to 1893) and to the Americas (FIPV, n.d.-b).
 
 Pelota was an Olympic sport at Paris 1900 (hand pelota, men's) and a demonstration sport in 1968 (Mexico City) and 1992 (Barcelona). The FIPV was founded in Buenos Aires in 1929 by Basque and Argentine delegates, and the first World Championships were held in 1952 in San Sebastián; they have been quadrennial since. Jai alai, the cesta-punta variant, became hugely popular in Florida and Connecticut in the early 20th century, with frontons in Miami (Jai-Alai Fronton, 1926) and Dania Beach. Women's world championships began in 1990, and legendary players include the Spanish hand-pelota champions of the 1980s–2000s and the current stars of the 2026 Buenos Aires worlds (FIPV, n.d.-a).
-
 ## Sources
 
 - International Federation of Basque Pelota. (n.d.-a). *FIPV — World Championships Buenos Aires 2026*. Retrieved November 21, 2026, from https://www.fipv.net/en/

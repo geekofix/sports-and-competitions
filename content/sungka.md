@@ -17,7 +17,6 @@ Sungka is one of the Philippine games of Southeast Asian mancala lineage — rel
 ![Wooden sungkaan (sungka) board from the Philippines, 2026](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wooden_Sungkaan.jpg?width=420)
 
 *Figure: Carla Mae Molin. (2026-08-22). Wooden sungkaan (sungka) board from the Philippines, 2026 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Wooden_Sungkaan.jpg*
-
 ## Sources
 
 - Ishva. (2020). 9 Indian board games you should know (pallanguzhi → congkak/sungka lineage). Retrieved November 26, 2026, from https://ishva.co/9-indian-board-games-you-should-know/

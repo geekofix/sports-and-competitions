@@ -15,7 +15,6 @@ Participation is open to athletes eligible under World Abilitysport rules (wheel
 ## History
 
 From the 1948 Stoke Mandeville Games through the IWAS World Games (1952–2019 era events) to the 2023 World Abilitysport Games in Nakhon Ratchasima, the event has been the top international competition for wheelchair and amputee athletes outside the Paralympics (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *IWAS World Games*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/IWAS_World_Games

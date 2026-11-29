@@ -8,12 +8,11 @@ Hydrospeed is riding river rapids prone on a small foam board (a monohydrospeed)
 
 ## Rules
 
-Competitors descend a marked course wearing a helmet, life jacket, wetsuit and a foam board (typically 60–90 cm) with handgrips; fins are worn on the feet for steering and propulsion. Events are timed runs or head-to-head heats on rapids up to grade IV; slalom formats set gates on the course. Men's and women's categories are run separately (IRF, n.d.).
+Competitors descend a marked course wearing a helmet, life jacket, wetsuit and a foam board (typically 60–90 cm) with handgrips; fins are worn on the feet for steering and propulsion. Events are timed runs or head-to-head heats on rapids up to grade IV; slalom formats set gates on the course. Men's and women's categories are run separately (International Rafting Federation [IRF], n.d.).
 
 ## History
 
 Hydrospeed emerged in France in the 1970s–80s, when river runners began riding rapids on foam boards; the French federation organised the first competitions, and the discipline joined international whitewater programmes. Rémi Camus of France famously descended the Mekong by swimming in 2013 (Wikipedia, n.d.).
-
 ## Sources
 
 - International Rafting Federation. (n.d.). *Whitewater disciplines*. Retrieved November 26, 2026, from https://internationalrafting.com/

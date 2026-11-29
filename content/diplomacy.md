@@ -17,7 +17,6 @@ Invented by Allan B. Calhamer (University of Chicago law student) in 1959, publi
 ![A classic Diplomacy game board](https://commons.wikimedia.org/wiki/Special:Redirect/file/Diplomacy_Game_Board_-_%22Classic%22.png?width=420)
 
 *Figure: EWhale. (2014-12-05). A classic Diplomacy game board [Diagram]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Diplomacy_Game_Board_-_"Classic".png*
-
 ## Sources
 - Diplomacy Players / World Diplomacy Championship.. (n.d.). Rules. Retrieved November 26, 2026, from https://www.worlddiplomacychampionship.com
 - Wikipedia.. (n.d.-a). Diplomacy (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Diplomacy_(game)

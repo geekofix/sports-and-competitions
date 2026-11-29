@@ -17,7 +17,6 @@ Each team fields four players whose classification points — graded from 0.5 to
 ## History
 
 Wheelchair rugby was invented in 1977 in Winnipeg, Canada, by a group of quadriplegic athletes seeking a full-contact alternative to wheelchair basketball, and the game was first called "murderball" (Wikipedia, n.d.). It spread through North America in the 1980s as "quad rugby," reached international organisation with recognition by the International Paralympic Committee in 1994 and the first IWRF World Championship in 1995 at Nottwil, Switzerland, with eight teams (International Paralympic Committee, n.d.). After a demonstration appearance at the Atlanta 1996 Paralympics it became a full medal sport at Sydney 2000; the 2005 documentary film Murderball raised its global profile enormously, and the sport now combines quadrennial World Championships with an international club circuit (Wikipedia, n.d.).
-
 ## Sources
 
 - International Paralympic Committee. (n.d.). *Wheelchair rugby — demonstration Atlanta 1996, full medal sport Sydney 2000; IPC recognition 1994; first IWRF World Championship 1995 Nottwil (8 teams); classification 0.5–3.5, team max 8.0 on court; mixed coed sport*. Retrieved November 23, 2026, from https://www.paralympic.org/wheelchair-rugby

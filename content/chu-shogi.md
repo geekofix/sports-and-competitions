@@ -17,7 +17,6 @@ Chu shogi flourished in the Heian period (10th–12th c.) at the Japanese court;
 ![Shutter shogi board photograph](https://commons.wikimedia.org/wiki/Special:Redirect/file/Shutter-Shogi-board.jpg?width=420)
 
 *Figure: B.Wisp. (2021-10-30). Shutter shogi board photograph [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Shutter-Shogi-board.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Ch%C5%AB_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ch%C5%AB_sh%C5%8Dgi
 - Wikipedia.. (n.d.-b). Chu shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ch%C5%AB_sh%C5%8Dgi

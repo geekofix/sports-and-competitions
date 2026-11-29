@@ -15,7 +15,6 @@ Under NHPA rules, two stakes are set 40 ft (12.2 m) apart, measured from the fro
 ## History
 
 Horseshoe pitching descends from quoits — England set up the first written rules for quoits in 1869 — and from games played with discarded horseshoes by Roman soldiers, by soldiers on the Boston Common in the American Revolutionary War, and with mule shoes in Union Army camps during the Civil War; Dutch and German immigrants brought their kegeln-style pitching games to North America (NHPA, n.d.-b; Wikipedia, n.d.-a). The first tournament open to the world was held in the summer of 1909 in Bronson, Kansas, on dirt courts with stakes only 2 in high and 38.5 ft apart — 34 men entered and W. F. Jackson and Lonnie Wilson of Blue Mound shared the prize (NHPA, n.d.-b). The stake height was raised to 12 in in the late 1930s or early 1940s and fixed at 14–15 in from 1950; two early bodies — including the National League of Horseshoe and Quoit Pitchers, formed in Florida in 1919 — merged, and at the National Convention in Lake Worth, Florida, on 16 February 1925 the organization took the name National Horseshoe Pitchers Association of America (NHPA, n.d.-b; Wikipedia, n.d.-a).
-
 ## Sources
 
 - National Horseshoe Pitchers Association. (n.d.-a). *NHPA rulebook — distances, equipment, scoring and divisions*. Retrieved November 22, 2026, from https://www.horseshoepitching.com/

@@ -19,7 +19,6 @@ In lucha livre esportiva and no-gi submission grappling, the bout starts standin
 ## History
 
 Catch wrestling reached Brazil in the late 19th and early 20th centuries through European immigrants and circus wrestlers, and the Gracie family — George, Carlos, Osvaldo, Gastão and Hélio — developed Brazilian jiu-jitsu from it in the 1920s–1940s (Wikipedia, n.d.-a). In parallel, Euclydes "Tatu" Hatem founded Luta Livre Esportiva in Rio de Janeiro in the mid-20th century with an emphasis on ground fighting and submissions, and his victories over the Gracies in vale tudo matches proved the style's effectiveness (Wikipedia, n.d.-a). Vale tudo — "anything goes" fighting with minimal rules — became the testing ground from which modern MMA emerged in the 1990s, and today's no-gi submission grappling competitions (ADCC and lucha livre events) descend directly from this line (Wikipedia, n.d.-a). On the women's side, Brazilian circus and festival wrestling produced famous female fighters such as Marina Oliveira, "Mulher Pantera" (born 1947 in Lins), who wrestled professionally across South America from the 1970s, and today women compete at the highest level of no-gi grappling and MMA (Wikipedia, n.d.-c).
-
 ## Sources
 
 - International Brazilian Luta Livre Federation. (n.d.). *IBLLF — luta livre rules, weight classes, international competitions*. Retrieved November 22, 2026, from https://www.ibllf.com/

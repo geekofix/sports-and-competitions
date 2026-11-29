@@ -17,7 +17,6 @@ Routines are performed on a 10 × 10 m floor and last 1 minute 20 seconds (± 5 
 ## History
 
 Aerobic gymnastics emerged from the aerobics fitness boom of the 1980s, when choreographed aerobic routines began to be performed competitively, and the first World Championships were held in Paris in 1995 under the FIG, which made the discipline official that same year (FIG, n.d.-b). Since then the Code of Points has been revised repeatedly as difficulty increased, and the aerobic dance and aerobic step categories were added to broaden participation. Nations such as France, Romania, Russia, China and Spain have traditionally dominated the medal tables, and the women's individual event has produced icons such as Angela McKinnon and, more recently, world champions from Russia and Spain (FIG, n.d.-b).
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Aerobic gymnastics — rules and categories*. Retrieved November 21, 2026, from https://www.gymnastics.sport/site/discipline.php?disc=9

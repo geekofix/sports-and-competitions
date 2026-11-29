@@ -19,7 +19,6 @@ Mud bogging began in the 1960s–70s at US fairgrounds and farm fields after log
 ![Mud bogging competition, September 2007](https://commons.wikimedia.org/wiki/Special:Redirect/file/MudBoggingSeptember2007%28cropped%29.jpg?width=640)
 
 *Figure: Kev from Filthadelphia,PA. (2007-09-16 12:19). Mud bogging competition, September 2007 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/MudBoggingSeptember2007%28cropped%29.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Mud bogging*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Mud_bogging

@@ -23,7 +23,6 @@ Pole exercises appear on Chandraketugarh pottery (2nd century BC–1st century A
 ![World Mallakhamb Champions, 2024](https://commons.wikimedia.org/wiki/Special:Redirect/file/World_Mallakhamb_Champions.jpg?width=360)
 
 *Figure: Mallayoga. (2024-01-05). World Mallakhamb Champions, 2024 [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:World_Mallakhamb_Champions.jpg*
-
 ## Sources
 
 - Mallakhamb India. (n.d.). Mallakhamb — history and competition. Retrieved November 26, 2026, from https://www.mallakhambcompetition.com/

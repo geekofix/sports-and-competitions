@@ -17,10 +17,9 @@ Competitors wear soft-soled shoes and traditionally tuck straw padding into thei
 ## History
 
 The Cotswold Olimpick Games were founded around 1612 by the lawyer and courtier Robert Dover (c. 1575/1582–1652), who staged "Olympick" rural games on Dover's Hill at Chipping Campden to revive ancient Greek athletics; shin kicking was among the original events and a woodcut titled Annalia Dubrensia depicted the contest in 1636 (Wikipedia, n.d.-a). The games lapsed in 1852, were revived in 1951, and have been held annually since 1965, with shin kicking billed as the World Shin-Kicking Championship; in 2012 the organisers were even contacted by the London Olympic Committee to feature in a promotional video for the home Games (Wikipedia, n.d.-a; BBC, 2026). The 2026 event on 29 May was the 414th anniversary of Dover's original games (BBC, 2026).
-
 ## Sources
 
-- BBC. (2026). *Shin-kicking champion crowned at ancient Cotswold Olimpick Games* (29 May 2026). https://www.bbc.com/news/articles/c62ekrgl0e7o
+- BBC. (2026). *Shin-kicking champion crowned at ancient Cotswold Olimpick Games* (29 May 2026). Retrieved November 29, 2026, from https://www.bbc.com/news/articles/c62ekrgl0e7o
 - Olimpicks. (n.d.). *Cotswold Olimpick Games — shin-kicking rules, stickler, straw padding, women's event*. Retrieved November 23, 2026, from https://www.cotswold-olimpicks.co.uk/
 - Wikipedia. (n.d.-a). *Cotswold Olimpick Games — Robert Dover, founded c. 1612, lapsed 1852, revived 1951, annual from 1965, 1636 woodcut*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Cotswold_Olimpick_Games
 - Wikipedia. (n.d.-b). *Shin-kicking — rules, shoulder grip, "sufficient", Cornish clog fighting, World Shin-Kicking Championships*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Shin-kicking

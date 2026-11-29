@@ -19,7 +19,6 @@ Artistic roller skating grew from 19th-century roller rink culture; the first in
 ![Inline artistic skating performance](https://commons.wikimedia.org/wiki/Special:Redirect/file/In-line_artistic_skating.jpg?width=560)
 
 *Figure: Siluetas Elche. (2018-12-11). Inline artistic skating performance [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:In-line_artistic_skating.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Artistic roller skating — history, disciplines, World Skate championships, Nosova 2018*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Artistic_roller_skating

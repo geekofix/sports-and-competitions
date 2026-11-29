@@ -17,7 +17,6 @@ Official WSSA competition uses 9 or 12 identical plastic cups per stack and a St
 ## History
 
 Sport stacking was invented in 1981 by Wayne Godinet, a youth worker at a Boys & Girls Club in Oceanside, California, who began teaching children to stack cups in patterns as a coordination game and trademarked the Karango Cupstack brand (Wikipedia, n.d.). The competitive sport took off when Bob Fox, a physical education teacher in Colorado, and Larry Goers developed the StackMat electronic timer in 1998 and founded the Speed Stacks company; the World Cup Stacking Association was founded in 2001, renamed the World Sport Stacking Association in 2005, and the first world championship was held in 2002 at the Denver Coliseum, becoming an annual event since (Wikipedia, n.d.). Early icon of the sport was Emily Fox, whose 7.43-second cycle in 2002 stood as the women's world record for years (World Speed Stack Association, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Sport stacking — invented 1981 by Wayne Godinet, Boys & Girls Club Oceanside; Bob Fox and Larry Goers, StackMat 1998, Speed Stacks; WCSA founded 2001, renamed WSSA 2005; first world championship Denver 2002; records Orrell cycle 4.578, Emily Fox 7.43; 2026 Asian Championships You Chen Lu 9.254*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Sport_stacking

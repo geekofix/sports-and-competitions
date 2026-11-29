@@ -17,7 +17,6 @@ Each competitor performs a 60-second routine to a song of their choice, miming e
 ## History
 
 The idea of air guitar as a real competition is credited to Finnish musician Jukka Takalo, and the first Air Guitar World Championship was staged in Oulu in 1996 as part of the Oulu Music Video Festival; since 2011 the event has been produced by Airnest Productions Ltd. Iconic air-guitar moments in music history include Joe Cocker's air guitar at Woodstock in 1969, and the first air guitar contests were held in the United States in the late 1970s. Among the most celebrated champions is Gareth "The Reverend" Icke of the United Kingdom; on the women's side, Lady Atilla's podium finishes in 2022 and 2025 and Seven Seas's runner-up spot in 2026 show that women have been part of the world elite from early on (AGWC, n.d.-a).
-
 ## Sources
 
 - Air Guitar World Championships. (n.d.-a). *Champions and history*. Retrieved November 21, 2026, from https://www.airguitarworldchampionships.com/

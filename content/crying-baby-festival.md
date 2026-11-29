@@ -17,10 +17,9 @@ There is no international federation for this temple-organized ritual competitio
 ## History
 
 The festival's roots at Senso-ji reach back more than 400 years into the Edo period, and it is closely tied to sumo culture and to the Shinto belief that a loud cry drives away evil spirits and strengthens a child (Wikipedia, n.d.). The event was suspended during the COVID-19 pandemic and returned on 22 April 2023 with 64 babies before resuming its full scale on 25 April 2026 (Kyodo News, 2026, April 25; Wikipedia, n.d.). Because it is a communal religious ritual rather than a federated sport, it has no individual champions or record holders — its continuity is carried by the temple and the participating families (Sensō-ji Temple, n.d.).
-
 ## Sources
 
-- Kyodo News. (2026). *Crying baby festival held at Tokyo's Sensoji temple*. https://english.kyodonews.net/
+- Kyodo News. (2026). *Crying baby festival held at Tokyo's Sensoji temple*. Retrieved November 29, 2026, from https://english.kyodonews.net/
 - Sensō-ji Temple. (n.d.). *Naki-zumo (crying baby festival)*. Retrieved November 22, 2026, from https://www.sensoji.or.jp/
 - Wikipedia. (n.d.). *Naki-zumō*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Naki-zum%C5%8D
 

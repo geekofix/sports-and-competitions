@@ -15,7 +15,6 @@ The aerobatic box is 1,000 m long and wide, with a minimum height of 100–600 m
 ## History
 
 The first FAI World Aerobatic Championship took place at Bratislava in 1960; the Advanced category was launched at Cape Town 1995 (CIVA, n.d.). In the United States the International Aerobatic Club (IAC), founded in 1970 as a division of the EAA and NAA, runs the category ladder from Primary to Unlimited (IAC, n.d.).
-
 ## Sources
 
 - FAI. (n.d.). *FAI Sporting Code Section 6 — Aerobatics (CIVA regulations)*. Retrieved November 28, 2026, from https://www.fai.org/sporting-code

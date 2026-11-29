@@ -18,8 +18,6 @@ Under the official CROSSNET rules, the court is a square divided into four equal
 ## History
 
 In May 2017, Chris Meade — then an account executive at Uber in San Francisco — met his brother Greg Meade, a student at Eastern Connecticut State University, and their childhood friend Mike Delpapa in their hometown of Woodstock, Connecticut, and the three spent a night brainstorming; the surviving idea was a four-square volleyball game (Wikipedia, n.d.). They built a makeshift prototype from Walmart volleyball nets in January 2018, patented and trademarked the concept, found a Chinese manufacturer via Alibaba for a $250 prototype, and began selling in June 2018 from a converted record store in Willimantic, Connecticut (Wikipedia, n.d.). Revenue jumped from $74,000 in 2018 to $2.25 million in 2019, the company was named to the Forbes 30 Under 30 sports list in 2021, and on 20 July 2021 USA Volleyball announced an official partnership to sanction competitive CROSSNET play, with branded events at major volleyball tournaments through 2024 (USA Volleyball, 2021; Wikipedia, n.d.). Televised prize events followed — the $10,000 Chula Vista tournament aired on ESPN8 The Ocho in 2021 and 2023 — and the founders expanded the brand with related games such as Smashnet under the Good Sport label (Wikipedia, n.d.). By 2022 over 100,000 CROSSNET sets were in use across 49 countries, and 1,000 sets had been donated to underfunded schools in 2020 (Wikipedia, n.d.).
-
-
 ## Sources
 
 - CROSSNET. (n.d.). *Official rules, court setup and competitive events*. Retrieved November 22, 2026, from https://www.crossnetbrand.com/

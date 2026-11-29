@@ -19,7 +19,6 @@ Relay racing became popular at the end of the 19th century, and the men's 4x100 
 ![Usain Bolt of Jamaica celebrating after the 100m final at the Beijing 2008 Olympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Usain_Bolt_Olympics_Celebration.jpg?width=480)
 
 *Figure: Giles, R. (2008, August 16). Usain Bolt of Jamaica celebrating after the 100m final at the Beijing 2008 Olympics [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Usain_Bolt_Olympics_Celebration.jpg*
-
 ## Sources
 
 - Olympics. (n.d.-a). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

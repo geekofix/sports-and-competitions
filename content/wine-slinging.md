@@ -17,7 +17,6 @@ Contests take place on a marked lane: participants take the wine provided by the
 ## History
 
 Wine slinging is one of numerous harvest-time games that European wine villages have celebrated at rural festivals for centuries, tied to the vineyard cycle and the September–October vintage (Wikipedia, n.d.). Modern wine festivals in Germany, Italy, France and Spain carry comic events between tastings — grape stomping, wine slinging, barrel rolling — with each village keeping its own records and champions (German Wine Institute, n.d.). Memorable contests of this kind have been run from the great Palatinate festivals in Germany to local fairs from Austria to Australia, kept alive entirely by festival committees (Wikipedia, n.d.).
-
 ## Sources
 
 - German Wine Institute. (n.d.). *Wine festivals in Germany — harvest celebrations and novelty games in the wine regions; Dürkheimer Wurstmarkt in Bad Dürkheim, the world's largest wine festival; German Wine Queen elected at the Neustadt harvest festival*. Retrieved November 23, 2026, from https://www.deutscheweine.de/

@@ -15,7 +15,6 @@ Ringette is played six-a-side — five skaters plus a goaltender — on a standa
 ## History
 
 Sam Jacks (born 23 April 1915 in Glasgow, Scotland; died 14 May 1975), a recreation director in North Bay, Ontario, created ringette in 1963 so that girls could play an ice game of their own; he was inducted into Canada's Sports Hall of Fame in 2007, and the elite world championship trophy, the Sam Jacks Pool, bears his name (Wikipedia, n.d.-a). Mirl Arthur "Red" McCarthy wrote the first official rules in 1964–1965 in Espanola, Ontario, and the first recorded game was played in 1963 (Wikipedia, n.d.-a). Sam's wife Agnes Jacks promoted the sport internationally, helped bring it to Finland through coach Juhani Wahlsten in 1979, and received the Order of Canada in 2002; the Agnes Jacks Trophy has been awarded to the World Ringette Championship MVP since 1992 (Wikipedia, n.d.-a). Ringette Canada was founded in 1974, the first World Ringette Championship took place in 1990 in Gloucester, Ontario, won by the Calgary Debs, and the tournament has run biennially since, with the 2023 edition in Calgary marking the sport's 60th anniversary (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Ringette Canada. (n.d.). *Ringette rules — six-a-side, blue-line rule, free pass circles with five-second count, 30-second shot clock since 2002, four quarters, no checking; National Ringette League; Ringette Canada founded 1974, first president June Tiessen*. Retrieved November 23, 2026, from https://ringette.ca/

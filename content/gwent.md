@@ -19,7 +19,6 @@ Gwent originated as a minigame in The Witcher 3: Wild Hunt (2015, designed at CD
 ![Standard playing cards](https://commons.wikimedia.org/wiki/Special:Redirect/file/Playing_cards.jpg?width=420)
 
 *Figure: No machine-readable author provided. FvS~commonswiki assumed (based on copyright claims). (25 March 2006 (original upload date)). Standard playing cards [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Playing_cards.jpg*
-
 ## Sources
 
 - CD Projekt Red. (n.d.) *Gwent — standalone card game from The Witcher 3, World Masters*. Retrieved November 27, 2026, from https://www.playgwent.com/

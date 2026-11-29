@@ -17,7 +17,6 @@ Eligibility for the Scripps National Spelling Bee is limited to spellers in grad
 ## History
 
 The Scripps National Spelling Bee began on 17 June 1925 at the Mayflower Hotel in Washington, DC, organized by the Louisville Courier-Journal with nine newspapers as sponsors; the first champion was 15-year-old Frank Neuhauser of Louisville, Kentucky, who spelled "gladiolus" correctly and died in 2011 at age 97 (Wikipedia, n.d.-b). The E.W. Scripps Company took over sponsorship in 1941, and Merriam-Webster became the official dictionary in 1958, giving the bee its modern form. Milestones include the 2019 eight-way tie for the title and the 2025 centennial won by Faizan Zaki; girls and boys have always competed together on equal terms, and female champions such as Vanya Shivashankar (2015 co-champion) are part of the title's history (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Scripps National Spelling Bee. (n.d.). *Official rules, eligibility, prizes and competition format of the Scripps National Spelling Bee*. Retrieved November 23, 2026, from https://spellingbee.com/

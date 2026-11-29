@@ -19,7 +19,6 @@ Crokinole’s tradition began in Canada in the 1860s — historian Wayne Kelly d
 ![Trophies of the 1999 World Crokinole Championships in Tavistock](https://commons.wikimedia.org/wiki/Special:Redirect/file/World_Crokinole_Championships_1999_TROPHIES.jpg?width=640)
 
 *Figure: David Victor Lagasse. (1999-06-05). Trophies of the 1999 World Crokinole Championships in Tavistock [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:World_Crokinole_Championships_1999_TROPHIES.jpg*
-
 ## Sources
 
 - CBC. (2024) *In crokinole country*. Retrieved November 27, 2026, from https://www.cbc.ca/newsinteractives/features/crokinole-country

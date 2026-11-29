@@ -16,8 +16,7 @@ Designed by Kris Burm (Belgium) in 1997 and self-published; it founded the GIPF 
 
 ![GIPF tournament at the Deskohraní game fair, Prague 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Deskohran%C3%AD_08s4_090_-_GIPF.jpg?width=420)
 
-*Figure: Matěj Baťha. (04.11. 200). GIPF tournament at the Deskohraní game fair, Prague 2008 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Deskohraní_08s4_090_-_GIPF.jpg*
-
+*Figure: Matěj Baťha. (04.11. 200). GIPF tournament at the Deskohraní game fair, Prague 2008 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Deskohran%C3%AD_08s4_090_-_GIPF.jpg*
 ## Sources
 - GIPF project.. (n.d.). Rules and the GIPF series. Retrieved November 26, 2026, from https://www.gipf.com
 - Wikipedia.. (n.d.-a). GIPF. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/GIPF
@@ -26,7 +25,7 @@ Designed by Kris Burm (Belgium) in 1997 and self-published; it founded the GIPF 
 ### Figure Index
 
 - Aldaron , a.k.a. Aldaron .. (2007-07-21). *GIPF in play* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:GIPF_in_Play.jpg (CC BY 2.5)
-- Matěj Baťha. (04.11. 200). *GIPF tournament at the Deskohraní game fair, Prague 2008* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Deskohraní_08s4_090_-_GIPF.jpg (CC BY-SA 3.0)
+- Matěj Baťha. (04.11. 200). *GIPF tournament at the Deskohraní game fair, Prague 2008* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Deskohran%C3%AD_08s4_090_-_GIPF.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

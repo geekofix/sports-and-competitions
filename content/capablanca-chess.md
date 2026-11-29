@@ -17,7 +17,6 @@ Capablanca proposed the variant in 1921 after losing the 1921 world title to Las
 ![J. R. Capablanca at a chess tournament, 1919](https://commons.wikimedia.org/wiki/Special:Redirect/file/J._R._Capablanca_at_chess_tournament.jpg?width=420)
 
 *Figure: Underwood. (1919). J. R. Capablanca at a chess tournament, 1919 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:J._R._Capablanca_at_chess_tournament.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Capablanca chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Capablanca_chess
 - Wikipedia.. (n.d.-b). Capablanca chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Capablanca_chess

@@ -19,7 +19,6 @@ Richard Garfield created Magic in 1993; Arena entered open beta in 2018 and beca
 ![Dominaria globe (MTG set symbolism)](https://commons.wikimedia.org/wiki/Special:Redirect/file/DominariaGlobe1.jpg?width=560)
 
 *Figure: Hunter61 at English Wikipedia. (16 June 2007 (original upload date)). Dominaria globe (MTG set symbolism) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:DominariaGlobe1.jpg*
-
 ## Sources
 
 - Daybreak Games / Wizards. (n.d.) *Magic: The Gathering Arena — World Championship, Arena Open qualifiers 2026*. Retrieved November 27, 2026, from https://mtgarena.wizards.com/

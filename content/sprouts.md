@@ -17,7 +17,6 @@ Invented by Conway and Paterson in 1967 at Princeton/Cambridge (published in Mar
 ![Conway's sprouts diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sprouts.png?width=420)
 
 *Figure: de:User:Shannon. (2004-07-09). Conway's sprouts diagram [Diagram]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Sprouts.png*
-
 ## Sources
 - Conway, J. H. & Paterson, M. S.. (1967). Sprouts (inventors). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/John_Horton_Conway
 - Wikipedia.. (n.d.-a). Sprouts (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sprouts_(game)

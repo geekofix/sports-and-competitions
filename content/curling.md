@@ -15,7 +15,6 @@ Curling is played under the WCF Rules of Curling and Rules of Curling Championsh
 ## History
 
 Curling originated in sixteenth-century Scotland, where games were played on frozen lochs with riverbed stones, and the first written rules were drawn up in Paisley in 1838; the Royal Caledonian Curling Club, founded the same year in Perth, is regarded as the grandfather of the sport and codified the early rules (Wikipedia, n.d.-a). Scottish emigrants carried the game to Canada and the United States, and it was demonstrated at the Olympics in 1924 and again in 1988 and 1992 before gaining full medal status at Nagano 1998 (Olympics.com, n.d.). The International Curling Federation was founded in 1966 in Perth and became the World Curling Federation in 1991 (WCF, n.d.-b). Icons of the game include Canada's Kevin Martin, Olympic gold medallist in 2010, Sweden's Niklas Edin, Olympic champion in 2022 and multiple world champion, and on the women's side Sweden's Anette Norberg, who won Olympic gold in 2006 and 2010 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Olympics.com. (n.d.). *Curling at the Olympic Winter Games*. Retrieved November 22, 2026, from https://www.olympics.com/en/sports/curling/

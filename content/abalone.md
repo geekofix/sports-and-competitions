@@ -17,7 +17,6 @@ Invented in 1987 by Lalet and Levi (originally 'Sumito'); published by Abalone G
 ![Abalone marbles close-up](https://commons.wikimedia.org/wiki/Special:Redirect/file/Abalone_marbles.jpg?width=420)
 
 *Figure: Achim Raschka. (2022-12-04). Abalone marbles close-up [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Abalone_marbles.jpg*
-
 ## Sources
 - Abalone Games.. (n.d.). Official rules. Retrieved November 26, 2026, from https://www.abalone.games
 - Wikipedia.. (n.d.-a). Abalone (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Abalone_(board_game)

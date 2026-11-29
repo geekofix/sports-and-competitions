@@ -17,8 +17,6 @@ The showdown table has an interior of 366 × 122 cm, stands 78 cm high with 14 c
 ## History
 
 Showdown was designed in 1977 by Joe Lewis, a totally blind Canadian, so that people with vision impairments could play without sighted assistance, and the totally blind Canadian athlete Patrick York collaborated with Lewis on the refinements and was the major influence on the table design; the first table and game were played in 1980 (Wikipedia, n.d.; IBSA, n.d.). The sport was an international success as a demonstration sport at the 1980 Olympiad for the Physically Disabled in Arnhem, Netherlands, and was later demonstrated at the New York 1984, Seoul 1988, Barcelona 1992 and Atlanta 1996 Paralympic Games (Wikipedia, n.d.). The first official IBSA world championship was held in Stockholm, Sweden, in August 2009 with 16 nations; IBSA Showdown world championships are usually held every four years — the 2019 edition in Olbia, Italy, crowned Adrian Sloninka and Elżbieta Mielzcarek of Poland — and at the 2025 world championships Poland ranked first team, followed by Finland, Belgium, Latvia, Slovakia, Estonia, Slovenia, Germany, South Korea, Bulgaria, Czechia, Denmark, Italy and Switzerland (IBSA, n.d.; Wikipedia, n.d.).
-
-
 ## Sources
 
 - IBSA. (n.d.). *IBSA Showdown — official rules and downloads (2022–2025 rules: table 366 × 122 cm interior, 78 cm height, 14 cm sidewalls, centre screen 10 cm opening, 30 cm goal pockets, tactile 40 cm goal circle, ball 6 cm/23–28 g made in Denmark; eyeshades and glove; serve off side wall once; goal 2 points, faults 1 point; sets to 11 win by 2; best of 3 sets; silence during play), overview, rankings and results of world and regional championships*. Retrieved November 23, 2026, from https://ibsasport.org/sports/showdown/

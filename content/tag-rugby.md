@@ -13,7 +13,6 @@ Tag rugby grew out of Oztag — tag versions of rugby league played in Australia
 ![Tag rugby play at the Jeux de Sophia 2009](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tag.Rugby.Play.01.jpg?width=480)
 
 *Figure: Sophia Rugby (photo: Didier Honoré). (2009, June 5). Tag.Rugby.Play.01 — tag rugby play at the Jeux de Sophia 2009 [Photograph]. Wikimedia Commons. GFDL / CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Tag.Rugby.Play.01.jpg*
-
 ## Sources
 
 - International Tag Federation. (n.d.). *Rule Book 2022 — six-a-side; six successive tags then changeover; no contact; try 1 point, female try 2 points in mixed games, bonus box +1 at ITF events; mixed teams max four males; games 40 minutes; ITF founded summer 2008 Auckland (Oztag Australia, NZ Tag Football Inc.)*. Retrieved November 23, 2026, from https://www.itagfed.com/

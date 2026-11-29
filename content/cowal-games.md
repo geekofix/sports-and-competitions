@@ -17,7 +17,6 @@ The first organised games in Dunoon date to 1871; the Cowal Gathering itself was
 ![Dunoon Stadium on Cowal Games Saturday](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dunoon_Stadium_on_Cowal_Games_Saturday_-_geograph.org.uk_-_2577078.jpg?width=420)
 
 *Figure: John Ferguson. (2011-08-27). Dunoon Stadium on Cowal Games Saturday [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Dunoon_Stadium_on_Cowal_Games_Saturday_-_geograph.org.uk_-_2577078.jpg*
-
 ## Sources
 - Cowal Gathering. (n.d.-a). About / event guide (23,000 visitors, 3,500 competitors, first held 1894). Retrieved November 26, 2026, from https://cowalgathering.com/about/
 - Cowal Gathering. (n.d.-b). The history of Cowal Gathering (1894, Robert Cameron, world dancing champions). Retrieved November 26, 2026, from https://cowalgathering.com/the-history-of-cowal-gathering/

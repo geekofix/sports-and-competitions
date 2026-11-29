@@ -23,7 +23,6 @@ Divisions and differences: the WPRA runs a Pro division (top 15 to the NFR) and 
 Barrel racing developed from women's exhibition riding events at Texas rodeos in the 1930s–1940s; the first women's events at major rodeos were speed/pattern contests on quarter horses. The Women's Professional Rodeo Association was founded in 1948 as the Girls' Rodeo Association (GRA) in Dallas by a group of women riders including Fae Wight and was renamed WPRA in 1981; it became the premier circuit with the launch of the NFR in 1985 (WPRA, n.d.-b).
 
 Legendary barrel racers include Charmayne James, the first woman to win $1 million in the sport and an 11-time NFR qualifier with seven world titles, and Kristi Thomas; more recently, Hailey Kinsel became the youngest world champion in WPRA history (2018, age 22) and has won four world titles, and Kassie Mowry's 2025 championship made her the highest-earning barrel racer of the season. Men's barrel racing grew at the amateur and ranch levels, and the event remains a staple of the PRCA rodeo circuit and the Calgary Stampede (Professional Rodeo Cowboys Association [PRCA], n.d.).
-
 ## Sources
 
 - Professional Rodeo Cowboys Association. (n.d.). *PRCA — rodeo events including barrel racing*. Retrieved November 21, 2026, from https://www.prcarodeo.com/

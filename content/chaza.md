@@ -4,7 +4,7 @@ Chaza (chazas) is the spear-throwing game of the Guambiano (Misak) people of Cau
 
 ![Competition programme of the 2015 World Indigenous Games in Palmas, Brazil, where chaza (spear throwing) was contested](https://commons.wikimedia.org/wiki/Special:Redirect/file/I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_%2821724124414%29.jpg?width=560)
 
-*Figure: PNUD Brasil. (2015-10-20). Competition programme of the 2015 World Indigenous Games in Palmas, Brazil, where chaza (spear throwing) was contested [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(21724124414).jpg*
+*Figure: PNUD Brasil. (2015-10-20). Competition programme of the 2015 World Indigenous Games in Palmas, Brazil, where chaza (spear throwing) was contested [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(21724124414).jpg*
 
 ## Rules
 
@@ -13,7 +13,6 @@ Chaza follows the indigenous-games format: each competitor throws a set number o
 ## History
 
 Spear throwing is one of the oldest indigenous disciplines of the Colombian Andes; the Guambiano people of Silvia, Cauca, hold chaza at their festivals. The Colombian Federation of Indigenous and Traditional Games and Sports (FENnjtrad) organizes national championships; chaza was contested at the 2015 World Indigenous Games in Palmas (spear toss) and remains on the indigenous-games programme (Wikipedia, n.d.).
-
 ## Sources
 - eturbonews. (2017). World Indigenous Games — archery, spear throwing, tug of war, rustic race, log races, xikunahati. Retrieved November 26, 2026, from https://eturbonews.com/world-indigenous-games-will-take-place-brazil-next-year/
 - Kiddle. (n.d.). World Indigenous Games — events incl. spear toss. Retrieved November 26, 2026, from https://kids.kiddle.co/World_Indigenous_Games
@@ -21,7 +20,7 @@ Spear throwing is one of the oldest indigenous disciplines of the Colombian Ande
 
 ### Figure Index
 
-- PNUD Brasil. (2015-10-20). *Competition programme of the 2015 World Indigenous Games in Palmas, Brazil, where chaza (spear throwing) was contested* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(21724124414).jpg (CC BY 2.0)
+- PNUD Brasil. (2015-10-20). *Competition programme of the 2015 World Indigenous Games in Palmas, Brazil, where chaza (spear throwing) was contested* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(21724124414).jpg (CC BY 2.0)
 
 ## Important Links
 

@@ -15,7 +15,6 @@ Under the GAA Official Guide Part 2 (Playing Rules, edition effective from 2026)
 ## History
 
 Gaelic football in its modern form was codified when the Gaelic Athletic Association was founded on 1 November 1884 in the billiard room of the Hayes Hotel in Thurles, County Tipperary, by Michael Cusack, with Maurice Davin as first president; the GAA's patron was Archbishop Thomas Croke, and the first rules book was published in 1887 (Wikipedia, n.d.-a; GAA, n.d.-b). The first All-Ireland Senior Football Championship was held in 1887 — won by Limerick — and the competition became the centerpiece of Irish sport, with Croke Park in Dublin (opened 1913 after the GAA bought the ground in 1913) as its final venue (Wikipedia, n.d.-b). Among the iconic players are Kerry's Mick O'Connell (seven All-Ireland medals, 1977–1986), Dublin's Stephen Cluxton, and, on the women's side, Mayo's Cora Staunton, the record seven-time All-Ireland ladies' medallist, and Kerry's 2026 final stars (Wikipedia, n.d.-b; GAA, n.d.-c). The 2025–2026 rule overhaul by the Football Review Committee, chaired by former Dublin manager Jim Gavin and ratified at Special Congress on 4 October 2025, is the most significant change to the playing rules in the game's modern history (GAA, n.d.-d).
-
 ## Sources
 
 - Gaelic Athletic Association. (n.d.-a). *Official Guide Part 2 — Playing Rules of Football*. Retrieved November 22, 2026, from https://www.gaa.ie/the-gaa/official-guide/

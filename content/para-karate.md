@@ -19,7 +19,6 @@ Competitive para karate was launched as a demonstration at the 2012 World Champi
 ![Logo of the 2014 World Karate Championships (first WKF para kata worlds era)](https://commons.wikimedia.org/wiki/Special:Redirect/file/2014_World_Karate_Championships_logo.png?width=640)
 
 *Figure: Unknown authorUnknown author. (Unknown date). Logo of the 2014 World Karate Championships (first WKF para kata worlds era) [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:2014_World_Karate_Championships_logo.png*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Para karate — WKF classes, world championships, World Games / World Combat Games 2023*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Para_karate

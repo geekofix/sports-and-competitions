@@ -19,7 +19,6 @@ Under the ICF Canoe Slalom Competition Rules, a course is 250–400 m of whitewa
 ## History
 
 Slalom canoeing developed in Europe in the 1920s–1930s on Alpine rivers; the first ICF Canoe Slalom World Championships were held in 1949 in Geneva, Switzerland, and the discipline joined the Olympic program at Munich 1972 (returning permanently since 1992), with women's K1 added at Barcelona 1992 and women's C1 at Tokyo 2020 (ICF, n.d.; Wikipedia, n.d.). Kayak cross (extreme slalom, first at the 2017 Pau worlds) became an Olympic medal event at Paris 2024. The Czech course at Prague-Troja, the Augsburg Eiskanal (site of the 1972 Olympics), Vaires-sur-Marne (Paris 2024) and RIVERSPORT OKC (LA28 venue, 2026 worlds) are among the most famous artificial whitewater venues (ICF, n.d.). Dominant nations include France (Denis Gargaud-Chanut, Olympic champion 2016), Germany (Ricarda Funk, Olympic champion 2020), Czechia (Jiří Prskavec, Jessica Fox of Australia — Olympic champion 2024 and multiple world champion), Slovakia and Slovenia (Peter Kauzer) (Wikipedia, n.d.).
-
 ## Sources
 
 - American Canoe Association. (2026). *USA Canoe/Kayak team shines at home: 2026 ICF Canoe Slalom World Championships recap*. Retrieved November 22, 2026, from https://americancanoe.org/usa-canoe-kayak-team-shines-at-home-2026-icf-canoe-slalom-world-championships-recap/

@@ -19,7 +19,6 @@ Virtua Fighter debuted in 1993 at arcades (Yu Suzuki's AM2) and defined 3D fight
 ![Virtua Fighter 5 (2024) logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Virtua_Fighter_2024_Logo.png?width=560)
 
 *Figure: J2RoL. (2024-12-15). Virtua Fighter 5 (2024) logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Virtua_Fighter_2024_Logo.png*
-
 ## Sources
 
 - Sega. (n.d.) *Virtua Fighter 5 REVO — World Stage tour*. Retrieved November 27, 2026, from https://www.sega.com/virtuafighter

@@ -19,7 +19,6 @@ Slalom skating formalized in the 1990s in Europe (France, Italy, Germany) from s
 ![Alice Ricossa freestyle slalom run (cropped)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ricossa_Alice_%28Style_Slalom%29_-_cropped.jpg?width=640)
 
 *Figure: Joe Ciccio Galaxy. (2019-05-05). Alice Ricossa freestyle slalom run (cropped) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Ricossa_Alice_(Style_Slalom)_-_cropped.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Freestyle slalom skating — history, IFSA, world championships, Alice Ricossa*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Slalom_skating

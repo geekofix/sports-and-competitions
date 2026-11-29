@@ -15,7 +15,6 @@ There is no single world federation: the races are organised by the participatin
 ## History
 
 Snake boats descend from the war boats of the 13th century, when the rulers of Kayamkulam and the Chembakassery kingdom on the Kerala coast maintained fleets of long war canoes; legend credits King Devanarayana of Chembakassery with commissioning the first chundan vallam for war, and the oldest surviving boat, the Parthasarathi Chundan, is still in use (Wikipedia, n.d.-a). When peace came, the war boats turned to racing. The Nehru Trophy Boat Race traces to 22 December 1952, when Prime Minister Jawaharlal Nehru, visiting Alappuzha, watched an impromptu race of nine boats on Punnamada Lake — won by Nadubhagam — and donated a silver trophy; the first formal Nehru Trophy race was held in 1954 at Kainakary, and the event has been held on Punnamada Lake since (Wikipedia, n.d.-a). The Karichal Chundan, launched on 8 September 1970, won the Nehru Trophy 16 times and is known as the "Emperor of the water", while the UBC Kainakary holds the record for the most overall trophies including hat-tricks (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Kerala Tourism. (n.d.). *Nehru Trophy Boat Race — official event information, chundan vallam, Punnamada Lake, Alappuzha*. Retrieved November 23, 2026, from https://www.keralatourism.org/

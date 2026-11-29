@@ -4,7 +4,7 @@ Kuresh (koresh, köräş, restraint of the Turkic peoples) is the traditional be
 
 ![Koresh belt-wrestling bout at the Sabantuy festival, Tomsk](https://commons.wikimedia.org/wiki/Special:Redirect/file/%D0%9A%D1%83%D1%80%D0%B5%D1%88_%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B5_%D0%B2_%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B5.JPG?width=560)
 
-*Figure: Ilya Plekhanov. (2014-06-15). Koresh belt-wrestling bout at the Sabantuy festival, Tomsk [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Куреш_на_Сабантуе_в_Томске.JPG*
+*Figure: Ilya Plekhanov. (2014-06-15). Koresh belt-wrestling bout at the Sabantuy festival, Tomsk [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:%D0%9A%D1%83%D1%80%D0%B5%D1%88_%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B5_%D0%B2_%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B5.JPG*
 
 ## Rules
 
@@ -16,8 +16,7 @@ Belt wrestling is among the oldest recorded sports — the Epic of Gilgamesh (c.
 
 ![Koresh (belt wrestling) grip](https://commons.wikimedia.org/wiki/Special:Redirect/file/%D0%9A%D3%A9%D1%80%D3%99%D1%88.JPG?width=420)
 
-*Figure: Якупов Рамиль. (2012-06-23). Koresh (belt wrestling) grip [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Көрәш.JPG*
-
+*Figure: Якупов Рамиль. (2012-06-23). Koresh (belt wrestling) grip [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:%D0%9A%D3%A9%D1%80%D3%99%D1%88.JPG*
 ## Sources
 - International Belt Wrestling Koresh Federation. (n.d.). Koresh belt wrestling world championships, Tatarstan. Retrieved November 26, 2026, from https://www.koresh-wrestling.org/en/
 - United World Wrestling. (2023). International Qazaq Kuresi rules 2023 (PDF). Retrieved November 26, 2026, from https://cdn.uww.org/2023-10/final_rules_book_qazaq_kuresi.pdf
@@ -27,8 +26,8 @@ Belt wrestling is among the oldest recorded sports — the Epic of Gilgamesh (c.
 
 ### Figure Index
 
-- Ilya Plekhanov. (2014-06-15). *Koresh belt-wrestling bout at the Sabantuy festival, Tomsk* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Куреш_на_Сабантуе_в_Томске.JPG (CC BY-SA 4.0)
-- Якупов Рамиль. (2012-06-23). *Koresh (belt wrestling) grip* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Көрәш.JPG (CC BY 3.0)
+- Ilya Plekhanov. (2014-06-15). *Koresh belt-wrestling bout at the Sabantuy festival, Tomsk* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:%D0%9A%D1%83%D1%80%D0%B5%D1%88_%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B5_%D0%B2_%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B5.JPG (CC BY-SA 4.0)
+- Якупов Рамиль. (2012-06-23). *Koresh (belt wrestling) grip* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:%D0%9A%D3%A9%D1%80%D3%99%D1%88.JPG (CC BY 3.0)
 
 ## Important Links
 

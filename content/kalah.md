@@ -17,7 +17,6 @@ William Julius Champion Jr. (1908–1994) of Minneapolis devised kalah in 1940, 
 ![Wooden mancala (kalah-style) board with stones in the pits and stores](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mancala_Board.jpg?width=420)
 
 *Figure: TaurusEmerald. (2020-06-02). Wooden mancala (kalah-style) board with stones in the pits and stores [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mancala_Board.jpg*
-
 ## Sources
 
 - Eldrbarry. (n.d.). Mancala presentation — kalah history (Champion, 1940). Retrieved November 26, 2026, from https://www.eldrbarry.net/hatr/mankalapresentation.pdf

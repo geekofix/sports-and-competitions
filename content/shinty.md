@@ -17,7 +17,6 @@ The pitch measures 140–170 yards (128–155 m) long and 70–80 yards (64–73
 ## History
 
 The Camanachd Association was founded in October 1893 at the Victoria Hall in Kingussie, with Lord Lovat as its first president, and the first Camanachd Cup final was played on 25 April 1896 in Inverness, where Kingussie beat Glasgow Cowal 2–0 (Wikipedia, n.d.-b). The game's roots reach back centuries in the Scottish Highlands, and the annual Scotland–Ireland shinty–hurling international under agreed composite rules has been played since the late 19th century — Scotland won the dramatic 2026 edition (Wikipedia, n.d.-a). Newtonmore hold the record with 34 Camanachd Cup wins, and Kingussie have dominated the 2020s, completing a fifth consecutive premiership title in 2025 (Wikipedia, n.d.-b). The Women's Camanachd Association was set up in the 1990s when Glengarry, Oban and Dunadd began a league, and the Valerie Fraser Camanachd Cup — the women's premier trophy — was first played for on 28 July 2002, won 7–0 by Glengarry over Kingussie (Wikipedia, n.d.-c; Wikipedia, n.d.-d).
-
 ## Sources
 
 - Camanachd. (n.d.). *Camanachd Association — rules of play, pitch, caman and sliotar specifications, competitions*. Retrieved November 23, 2026, from https://shinty.com/

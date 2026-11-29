@@ -13,7 +13,6 @@ A letterbox needs a waterproof container, a logbook, a unique rubber stamp and p
 ## History
 
 The hobby began in 1854 when Dartmoor guide James Perrott placed a bottle at Cranmere Pool so visitors could leave calling cards; a visitors' book followed in 1905 and the first rubber-stamp suggestion appeared in 1907 (Wikipedia, n.d.). Letterboxing stayed a Dartmoor tradition until a Smithsonian magazine article in April 1998 introduced it to the United States; Atlas Quest was launched in 2004 by Ryan Carpenter as an online logbook (Atlas Quest, n.d.). The informal “100 Club” on Dartmoor counts members who have found at least 100 letterboxes (Wikipedia, n.d.).
-
 ## Sources
 
 - Atlas Quest. (n.d.). *History of letterboxing*. Retrieved November 28, 2026, from https://www.atlasquest.com/about/history/

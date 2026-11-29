@@ -19,7 +19,6 @@ The rider must stay mounted for eight seconds from the chute opening; touching t
 ## History
 
 Bull riding grew out of ranch work in Texas and the American West in the late 19th century, when cowboys informally competed at roundups; it became a formal rodeo event in the early 20th century with the Rodeo Cowboys Association (founded 1936, later the PRCA) (Wikipedia, n.d.-a). The PBR was founded in 1992 as a standalone bull-riding league and popularized the sport on television (Wikipedia, n.d.-b).
-
 ## Sources
 
 - PRCA. (n.d.). *PRCA Rule Book 2026 — bull riding rules*. Retrieved November 28, 2026, from https://www.prorodeo.org/

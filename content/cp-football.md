@@ -19,13 +19,12 @@ Matches are played 2 × 30 minutes with seven players per side including a goalk
 ## History
 
 Football 7-a-side for athletes with cerebral palsy developed in Europe in the 1970s and joined the Paralympic programme at Arnhem 1984, remaining until Rio 2016, when it was removed from the Paralympic programme while continuing under the IFCPF (Wikipedia, n.d.-a). The IFCPF, founded in 1978, now organizes world championships, and the sport is also contested at the Parapan American Games and Asian Para Games (IFCPF, n.d.).
-
 ## Sources
 
 - IFCPF. (n.d.). *IFCPF — International Federation of Cerebral Palsy Football: rules, classification and competitions*. Retrieved November 28, 2026, from https://ifcpf.com/
+- US Embassy Canada. (2015). *Football 7-a-side at the 2015 Parapan American Games*. Retrieved November 28, 2026, from https://commons.wikimedia.org/wiki/File:Football_7-a-side_at_the_2015_Parapan_American_Games_(19921806764).jpg
 - Wikipedia. (n.d.-a). *Cerebral palsy football*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Cerebral_palsy_football
 - Wikipedia. (n.d.-b). *Football 7-a-side (cerebral palsy)*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Football_7-a-side_(cerebral_palsy)
-- US Embassy Canada. (2015). *Football 7-a-side at the 2015 Parapan American Games*. Retrieved November 28, 2026, from https://commons.wikimedia.org/wiki/File:Football_7-a-side_at_the_2015_Parapan_American_Games_(19921806764).jpg
 
 ### Figure Index
 

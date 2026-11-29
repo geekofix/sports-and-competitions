@@ -15,7 +15,6 @@ The playing area is a swimming pool, with a net hung above the water at a reduce
 ## History
 
 Water volleyball developed informally at hotel, resort and municipal pools during the mid-twentieth century as a poolside pastime adapting standard volleyball — invented in 1895 by William G. Morgan in Holyoke, Massachusetts — to shallow water. Dedicated floating pool-volleyball nets appeared in the later twentieth century and turned the game into a permanent fixture of aqua-fitness and senior recreation programmes, documented for example at the Century Village retirement community in Florida, whose residents played every evening in the 1970s (National Archives and Records Administration, n.d.). Local clubs now organise informal leagues in many countries, but the sport has never been adopted by World Aquatics as a governed discipline and remains a grassroots game defined by venue house rules (Wikipedia, n.d.).
-
 ## Sources
 
 - National Archives and Records Administration. (n.d.). *Catalog record — residents of the Century Village retirement community, Florida, play water volleyball each evening, 1970s; water volleyball in senior recreation programmes*. Retrieved November 23, 2026, from https://catalog.archives.gov/

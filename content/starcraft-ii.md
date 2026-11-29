@@ -17,7 +17,6 @@ A competitive StarCraft II match is played in real time on a fixed ladder map; e
 ## History
 
 StarCraft II was released by Blizzard Entertainment on 27 July 2010 and became the defining esport of the 2010s, anchored by the Korean Brood War-era stars who switched over; icons of the early years, now retired, include Lee "Jaedong" Jae-dong, the legendary Zerg player, Lim "BoxeR" Yo-hwan, the first true Terran superstar, and Kim "NesTea" Jung-hoon, the first three-time GSL champion (Wikipedia, n.d.). The Wings of Liberty era (2010–2012) gave way to Heart of the Swarm (2013) and Legacy of the Void (2015), and the game went free-to-play in November 2017, keeping the competitive scene alive through community leagues and the Esports World Cup from 2024 (Blizzard Entertainment, n.d.).
-
 ## Sources
 
 - Blizzard Entertainment. (n.d.). *StarCraft II — released 27 July 2010 (Wings of Liberty), free-to-play since 2017; three races Terran, Zerg, Protost; real-time base building and army control; official esport rules and map pools*. Retrieved November 23, 2026, from https://starcraft2.blizzard.com/

@@ -23,7 +23,6 @@ Sprinting is the oldest Olympic event: the stadion, a race of about 192 m, was t
 ![Usain Bolt winning the 100m final at the Rio 2016 Olympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Usain_Bolt_Rio_100m_final_2016f.jpg?width=480)
 
 *Figure: Frazão, F. (Agência Brasil). (2016, August 14). Usain Bolt winning the 100m final at the Rio 2016 Olympics [Photograph]. Wikimedia Commons. CC BY 3.0 br. https://commons.wikimedia.org/wiki/File:Usain_Bolt_Rio_100m_final_2016f.jpg*
-
 ## Sources
 
 - Olympics. (n.d.-a). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

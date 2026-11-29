@@ -25,7 +25,6 @@ The caber toss has its roots in the Highland games of Scotland, where soldiers a
 ![Alistar Gunn wins the Masters World Championship, Inverness 2014](https://commons.wikimedia.org/wiki/Special:Redirect/file/Alistar_Gunn_wins_Masters_World_Championship.jpg?width=420)
 
 *Figure: Kevinwrogers98. (2014, September 14). Alistar Gunn wins Masters World Championship, MWC 2014 Inverness [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Alistar_Gunn_wins_Masters_World_Championship.jpg*
-
 ## Sources
 
 - Encyclopaedia Britannica. (n.d.). *Highland games*. Retrieved November 21, 2026, from https://www.britannica.com/event/Highland-games

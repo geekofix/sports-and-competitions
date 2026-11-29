@@ -13,7 +13,6 @@ Under the ICO Laws of Crossminton, the court consists of two squares of 5.5 × 5
 ## History
 
 Bernd-Volker Brahms, a German badminton player and coach, developed the game in 2001 in Berlin, originally calling it speed badminton; the first tournaments were held in Germany in the early 2000s and the sport spread to Norway, Poland, Japan and beyond (Wikipedia, n.d.-a). In 2016 the International Crossminton Organisation was founded and the name was changed to crossminton to avoid confusion with badminton's own "speed badminton" training drills; the ICO now publishes the official laws and sanctions the World Championships and the World Tour (Wikipedia, n.d.-b). The 2010s saw spear speeds climb past 400 km/h and the first world championships attract players from more than 20 countries. The 2026 season featured the World Championships in Brandenburg (13–16 August 2026), the World Tour across Europe and Asia, and an exhibition appearance in Tokyo in 2026 that raised hopes of future Olympic inclusion (ICO, n.d.; Wikipedia, n.d.-b). Icons of the young sport include the multiple world champions from Germany, Norway and Poland — among them the German pioneer players around Brahms himself — and the fastest recorded spear strikes belong to the elite men's singles players of the 2020s (Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Crossminton Organisation. (n.d.). *Laws of crossminton and world tour*. Retrieved November 22, 2026, from https://www.crossminton.org/

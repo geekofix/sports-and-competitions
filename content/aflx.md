@@ -17,8 +17,6 @@ AFLX was played six per side on a smaller oval with a slightly smaller ball. Mat
 ## History
 
 The AFL launched AFLX in 2018 as a mid-season exhibition competition with shortened quarters on smaller grounds, hoping to attract new audiences with a faster game. After two seasons — 2018 and 2019 — the league announced in late 2019 that the competition would be discontinued, citing cost and fixture congestion, and the AFL redirected its innovation efforts toward participation formats like AFL 9s and women's competitions such as the AFL Women's (AFL, n.d.; AFL Tables, n.d.). AFLX remains a notable footnote in the league's history: a deliberately modified version of Australia's national game that lasted only two years.
-
-
 ## Sources
 
 - AFL Tables. (n.d.). *AFLX results and history*. Retrieved November 21, 2026, from https://afltables.com/afl/aflx/

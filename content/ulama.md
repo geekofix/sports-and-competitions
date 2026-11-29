@@ -13,7 +13,6 @@ The traditional game is played on a long, narrow court called a *tastei*, divide
 ## History
 
 The Mesoamerican ballgame was played from at least the second millennium BC — rubber balls date to about 1600 BC — by the Olmec, Maya and Aztec civilizations, and roughly 1,500 ancient ball courts survive archaeologically, tied to ritual and cosmology (Wikipedia, n.d.; Mexicolore, n.d.). The Spanish suppressed the game after the conquest, but it survived in the rural communities of Sinaloa, where it has been passed down for centuries as ulama (Wikipedia, n.d.). Modern revival began in the twentieth century, including an exhibition at the Mexico City 1968 Olympic Games, and organized associations followed: AJUPEME was founded by Armando Uscanga and Reyna Puc, the Federación Mexicana de Ulama (FEMUC) was founded in 2018 in Quintana Roo, and the Belize Hipball Association governs the game in Belize (Wikipedia, n.d.). Since 2015 the Pok-Ta-Pok World Cup has been held at ancient and modern sites — 2015 Chichén Itzá, 2017 Guatemala City, 2018, 2021 and 2023 Orange Walk (Belize), 2019 San Salvador and 2022 Xcaret — organized by the ACCDAPM association (Wikipedia, n.d.).
-
 ## Sources
 
 - Mexicolore. (n.d.). *Ulama, the pre-Columbian ballgame that survives today — Sinaloa tradition, hip-ball play with rubber ball, women's forearm form, modern revival and associations*. Retrieved November 23, 2026, from https://www.mexicolore.co.uk/

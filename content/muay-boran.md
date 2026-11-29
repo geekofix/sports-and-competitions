@@ -15,7 +15,6 @@ In competition, Mae Mai Muaythai is performed as a judged form (wai kru and figh
 ## History
 
 Muay Boran's roots lie in the military training of the 13th-century Sukhothai and Ayutthaya kingdoms, when unarmed combat was taught to soldiers alongside sword and staff arts (Wikipedia, n.d.-a). The regional schools of Chaiya, Korat, Lopburi and Thasao developed distinct styles through the centuries, and King Rama VII's reforms in the 1920s–30s replaced the hemp wraps and bare-knuckle duels of the old muay with boxing gloves, a ring, referees and timed rounds — the birth of modern muay thai (Wikipedia, n.d.-a). The legendary icon of the art is Nai Khanomtom, who on 17 March 1774 defeated the Burmese champion in a celebrated bout before King Ekathat — the day is commemorated as Muay Thai Day (Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Federation of Muaythai Associations. (n.d.). *Mae Mai Muaythai and Muay Boran/Kad Chuek as competition disciplines; IFMA Rules & Regulations; world championships*. Retrieved November 22, 2026, from https://muaythai.sport/

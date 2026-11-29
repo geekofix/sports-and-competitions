@@ -2,7 +2,7 @@
 
 The World Transplant Games are biennial Summer and Winter Games organized by the World Transplant Games Federation (WTGF, founded 1978 by Maurice Slapak, incorporated 2017, headquartered in Winchester, UK, IOC-affiliated) for organ transplant recipients, living donors and donor families — over 60 member nations (WTGF, n.d.; Wikipedia, n.d.). The first Games were held in 1987, and editions have been held every two years since, alternating summer and winter (Wikipedia, n.d.).
 
-Sports include athletics, swimming, cycling, bowling, golf, tennis, table tennis, volleyball, badminton, petanque, darts, a mini-marathon and more, in age groups from 5–17 up to 70+ (WTGF, n.d.).
+Sports include athletics, swimming, cycling, bowling, golf, tennis, table tennis, volleyball, badminton, petanque, darts, a mini-marathon and more, in age groups from 5–17 up to 70+ (World Transplant Games Federation [WTGF], n.d.).
 
 
 
@@ -15,7 +15,6 @@ Competitors must be transplant recipients, living donors or donor-family members
 ## History
 
 The WTGF was established in 1978 to promote amateur sport among transplant recipients and to raise awareness of organ donation; the World Transplant Games have been held every two years since 1987 (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *World Transplant Games Federation*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/World_Transplant_Games_Federation

@@ -21,7 +21,6 @@ Snooker is played on a 12 ft × 6 ft (3.57 × 1.78 m) table with 22 balls: 15 re
 ## History
 
 Cue sports descend from 15th-century European ground-billiards games; the modern indoor table with cushions emerged in the 1820s–1830s, and snooker was codified in 1884 by British Army officers in India under Sir Neville Chamberlain. Pool's 8-ball and 9-ball formats were standardized in the United States in the 19th and early 20th centuries, and carom billiards (including three-cushion) spread from France and Belgium in the 1800s. Iconic figures include snooker's Joe Davis (15 world titles, 1927–1946) and Steve Davis, pool's Willie Mosconi and Earl Strickland, and carom's Raymond Ceulemans and Torbjörn Blomdahl. The women's game grew from the 1970s onward, with Reanne Evans becoming the most successful women's snooker player with seven world titles between 1976 and 2012 (WST, n.d.-b).
-
 ## Sources
 
 - World Confederation of Billiard Sports. (n.d.-a). *Pool billiards — rules and disciplines*. Retrieved November 21, 2026, from https://wcbs.sport/

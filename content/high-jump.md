@@ -25,7 +25,6 @@ Jumping for height is ancient, but the modern high jump emerged in 19th-century 
 ![Javier Sotomayor of Cuba, high jump world record holder (2.45 m, Salamanca 1993), pictured in 2009](https://commons.wikimedia.org/wiki/Special:Redirect/file/Javier_Sotomayor_2009.jpg?width=360)
 
 *Figure: ZBOBZ. (2009, August 11). Javier Sotomayor of Cuba, high jump world record holder (2.45 m, Salamanca 1993), pictured in 2009 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Javier_Sotomayor_2009.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

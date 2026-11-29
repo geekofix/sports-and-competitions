@@ -13,7 +13,6 @@ Equipment: a danda about 42–60 cm long and a gilli — an oval, spindle-shaped
 ## History
 
 The game may date back more than 2,500 years — the Mauryan period (c. 322–185 BC) is often cited — and it was already played on the streets of ancient India; it is documented in South Asian literature and travel accounts for centuries. Through migration and trade it spread across Asia and beyond, giving rise to tip-cat in England, lippa in Italy, quimbumbia in Cuba and many other national variants. Today it survives as a street game across South Asia and is promoted by traditional-sports bodies such as the Traditional Sports & Games Pakistan Association.
-
 ## Sources
 
 - Kashmirica. (n.d.). The past and present of gilli danda, an Indian game. Retrieved November 26, 2026, from https://kashmirica.com/blog/gilli-danda/

@@ -19,7 +19,6 @@ Ski mountaineering racing grew from military ski-patrol races in the Alps in the
 ![Ski mountaineering World Cup racer in Font Blanca, 2017](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ski_Mountaineering_World_Cup_Font_Blanca_20170121_072-60_%2832332825621%29.jpg?width=640)
 
 *Figure: Jorge Millaruelo. (2017-01-21 11:09). Ski mountaineering World Cup racer in Font Blanca, 2017 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Ski_Mountaineering_World_Cup_Font_Blanca_20170121_072-60_(32332825621).jpg*
-
 ## Sources
 
 - ISMF. (n.d.) *ISMF — race formats (vertical, individual, sprint, relay), equipment rules, world championships, Olympic debut Milano Cortina 2026*. Retrieved November 27, 2026, from https://www.ismf-skimo.org/

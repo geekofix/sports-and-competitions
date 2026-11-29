@@ -19,7 +19,6 @@ Speed riding was invented in the early 2000s in the French Alps — the first de
 ![Speed rider skiing with the wing overhead on a mountain](https://commons.wikimedia.org/wiki/Special:Redirect/file/Joseph_INNES.jpg?width=640)
 
 *Figure: Jan thinoks. (2016-06-15). Speed rider skiing with the wing overhead on a mountain [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Joseph_INNES.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *CIVL — paragliding records*. Retrieved November 27, 2026, from https://www.fai.org/records

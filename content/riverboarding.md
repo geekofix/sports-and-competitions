@@ -1,14 +1,14 @@
 ## Basic Information
 
-Riverboarding is prone river surfing on a bodyboard-style board: the rider lies on the board, paddles with the arms and steers with fins, running rapids or surfing standing waves on rivers (Wikipedia, n.d.). It is closely related to hydrospeed but uses a larger, buoyant board with a leash, and has its own competitive scene in river-running countries (IRF, n.d.). Within the paddling, rowing and sailing family on this site, its closest relatives are [Hydrospeed](hydrospeed.html), [Whitewater Rafting Race](whitewater-rafting-race.html), [Playboating](playboating.html), [Freestyle Kayak](freestyle-kayak.html), [Canoe Slalom](canoe-slalom.html), [Rafting](rafting.html); the related pages are listed under Important Links.
+Riverboarding is prone river surfing on a bodyboard-style board: the rider lies on the board, paddles with the arms and steers with fins, running rapids or surfing standing waves on rivers (Wikipedia, n.d.). It is closely related to hydrospeed but uses a larger, buoyant board with a leash, and has its own competitive scene in river-running countries (International Rafting Federation [IRF], n.d.). Within the paddling, rowing and sailing family on this site, its closest relatives are [Hydrospeed](hydrospeed.html), [Whitewater Rafting Race](whitewater-rafting-race.html), [Playboating](playboating.html), [Freestyle Kayak](freestyle-kayak.html), [Canoe Slalom](canoe-slalom.html), [Rafting](rafting.html); the related pages are listed under Important Links.
 
 ![Riverboarder on the Kern River, California](https://commons.wikimedia.org/wiki/Special:Redirect/file/KernRiverboarding01.jpg?width=480)
 
 *Figure: Alex Koutzoukis. (2006-10-24). Riverboarder on the Kern River, California [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:KernRiverboarding01.jpg*
 
-![Rémi Camus swimming down the Mekong (riverboarding/hydrospeed pioneer)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rémi_Camus_pendant_la_descente_du_fleuve_Mékong_à_la_nage.jpg?width=480)
+![Rémi Camus swimming down the Mekong (riverboarding/hydrospeed pioneer)](https://commons.wikimedia.org/wiki/Special:Redirect/file/R%C3%A9mi_Camus_pendant_la_descente_du_fleuve_M%C3%A9kong_%C3%A0_la_nage.jpg%3Fwidth=480)
 
-*Figure: Camus Rémi. (2013-11-02). Rémi Camus swimming down the Mekong (riverboarding/hydrospeed pioneer) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Rémi_Camus_pendant_la_descente_du_fleuve_Mékong_à_la_nage.jpg*
+*Figure: Camus Rémi. (2013-11-02). Rémi Camus swimming down the Mekong (riverboarding/hydrospeed pioneer) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:R%C3%A9mi_Camus_pendant_la_descente_du_fleuve_M%C3%A9kong_%C3%A0_la_nage.jpg*
 
 ## Rules
 
@@ -17,7 +17,6 @@ Competitive riverboarding uses timed descents of marked rapid sections or wave-j
 ## History
 
 Riverboarding grew out of surfing and river-running culture in the 1970s in California and Europe; it remains largely an amateur competitive scene with events in the US, France and New Zealand, and overlaps with hydrospeed competitions (Wikipedia, n.d.).
-
 ## Sources
 
 - International Rafting Federation. (n.d.). *Whitewater disciplines*. Retrieved November 26, 2026, from https://internationalrafting.com/
@@ -26,7 +25,7 @@ Riverboarding grew out of surfing and river-running culture in the 1970s in Cali
 ### Figure Index
 
 - Alex Koutzoukis. (2006-10-24). *Riverboarder on the Kern River, California* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:KernRiverboarding01.jpg (CC BY-SA 2.5)
-- Camus Rémi. (2013-11-02). *Rémi Camus swimming down the Mekong (riverboarding/hydrospeed pioneer)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Rémi_Camus_pendant_la_descente_du_fleuve_Mékong_à_la_nage.jpg (CC BY-SA 4.0)
+- Camus Rémi. (2013-11-02). *Rémi Camus swimming down the Mekong (riverboarding/hydrospeed pioneer)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:R%C3%A9mi_Camus_pendant_la_descente_du_fleuve_M%C3%A9kong_%C3%A0_la_nage.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

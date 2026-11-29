@@ -15,7 +15,6 @@ Races are 200 m straight-line sprints in lanes; athletes may not be strapped to 
 ## History
 
 The first para canoe racing event was an exhibition at the 2009 ICF Canoe Sprint World Championships in Dartmouth, Canada; the IPC added para canoe to the Paralympic programme in 2010 and it debuted at Rio 2016 (Wikipedia, n.d.). The 2015 Para Canoe World Championships in Milan drew over 1,000 athletes from 86 nations (Wikipedia, n.d.).
-
 ## Sources
 
 - ICF. (n.d.). *Paracanoe — discipline, classes KL1–KL3 / VL1–VL3, 200 m races*. Retrieved November 28, 2026, from https://www.canoeicf.com/disciplines/paracanoe

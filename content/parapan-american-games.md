@@ -13,7 +13,6 @@ The Games follow the Paralympic model with IPC classification in around 18 sport
 ## History
 
 The Parapan American Games began in 1999; Santiago 2023 was the largest edition with about 1,900 athletes from 33 nations in 17 sports (Wikipedia, n.d.).
-
 ## Sources
 
 - Americas Paralympic Committee. (n.d.). *Parapan American Games*. Retrieved November 28, 2026, from https://www.americasparalympic.org/

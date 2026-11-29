@@ -19,7 +19,6 @@ The series traces back to Gamers Without Borders, the 2020 charity tournament se
 ![Entrance hall of the 2026 Esports World Cup venue in Paris](https://commons.wikimedia.org/wiki/Special:Redirect/file/2026_Esports_World_Cup_entrance_hall.jpg?width=640)
 
 *Figure: PeaceSeekers. (2026-07-25 11:52:36). Entrance hall of the 2026 Esports World Cup venue in Paris [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:2026_Esports_World_Cup_entrance_hall.jpg*
-
 ## Sources
 
 - Esports Foundation. (n.d.) *Esports World Cup — about, prize pool and Club Championship*. Retrieved November 27, 2026, from https://www.esportsworldcup.com/

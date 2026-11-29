@@ -1,6 +1,6 @@
 ## Basic Information
 
-The 50 m rifle prone is the ISSF's classic precision rifle event: 60 shots from the prone position at 50 m with a .22 Long Rifle single-shot rifle, scored ring by ring on an electronic target; it is governed by the International Shooting Sport Federation under its rifle technical rules (ISSF, n.d.-c; Wikipedia, n.d.-a). It was an Olympic event for men until London 2012 — the women's event has never been on the Olympic programme, but both genders contest it at the World Championships and World Cups (Wikipedia, n.d.-a).
+The 50 m rifle prone is the ISSF's classic precision rifle event: 60 shots from the prone position at 50 m with a .22 Long Rifle single-shot rifle, scored ring by ring on an electronic target; it is governed by the International Shooting Sport Federation under its rifle technical rules (International Shooting Sport Federation [ISSF], n.d.-c; Wikipedia, n.d.-a). It was an Olympic event for men until London 2012 — the women's event has never been on the Olympic programme, but both genders contest it at the World Championships and World Cups (Wikipedia, n.d.-a).
 
 At the 2026 Asian Rifle/Pistol Championships in New Delhi (2–14 February 2026), Kazakhstan's Islam Satpayev won the men's 50 m rifle prone gold and India's Priya Brijpal Singh the women's (Wikipedia, n.d.-d). Among the athletes defining the current era, the women lead: Priya Brijpal Singh (IND), together with India's Sift Kaur Samra and Tejaswini Sawant, who also won the team title, while the men's side is led by Satpayev and by Norway's Jenny Vatne, a team world champion (Wikipedia, n.d.-d).
 
@@ -25,7 +25,6 @@ Sergei Martynov, pictured, won the last Olympic 50 m prone title at London 2012 
 ![Sergei Martynov of Belarus, Olympic 50 m rifle prone champion at London 2012 — the event's last Olympic edition](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sergei_Martynov_%28BLR%29_2012.JPG?width=400)
 
 *Figure: Rishelye. (2012, September 2). Sergei Martynov of Belarus, Olympic 50 m rifle prone champion at London 2012 — the event's last Olympic edition [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Sergei_Martynov_%28BLR%29_2012.JPG*
-
 ## Sources
 
 - International Shooting Sport Federation. (n.d.-a). *ISSF competitions — 2026 calendar: World Cup (41st edition) Tangier, Granada, Almaty, Munich, Lonato, Hangzhou, Cairo 8–16 Oct, Rome Final 3–8 Dec; World Championship Doha 2026*. Retrieved November 25, 2026, from https://www.issf-sports.org/competitions

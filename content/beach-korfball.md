@@ -23,7 +23,6 @@ Korfball was invented in 1902 by Nico Broekhuysen, a Dutch schoolteacher in Naar
 ![Korfball as a demonstration sport at the 1928 Summer Olympics in Amsterdam](https://commons.wikimedia.org/wiki/Special:Redirect/file/Korfbal_1928_actie.jpg?width=480)
 
 *Figure: Netherlands Olympic Committee. (1928). Korfball being played as a demonstration sport at the 1928 Summer Olympics in Amsterdam [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Korfbal_1928_actie.jpg*
-
 ## Sources
 
 - International Korfball Federation. (n.d.-a). *IKF Beach Korfball World Championship 2026 and continental championships*. Retrieved November 21, 2026, from https://korfball.sport/events/beach-korfball/

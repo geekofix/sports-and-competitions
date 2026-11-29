@@ -19,7 +19,6 @@ Under the IFSS Race Rules 2026–2028 (valid from 15 July 2026), a canicross tea
 ## History
 
 Canicross emerged in Scandinavia in the 1990s as dryland training for sled-dog (mushing) teams and became a standalone sport with its own race format; the IFSS, founded in 1973 (originally for sled-dog racing), added canicross, bikejoring and scooter to its dryland program, and the International Canicross Federation (ICF) was later created to run dedicated canicross world championships — the 2023 ICF World Championship in Leipa, Germany, drew athletes from more than 25 countries, the 2024 edition was in Bardonecchia, Italy, 2025 in Pardubice, Czech Republic, and 2026 in Owińska, Poland (ICF, 2025; Wikipedia, n.d.). The sport is now practiced across Europe (Belgian Canicross Federation, British CaniX, French FCB), North America and beyond, always with the same dog-first welfare rules. Belgian champion Philippe Wéry was among the early international stars of canicross and bikejoring (Wikipedia, n.d.).
-
 ## Sources
 
 - International Canicross Federation. (2025). *Canicross World Championships 2026 — Owińska, Poland, November 5–8; downloads and rules*. Retrieved November 22, 2026, from https://canicross.international/

@@ -13,7 +13,6 @@ Each round, teams nominate a Ruwa; all players hop on one foot holding the raise
 ## History
 
 Langa is among the traditional Nigerian games preserved at the National Sports Festival; like abula it is a playground game with regional rule variants (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Traditional games of Nigeria*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Traditional_games_of_Nigeria

@@ -15,7 +15,6 @@ A match consists of four quarters of eight minutes of playing time, with a 30-se
 ## History
 
 Water polo emerged in late-19th-century Britain as "aquatic rugby" played in rivers and lakes; the London Water Polo Club drew up early rules around 1870, the first international match was played between Scotland and England in 1890, and men's water polo entered the Olympics at Paris 1900 — making it the oldest Olympic team sport — with the women's tournament added at Sydney 2000 (Wikipedia, n.d.). The early Olympic era was dominated by Great Britain and Hungary; after World War II the Eastern European powers — Hungary's "Golden Team" of the 1950s–70s and the Yugoslav/Serbian dynasty — set the standard, and today the elite scene is led by Serbia (men's Olympic gold at Tokyo 2020 and Paris 2024), Spain (men's world champion 2025, women's Olympic champion 2024), Greece (women's world champion 2025), Hungary, Croatia and the United States (Wikipedia, n.d.). World Aquatics — founded as FINA in 1908 — governs the sport with World Championships, a World Cup and the Olympic tournament, and professional club leagues thrive in Hungary, Italy, Spain, Greece, Croatia and Serbia (World Aquatics, n.d.).
-
 ## Sources
 
 - Olympics. (n.d.). *Water polo at the Olympic Games — men's tournament since Paris 1900, women's since Sydney 2000; Paris 2024 at the Paris Aquatics Centre and Paris La Défense Arena*. Retrieved November 23, 2026, from https://www.olympics.com/en/sports/water-polo/

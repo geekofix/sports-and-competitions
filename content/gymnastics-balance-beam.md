@@ -23,7 +23,6 @@ The balance beam developed from the 19th-century Swedish and German gymnastic be
 ![Olga Korbut of the USSR, 1972 Olympic balance beam champion, pictured at Milan 1972](https://commons.wikimedia.org/wiki/Special:Redirect/file/Olga_Korbut_Milan_1972.jpg?width=420)
 
 *Figure: Klaus Zaugg. (1972, September 20). Olga Korbut of the USSR, 1972 Olympic balance beam champion, pictured at Milan 1972 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Olga_Korbut_Milan_1972.jpg*
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Code of Points 2025–2028 (MAG and WAG) — D-score + E-score, element tables, judging*. Retrieved November 25, 2026, from https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20MAG%20Code%20of%20Points%202025-2028.pdf

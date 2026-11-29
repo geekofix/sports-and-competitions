@@ -19,7 +19,6 @@ Biathle was created as a summer, equipment-light cousin of modern pentathlon and
 ![Athletes reaching the finish line of the World Biathle Championships in Monte Carlo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tracy_Mattes,_Prince_Albert_II_of_Monaco_and_UIPM_President_Schormann_wait_for_athletes_to_reach_the_finish_line_of_the_World_Biathle_Championships_in_Monte_Carlo.jpg?width=480)
 
 *Figure: SportFiles. (2009, May 6). Tracy Mattes, Prince Albert II of Monaco and UIPM president Klaus Schormann waiting for athletes to reach the finish line of the World Biathle Championships, Monte Carlo [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Tracy_Mattes,_Prince_Albert_II_of_Monaco_and_UIPM_President_Schormann_wait_for_athletes_to_reach_the_finish_line_of_the_World_Biathle_Championships_in_Monte_Carlo.jpg*
-
 ## Sources
 
 - Union Internationale de Pentathlon Moderne. (n.d.-a). *Biathle and triathle — competition rules and age groups*. Retrieved November 21, 2026, from https://www.uipmworld.org/sports/biathle/

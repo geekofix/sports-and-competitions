@@ -13,7 +13,6 @@ The board starts empty. Phase one (positioning): players alternately place two o
 ## History
 
 Edward William Lane described seega in An Account of the Manners and Customs of the Modern Egyptians (1st ed. 1836), including the predetermined first placements on the 5×5 board; H. Carrington Bolton saw Egyptians and Bedouin playing it in sand holes near Mount Sinai and published an account in the Journal of American Folklore in 1890. The game is ancient — board-game scenes in Egyptian tombs (such as the lintel of Ankh-ef-en-sekhmet) show game players — and seega is often compared with the Roman ludus latrunculorum, to which it may be related. A commercial 7×7 variant, Seejeh, was marketed in 1975.
-
 ## Sources
 
 - Bolton, H. C. (1890). Seega, an Egyptian game. Journal of American Folklore, 3(9). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Seega_(game)

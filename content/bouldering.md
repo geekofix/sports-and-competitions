@@ -21,7 +21,6 @@ In competition bouldering, each problem is attempted within a four- or five-minu
 ## History
 
 Bouldering grew out of Fontainebleau's boulder fields near Paris in the late 19th century, where climbers trained on low rocks; it became a distinct competition discipline in the 1990s, with the first world cups in the late 1990s and Olympic debut at Tokyo 2020/2021 (combined with lead and speed). The IFSC, founded in 2007, has governed the World Climbing Series and world championships since; no senior world championships were held in 2026 (the next is 2027), but the youth worlds took place in Arco, Italy, July 18–25, 2026, and climbing was on the 2026 Asian Games programme in Nagoya, where Seo Chae-hyun became the first Korean woman to win an Asian Games climbing title (IFSC, n.d.-b). Iconic figures include Lynn Hill (first free ascent of The Nose on El Capitan, 1993), Adam Ondra (first 9c), and the competition generation of Janja Garnbret, Jakob Schubert and Jakob's rival Sorato Anraku, who won the 2026 Innsbruck boulder world cup (IFSC, n.d.-a).
-
 ## Sources
 
 - International Federation of Sport Climbing. (n.d.-a). *Competition rules — bouldering scoring, zones, tops and format*. Retrieved November 21, 2026, from https://www.ifsc-climbing.org/

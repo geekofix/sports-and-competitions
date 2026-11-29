@@ -15,7 +15,6 @@ A highline consists of a flat webbing typically 25–50 mm wide, tensioned to se
 ## History
 
 Slacklining began in the 1970s and early 1980s in Yosemite Valley, California, when climbers Adam Grosowsky and Jeff Ellington started walking on park chains and flat webbing in Camp 4; highlining — rigging the same webbing high between cliffs — was pioneered above all by the American climber Dean Potter (1972–2015), who made the first highline crossings in Yosemite and became famous for walking lines hundreds of meters above the valley floor, often without a leash in his later years; he died in May 2015 in a wingsuit BASE-jumping accident in Yosemite (Wikipedia, n.d.-a, n.d.-b). The slacklining community founded the International Slackline Association in August 2015 to govern competitions, safety standards and the world ranking, and the Highline World Championships were first held in Laax in 2022, followed by 2024 and 2026 editions at the same venue area (ISA, n.d.-b; Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Slackline Association. (n.d.-a). *Highline World Championships 2026 Laax — freestyle and speed, male/female, world ranking points*. Retrieved November 22, 2026, from https://www.slacklineinternational.org/

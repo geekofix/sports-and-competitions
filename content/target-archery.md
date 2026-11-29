@@ -15,7 +15,6 @@ In Olympic recurve target archery, men and women both shoot from 70 m at a 122 c
 ## History
 
 Archery is among humanity's oldest skills, and target archery as an organized sport was formalized in England — the Grand National Archery Society was founded in 1861 at York and devised the "York rounds"; women competed at the 1900 Paris Olympics (Wikipedia, n.d.-a). FITA was founded in 1931 in Lwów (then Poland) with its seat in Lausanne, archery returned to the Olympics at Munich 1972 after appearances in 1900–1920, and it has been renamed World Archery since 2011 (Wikipedia, n.d.-a). The South Korean women's team has won the Olympic team gold at every Games since 1988, and legendary American archer Howard Hill (1899–1975), famed for his hunting and trick shots, remains the sport's most celebrated historical icon (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Olympics. (n.d.). *Archery at the Olympic Games — recurve at 70 m since Munich 1972 (also 1900–1920); women's events since 1900; Paris 2024 results incl. Lim Si-hyeon's triple gold; compound mixed team added for Los Angeles 2028*. Retrieved November 23, 2026, from https://www.olympics.com/en/sports/archery/

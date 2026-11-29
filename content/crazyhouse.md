@@ -17,7 +17,6 @@ Invented in the 19th century and popularized as 'crazyhouse' in the US; it becam
 ![Crazyhouse game board](https://commons.wikimedia.org/wiki/Special:Redirect/file/Crazyhouse.jpg?width=420)
 
 *Figure: Crazychess. (2011-11-21). Crazyhouse game board [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Crazyhouse.jpg*
-
 ## Sources
 - Lichess.. (n.d.). Crazyhouse rules. Retrieved November 26, 2026, from https://lichess.org/variant/crazyhouse
 - Wikipedia.. (n.d.-a). Crazyhouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crazyhouse

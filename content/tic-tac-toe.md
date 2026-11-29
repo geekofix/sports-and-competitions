@@ -16,8 +16,7 @@ Tic-tac-toe is ancient (Roman 'terni lapilli' boards, 1st century BC); it got it
 
 ![Tic-tac-toe drawn on a wall in Mödlareuth](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tic-Tac-Toe_M%C3%B6dlareuth_20201003_DSC4494.jpg?width=420)
 
-*Figure: PantheraLeo1359531. (2020-10-03). Tic-tac-toe drawn on a wall in Mödlareuth [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Tic-Tac-Toe_Mödlareuth_20201003_DSC4494.jpg*
-
+*Figure: PantheraLeo1359531. (2020-10-03). Tic-tac-toe drawn on a wall in Mödlareuth [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Tic-Tac-Toe_M%C3%B6dlareuth_20201003_DSC4494.jpg*
 ## Sources
 - Wikipedia.. (n.d.-a). Terni lapilli. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Terni_lapilli
 - Wikipedia.. (n.d.-b). Tic-tac-toe. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tic-tac-toe
@@ -26,7 +25,7 @@ Tic-tac-toe is ancient (Roman 'terni lapilli' boards, 1st century BC); it got it
 ### Figure Index
 
 - Chenspec. (2024-01-29). *A 3D wooden noughts-and-crosses board* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:3D_Tic_Tac_Toe_made_of_wood_10.jpg (CC BY-SA 4.0)
-- PantheraLeo1359531. (2020-10-03). *Tic-tac-toe drawn on a wall in Mödlareuth* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Tic-Tac-Toe_Mödlareuth_20201003_DSC4494.jpg (CC BY 4.0)
+- PantheraLeo1359531. (2020-10-03). *Tic-tac-toe drawn on a wall in Mödlareuth* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Tic-Tac-Toe_M%C3%B6dlareuth_20201003_DSC4494.jpg (CC BY 4.0)
 
 ## Important Links
 

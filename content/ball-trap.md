@@ -19,7 +19,6 @@ Ball trap developed from the single-trap "ball trap" machines invented by the La
 ![Targets on a ball-trap range (Terče na Ball - Trap), Czech Republic](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ter%C4%8De_na_Ball_-_Trap_-_ozna%C4%8Den%C3%AD.jpg?width=640)
 
 *Figure: Pohled 111. (2024-05-15 10:53:24). Targets on a ball-trap range (Terče na Ball - Trap), Czech Republic [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Ter%C4%8De_na_Ball_-_Trap_-_ozna%C4%8Den%C3%AD.jpg*
-
 ## Sources
 
 - FITASC. (n.d.) *FITASC — universal trap / ball trap*. Retrieved November 27, 2026, from https://www.fitasc.com/

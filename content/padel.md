@@ -13,7 +13,6 @@ The court measures 20 by 10 meters with a net across the middle, and is enclosed
 ## History
 
 Padel was invented in 1969 by Enrique Corcuera in Acapulco, Mexico, who built walls around his tennis court and played with wooden paddles; the first official court was built in 1974, and the sport spread to Spain and Argentina in the 1970s, where it exploded in popularity (Wikipedia, n.d.). The International Padel Federation was founded in Madrid on 12 July 1991, and the first Padel World Championship was held in Madrid in 1992, won by the Spanish-Argentine pair (International Padel Federation, n.d.-b). Professional circuits grew from the 1990s: the World Padel Tour (WPT, founded 2013) and Premier Padel (founded 2022, backed by the International Tennis Federation's commercial arm) merged into a unified professional structure in 2024 (Wikipedia, n.d.). Stars of the modern era include the Spaniards Alejandro Galán and Juan Lebrón on the men's side and the world No. 1 women's pairs from Spain and Argentina (International Padel Federation, n.d.-b).
-
 ## Sources
 
 - International Padel Federation. (n.d.-a). *Padel — rules, court specifications, founded Madrid 1991*. Retrieved November 22, 2026, from https://www.padelfip.com/

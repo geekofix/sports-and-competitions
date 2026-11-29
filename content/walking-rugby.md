@@ -13,7 +13,6 @@ The core RFU rules: no running or jogging at any time — walking is judged by o
 ## History
 
 Walking rugby was started at Reading RFC in late October 2015 — the club's fixtures secretary Mike Wickson is credited with the programme after local players asked whether a walking version of the game existed — and it grew from weekly sessions at the club into a nationwide format with more than 200 clubs taking part (Wikipedia, n.d.; Reading RFC, n.d.). The RFU and county unions such as Berkshire and Surrey published standard guidance from January 2017, cementing the two-handed-touch rule, the walking definition and the small-scrum format, and the game is now offered from cradle to grave alongside full-contact rugby at English clubs, aimed at ex-players, people returning from injury and complete beginners of retirement age (Rugby Football Union, n.d.).
-
 ## Sources
 
 - Reading RFC. (n.d.). *Walking Rugby — created at Reading Rugby Club in 2015 and grown into a nationwide success with more than 200 clubs across the UK taking part*. Retrieved November 23, 2026, from https://www.readingrfc.org/

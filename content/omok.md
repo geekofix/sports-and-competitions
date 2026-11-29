@@ -13,7 +13,6 @@ Korean rules: black first; exactly five or more in a row wins for both colors (n
 ## History
 
 Omok developed in Korea in the 20th century from gomoku; the professional omok league started in the 2000s (Korean Omok Association), with TV coverage (Wikipedia, n.d.-a).
-
 ## Sources
 - Korea Omok Association.. (n.d.). Professional omok. Retrieved November 26, 2026, from https://www.omok.or.kr
 - Wikipedia.. (n.d.-a). Omok. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Omok

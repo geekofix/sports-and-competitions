@@ -21,7 +21,6 @@ Equipment rules: no skis, but a barefoot boom (a triangular tow bar attached to 
 Barefoot water skiing was invented in 1947 at Cypress Gardens, Florida, when Dick Pope Sr. — the park's ski-show director and promoter of the "Cypress Gardens Aqua Parade" — had his skiers try skiing without skis at high speed; the first recorded barefoot run is credited to Pope's show skier in 1947 (USA Water Ski, n.d.). The American Barefoot Club was founded in the 1970s to organize national championships, and the IWWF (then IWSF) added barefoot to the world championships in 1978 (IWWF, n.d.-a).
 
 Legends include Keith St. Onge (world records in all three disciplines, two world overall titles), the Australian champion Harry Pennington, and the British barefooter Adrian Stokes; on the women's side, the USA's Ashleigh Witt and Australia's Tracey Eames dominated the 1980s–90s, and today's stars compete at Champions Lake in Florida, the sport's spiritual home. Cypress Gardens closed in 2009, but its barefoot heritage lives on at Champions Lake and the American Barefoot Club nationals (USA Water Ski, n.d.).
-
 ## Sources
 
 - International Waterski & Wakeboard Federation. (n.d.-a). *World Barefoot Water Ski Championships 2026 — Champions Lake*. Retrieved November 21, 2026, from https://www.iwwf.sport/

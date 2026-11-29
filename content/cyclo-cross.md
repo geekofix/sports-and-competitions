@@ -23,7 +23,6 @@ Under the UCI cycling regulations, cyclo-cross races are mass-start events over 
 ## History
 
 Cyclo-cross originated in the early twentieth century in France and Belgium, where road racers began cutting across fields in winter; the first French championship is dated to 1902, and stars such as Octave Lapize made the new discipline famous (Wikipedia, n.d.). The UCI has organized world championships since 1950, when Luxembourg hosted the first edition (UCI, n.d.-b). The record holders of the men's elite race are Erik De Vlaeminck of Belgium with seven titles (1967–1973) and Paul Herygers with three, while Adrie van der Poel dominated the 1990s and passed the legacy to his grandson Mathieu (Wikipedia, n.d.). On the women's side, the Dutch rider Daphny van den Brand won three world titles and helped establish the women's elite category that has been a full medal event at the worlds for decades (Wikipedia, n.d.).
-
 ## Sources
 
 - Union Cycliste Internationale. (n.d.-a). *Cyclo-cross regulations 2026*. Retrieved November 22, 2026, from https://www.uci.org/

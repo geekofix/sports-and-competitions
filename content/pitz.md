@@ -17,7 +17,6 @@ Ballcourts and rubber balls date to the Olmec Gulf (rubber balls c. 1600 BC, bal
 ![Ballplayer relief on the Great Ball Court wall, Chichén Itzá](https://commons.wikimedia.org/wiki/Special:Redirect/file/Warriors_relief_carving_Great_Ball_Court_Chichen_Chichen_Itza_03_2011_1425.jpg?width=420)
 
 *Figure: Mariordo (Mario Roberto Durán Ortiz). (2011-03-09). Ballplayer relief on the Great Ball Court wall, Chichén Itzá [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Warriors_relief_carving_Great_Ball_Court_Chichen_Chichen_Itza_03_2011_1425.jpg*
-
 ## Sources
 - Maya Archaeologist. (n.d.). Ballgame — Pok-ta-Pok (pitz), rubber ball, hips/elbows/knees. Retrieved November 26, 2026, from https://www.mayaarchaeologist.co.uk/school-resources/maya-world/pok-ta-pok/
 - Wikipedia. (n.d.-a). Mesoamerican ballgame (pitz/pokolpok/pok-ta-pok, rules, history). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mesoamerican_ballgame

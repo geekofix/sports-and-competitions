@@ -23,7 +23,6 @@ The personal watercraft itself dates to the early 1970s, when Clayton Jacobson I
 ![An aquabike — the purpose-built racing jet ski of the UIM-ABP Aquabike World Championship — on display in Rome in 2006](https://commons.wikimedia.org/wiki/Special:Redirect/file/Aquabike_%28446240428%29.jpg?width=480)
 
 *Figure: Sergio Russo from Rome, Italy. (2006, September 3). An aquabike — the purpose-built racing jet ski of the UIM-ABP Aquabike World Championship — on display in Rome in 2006 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Aquabike_%28446240428%29.jpg*
-
 ## Sources
 
 - UIM-ABP Aquabike World Championship. (n.d.-a). *2026 results and championship standings*. Retrieved November 25, 2026, from https://www.aquabike.net/results

@@ -21,7 +21,6 @@ In competition, each heat lasts 20–30 minutes; riders are judged on the best w
 ## History
 
 Bodyboarding was invented in 1971 by Tom Morey in Hawaii, who created the "Boogie Board" — a half-size foam surfboard ridden prone; the sport exploded in the 1970s–1980s, and Hawaii's Mike Stewart became its most dominant champion with nine world titles and a record number of Pipeline bodysurfing/bodyboarding wins. The IBA (International Bodyboarding Association) ran the world tour from the 1980s, and the ISA took over the world championship as a standalone event in the Canary Islands in 2011. The 2026 title for Tristan Roberts at El Frontón, the wave that also hosts the Frontón King, continued the Canary Islands' status as the spiritual home of the sport (ISA, n.d.-b).
-
 ## Sources
 
 - International Surfing Association. (n.d.-a). *ISA World Bodyboard Championship — competition rules and judging*. Retrieved November 21, 2026, from https://isasurf.org/

@@ -15,7 +15,6 @@ Under the IRF Rules of Rogaining, all championship rogaines last 24 hours and st
 ## History
 
 The name "rogaine" was coined in Australia in 1947, reportedly as a humorous backronym for the first event, and the sport spread through Australian bushwalking clubs in the following decades, with monthly rogaines held near full moons and annual state and national championships (Wikipedia, n.d.-a). The Australian Rogaining Association coordinated national development, and the International Rogaining Federation was later established to govern the sport worldwide, based in Melbourne (Wikipedia, n.d.-b). The first World Rogaining Championship took place in 1992 in Beechworth, Victoria, won in the men's class by Australians James Russell and Michael Walters and in the women's class by Drusilla Patkin and Alexandra Tyson; the event has since grown to several hundred teams, with strong scenes in Estonia, Latvia, the Czech Republic, Ukraine and the United States (Wikipedia, n.d.-b). European Rogaining Championships have been held annually since 2003, with the 2026 edition in the Czech Republic (Wikipedia, n.d.-b).
-
 ## Sources
 
 - IRF. (n.d.). *International Rogaining Federation — Rules of Rogaining current 1 January 2024: 24-hour championship duration starting around noon, checkpoint scoring, maps, penalties for late return, equipment; based in Melbourne*. Retrieved November 23, 2026, from https://rogaining.com/rules

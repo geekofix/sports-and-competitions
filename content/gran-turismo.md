@@ -19,7 +19,6 @@ Gran Turismo's esport began in 2014 with the FIA partnership (FIA Gran Turismo C
 ![Gran Turismo 7 logo (square)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gran_Turismo_7_logo_%28square%29.svg?width=480)
 
 *Figure: Sony Interactive Entertainment / Polyphony Digital. (2022-03-12 10:07:50). Gran Turismo 7 logo (square) [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Gran_Turismo_7_logo_(square).svg*
-
 ## Sources
 
 - gran-turismo.com. (n.d.) *Gran Turismo World Series 2026 — rounds (Milan, Tokyo, Singapore), World Finals Tokyo December 2026, Samuel Moreno Round 1 win*. Retrieved November 27, 2026, from https://www.gran-turismo.com/us/gt7/championships/2026/

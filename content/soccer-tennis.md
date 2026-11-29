@@ -15,7 +15,6 @@ The three futnet disciplines differ in team size, court and bounce rules: single
 ## History
 
 Futnet began in 1922 when players of the Prague club Slavia Prague started kicking a ball over a horizontally suspended rope — "football over the rope" — which was soon replaced by a net (Wikipedia, n.d.). The first official rules were written in 1940 and the first futnet cup played the same year; between 1953 and 1961 the first league, the Trampská Liga, operated in Czechoslovakia, and in 1961 the sport was recognised by the Czechoslovak Sports Organisation (ČSTV) with a Prague Futnet Commission (Wikipedia, n.d.). The Czech Futnet Association was founded in 1971 and the Slovak one in 1974; the International Footballtennis Association (IFTA, later FIFTA) was founded in February 1987 in Biel, Switzerland, by five countries — Switzerland, England, Italy, Romania and Germany — the European Futnet Association followed in April 2010 in Marseille, and the Union Internationale de Futnet (UNIF) in 2010 (Wikipedia, n.d.). European Championships have been held since 1991 and World Championships since the first edition in 1994 at Košice, Slovakia (Wikipedia, n.d.).
-
 ## Sources
 
 - FIFTA. (n.d.-a). *Footballtennis competition regulations — World Championships 2026 Famagusta 19–24 October, European Championships since 1991, member federations*. Retrieved November 23, 2026, from https://fifta.net/

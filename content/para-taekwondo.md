@@ -29,11 +29,10 @@ K44 athletes may wear permitted protective gear and compete standing; K46 athlet
 Para taekwondo is the Paralympics' newest martial art: the IPC decided in 2015 to include it from Tokyo 2020, and it debuted there with eight weight categories (Wikipedia, n.d.-a). Pioneers of the first Games include Denmark's Lisa Gjessing (women's -58 kg gold) and Brazil's Nathan Troquato (men's -61 kg gold) (2024, August).
 
 At Paris 2024, Peru's Angelica Espinoza won the K44 -49 kg, breaking Peru's Paralympic gold drought since Sydney 2000; Great Britain's Amy Truesdale took K44 +65 kg over Naimova, and Uzbekistan's Asadbek Toshtemirov won K44 -80 kg 38–17 over Mexico's Luis Mario Nájera (2024, August).
-
 ## Sources
 
-- International Paralympic Committee. (2026, November). *Para taekwondo athletes take spotlight at Muju 2026 World Championships — Sabir Zeynalov (AZE) beats Paris 2024 champion Asaf Yasur in K44 -58 kg; Guljonoy Naimova (UZB) and Mahmut Bozteke (TUR) win*. Retrieved November 25, 2026, from https://www.paralympic.org/news/para-taekwondo-spotlight-muju-2026
 - International Paralympic Committee. (2024, August). *Introduction to Para taekwondo at Paris 2024 (Grand Palais) — Angelica Espinoza (PER) wins K44 -49 kg, Amy Truesdale (GBR) K44 +65 kg, Asadbek Toshtemirov (UZB) K44 -80 kg*. Retrieved November 25, 2026, from https://www.paralympic.org/feature/paris-2024-introduction-para-taekwondo
+- International Paralympic Committee. (2026, November). *Para taekwondo athletes take spotlight at Muju 2026 World Championships — Sabir Zeynalov (AZE) beats Paris 2024 champion Asaf Yasur in K44 -58 kg; Guljonoy Naimova (UZB) and Mahmut Bozteke (TUR) win*. Retrieved November 25, 2026, from https://www.paralympic.org/news/para-taekwondo-spotlight-muju-2026
 - Olympics. (n.d.). *Taekwondo results — Paris 2024 Paralympic Games (Grand Palais; about 120 athletes, 10 weight categories)*. Retrieved November 25, 2026, from https://www.olympics.com/en/paris-2024/paralympic-games/results/taekwondo
 - Wikipedia. (n.d.-a). *Para taekwondo*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Para_taekwondo
 - Wikipedia. (n.d.-b). *Taekwondo at the 2024 Summer Paralympics*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Taekwondo_at_the_2024_Summer_Paralympics

@@ -15,7 +15,6 @@ Under UCI Cycling Regulations Part 7, a trials course consists of five sections,
 ## History
 
 Bicycle trials grew out of motorcycle trials in the 1970s and 1980s, when riders began adapting the observed-sections format to bicycles; the UCI has run Trials World Championships since 1986 (Wikipedia, n.d.). Jack Carthy of Great Britain became the first British elite men's world champion at Val di Sole in 2016 and added the 2022 title, while Spain's Alejandro Montalvo dominated the 2020s with world titles from 2022 to 2025 (Wikipedia, n.d.).
-
 ## Sources
 
 - UCI. (n.d.-a). *Cycling Regulations, Part 7 — Trials (in force 1 January 2026): categories Men Elite 20″/26″ and Women Elite; five sections of six sectors; 10 points per clean sector, 300 maximum; 1–5 penalty points per fault*. Retrieved November 22, 2026, from https://www.uci.org/

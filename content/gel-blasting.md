@@ -19,7 +19,6 @@ Gel blasting grew out of the toy "gel ball blaster" market in China in the 2010s
 ![Water-gel balls used as ammunition in gel blasting](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gel_balls.jpg?width=640)
 
 *Figure: Renato Lombardero. (2009-12-01 00:43:56). Water-gel balls used as ammunition in gel blasting [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Gel_balls.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Gel blaster / gel blasting*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Gel_blaster

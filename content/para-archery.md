@@ -27,7 +27,6 @@ The sport's best-known icon is Matt Stutzman of the United States, the "Armless 
 ![Matt Stutzman of the United States shooting with his feet at the London 2012 Paralympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Matt_Stutzman_2012.jpg?width=420)
 
 *Figure: D. Myles Cullen. (2012, August 30). Matt Stutzman of the United States shooting with his feet at the London 2012 Paralympics [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Matt_Stutzman_2012.jpg*
-
 ## Sources
 
 - International Paralympic Committee. (n.d.). *Para Archery — Paralympic athletes, news, photos & events (Rome 1960 debut; W1 and open classes)*. Retrieved November 25, 2026, from https://www.paralympic.org/archery

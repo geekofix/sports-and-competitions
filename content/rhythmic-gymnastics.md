@@ -17,7 +17,6 @@ Under the FIG Code of Points, every routine is scored on Difficulty — body dif
 ## History
 
 Rhythmic gymnastics grew out of 19th-century movement systems — Émile Jaques-Dalcroze's eurhythmics and Rudolf von Laban's movement analysis — and was codified as a competitive women's discipline in the Soviet Union and eastern Europe in the 1930s–1950s (Wikipedia, n.d.-a). The first World Championships were held in 1963 in Budapest, and the sport joined the Olympic programme in 1984 at Los Angeles with the individual all-around, with the group event added at Atlanta 1996 (Wikipedia, n.d.-a). Among the icons of the sport are Russia's Evgenia Kanaeva (born 1990), the first gymnast to defend the Olympic all-around title (Beijing 2008 and London 2012), Alina Kabaeva (born 1983), Olympic champion at Athens 2004 and multiple world all-around champion, the Azerbaijani-born pair of twin sisters Dina and Arina Averina (born 1998), with Arina taking Olympic gold at Tokyo 2020, and Yana Kudryavtseva (born 1997), who collected 13 world titles before retiring in 2017 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIG. (n.d.). *Rhythmic gymnastics — Code of Points (Difficulty, Execution, Artistry), apparatus dimensions, routine lengths, Olympic programme since 1984 individual and 1996 group, women's elite programme, senior/junior categories*. Retrieved November 23, 2026, from https://www.gymnastics.sport/

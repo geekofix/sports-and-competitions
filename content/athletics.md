@@ -33,7 +33,6 @@ The most iconic figure of the early Olympics is Jesse Owens of the United States
 *Figure: Le Miroir des sports. (1936, August 11). Jesse Owens at Berlin, JO de 1936 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Jesse_Owens_%C3%A0_Berlin,_JO_de_1936.jpg*
 
 On the women's side, the American Wilma Rudolph overcame childhood polio to win three gold medals at the 1960 Rome Olympics; her compatriot Florence Griffith-Joyner set the still-standing 100 m (10.49 s, 1988) and 200 m (21.34 s, 1988) world records at the Seoul Olympics; Allyson Felix (USA) won 11 Olympic medals across five Games (2004–2020); and New Zealand's Valerie Adams won four Olympic shot put medals (two gold) between 2008 and 2021. Women first contested at the Olympics in 1928 (Amsterdam), with nine athletics events (Olympics.com, n.d.).
-
 ## Sources
 
 - European Athletics. (n.d.). *European Athletics Championships Birmingham 2026*. Retrieved November 21, 2026, from https://european-athletics.com/

@@ -31,7 +31,6 @@ The hammer throw descends from the ancient Irish and Scottish hammer games and e
 ![Yuriy Sedykh of the Soviet Union, hammer throw world record holder (86.74 m, Stuttgart 1986), pictured in 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Yuriy_Sedykh_2012.jpg?width=420)
 
 *Figure: Hetman, N. (2012, July 14). Yuriy Sedykh of the Soviet Union, hammer throw world record holder (86.74 m, Stuttgart 1986), pictured in 2012 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Yuriy_Sedykh_2012.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

@@ -15,7 +15,6 @@ Under the official BattleBots rules, the premier class is the 250 lb (113 kg) he
 ## History
 
 The modern sport traces to Marc Thorpe, who staged the first Robot Wars competitions in the UK from 1994 to 1997 before the BBC televised the show from 1998, and to the parallel US Robot Wars events (Wikipedia, n.d.-a). Greg Munson and Trey Roski then founded BattleBots in 1997, held its first event at the Long Beach Pyramid in August 1999, and sold TV rights to Comedy Central for 2000–2002; after a hiatus the show returned on ABC in 2015–2016 and moved to Discovery in 2018, running through season 12 in 2023 (Wikipedia, n.d.-a). Legendary machines that shaped the sport include Tombstone with its spinning bar, Bite Force, which won the Giant Nut three times, End Game, the 2019 champion, Witch Doctor and the 2022 world champion Tantrum (Wikipedia, n.d.-a; Wikipedia, n.d.-b). On the independent side, Austin McChord founded the National Havoc Robot League in 2018, with its inaugural event in December 2018, growing it into the world's largest robot fighting tournament (Wikipedia, n.d.-b).
-
 ## Sources
 
 - BattleBots. (n.d.). *BattleBots official rules — 250 lb heavyweight with 500 lb walker bonus, 48 × 48 ft BattleBox, 3-minute fights, knockout count-out, judging 5 damage/3 aggression/3 control, safety inspection, failsafes, prohibited weapons*. Retrieved November 23, 2026, from https://battlebots.com/rules/

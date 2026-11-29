@@ -17,7 +17,6 @@ Ninjutsu traditions (Iga-ryu, Koka-ryu, Togakure-ryu) crystallized in the Iga an
 ![Page from the 1748 Kanrinseiyo ninja manual (Koka-ryu)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kanrinseiyo_Middle_Volume_Ninja_Manual_1748.png?width=420)
 
 *Figure: Koka ninja clan (Kōka-ryū ("School of Kōka"); occasionally transliterated as "Kōga"). (1748). Page from the 1748 Kanrinseiyo ninja manual (Koka-ryu) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Kanrinseiyo_Middle_Volume_Ninja_Manual_1748.png*
-
 ## Sources
 - Wikipedia. (n.d.-a). Bujinkan. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bujinkan
 - Wikipedia. (n.d.-b). Masaaki Hatsumi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Masaaki_Hatsumi

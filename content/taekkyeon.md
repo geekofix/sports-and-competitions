@@ -15,7 +15,6 @@ Taekkyeon's roots reach back more than 2,000 years — a Goguryeo tomb mural at 
 ![Taekkyeon match in 2009](https://commons.wikimedia.org/wiki/Special:Redirect/file/Taekkyeon-taekkyon-01.jpg?width=480)
 
 *Figure: Metal693. (2009, October). Taekkyeon-taekkyon-01 — taekkyeon match, 2009 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Taekkyeon-taekkyon-01.jpg*
-
 ## Sources
 
 - Korea Taekkyeon Association. (n.d.). *Rules, events and history of taekkyeon — KTF founded 1991; Ministry of Culture, Sports and Tourism recognition; KSOC member since 2007; National Sports Festival event since 2022; weight classes and referee guidelines; World Martial Arts Masterships 2016 and 2019*. Retrieved November 23, 2026, from https://www.koreataekkyeon.or.kr/

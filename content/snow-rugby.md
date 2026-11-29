@@ -15,8 +15,6 @@ Snow rugby follows the laws of rugby union — 15-a-side in summer, but six play
 ## History
 
 Rugby in snow has sporadic historical precedents — New Zealand's 1939 Ranfurly Shield match was played in snow, and a Russian international was played at −23 °C in 1978 — but organised snow rugby began in the 21st century (Wikipedia, n.d.-b). The 2008 Indian Winter Games included snow rugby demonstrations, leading to the first snow rugby tournament in Gulmarg, Kashmir, in 2009, and during the 2011 Rugby World Cup New Zealand staged "20 Below Rugby in the Snow", a sevens event at Mount Dobson (Wikipedia, n.d.-b). Rugby Europe formalised the discipline with the first Snow Rugby European Championship in Moscow on 21–22 November 2019, where eight teams of six competed and Russia swept both the men's final (4–2 over Romania) and the women's final (8–0 over Norway) (Wikipedia, n.d.-b). Since then the championship has grown, with Baltics, Nordics and North American teams joining the circuit (Wikipedia, n.d.-a).
-
-
 ## Sources
 
 - Rugby Europe. (n.d.). *Snow Rugby European Championship — first edition Moscow 21–22 November 2019, men's and women's tournaments*. Retrieved November 23, 2026, from https://www.rugbyeurope.eu/

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Beach fistball is the sand variant of [Fistball](fistball.html): teams play on a beach court with a net, hitting the ball over with the fist or forearm, but with fewer players and adapted rules suited to the soft surface (IFA, n.d.; Wikipedia, n.d.). It is governed by the International Fistball Association (IFA), which sanctions beach fistball alongside the outdoor and indoor games and includes it in international tournament series (IFA, n.d.). Beach fistball is popular in Central Europe — Germany, Austria, Switzerland and the Czech Republic — and in South America, especially Brazil, where beach venues allow year-round play (Wikipedia, n.d.).
+Beach fistball is the sand variant of [Fistball](fistball.html): teams play on a beach court with a net, hitting the ball over with the fist or forearm, but with fewer players and adapted rules suited to the soft surface (IFA, n.d.; Wikipedia, n.d.). It is governed by the International Fistball Association (IFA), which sanctions beach fistball alongside the outdoor and indoor games and includes it in international tournament series (International Fistball Association [IFA], n.d.). Beach fistball is popular in Central Europe — Germany, Austria, Switzerland and the Czech Republic — and in South America, especially Brazil, where beach venues allow year-round play (Wikipedia, n.d.).
 
 Men's and women's teams compete in identical formats with separate classifications, and mixed events are also organized at beach festivals; at the end of 2026 the leading nations in international beach fistball remain Germany, Austria, Brazil and Switzerland, with the women's game growing particularly fast in Brazil and Germany (IFA, n.d.).
 
@@ -13,7 +13,6 @@ Beach fistball is played 4 against 4 on a sand court smaller than the 50 × 20 m
 ## History
 
 Beach fistball developed in the 1990s as fistball clubs sought a summer variant playable on sand, inspired by [Beach Volleyball](beach-volleyball.html); the IFA formally recognized the beach format and added it to international tournament calendars, and national federations in Germany, Austria and Brazil began organizing beach fistball series (Wikipedia, n.d.). The variant spread with German and Austrian emigrants to South America, where Brazil became a beach fistball stronghold, and it is now played at beach sports festivals across Europe and the Americas (IFA, n.d.). Women's beach fistball grew rapidly from the 2000s onward, and mixed 4 × 4 events are a regular feature of beach tournament programs today (Wikipedia, n.d.).
-
 ## Sources
 
 - International Fistball Association. (n.d.). *Beach fistball rules and international tournament regulations*. Retrieved November 22, 2026, from https://www.ifa-fistball.com/

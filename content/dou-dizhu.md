@@ -17,7 +17,6 @@ Dou dizhu was invented in Hubei, China in the late 1970s–80s in Hubei and expl
 ![People playing card games in the street, Nanjing](https://commons.wikimedia.org/wiki/Special:Redirect/file/People_playing_card_games_in_the_street.jpg?width=420)
 
 *Figure: Stougard. (Taken on 3). People playing card games in the street, Nanjing [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:People_playing_card_games_in_the_street.jpg*
-
 ## Sources
 - Pagat.com.. (n.d.). Fight the Landlord. Retrieved November 26, 2026, from https://www.pagat.com/climbing/doudizhu.html
 - Wikipedia.. (n.d.-a). Dou dizhu. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dou_dizhu

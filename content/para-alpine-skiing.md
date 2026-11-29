@@ -27,7 +27,6 @@ Austria is the most successful nation in Paralympic alpine skiing, and the Aigne
 ![Alpine finishing area at the Yanqing venue during the Beijing 2022 Winter Paralympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Alpine_finishing_area_Yanqing_Mountain_1_of_3.jpg?width=560)
 
 *Figure: Kate McLoughlin. (2022, March 7). Alpine finishing area at the Yanqing venue during the Beijing 2022 Winter Paralympics [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Alpine_finishing_area_Yanqing_Mountain_1_of_3.jpg*
-
 ## Sources
 
 - FIS. (n.d.). *FIS — alpine skiing discipline: courses, gates and equipment rules also used in para alpine*. Retrieved November 25, 2026, from https://www.fis-ski.com/discipline/alpine-skiing

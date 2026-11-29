@@ -15,7 +15,6 @@ Krabi–krabong has no standardized sport rulebook because it is primarily a mar
 ## History
 
 Krabi–krabong was developed by the warriors of the Ayutthaya Kingdom for battlefield fighting, likely alongside muay boran, and is famously associated with King Naresuan the Great, who defeated the Burmese crown prince Mingyi Swa in a celebrated elephant duel in 1593 (Wikipedia, n.d.-b). The French diplomat Simon de la Loubère documented both muay Thai and krabi–krabong in his account *Du Royaume de Siam* while visiting the Ayutthaya court in 1688–1689 (Wikipedia, n.d.-b). Many records were lost when the Burmese sacked Ayutthaya in 1767, but the arts survived through oral transmission and temple schools such as the Buddhaisawan Temple, whose modern Sword Fighting Institute was led by Sumai Mesamana until his death in 1998; his son Pramote Mesamana continued the family tradition (Wikipedia, n.d.-b). The name krabi–krabong was standardized in 1936 at the Physical Education Academy, the art entered the Thai school curriculum in 1975, and the Thai Weaponry Club founded at Ramkhamhaeng University in 1971 developed the Daab Chao Ram school (The Thaiger, 2023). Legendary figures of the art include the sword fighter Phraya Phichai Dap Hak and King Naresuan (Wikipedia, n.d.-b).
-
 ## Sources
 
 - The Thaiger. (2023). *Krabi Krabong: the poetry in motion of Thai martial arts*. Retrieved November 22, 2026, from https://thethaiger.com/guides/krabi-krabong-the-poetry-in-motion-of-thai-martial-arts

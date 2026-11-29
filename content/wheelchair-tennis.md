@@ -17,7 +17,6 @@ Singles and doubles follow the Laws of Tennis with the two-bounce rule as the on
 ## History
 
 The sport was founded in 1976 in the United States by Brad Parks (b. 1957), who became a paraplegic after a freestyle skiing accident, together with Jeff Minnenbraker, and the International Wheelchair Tennis Federation was formed in 1988 before the discipline was integrated into the International Tennis Federation in 1998 (Wikipedia, n.d.). Wheelchair tennis appeared as a demonstration sport at the Seoul 1988 Paralympics and became a full medal sport at Barcelona 1992, where Randy Snow won the first men's singles gold and Monique Kalkman-van den Bosch the first women's gold (International Paralympic Committee, n.d.). The quad division was added at Athens 2004, Grand Slam integration followed in the 2000s, and the women's game has been defined by the Netherlands' Esther Vergeer, who retired in February 2013 after a 470-match winning streak dating from January 2003, collecting seven Paralympic golds and 43 Grand Slam singles titles (Wikipedia, n.d.).
-
 ## Sources
 
 - International Paralympic Committee. (n.d.). *Wheelchair tennis — demonstration Seoul 1988, medal sport Barcelona 1992 (first golds Randy Snow men, Monique Kalkman-van den Bosch women); quad division added Athens 2004; quad doubles: at least one woman per pair; motorised chairs allowed in quad*. Retrieved November 23, 2026, from https://www.paralympic.org/wheelchair-tennis

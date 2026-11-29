@@ -13,7 +13,6 @@ The wooden pin is planted at the set throwing distance — 20 m for men, 18 m fo
 ## History
 
 Varpa is said to have been played on Gotland since the Viking Age, when warriors allegedly threw stones at a peg to settle disputes and sharpen their aim (Wikipedia, n.d.). The game was demonstrated at the 1912 Stockholm Olympics, where the Gotland games — varpa together with pärm (pole vaulting over a horizontal bar) and stångstörtning (pole throwing) — were shown as living Swedish folk sport (Wikipedia, n.d.). Through the twentieth century it became organized in clubs and leagues on Gotland and the Swedish mainland under Svenska Varpaförbundet, and it remains a centerpiece of the annual Stångaspelen at Hemse and other Gotland summer festivals, where women and men compete in their own classes and in mixed pairs (Svenska Varpaförbundet, n.d.).
-
 ## Sources
 
 - DigitaltMuseum. (n.d.). *A2336 — Rosa Pettersson och kusinen Arnulf Thorvaldsen kastar varpa, 1930-tal: Rosa Pettersson (née Krantz) throwing varpa at the Tulebosjön public beach, Gotland, in the 1930s; photography 1930–1939; owner of original Karin Pettersson Hansson; dated 2 January 1939; CC BY-SA 4.0*. Retrieved November 23, 2026, from https://digitaltmuseum.org/021018857699

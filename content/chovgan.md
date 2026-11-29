@@ -19,7 +19,6 @@ Chovgan is one of the oldest known ball games, depicted on Persian miniatures an
 ![Playing Chovgan, 15th-century Persian miniature from the Divan of Hafez, 1470](https://commons.wikimedia.org/wiki/Special:Redirect/file/Playing_Chovgan,_15th-century_Persian_miniature.jpg?width=480)
 
 *Figure: National Library and Archives of Iran. (1470). Playing Chovgan, 15th-century Persian miniature, Divan of Hafez [Photograph of manuscript page]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Playing_Chovgan,_15th-century_Persian_miniature.jpg*
-
 ## Sources
 
 - ICFED. (n.d.). *Rules of chovgan*. Retrieved November 22, 2026, from https://www.icfed.org

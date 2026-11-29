@@ -15,7 +15,6 @@ Under IPF technical rules, the lifter takes the bar from the uprights, steps bac
 ## History
 
 Squatting with a barbell on the shoulders descends from 19th- and early-20th-century strongman "deep knee bends"; the lift assumed its modern form as racks and standardized barbells spread through mid-century gyms, and in the odd-lift contests it was fixed as the opening discipline of powerlifting (Wikipedia, n.d.-b). In the equipped era, squat suits and knee wraps allowed totals far beyond raw lifting; in the IPF's classic era from 2012, raw squat world records have been reset repeatedly by women such as Bonica Brown and men in the heaviest classes (Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Powerlifting Federation. (2026). *Technical rules book 2026 — squat commands squat/rack, depth rule, faults, three attempts, equipment*. Retrieved November 23, 2026, from https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf

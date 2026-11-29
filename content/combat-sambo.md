@@ -4,7 +4,7 @@ Combat sambo is the full-contact, MMA-like variant of sambo in which, unlike spo
 
 ![Sambo athlete in competition gear](https://commons.wikimedia.org/wiki/Special:Redirect/file/Athl%C3%A8te_de_Sambo_01.jpg?width=480)
 
-*Figure: Beat, K. (2026, March 28). Athlète de Sambo 01 [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Athlète_de_Sambo_01.jpg*
+*Figure: Beat, K. (2026, March 28). Athlète de Sambo 01 [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Athl%C3%A8te_de_Sambo_01.jpg*
 
  Within the combat sports and martial arts family on this site, its closest relatives are [Sambo](sambo.html), [Judo](judo.html), [Wrestling](wrestling.html), [Brazilian Jiu-Jitsu](brazilian-jiu-jitsu.html), [Boxing](boxing.html); the related pages are listed under Important Links.
 
@@ -15,7 +15,6 @@ Combat sambo is governed by the FIAS Combat Sambo Rules 2026, approved on 31 Mar
 ## History
 
 Sambo was developed in the 1920s–1930s in the Soviet Red Army as a military combatives system, and its three founding figures are Viktor Spiridonov (1883–1956), who codified the self-defense system in the 1920s; Vasili Oshchepkov (1892–1938), a judo student of Jigoro Kano who built the sport-sambo rules; and Viktor Kharlampiyev (1902–1979?), who synthesized the competitive sport in the 1930s (FIAS, n.d.; Wikipedia, n.d.). Sambo was officially recognized as a sport in the USSR on 16 November 1938, the first national championships were held in 1939, and after World War II it spread through the Eastern Bloc and worldwide (FIAS, n.d.). FIAS was founded in Madrid on 13 June 1984 and has governed the World SAMBO Championships since; sambo was demonstrated at the Olympics and is recognized by the IOC, though it has never been on the Olympic program (FIAS, n.d.). Combat sambo, with strikes and chokes, developed alongside sport sambo from the 1990s and became the format closest to modern MMA; the 2026 50th World Championships in Tashkent with 101 nations mark the sport's biggest world event to date (FIAS, 2026a). The women's division has grown since the 1980s and now contests full world championship weight classes with the modified (no knee-to-head) ruleset (FIAS, 2026a).
-
 ## Sources
 
 - FIAS. (n.d.). *History of sambo*. Retrieved November 22, 2026, from https://www.sambo.sport
@@ -25,7 +24,7 @@ Sambo was developed in the 1920s–1930s in the Soviet Red Army as a military co
 
 ### Figure Index
 
-- Beat, K. (2026, March 28). *Athlète de Sambo 01* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Athlète_de_Sambo_01.jpg (CC0)
+- Beat, K. (2026, March 28). *Athlète de Sambo 01* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Athl%C3%A8te_de_Sambo_01.jpg (CC0)
 
 ## Important Links
 

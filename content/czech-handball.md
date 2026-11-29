@@ -15,7 +15,6 @@ Under the Czech Handball Association rules, národní házená is played on a gr
 ## History
 
 Václav Karas devised házená in 1905 in Prague as a winter alternative to football, first described in a Brno sports journal that year, and published the rules in 1908 (Wikipedia, n.d.-a). The Czechoslovak association joined the International Amateur Handball Federation in 1921, and Czechoslovakia's women won the first women's world championship in 1930, with Yugoslavia second and Poland third; at the second women's world championship in London in 1934, Yugoslavia beat Czechoslovakia 6–4 (Wikipedia, n.d.-b). In 1935 a holiday camp in Scarborough, England, introduced the game to British players, and the Civil Service Club in London became the first British club (Wikipedia, n.d.-b). During the Second World War the game reached its peak in the Protectorate of Bohemia and Moravia with 25,884 registered players; after 1946 the IHF favored eleven-a-side team handball internationally, while házená remained Czechia's national game under the Czech Handball Association (Wikipedia, n.d.-a; IHF, n.d.).
-
 ## Sources
 
 - Czech Handball Association. (n.d.). *Národní házená — rules and competitions*. Retrieved November 22, 2026, from https://www.svaznarodnihazene.cz/

@@ -17,7 +17,6 @@ A regu consists of three players and two substitutes; the tekong stands at the b
 ## History
 
 The modern regu format crystallised when officials from Malaysia, Singapore, Thailand and Myanmar standardised the game in Kuala Lumpur in 1960 and the name sepak takraw was adopted from the 1965 Southeast Asian Peninsular Games; the Asian Sepaktakraw Federation (ASTAF) was formed in 1965 and the International Sepaktakraw Federation (ISTAF) in 1988 (Wikipedia, n.d.-a). Men's regu has been an Asian Games medal event since Beijing 1990 and women's regu since Bangkok 1998, and the King's Cup World Championship has been held annually in Bangkok since 1985 with Malaysia as inaugural champions (Wikipedia, n.d.-a). The 1990s and 2000s were dominated by Thailand and Malaysia, whose players — among them Pornchai Kaokaew, Suebsak Pansueb and Sittipong Khamchan in Thailand — became national icons, and Myanmar's Kyu Kyu Thin emerged as one of the leading women of her generation with multiple Asian Games medals in regu and doubles (Wikipedia, n.d.-a; Wikipedia, n.d.-c).
-
 ## Sources
 
 - ISTAF. (n.d.). *International Sepaktakraw Federation — laws of the game, regu positions (tekong, apit kiri, apit kanan), 15-point sets, team event, King's Cup*. Retrieved November 23, 2026, from https://www.sepaktakraw.org/

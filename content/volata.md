@@ -13,7 +13,6 @@ The pitch measured 90 × 60 m with goals 5 m wide and 2.44 m high on each end li
 ## History
 
 Volata was created in 1926 when Augusto Turati — secretary of the PNF and from 1928 president of CONI — commissioned a rulebook for a new "Italian" ball game inspired by the ancient Roman harpastum, and the fascist press hailed it as "the most Italian of sports" (Wikipedia, n.d.). Within months more than 100 clubs across Italy had adopted it, and the regime organized the single national championship of 1930, won by Dopolavoro Richard Ginori of Milan (Wikipedia, n.d.). The experiment was abandoned in 1933, when the regime turned to association football as Italy's mass sport, and volata survived only in pockets of recreational play and historical reenactment (Wikipedia, n.d.).
-
 ## Sources
 
 - Calcio Storico Fiorentino. (n.d.). *Calcio storico — the Florentine historical ball game, a living kin of volata, harpastum and the medieval European ball-game family*. Retrieved November 23, 2026, from https://www.calciostoricofiorentino.it/

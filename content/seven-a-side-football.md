@@ -15,7 +15,6 @@ CP football 7-a-side applies the Laws of the Game with specific modifications un
 ## History
 
 The first international CP football match was played at the 1978 Cerebral Palsy Games in Edinburgh, Scotland, and the first World Championship followed in 1982 in Denmark, won by Ireland (Wikipedia, n.d.-a). The sport debuted at the Paralympics in 1984 and ran through Rio 2016, where Ukraine claimed a third gold; the Netherlands won three consecutive standing titles (1988 Seoul, 1992 Barcelona, 1996 Atlanta) with a golden generation including Carlo Dengerink, Jaap de Vries and Paul Heersink, each a three-time gold medallist, while Ukraine's Volodymyr Antoniuk won gold in 2004 and 2008 and Russia took the titles in 2000 and 2012 (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Women never competed in Paralympic 7-a-side, which contributed to the sport's removal after 2016; the IFCPF answered by launching a Women's World Cup in 2022 in Salou, Spain, won by the United States, followed by the 2024 edition won by Australia (Wikipedia, n.d.-a; Wikipedia, n.d.-c).
-
 ## Sources
 
 - IFCPF. (n.d.). *CP Football — laws of the game, FT1–FT8 classification, world and regional rankings, World Cup and Women's World Cup, 2026 tournaments*. Retrieved November 23, 2026, from https://www.ifcpf.com/

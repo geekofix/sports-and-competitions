@@ -21,7 +21,6 @@ Professional drag racing follows the NHRA rulebook (NHRA, n.d.-b). The two lanes
 ## History
 
 Drag racing grew out of postwar Southern California hot-rodding, with illegal street races on dry lake beds giving way to organized events; Wally Parks founded the NHRA in 1951 and opened the first purpose-built dragstrip, Famoso, near Bakersfield in 1959 (Wikipedia, n.d.). Don Garlits, driving his "Swamp Rat" dragsters, became the first to officially exceed 200 mph over the quarter mile in 1964 and later 250 mph, while Shirley Muldowney broke into Top Fuel in the 1970s and won three championships (Wikipedia, n.d.). The sport switched from the quarter mile to 1,000 feet in 2008 for the professional classes after a fatal accident, and John Force won a record 16 Funny Car championships between 1997 and 2024 before retiring after 2025 (NHRA, n.d.-a; Wikipedia, n.d.). The 2026 season marked the NHRA's 75th anniversary and its 71st racing season (NHRA, n.d.-b).
-
 ## Sources
 
 - FIA. (n.d.). *FIA drag racing*. Retrieved November 22, 2026, from https://www.fia.com/

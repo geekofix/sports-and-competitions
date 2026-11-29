@@ -19,7 +19,6 @@ F1's game esport began in 2017 with the first F1 Esports Series; the series ran 
 ![F1 23 game logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/F1_23_game_logo.svg?width=420)
 
 *Figure: EA Sports. (2023-03-02). F1 23 game logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:F1_23_game_logo.svg*
-
 ## Sources
 
 - EA / Codemasters. (n.d.) *F1 Esports / F1 Sim Racing — format, F1 24/F1 25 seasons*. Retrieved November 27, 2026, from https://www.ea.com/games/f1/f1-25/esports

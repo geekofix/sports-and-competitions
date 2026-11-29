@@ -15,7 +15,6 @@ Catch wrestling crystallized in 19th-century Britain from Lancashire catch-as-ca
 ![Georg Hackenschmidt, Bain News Service photograph](https://commons.wikimedia.org/wiki/Special:Redirect/file/Geo._Hacken_Schmidt_LCCN2014680730.jpg?width=480)
 
 *Figure: Bain News Service. (n.d.). Geo. Hacken Schmidt [Photograph]. Library of Congress, George Grantham Bain Collection. Public domain. https://commons.wikimedia.org/wiki/File:Geo._Hacken_Schmidt_LCCN2014680730.jpg*
-
 ## Sources
 
 - Snake Pit Catch Wrestling. (n.d.). *World Championships*. Retrieved November 22, 2026, from https://snakepitwrestling.com

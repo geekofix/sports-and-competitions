@@ -17,7 +17,6 @@ When the Spanish arrived in 1521, Filipinos fought with kalis and kampilan and d
 ![Arnis demonstration with wooden blades, 2005](https://commons.wikimedia.org/wiki/Special:Redirect/file/Arnis_Schleiperle_2005_09.jpg?width=420)
 
 *Figure: Eckhard Schmidt, siehe auch Fotochroniken Kappeln. (2005). Arnis demonstration with wooden blades, 2005 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Arnis_Schleiperle_2005_09.jpg*
-
 ## Sources
 - Wikipedia. (n.d.-a). Arnis. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Arnis
 - Wikipedia. (n.d.-b). Filipino martial arts. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Filipino_martial_arts

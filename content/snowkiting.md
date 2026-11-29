@@ -19,7 +19,6 @@ Snowkiting emerged in the late 1990s–2000s in Scandinavia, North America and t
 ![Snowkiting on Botev Peak, Bulgaria](https://commons.wikimedia.org/wiki/Special:Redirect/file/Snowkiting_Botev_Peak.jpg?width=640)
 
 *Figure: Dimitar Ralev. (2015-02-21 13:31:31). Snowkiting on Botev Peak, Bulgaria [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Snowkiting_Botev_Peak.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Snowkiting — history, race/freestyle formats, speed records on ice, Snowkite Masters*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Snowkiting

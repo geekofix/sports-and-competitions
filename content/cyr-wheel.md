@@ -15,7 +15,6 @@ Under the IRV Code of Points, the wheel is a single ring whose diameter is 10–
 ## History
 
 Daniel Cyr developed the Cyr wheel in Montreal in the 1990s while performing with Cirque Éloize, which he co-founded in 1993; his act Excentricus toured from 1997 to 2002 and won silver at Cirque de Demain in 2003, establishing the wheel as a stage apparatus (Cirque Éloize, n.d.). The first dedicated competition was held in Chicago in October 2011, and the first world championship followed at the 10th Wheel Gymnastics Worlds in Chicago, 7–14 July 2013 (IRV, n.d.-b). The IRV was founded in January 1995 in Basel and today governs the sport from Bern, organizing world championships every two years alongside the sport's presence at the World Games (IRV, n.d.-b; World Games Association, n.d.).
-
 ## Sources
 
 - Cirque Éloize. (n.d.). *History — Daniel Cyr and Excentricus*. Retrieved November 22, 2026, from https://www.cirque-eloize.com/

@@ -17,7 +17,6 @@ Players trace the game to the pre-Columbian era (14th–15th centuries per the A
 ![Pelota mixteca de forro ball (wool core with suede cover)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pelota_mixteca_de_forro_ball_1.jpg?width=420)
 
 *Figure: Unknown author. (2007-11-06). Pelota mixteca de forro ball (wool core with suede cover) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Pelota_mixteca_de_forro_ball_1.jpg*
-
 ## Sources
 - Berger, M. E. (2016). From Ollamaliztli to Pelota mixteca and beyond (Leiden University). Retrieved November 26, 2026, from https://scholarlypublications.universiteitleiden.nl/access/item:2862273/view
 - Cambridge University Press — Ancient Mesoamerica. (2021). Es nuestra tradición: ethnography of a modern ballgame in Oaxaca (Dainzú link, rules). Retrieved November 26, 2026, from https://www.cambridge.org/core/journals/ancient-mesoamerica/article/es-nuestra-tradicion-the-archaeological-implications-of-an-ethnography-on-a-modern-ballgame-in-oaxaca-mexico/BD1C97D605CFEDD4C88A92DE535F8B

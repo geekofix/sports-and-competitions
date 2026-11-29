@@ -17,7 +17,6 @@ Races are straight 200 metre sprints on a regatta course, in single kayaks (KL) 
 ## History
 
 Paracanoe was developed in the 2000s by the ICF as the para discipline of canoe sprint, with the first ICF Paracanoe World Championships held in 2009 in Dartmouth, Canada, and the sport made its Paralympic debut at Rio 2016 with nine medal events (International Paralympic Committee, n.d.). The classification system KL1-KL3 and VL1-VL3 was formalized in the early 2010s to group athletes by trunk and leg function (International Canoe Federation, n.d.-b). Champions such as Australia's Curtis McGrath — KL2 gold at Rio 2016, Tokyo 2020 and Paris 2024 — and Dylan Littlehales — KL3 gold at Tokyo 2020 — have raised the sport's profile (Wikipedia, n.d.). The ICF Paracanoe World Championships now run alongside the able-bodied sprint worlds (International Canoe Federation, n.d.-a).
-
 ## Sources
 
 - International Canoe Federation. (n.d.-a). *Paracanoe — world championships and Paralympic program*. Retrieved November 22, 2026, from https://www.canoeicf.com/

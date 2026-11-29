@@ -17,7 +17,6 @@ The art is attributed to the Guanches, the indigenous Canarians, before the 15th
 ![Lucha del garrote (long-stick style), 2017](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lucha_del_garrote_%28fight_stick%29.jpg?width=420)
 
 *Figure: Arinaga. (2017-12-29). Lucha del garrote (long-stick style), 2017 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lucha_del_garrote_(fight_stick).jpg*
-
 ## Sources
 - JWMA — Journal of Western Martial Arts. (2000). Juego del palo: stick fencing of the Canary Islands (Torriani 1590, styles). Retrieved November 26, 2026, from https://ejmas.com/jwma/articles/2000/jwmaart_wolf_0500.html
 - Marca Canaria. (n.d.). The canary stick — FEJUPAL, founded 1997. Retrieved November 26, 2026, from https://marcacanaria.com/en/el-palo-canario-un-vestigio-ancestral-del-archipielago/

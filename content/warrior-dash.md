@@ -19,7 +19,6 @@ Warrior Dash was founded in 2011 by former US military officers and held its fir
 ![US Marines crawling through a mud pit at a mud run, 2011](https://commons.wikimedia.org/wiki/Special:Redirect/file/USMC-110724-M-AV740-002.jpg?width=640)
 
 *Figure: Staff Sgt. Clinton Firstbrook. (Taken on 23 July 2011). US Marines crawling through a mud pit at a mud run, 2011 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/USMC-110724-M-AV740-002.jpg*
-
 ## Sources
 
 - Warrior Dash. (n.d.) *Official Warrior Dash events*. Retrieved November 27, 2026, from https://www.warriordash.com/

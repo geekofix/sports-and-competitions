@@ -15,7 +15,6 @@ The European fighting arts were taught from the late Middle Ages onward in the G
 ![Historical fencing demonstration with single sword and buckler](https://commons.wikimedia.org/wiki/Special:Redirect/file/Historical_fencing_with_single_sword_and_buckler.jpg?width=560)
 
 *Figure: Sirjerryjp2005. (2007, March 3). Historical fencing with single sword and buckler — demonstration at UWF Salle McAfee [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Historical_fencing_with_single_sword_and_buckler.jpg*
-
 ## Sources
 
 - HEMA Alliance. (n.d.-a). *About HEMA and the HEMA Alliance*. Retrieved November 22, 2026, from https://www.hemaalliance.com/

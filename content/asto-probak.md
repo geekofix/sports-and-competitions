@@ -17,7 +17,6 @@ Donkeys were the smallholder's beast of burden in the Basque Country, and donkey
 ![Asto proba in Istingorra street, another view, 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Astoproba_Istingorra_kalean.jpg?width=420)
 
 *Figure: Luistxo. (2008-01-19). Asto proba in Istingorra street, another view, 2008 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Astoproba_Istingorra_kalean.jpg*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports

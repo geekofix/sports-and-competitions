@@ -19,7 +19,6 @@ The MLB The Show series began in 2006; Sony launched the official competitive ci
 ![MLB The Show Players League photo](https://commons.wikimedia.org/wiki/Special:Redirect/file/MLB-The-Show-Players-League.jpg?width=640)
 
 *Figure: Lochlanpatterson17. (2020-04-25). MLB The Show Players League photo [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:MLB-The-Show-Players-League.jpg*
-
 ## Sources
 
 - Sony / San Diego Studio. (n.d.) *MLB The Show — official competitive circuit (World Series event)*. Retrieved November 27, 2026, from https://theshow.com/community

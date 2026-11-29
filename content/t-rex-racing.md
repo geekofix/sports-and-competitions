@@ -15,7 +15,6 @@ The costume is a lightweight inflatable T-rex suit (about 2 m tall) with an elec
 ## History
 
 Inflatable dinosaur costumes became cheap and widely available in the mid-2010s, and the first organized T-Rex races appeared around 2015–2016, quickly going viral through social media videos of dozens of costumed runners; charity "T-Rex 5K" events (e.g., in the US and UK, often supporting children's hospitals) turned the gag into a recurring race format by the late 2010s (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *T-Rex racing — novelty sprints 50–100 m or charity 5Ks in inflatable T-rex costumes (battery fan); emerged mid-2010s; no sanctioning body; no animals harmed; women/men/all ages, mixed heats; charity T-Rex 5Ks late 2010s*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/T-Rex_racing

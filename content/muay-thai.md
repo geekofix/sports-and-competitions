@@ -19,7 +19,6 @@ Under the IFMA Rules and Regulations (v3.057, 2026), elite amateur bouts consist
 ## History
 
 Muay thai's documented history runs from the warrior training of the Ayutthaya period and the regional schools of Korat, Lopburi, Chaiya and Thasao through the first permanent ring in 1921 and the introduction of gloves in 1929, to the opening of Rajadamnern Stadium in 1945 and Lumpinee in 1956, which made stadium muay a national institution (Wikipedia, n.d.-b). The IFMA was inaugurated in Bangkok in 1993 and now counts more than 128 member federations, the WMC was created in 1995 for the professional side, muaythai became a SEA Games medal sport and joined the World Games programme, and the IOC granted IFMA full recognition on 20 July 2021 (International Federation of Muaythai Associations, n.d.-a; Wikipedia, n.d.-c). The legendary icon of the art is Nai Khanomtom, whose 1774 victory over the Burmese champion is commemorated every 17 March as Muay Thai Day, alongside ring legends such as Dieselnoi Chor Thanasukarn, the undefeated 1980s phenomenon, and Samart Payakaroon, the only fighter to win both Lumpinee and Rajadamnern titles at the highest weight (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Federation of Muaythai Associations. (n.d.-a). *IFMA — founded 1993 Bangkok, 128+ member federations; IOC full recognition 20 July 2021; disciplines incl. Muaythai Combat, Technical, Mae Mai Muaythai; women's divisions at all levels*. Retrieved November 22, 2026, from https://muaythai.sport/

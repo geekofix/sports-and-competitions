@@ -25,7 +25,6 @@ Land-speed racing on hard sand began at Ormond Beach, Florida, where Glenn Curti
 ![Leslie Porterfield on the Bonneville Salt Flats, Utah](https://commons.wikimedia.org/wiki/Special:Redirect/file/Leslie_Porterfield_on_the_Bonneville_Salt_Flats.jpg?width=480)
 
 *Figure: Griffith, W. (2009, September 2). Leslie Porterfield on the Bonneville Salt Flats [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Leslie_Porterfield_on_the_Bonneville_Salt_Flats.jpg*
-
 ## Sources
 
 - American Motorcyclist Association. (n.d.). *AMA land speed racing — Bonneville and records*. Retrieved November 21, 2026, from https://americanmotorcyclist.com/

@@ -15,7 +15,6 @@ In egg tapping, each player holds a hard-boiled egg and taps it against the oppo
 ## History
 
 Eggs have symbolized rebirth at spring festivals since pagan times, and in Christianity the Easter egg represents the empty tomb of the resurrection (Britannica, n.d.). In medieval Britain, churches held an Easter egg-throwing festival: the priest tossed one hard-boiled egg around the nave and choir, and the choirboy holding it when the clock struck twelve kept it (Wikipedia, n.d.-b). German children invented a toss in which the egg is spun so that it lands upright on its tip, and Dutch children play "egg sales", in which a thrown egg that survives must be returned to the seller (Wikipedia, n.d.-b). Competitive egg throwing formalized in England: the WETF was first staged in 2004 and has held its championship in Swaton, Lincolnshire, every year since 2006, taking over record certification from Guinness in 2000 (World Egg Throwing Federation, n.d.; Wikipedia, n.d.-b). Guinness had recorded Johnny Dell Foley's 12 November 1978 throw of 98.51 m (323 ft 2 in) to Keith Thomas at Jewett, Texas (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Britannica. (n.d.). *Easter egg*. Retrieved November 22, 2026, from https://www.britannica.com/topic/Easter-egg

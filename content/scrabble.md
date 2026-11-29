@@ -17,7 +17,6 @@ Each player draws seven tiles from a cloth bag of 100 tiles (English distributio
 ## History
 
 Alfred Butts designed the tile frequencies himself from letter counts in the New York Times and designed the premium-square layout; after manufacturers declined, the game enthusiast James Brunot bought the rights in 1948 and renamed the game Scrabble, and Selchow & Righter acquired it in 1952 and later sold the North American rights to Hasbro (Mattel holds the trademark elsewhere) (Wikipedia, n.d.-a). The first World Scrabble Championship was held in 1991, and the event has run regularly since, with WESPA organising the WESPAC editions from Perth 2015 through Las Vegas 2023 to Accra 2025 (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Early international icons include Allan Simmons of the United Kingdom, the first chair of WESPA (2003–2008), and Wellington Jighere of Nigeria, the first African world champion (2015, Perth) (Wikipedia, n.d.-c).
-
 ## Sources
 
 - WESPA. (n.d.). *World English-Language Scrabble Players' Association — CSW word list of 280,000+ words, international rules, world ratings (RJR system from 2025), WESPAC; formed 2003, constituted 17 November 2005 in London; 24 member organisations*. Retrieved November 23, 2026, from https://www.wespa.org/

@@ -15,7 +15,6 @@ Under IPF technical rules the bar is loaded horizontally on the platform and gri
 ## History
 
 The loaded barbell pull from the floor is as old as weightlifting itself, and the term "dead lift" — lifting "dead" weight without momentum — was established in 19th-century strongman performances, making the lift a staple of the odd-lift contests from which powerlifting was standardized; it became powerlifting's closing discipline when the IPF was founded in 1972 (Wikipedia, n.d.-b). Beyond the IPF, the lift lives in strongman's silver-dollar and car deadlifts and in CrossFit and gym culture; the heaviest confirmed pulls with straps exceed 500 kg — Eddie Hall's 500 kg in 2016 and Hafthor Björnsson's 501 kg world record in 2020, with Latvia's Martins Licis among the strongest deadlifters of the 2010s (Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Powerlifting Federation. (2026). *Technical rules book 2026 — deadlift grips, continuous motion, lockout position, down command, faults, three attempts, equipment*. Retrieved November 23, 2026, from https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf

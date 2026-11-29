@@ -19,7 +19,6 @@ Wok racing was invented by German TV host Stefan Raab after a bet on the show We
 ![Stefan Raab at the Wok-WM 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Stefan_Raab_WokWM2008_001.jpg?width=640)
 
 *Figure: BJ, Ruth Moschner Fanclub. (2008-03-08). Stefan Raab at the Wok-WM 2008 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Stefan_Raab_WokWM2008_001.jpg*
-
 ## Sources
 
 - de.wikipedia. (n.d.) *Wok-WM*. Retrieved November 27, 2026, from https://de.wikipedia.org/wiki/Wok-WM

@@ -17,7 +17,6 @@ Briscola's name and rules are documented in Italy from the 18th century; paintin
 ![Cammarano's 1886 painting of a briscola game in Trastevere](https://commons.wikimedia.org/wiki/Special:Redirect/file/Michele_Cammarano_-_Una_partita_a_briscola_o_Rissa_a_Trastevere.jpg?width=420)
 
 *Figure: Michele Cammarano. (1886). Cammarano's 1886 painting of a briscola game in Trastevere [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Michele_Cammarano_-_Una_partita_a_briscola_o_Rissa_a_Trastevere.jpg*
-
 ## Sources
 - Pagat.com.. (n.d.). Briscola. Retrieved November 26, 2026, from https://www.pagat.com/briscola/
 - Wikipedia.. (n.d.-a). Briscola. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Briscola

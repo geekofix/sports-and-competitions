@@ -15,7 +15,6 @@ Under the ICF Laws of Carrom, the board's playing surface is a square of 73.5–
 ## History
 
 Carrom originated in the Indian subcontinent — its precise birthplace is debated between India and Pakistan — and was popular at the courts of Indian maharajas in the 18th century before spreading through South Asia and, with the diaspora, to the United Kingdom, North America, the Middle East and beyond (Wikipedia, n.d.). Competitive play was organized internationally only in the late 20th century: on 15 October 1988, delegates of India, Sri Lanka, the Maldives, Malaysia, Germany and Switzerland met in Madras and founded the International Carrom Federation, adopting an international set of rules; the unified Laws of Carrom followed at the 1991 congress in Malé (Wikipedia, n.d.). The World Carrom Championship has been held since 1991 (editions in 1991, 1995, 2000, 2004, 2008, 2012, 2016 and 2022), alongside the Carrom World Cup (since 2001) and the ICF Cup (since 1989); the 9th World Championship takes place in Chianciano Terme, Italy, in November–December 2026 (ICF, n.d.; CWC 2026, 2026). Women have been part of international carrom from the first world championships, and the most decorated player of either sex is Rashmi Kumari of Bihar, India — three world titles, 12 national titles and the nickname "Queen of carrom" (Wikipedia, n.d.).
-
 ## Sources
 
 - CWC 2026 Italy. (2026). *9th Carrom World Championship — Chianciano Terme, 30 Nov–6 Dec 2026*. Retrieved November 22, 2026, from https://cwc2026italy.com/

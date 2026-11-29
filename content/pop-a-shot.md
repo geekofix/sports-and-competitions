@@ -16,8 +16,6 @@ A standard arcade basketball unit has one or two hoops side by side, an electron
 ## History
 
 The original Pop-A-Shot was invented in 1981 by Ken Cochran, a former college basketball coach in Salina, Kansas, who built the game so children could practice shooting rhythm; the coin-operated machine became a fixture of American arcades and bars, and the company pioneered electronic scoring, infrared sensors and steel frames (Pop-A-Shot, n.d.). As the coin-op market saturated, Pop-A-Shot licensed its name for home games, and Peoria native Tony Stucker bought the brand and brought back the national championship in 2024 after a 25-year hiatus — about 250 players at a Chicago qualifier, finals on ESPN8: The Ocho — with a new coin-operated Pop-A-Shot Elite machine returning to arcades in 2025 (Gadget Review, 2025; Pop-A-Shot, n.d.).
-
-
 ## Sources
 
 - Gadget Review. (2025). *He bought a dying arcade brand for cheap. Now it's on ESPN — Tony Stucker, 2024 championship revival, Pop-A-Shot Elite 2025*. Retrieved November 23, 2026, from https://www.gadgetreview.com/pop-a-shot-story-history

@@ -21,7 +21,6 @@ Dragon boat races are run under the IDBF Competition Regulations (IDBF, n.d.-a).
 ## History
 
 Dragon boat racing has more than 2,000 years of history in China, traditionally held at the Duanwu (Dragon Boat) Festival in late May in memory of the poet Qu Yuan (c. 340–278 BC) (Wikipedia, n.d.). Modern competitive racing developed in the 1970s and 1980s with standardized 20-person boats, and the International Dragon Boat Federation was founded in 1991; the first World Dragon Boat Racing Championships were held in Yueyang, China, in 1995, with editions since including Philadelphia 2001 and Szeged 2013 (IDBF, n.d.-b; Wikipedia, n.d.). The ICF brought dragon boat racing under its umbrella in the 2000s, and the sport is now contested on every continent, with the Club Crew World Championships growing into the largest club-level event in paddling (ICF, n.d.; IDBF, n.d.-a). Women's crews have raced at world level since the early editions, and mixed crews are now a standard division at both WDBRC and CCWC (IDBF, n.d.-b).
-
 ## Sources
 
 - ICF. (n.d.). *Dragon boat racing*. Retrieved November 22, 2026, from https://canoeicf.com/

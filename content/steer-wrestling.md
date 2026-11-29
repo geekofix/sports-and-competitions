@@ -13,7 +13,6 @@ The steer gets a head start controlled by a barrier rope; leaving the box too ea
 ## History
 
 Steer wrestling comes from the ranch work of bringing down cattle, and was formalized as a rodeo event in the early 20th century by the Rodeo Cowboys Association; world-record times have fallen below three seconds at elite level (Wikipedia, n.d.).
-
 ## Sources
 
 - PRCA. (n.d.). *PRCA Rule Book 2026 — steer wrestling rules*. Retrieved November 28, 2026, from https://www.prorodeo.org/

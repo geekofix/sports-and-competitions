@@ -16,8 +16,6 @@ Oină is played on a rectangular field with two teams of eleven players (Romania
 ## History
 
 Oină is first mentioned in Romanian documents around 1364 and was described in detail by the historian István Mátyus in 1782; the name derives from the Cuman oyn, brought to the region in the Middle Ages (Europeana, n.d.). The game was introduced into Romanian school physical education by Spiru Haret in 1898-1899, together with the first annual school competitions, which spread it across the country (Wikipedia, n.d.). The Romanian Oină Federation was founded in 1932 and the sport was reorganized after the 1950s; today oină is practiced in more than 40 counties of Romania and among Romanian communities abroad, and it remains a compulsory subject in many Romanian schools (Romanian Oină Federation, n.d.). Because of its age and similarities, oină is frequently cited in debates about the origins of baseball (Wikipedia, n.d.).
-
-
 ## Sources
 
 - Europeana. (n.d.). *Oină — the Romanian national game, first documented ca. 1364*. Retrieved November 22, 2026, from https://www.europeana.eu/

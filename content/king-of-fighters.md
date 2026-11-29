@@ -19,7 +19,6 @@ KOF began in 1994 (SNK's '94) combining Fatal Fury and Art of Fighting character
 ![King of Fighters logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Logo_King_of_Fighters.png?width=420)
 
 *Figure: Mika1h, SNK. (unknown). King of Fighters logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Logo_King_of_Fighters.png*
-
 ## Sources
 
 - SNK. (n.d.) *The King of Fighters XV — competitive scene, EVO*. Retrieved November 27, 2026, from https://www.snk.com/

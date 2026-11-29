@@ -15,7 +15,6 @@ The board has 9 vertical and 10 horizontal lines; the palace is the 3 × 3 area 
 ## History
 
 Janggi developed in Korea from the Chinese xiangqi during the Joseon era, with the first Korean rule codifications appearing in the 18th and 19th centuries; the modern 9 × 10 board, palace and piece set were standardized in the 20th century (Wikipedia, n.d.-b). The Korea Janggi Association was founded to organize national dan-ranking tournaments and the professional league, and the first world janggi tournament was held in Harbin, China, in 2009, with players from China, Korea, Japan, North America and Europe (Korea Janggi Association, n.d.; Wikipedia, n.d.-b). Women's janggi grew strongly from the 2000s with dedicated women's championships (Wikipedia, n.d.-b). Because janggi is a mind sport without a long professional tour, its best-known figures are the legendary masters of the Joseon-era manuals and the modern national champions whose games are published in the association's records (Korea Janggi Association, n.d.).
-
 ## Sources
 
 - Korea Janggi Association. (n.d.). *Janggi — rules, dan rankings, national championships, first world tournament Harbin 2009*. Retrieved November 22, 2026, from https://www.janggi.or.kr/

@@ -17,7 +17,6 @@ Horse racing of young horses with child jockeys is a core tradition of the Kyrgy
 ![Kyrgyz public festivity with horse-race preparations, 1865 (Library of Congress)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Obshchestvenn%27iia_%28sic%29_uveseleniia_Kirgiz._Prigotovlenie_k_skachkie_LCCN2007682883.jpg?width=480)
 
 *Figure: Library of Congress. (1865). Kyrgyz public festivity with horse-race preparations, 1865 (Library of Congress) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Obshchestvenn'iia_(sic)_uveseleniia_Kirgiz._Prigotovlenie_k_skachkie_LCCN2007682883.jpg*
-
 ## Sources
 
 - e-History of Kazakhstan. (n.d.). Baiga: horse racing at the World Nomad Games. Retrieved November 26, 2026, from https://e-history.kz/en/news/show/8294

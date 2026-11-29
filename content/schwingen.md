@@ -17,7 +17,6 @@ A bout takes place in a circular sawdust ring 12 m in diameter; the Schwinger we
 ## History
 
 Wrestling records in Switzerland date back to the 13th century — a relief in Lausanne Cathedral shows the typical grip — and the Entlebuch pastor Franz Josef Stalder recorded early rules in his 1797 "Fragmente über Entlebuch"; the modern sport was institutionalised from the Unspunnenfest of 1805 on, and Schwingen became a Nationalturnen (national gymnastics discipline) at the Eidgenössisches Turnfest in Lausanne in 1855 (Wikipedia, n.d.-a). The Eidgenössischer Schwingerverband was founded in 1895 and the first ESAF was held the same year in Biel (Wikipedia, n.d.-b). Record crowds include 52,016 spectators per day at Estavayer-le-Lac 2016 and about 56,000 at Zug 2019, and the next ESAF follows in Zug in 2028 (Wikipedia, n.d.-b). Kings of past eras include Jörg Abderhalden (ESAF winner 1998, 2004 and 2007), Kilian Wenger (2010) and Matthias Glarner (2016), all now retired (Wikipedia, n.d.-b).
-
 ## Sources
 
 - EFSV. (n.d.). *Eidgenössischer Frauenschwingverband — women's wrestling in Switzerland; Eidgenössisches Frauen- und Meitlischwingfest Huttwil 24 August 2025; Schwingerkönigin Jasmin Gäumann; season ranking decides the women's title*. Retrieved November 23, 2026, from https://efsv.ch/

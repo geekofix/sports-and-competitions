@@ -17,7 +17,6 @@ The official World Championship course at Sonkajärvi is 253.5 m long over sand,
 ## History
 
 The tradition is traced to a nineteenth-century Finnish legend about the brigand Ronkainen, who is said to have tested prospective gang members by making them carry heavy sacks — and, in some tellings, to have stolen wives from neighbouring villages — while a folk custom of "wife stealing" provided another ancestor of the modern game (Wikipedia, n.d.). The contemporary competition began at Sonkajärvi in 1992, deliberately treating the legend as comedy, and it quickly became an international hit, spawning the official World Championships and satellite events in the United States, the United Kingdom, Australia and beyond; Estonian competitors using the Estonian carry style soon dominated, and the beer prize remains the sport's signature reward (Wikipedia, n.d.).
-
 ## Sources
 
 - Sonkajärvi Wife Carrying World Championship. (n.d.). *Wife Carrying World Championships — official course 253.5 m with log hurdles, water dip and foam pool; fastest time wins; prize: the wife's weight in beer; carry styles piggyback, fireman's, Estonian*. Retrieved November 23, 2026, from https://wife-carrying.org/

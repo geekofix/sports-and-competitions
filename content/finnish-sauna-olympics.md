@@ -18,8 +18,6 @@ In the World Sauna Championships, contestants sat on a bench in a sauna heated t
 ## History
 
 The World Sauna Championships were organized in Heinola from 1999 (first held 1999, organized by the local sauna society) until 2010, drawing international media attention and contestants from Russia, Germany, the Netherlands and elsewhere. The 2010 final ended in tragedy when Russian competitor Vladimir Ladyzhensky died after collapsing with severe burns, and Finnish finalist Timo Kaukonen was hospitalized in critical condition; the competition was discontinued immediately and has not been held since. The Finnish Sauna Society (Suomen Saunaseura) had repeatedly warned that 110 °C contests were dangerous and contrary to sauna culture. Ordinary sauna bathing in Finland remains a UNESCO-listed intangible cultural heritage practice.
-
-
 ## Sources
 
 - Divapor. (n.d.). *History of the World Sauna Championships in Heinola*. Retrieved November 20, 2026, from https://www.divapor.com/

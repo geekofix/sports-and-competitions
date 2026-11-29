@@ -17,7 +17,6 @@ The Hemp Olympix have no formal rulebook; the organizers publish event guideline
 ## History
 
 The Hemp Olympix were created in 1996 at the Nimbin MardiGrass — which began in 1993 as a protest festival for cannabis law reform in Nimbin, NSW — by activists including the organizers known as Chibo, Bob and Michael, as a satirical "Olympics" to draw attention to the demand to end cannabis prohibition by 2000 (Wikipedia, n.d.-b; MardiGrass, n.d.). In 2000 a Hemp Olympix edition was held in Victoria Park, Sydney, deliberately timed to precede the Sydney 2000 Olympic Games and covered by the BBC, making international headlines (Wikipedia, n.d.-b). The festival and its Hemp Olympix continued annually in Nimbin, and the related Seattle Hempfest grew from 1991 into the world's largest cannabis rally before ending its run in 2020 (Wikipedia, n.d.-a, n.d.-b).
-
 ## Sources
 
 - MardiGrass. (n.d.). *Hemp Olympix — participation and events at Nimbin MardiGrass*. Retrieved November 22, 2026, from https://www.nimbinmardigrass.com/participate/hemp-olympix/

@@ -27,7 +27,6 @@ The pommel horse descends from 19th-century vaulting and swinging apparatus and 
 ![Max Whitlock of Great Britain, three-time Olympic pommel horse champion (2012, 2016, 2020), pictured in 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Max_Whitlock.jpg?width=400)
 
 *Figure: los_bandito_anthony from UK. (2012, August 6). Max Whitlock of Great Britain, three-time Olympic pommel horse champion (2012, 2016, 2020), pictured in 2012 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Max_Whitlock.jpg*
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Code of Points 2025–2028 (MAG and WAG) — D-score + E-score, element tables, judging*. Retrieved November 25, 2026, from https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20MAG%20Code%20of%20Points%202025-2028.pdf

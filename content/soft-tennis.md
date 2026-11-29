@@ -13,7 +13,6 @@ Soft tennis follows tennis rules with adaptations for the softer ball: singles a
 ## History
 
 Soft tennis originated in Japan at the end of the nineteenth century, when tennis — introduced to Japan around 1878 — was adapted with a soft rubber ball and lighter rackets because hard tennis balls were expensive to import (Wikipedia, n.d.-b). The Asian Soft Tennis Federation was founded in 1955 by Japan, Korea and Chinese Taipei, ran Asian championships from 1956, was dissolved in 1974 and re-established in 1988; the International Soft Tennis Federation was founded in Tokyo in 1973, and the first World Soft Tennis Championships were held in Hawaii in 1975, then biennially until 1987 and every four years since (Wikipedia, n.d.-b). The sport joined the Asian Games programme at Hiroshima 1994 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - ISTF. (n.d.-a). *International Soft Tennis Federation — founded Tokyo 1973, supreme authority for soft tennis worldwide, member countries*. Retrieved November 23, 2026, from https://softtennis-istf.com/

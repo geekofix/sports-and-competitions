@@ -17,7 +17,6 @@ Rummy descends from the Mexican game Conquian (19th century) and spread worldwid
 ![A rummy card configuration](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rummy_%28game%29-card_deal.JPG?width=420)
 
 *Figure: Adamt. (2010-02-14). A rummy card configuration [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Rummy_(game)-card_deal.JPG*
-
 ## Sources
 - Pagat.com.. (n.d.). Rummy games index. Retrieved November 26, 2026, from https://www.pagat.com/rummy/
 - Wikipedia.. (n.d.-a). Rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Rummy

@@ -17,7 +17,6 @@ Burmese martial arts, traced by tradition to at least 1000 AD through Indian and
 ![Maung Gyi, son of bando systematizer U Ba Than Gyi, c. 1959](https://commons.wikimedia.org/wiki/Special:Redirect/file/Master_Maung_Gyi.jpg?width=420)
 
 *Figure: Unknown authorUnknown author. (circa 1959date QS:P,+1959-00-00T00:00:00Z/9,P1480,Q5727902). Maung Gyi, son of bando systematizer U Ba Than Gyi, c. 1959 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Master_Maung_Gyi.jpg*
-
 ## Sources
 - TraditionalSports.org. (n.d.). Bando (Myanmar) — thaing, banshay, lethwei, naban. Retrieved November 26, 2026, from https://www.traditionalsports.org/traditional-sports/asia/bando-myanmar.html
 - United World Muay Thai Association. (n.d.). Bando — history and organization (U Ba Than Gyi, 1946). Retrieved November 26, 2026, from https://uwmta.org/Bando.html

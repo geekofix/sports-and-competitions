@@ -19,7 +19,6 @@ The race was founded by James Gordon Bennett Jr., owner of the New York Herald: 
 ![U.S. balloon "St. Louis" at the Gordon Bennett Cup, 21 October 1907](https://commons.wikimedia.org/wiki/Special:Redirect/file/United_States_Balloon_St._Louis,_Gordon_Bennett_Cup,_Oct._21,_1907.jpg?width=640)
 
 *Figure: Milo44. (1907-10-21). U.S. balloon "St. Louis" at the Gordon Bennett Cup, 21 October 1907 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/United_States_Balloon_St._Louis,_Gordon_Bennett_Cup,_Oct._21,_1907.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *Coupe Aéronautique Gordon Bennett*. Retrieved November 27, 2026, from https://www.fai.org/gordonbennett

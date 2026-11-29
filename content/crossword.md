@@ -17,7 +17,6 @@ Crosswords appeared in the New York World in 1913 (Arthur Wynne); cryptic crossw
 ![A top cryptic setter writing clues](https://commons.wikimedia.org/wiki/Special:Redirect/file/John_Halpern_writing_cryptic_crossword_clues.jpg?width=420)
 
 *Figure: John Halpern. (2018-10-11). A top cryptic setter writing clues [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:John_Halpern_writing_cryptic_crossword_clues.jpg*
-
 ## Sources
 - American Crossword Puzzle Tournament.. (n.d.). History and rules. Retrieved November 26, 2026, from https://www.acpt.info
 - Wikipedia.. (n.d.-a). Crossword. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crossword

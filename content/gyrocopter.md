@@ -19,7 +19,6 @@ The autogyro was invented by Spanish engineer Juan de la Cierva, whose C.4 made 
 ![Gyrocopter on the apron (Rotterdam fire brigade machine)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Brandweer_Rotterdam_Rijnmond_gyrocopter_vliegende_auto_PH-PIO.jpg?width=640)
 
 *Figure: Pimvantend. (2026-09-05 14:24:02). Gyrocopter on the apron (Rotterdam fire brigade machine) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Brandweer_Rotterdam_Rijnmond_gyrocopter_vliegende_auto_PH-PIO.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *Rotorcraft — CIG*. Retrieved November 27, 2026, from https://www.fai.org/commission/cig

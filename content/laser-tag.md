@@ -32,9 +32,9 @@ In 1986 Worlds of Wonder sold Lazer Tag toy sets alongside Photon; both fads fad
 
 ## Sources
 
-- ZLTWC. (n.d.). *Zone Laser Tag World Championships — international team competition in several competitive game modes*. Retrieved November 26, 2026, from https://zltwc.com/
-- АрміяInform. (2023). *UA laser tag training 2023* [Photograph]. CC BY 4.0. https://commons.wikimedia.org/wiki/File:UA_laser_tag_training_2023_01.jpg
 - Wikipedia. (n.d.-a). *Laser tag — history (MILES, 1979 Star Trek phaser, 1984 Photon Dallas, ILTA), equipment (infrared phasers, vests), game modes and scoring*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Laser_tag
+- ZLTWC. (n.d.). *Zone Laser Tag World Championships — international team competition in several competitive game modes*. Retrieved November 26, 2026, from https://zltwc.com/
+- АрміяInform. (2023). *UA laser tag training 2023* [Photograph]. CC BY 4.0. Retrieved November 29, 2026, from https://commons.wikimedia.org/wiki/File:UA_laser_tag_training_2023_01.jpg
 
 ### Figure Index
 

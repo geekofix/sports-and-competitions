@@ -17,7 +17,6 @@ The earliest French reference to a ball game (presumably la soule) dates to 1147
 ![Modern choule match at Conches-en-Ouche, Normandy, 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Conches_en_Ouche_2012_Choule.jpg?width=420)
 
 *Figure: jeuxtradinormandie. (2012-06-17). Modern choule match at Conches-en-Ouche, Normandy, 2012 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Conches_en_Ouche_2012_Choule.jpg*
-
 ## Sources
 - TraditionalSports.org. (n.d.). La soule à la crosse (France) — history and revival since 2001. Retrieved November 26, 2026, from https://www.traditionalsports.org/traditional-sports/europe/la-soule-a-la-crosse-france.html
 - Wikipedia. (n.d.-a). La soule. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/La_soule

@@ -15,7 +15,6 @@ Rugby league is played under the IRL International Laws of the Game (2026 editio
 ## History
 
 Rugby league was born in 1895 when 21 clubs in northern England broke away from the Rugby Football Union over broken-time payments and formed the Northern Rugby Football Union, renamed the Rugby Football League in 1922 (Wikipedia, n.d.-a). The code spread to Australia, New Zealand and France, and the first Rugby League World Cup was played in 1954 in France (Wikipedia, n.d.-a). Icons of the game now retired include Australia's Wally Lewis, "The King of Rugby League," who captained Queensland and Australia in the 1980s; Cameron Smith, the most-capped Australian international; England's Jamie Peacock; and in the women's game Ali Brigginshaw, player of the match in the 2022 Women's World Cup final and one of the most decorated Jillaroos of all time (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Rugby League. (n.d.). *2026 International Laws of the Game — 13 players, six tackles, play-the-ball, scoring 4/2/2/1, sin bin*. Retrieved November 23, 2026, from https://www.internationalrugbyleague.com/uploads/docs/International_Rugby_League_Laws_of_the_Game.pdf

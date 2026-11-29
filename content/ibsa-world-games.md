@@ -13,7 +13,6 @@ Each sport is contested under its IBSA rules and classification (B1–B3); the G
 ## History
 
 IBSA was founded in 1981 in Paris and has organized the World Games since 1998; the IBSA World Youth Games have been held since 2005 (Wikipedia, n.d.).
-
 ## Sources
 
 - IBSA. (n.d.). *IBSA — International Blind Sports Association*. Retrieved November 28, 2026, from https://ibsasport.org/

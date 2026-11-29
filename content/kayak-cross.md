@@ -27,7 +27,6 @@ Kayak cross grew out of experimental “slalom cross” formats in the early 201
 ![Tony Estanguet of France, three-time Olympic canoe slalom champion (2000, 2004, 2012), pictured in 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tony_Estanguet_2012.jpg?width=380)
 
 *Figure: Georges Biard. (2012, August 13). Tony Estanguet of France, three-time Olympic canoe slalom champion (2000, 2004, 2012), pictured in 2012 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Tony_Estanguet_2012.jpg*
-
 ## Sources
 
 - International Canoe Federation. (n.d.-a). *2025 ICF Canoe Slalom Competition Rules (PDF) — Chapter 16: Kayak Cross competition rules*. Retrieved November 25, 2026, from https://www.canoeicf.com/sites/default/files/2025_canoe_slalom_competition_rules_final.pdf

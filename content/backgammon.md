@@ -25,7 +25,6 @@ Backgammon's ancestors — games such as senet in Egypt and the Roman ludus duod
 Competitive backgammon organized internationally in the 20th century: the first World Championship was held in Las Vegas in 1967, won by Tim Holland of the USA, and from 1979 the event moved to Monte Carlo under Lewis Deyong, who merged the competing American and European circuits; Luigi Villa of Italy won the first Monte Carlo world title in 1979. A famous milestone came in the late 1970s, when the computer program BKG 9.8 — written by Hans Berliner at Carnegie Mellon University — defeated Villa in a televised match in 1979, the first time a computer beat a world champion at a board game (WBGF, n.d.-a).
 
 On the women's side, the dedicated Women's World Championship has been held since the 1980s; early champions include Eva zack and later stars such as Kathy Kidd, with Martha Ghio of the USA taking the 2026 title in Monte Carlo (World Backgammon Championship, n.d.). Today the strongest players also compete online, and the WBGF maintains the official world ranking list.
-
 ## Sources
 
 - World Backgammon Championship. (n.d.). *World Backgammon Championship Monte Carlo 2026 — results*. Retrieved November 21, 2026, from https://www.backgammonworldchampionship.com/

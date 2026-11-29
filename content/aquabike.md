@@ -17,7 +17,6 @@ UIM competition rules divide craft into classes — Ski GP1, GP2 and GP3 and Run
 ## History
 
 Racing personal watercraft exploded in the 1980s once mass-produced sit-down (runabout) and stand-up (ski) machines changed water recreation, and manufacturer-backed series formed in the US and Europe. The UIM brought the discipline into its world championship structure with the Aquabike World Championship from 1992, organized today with H2O Racing and with rounds across Europe, the Middle East and Asia; the world rankings were updated on October 18, 2026 after the GP of Italy in Olbia (AWC, n.d.-a; AWC, n.d.-b; UIM, n.d.).
-
 ## Sources
 
 - Aquabike World Championship. (n.d.-a). *2026 season results and world champions*. Retrieved November 21, 2026, from https://aquabike.net/

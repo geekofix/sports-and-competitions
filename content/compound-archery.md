@@ -19,7 +19,6 @@ The compound bow was invented by Holless Wilbur Allen Jr. of Missouri, USA, who 
 ![Holless Wilbur Allen, compound bow patent drawing, 1969](https://commons.wikimedia.org/wiki/Special:Redirect/file/Holless_Wilbur_Allen.png?width=420)
 
 *Figure: Missouri Secretary of State. (1969). Holless Wilbur Allen [Patent drawing]. Public domain (PD-US-gov). https://commons.wikimedia.org/wiki/File:Holless_Wilbur_Allen.png*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Compound bow*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Compound_bow

@@ -13,7 +13,6 @@ Under the BCGBA Laws of the Game, the green is usually a square or rectangle of 
 ## History
 
 Crown green bowls took shape in Victorian England, when working men in the industrial Midlands and the North began bowling on the crowned village greens of Lancashire and Yorkshire, and the BCGBA has governed the code for well over a century (Wikipedia, n.d.). The two great handicap competitions define the competitive calendar: the Talbot Handicap, staged at Blackpool from 1887 to 1975, and the Waterloo Handicap, first played in 1907 and held at Fleetwood since 2022 (Wikipedia, n.d.). The women's side of the game grew from the early twentieth century, when ladies' championships were added alongside the men's, so that today the ladies' merit and championship events carry the same prestige as the men's (BCGBA, n.d.-b; Wikipedia, n.d.).
-
 ## Sources
 
 - British Crown Green Bowls Association. (n.d.-a). *Laws of crown green bowls, 2026 edition*. Retrieved November 22, 2026, from https://www.bcgba.org.uk/

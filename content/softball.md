@@ -15,7 +15,6 @@ In fastpitch softball, the pitcher must deliver the 12-inch ball underhand with 
 ## History
 
 Softball was invented on Thanksgiving Day 1887 in Chicago, when George Hancock, a reporter for the Chicago Board of Trade, improvised a game at the Farragut Boat Club using a boxing glove as a ball and a broom handle as a bat; the first rulebook followed in 1889 (Wikipedia, n.d.-b). The game spread under names such as kitten ball and diamond ball, and at the 1933 Chicago World's Fair Leo Fischer and Michael Pauley organised a tournament that drew about 70,000 spectators, prompting the founding of the Amateur Softball Association in 1933 — now USA Softball — which standardised the rules by 1936 through a Joint Rules Committee (Wikipedia, n.d.-b). The ASA moved its headquarters to Oklahoma City in 1966 (Wikipedia, n.d.-b). Retired icons of women's fastpitch include Jennie Finch (Olympic gold 2004, retired 2010), Dot Richardson (Olympic gold 1996 and 2000) and Cat Osterman, who retired from international play in 2010 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - WBSC. (n.d.-a). *WBSC Softball Rules — fastpitch: 12-inch ball, 60-ft bases, 43-ft women's and 46-ft men's pitching distance, seven innings, fielding, batting and base-running rules*. Retrieved November 23, 2026, from https://www.wbsc.org/

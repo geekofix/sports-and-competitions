@@ -23,7 +23,6 @@ FIBA debuted 3x3 at the 2010 Youth Olympic Games in Singapore and held the first
 *Figure: Xenophôn. (2024, August 5). Finale du basket 3x3 France vs Pays-Bas au parc Urbain, Paris 2024 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Finale_du_Basket_3x3_France_vs_Pays-Bas_au_parc_Urbain.jpg*
 
 At the 2026 FIBA 3x3 World Cup in Warsaw (June 1–7, 2026), Latvia's men won the first World Cup title in the country's history, the US women won their fourth (after 2012, 2014 and 2023) with Amy Atwell the tournament's top scorer with 49 points, and the Netherlands took bronze with a 21–14 win over Azerbaijan (FIBA, n.d.-b).
-
 ## Sources
 
 - FIBA. (n.d.-a). *3x3 basketball — official rules*. Retrieved November 21, 2026, from https://3x3.fiba.basketball/

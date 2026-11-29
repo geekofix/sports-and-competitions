@@ -15,7 +15,6 @@ CP football is played under the IFAB Laws of the Game with the IFCPF's published
 ## History
 
 The first international CP football competition was held in Scotland in 1978 at the Cerebral Palsy International Games, and CPISRA — founded in 1978 — organized the first CPISRA World Championships in Denmark in 1982, followed by world championships roughly every four years (Wikipedia, n.d.-b). Football 7-a-side made its Paralympic debut at Arnhem 1984 and remained on the program through Rio 2016, with national teams such as Portugal, silver medallists at Barcelona 1992, among the leading sides; it was dropped from the program for Tokyo 2020 (IPC, n.d.). In January 2015 the IFCPF succeeded CPISRA as the world governing body and rebranded the world championship as the IFCPF World Cup from 2019 onward (IFCPF, n.d.; Wikipedia, n.d.-b). The women's game developed later — international women's CP football fixtures date from the 1990s onward — and reached a milestone with the maiden Women's World Cup in 2024, with Denmark hosting the 2027 European Championships (Wikipedia, n.d.-a). No single iconic player dominates the sport's history; its defining figures are the administrators and classifiers who built the C5–C8 classification system in 2018, which remains the model for ambulant football classes across Para sport.
-
 ## Sources
 
 - IFCPF. (n.d.). *CP Football rules and regulations*. Retrieved November 22, 2026, from https://www.ifcpf.com/tournaments/rules

@@ -17,7 +17,6 @@ The standard race runs the three legs — run, mountain bike, cross-country ski 
 ## History
 
 The first winter triathlons appeared in Spain in 1987 — triathletes chasing a winter challenge by running in the village, riding up to the resort and skiing on the snow — and early championship events were staged in the Alpine regions of Italy and Austria through the 1990s (World Triathlon, n.d.). The ITU adopted the discipline formally and held the first Winter Triathlon World Championship in Italy in 1997, and championships have run annually ever since, with host towns in Italy, Norway, Germany, Czechia and Scandinavia and medallists from Russia, Norway and central Europe (Wikipedia, n.d.). The "all on snow" format was introduced in 2001 to make races more compact, the S3 variant followed in 2013 with its first ITU event in Quebec in February 2015, and the Canadian Winterlude Triathlon in Ottawa — whose skating leg is shown above — is the oldest established winter triathlon in Canada, running for over 30 years (Wikipedia, n.d.).
-
 ## Sources
 
 - USA Triathlon. (n.d.). *Winter triathlon — run, mountain bike, cross-country ski all on snow; ITU world championships since 1997; team relay: three athletes per nation, 2k run, 5k bike, 3k ski each*. Retrieved November 23, 2026, from https://www.usatriathlon.org/about/multisport/disciplines/winter-triathlon

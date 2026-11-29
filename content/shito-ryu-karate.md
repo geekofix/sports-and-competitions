@@ -17,7 +17,6 @@ Shitō-ryū competition follows the WKF rules: kata are performed solo and score
 ## History
 
 Kenwa Mabuni was born on 14 November 1889 in Shuri, Okinawa, and died on 23 May 1952 in Tokyo; from the age of 13 he trained in Shuri-te under Ankō Itosu, and through his friend Miyagi Chōjun he was introduced to Kanryō Higaonna, from whom he learned Naha-te (Wikipedia, n.d.-b). In 1918 he co-founded the Okinawa Karate Kenkyū-kai research club and in 1924 a dōjō with Miyagi, Motobu Chōki and others, and after moving to Osaka in 1928–29 he established the Yoshukan dōjō, from which Shitō-ryū emerged; the style was recognised by the Dai Nihon Butokukai in the 1930s and officially registered in 1939 (Wikipedia, n.d.-b). Mabuni compiled 73 kata for the style and created eight himself, including Aoyagi and Meijō, which he designed specifically for women's self-defence at the government's request (Wikipedia, n.d.-b). After his death in 1952 the leadership split between his sons: Kenei Mabuni (1918–2015), 10th dan, who founded Shitō-kai and led the World Shitō-ryū Karate-dō Federation, and Kenzo Mabuni (1927–2005), who founded the Seitō branch; his student Chōjirō Tani founded Tani-ha Shūkōkai in 1948 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Shitō-ryū — founders Itosu and Higaonna, branches Shitō-kai, Seitō, Tani-ha Shūkōkai, techniques, five rules of defence*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Shit%C5%8D-ry%C5%AB

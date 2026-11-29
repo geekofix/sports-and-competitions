@@ -12,12 +12,11 @@ The two-foot high kick (akratcheak) is the most demanding Inuit event: the athle
 
 ## Rules
 
-Both feet must leave the ground together, strike the target together, and land together with balance held for a count. Three attempts per height (AWG, n.d.).
+Both feet must leave the ground together, strike the target together, and land together with balance held for a count. Three attempts per height (Arctic Winter Games [AWG], n.d.).
 
 ## History
 
 Originating in subsistence whale hunting — a messenger kicked both feet in the air to signal a whale to the village — the two-foot high kick became an AWG medal event in 1974 (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

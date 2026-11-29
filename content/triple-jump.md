@@ -25,7 +25,6 @@ The triple jump has been contested at every modern Olympics for men since 1896; 
 ![Jonathan Edwards of Great Britain, triple jump world record holder (18.29 m, Gothenburg 1995), pictured at the 2000 Sydney Olympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jonathan_Edwards_olympics_2000.jpg?width=300)
 
 *Figure: Ian @ ThePaperboy.com. (2008, May 27). Jonathan Edwards of Great Britain, triple jump world record holder (18.29 m, Gothenburg 1995), pictured at the 2000 Sydney Olympics [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Jonathan_Edwards_olympics_2000.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

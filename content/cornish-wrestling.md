@@ -17,7 +17,6 @@ Cornish wrestling is ancient — Geoffrey of Monmouth's 1139 Historia Regum Brit
 ![Modern Cornish wrestlers at a tournament](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gerry_and_Ashley_Cawley.JPG?width=420)
 
 *Figure: Nightwalker05. (1/10/8). Modern Cornish wrestlers at a tournament [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Gerry_and_Ashley_Cawley.JPG*
-
 ## Sources
 - TraditionalSports.org. (n.d.). Catch-Hold (England) — West Country vs North Country styles. Retrieved November 26, 2026, from https://www.traditionalsports.org/traditional-sports/europe/catch-hold-england.html
 - Wikipedia. (n.d.-a). Cornish wrestling. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Cornish_wrestling

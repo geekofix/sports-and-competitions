@@ -15,7 +15,6 @@ A chess boxing bout under the official WCBO rules consists of up to eleven alter
 ## History
 
 Chess boxing was invented by Iepe Rubingh, born 26 April 1974 in Leiden, Netherlands, who had trained in both boxing and chess and first staged a full bout under his own rules in Berlin in 2003; the sport's fictional origin is Enki Bilal's graphic novel *Froid Équateur* (1992), in which the hero plays chess boxing against a mysterious opponent (Wikipedia, n.d.-b). Rubingh founded the WCBO in 2003 and won the first world title at the Paradiso in Amsterdam on 14 November 2003, beating Luis Veenstra when Veenstra's chess clock ran out in the eleventh round; Rubingh defended the title several times before retiring, and he died on 8 May 2020 at age 45 (WCBO, n.d.; Wikipedia, n.d.-b). The women's branch was formalized with the founding of the WCBA in London in 2013 by Tim Woolgar, giving women's chess boxing its own world championship lineage with weight classes (WCBA, n.d.; Wikipedia, n.d.-b). Since then the WCBO has grown to affiliated organizations in 38 countries, with national federations in Germany, Russia, the United States, India and elsewhere, and the sport has been featured at events from Berlin to Los Angeles; prominent fighters of the 2010s include Russian heavyweight champion Nikolay Sazhin and the women's pioneer Hanna Wika — the women's side of the sport has grown steadily since 2013 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - WCBA. (n.d.). *Women's Chess Boxing Association*. Retrieved November 22, 2026, from https://www.wcba.info

@@ -15,7 +15,6 @@ Teams are usually a pair — one driver pushing the barrow and one passenger sea
 ## History
 
 Wheelbarrow racing belongs to the old British tradition of fête and harvest-home novelty races — alongside bed races, sack races and greasy-pole climbs — and wheelbarrow heats appear in fête programmes from the nineteenth century onward, including miners' galas in the industrial districts (Wikipedia, n.d.). The modern wheelbarrow Olympics format, with passenger races, swap relays and penalty rules, crystallised at mid-twentieth-century charity events, and Guinness World Records has kept official marks for wheelbarrow racing since the 1980s, including the 100 m sprint record (Guinness World Records, n.d.).
-
 ## Sources
 
 - Guinness World Records. (n.d.). *Wheelbarrow racing records — fastest 100 m wheelbarrow race and related marks, kept since the 1980s*. Retrieved November 23, 2026, from https://www.guinnessworldrecords.com/

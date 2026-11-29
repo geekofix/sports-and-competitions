@@ -15,7 +15,6 @@ In ISBHF ball hockey, teams field five runners plus a goaltender on a court of r
 ## History
 
 Organized ball hockey began in Canada in the 1960s — Native peoples had played variants as early as 1572 — followed by the United States in the 1970s and Europe in the 1980s and 1990s (Wikipedia, n.d.). The first Ball Hockey World Championship was held in Bratislava, Slovakia, in 1996, and the ISBHF has staged men's championships biennially since, with a women's championship added and the 2026 edition in Ostrava, Czech Republic, 20–28 June 2026 (ISBHF, n.d.). Street hockey pickup culture on asphalt grew in North American cities in the 1950s–1970s, with the "boot hockey" tradition of Canadian prairie kids using snow chunks as goalposts (Wikipedia, n.d.).
-
 ## Sources
 
 - ISBHF. (n.d.). *International Street and Ball Hockey Federation — rulebook 2026 and regulations 2026; teams of 5 + goaltender; floating blue line offside; penalties; first world championship Bratislava 1996; 2026 men's and women's championships Ostrava 20–28 June 2026*. Retrieved November 23, 2026, from https://www.isbhf.com/

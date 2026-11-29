@@ -15,7 +15,6 @@ Under the FIS International Competition Rules, ski jumping is contested on norma
 ## History
 
 The first recorded ski jumping competition took place in 1808 in Eidsberg, Norway, won by Olaf Rye, and Sondre Norheim of Telemark pioneered the modern jumping style in the 1860s (Wikipedia, n.d.-a). The Holmenkollen ski festival, first held in 1892 in Oslo, became the sport's spiritual home, and the FIS was founded in Chamonix on 18 February 1924 during the first Winter Olympic Games, with ski jumping on the 1924 programme (Wikipedia, n.d.-a). Birger Ruud of Norway became the first triple Olympic champion in the sport (1932, 1936 and 1948), and Matti Nykänen of Finland won four Olympic gold medals between Calgary 1984 and Lillehammer 1988, a record that still stands, alongside nine world titles (Wikipedia, n.d.-a). Other icons of the modern era are Finland's Janne Ahonen, Poland's Adam Małysz, and Austria's Gregor Schlierenzauer, all multiple world champions and Olympic medallists who are now retired from the elite circuit (Wikipedia, n.d.-a). The FIS World Cup, launched by Torbjørn Yggeseth in 1979, transformed the sport into a year-round global circuit, and since the 1990s the Four Hills Tournament (Oberstdorf, Garmisch-Partenkirchen, Innsbruck, Bischofshofen) has decided its own overall title each New Year (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIS. (n.d.-a). *Ski jumping — International Competition Rules, hill sizes, scoring with wind and gate compensation*. Retrieved November 23, 2026, from https://www.fis-ski.com/

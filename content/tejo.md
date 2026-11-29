@@ -15,7 +15,6 @@ Tejo descends from the Muisca game played in Turmequé (Boyacá), where players 
 ![Tejo being played in Salento, Colombia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Playing_tejo.jpg?width=480)
 
 *Figure: fabulousfabs. (2011, July 6). Playing tejo — tejo match in Salento, Colombia [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Playing_tejo.jpg*
-
 ## Sources
 
 - Federación Colombiana de Tejo. (n.d.). *Fedetejo — legal personality No. 0387 of 7 February 1959; regulations: cancha, tejo disc ca. 680 g, bocín and embocinada, mechas; scoring mano 1, mecha 3, embocinada 6, moñona 9; matches to 21 or 27 points; men's and women's categories; minitejo and ponytejo; Law 613 of 2000 (national sport), Law 1947 of 2019 (intangible heritage)*. Retrieved November 23, 2026, from https://fedetejocolombia.com/

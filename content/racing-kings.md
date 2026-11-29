@@ -13,7 +13,6 @@ Pieces move as in chess, but giving check is illegal (a move that attacks the en
 ## History
 
 Racing Kings is a modern variant (late 2000s) that became a standard lichess variant with its own online world championship (Wikipedia, n.d.-a).
-
 ## Sources
 - Lichess.. (n.d.). Racing Kings rules. Retrieved November 26, 2026, from https://lichess.org/variant/racingKings
 - Wikipedia.. (n.d.-a). Racing Kings. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Racing_Kings

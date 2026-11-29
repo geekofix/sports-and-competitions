@@ -13,7 +13,6 @@ White's 36 pawns start on ranks 1–4 in a fixed formation and move/capture like
 ## History
 
 The variant was formalized in the 19th century and standardized on lichess in the 2010s; it is widely used for handicap games and puzzles (Wikipedia, n.d.-a).
-
 ## Sources
 - Lichess.. (n.d.). Horde rules. Retrieved November 26, 2026, from https://lichess.org/variant/horde
 - Wikipedia.. (n.d.-a). Horde chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Horde_chess

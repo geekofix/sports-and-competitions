@@ -17,7 +17,6 @@ Władysław Gliński, a Polish draughts champion, published the variant in 1936;
 ![Brusky's hexagonal chess initial configuration](https://commons.wikimedia.org/wiki/Special:Redirect/file/Brusky%27s_hexagonal_chess%2C_init_config.PNG?width=420)
 
 *Figure: Ihardlythinkso. (2012-06-12). Brusky's hexagonal chess initial configuration [Diagram]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Brusky's_hexagonal_chess,_init_config.PNG*
-
 ## Sources
 - Chessvariants.com.. (n.d.). Gliński's hexagonal chess. Retrieved November 26, 2026, from https://www.chessvariants.com/hexagonal.html
 - Wikipedia.. (n.d.-a). Glinski's hexagonal chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Glinski's_hexagonal_chess

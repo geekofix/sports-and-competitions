@@ -19,7 +19,6 @@ Deaf ice hockey developed alongside the Deaflympics, where ice hockey has been c
 ![Deaflympics emblem (white version)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Deaflympics_white_logo.svg?width=420)
 
 *Figure: Federigo Federighi. (2021-09-05). Deaflympics emblem (white version) [Logo]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Deaflympics_white_logo.svg*
-
 ## Sources
 
 - ICSD. (n.d.) *World Deaf Ice Hockey Championships — event and regulation pages*. Retrieved November 27, 2026, from https://www.ciss.org/championships/vancouver-2025

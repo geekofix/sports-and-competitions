@@ -17,7 +17,6 @@ Windsurfing's breakthrough came in the late 1960s in California, when Jim Drake,
 ![Robby Naish windsurfing at the World Cup Sylt 2006](https://commons.wikimedia.org/wiki/Special:Redirect/file/Robby_Naish_a-1.jpg?width=480)
 
 *Figure: Tap, J. (HOCH ZWEI). (2006, September). Robby Naish a-1 — windsurfing legend Robby Naish (b. 1963, 24 world titles) competing at the Windsurf World Cup Sylt 2006 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Robby_Naish_a-1.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Windsurfing at the Olympic Games — on the programme since Los Angeles 1984 (Windsurfer class), RS:X 2008–2020, foiling iQFOiL since Tokyo 2020; Paris 2024 iQFOiL in Marseille, 29 July–3 August*. Retrieved November 23, 2026, from https://www.olympics.com/en/sports/sailing/

@@ -19,7 +19,6 @@ Banger racing grew out of the 1960s British "folkstock" and contact racing scene
 ![Banger racing at Tolyatti, Russia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Banger_racing_in_Toliatty.jpg?width=560)
 
 *Figure: Александр Усталов. (1997). Banger racing at Tolyatti, Russia [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Banger_racing_in_Toliatty.jpg*
-
 ## Sources
 
 - BriSCA. (n.d.) *BriSCA F1 Stock Cars*. Retrieved November 27, 2026, from https://www.brisca.co.uk/

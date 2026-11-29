@@ -19,7 +19,6 @@ Competitive Call of Duty dates to MLG's 2010s circuits and the Call of Duty Worl
 ![Call of Duty: Black Ops 6 logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Call_of_Duty_-_Black_Ops_6_Logo_2.webp?width=640)
 
 *Figure: Activision. (2024-05-23). Call of Duty: Black Ops 6 logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Call_of_Duty_-_Black_Ops_6_Logo_2.webp*
-
 ## Sources
 
 - Activision. (n.d.) *Call of Duty League 2026 — Black Ops 7 season, Majors, Championship*. Retrieved November 27, 2026, from https://www.callofduty.com/esports

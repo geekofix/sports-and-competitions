@@ -17,7 +17,6 @@ Dumog predates Spanish colonization (1521–1898), when martial arts were banned
 ![Half-nelson illustration from Burns and Farmer's 1913 wrestling manual](https://commons.wikimedia.org/wiki/Special:Redirect/file/Burns_Half-nelson.jpg?width=420)
 
 *Figure: Martin Burns and the Farmer Burns School of Wrestling; scans by Gordon Anderson. (1913; date of scanning is unknown). Half-nelson illustration from Burns and Farmer's 1913 wrestling manual [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Burns_Half-nelson.jpg*
-
 ## Sources
 - Combatpit. (n.d.). Dumog: the ancient Filipino art of wrestling and grappling. Retrieved November 26, 2026, from https://www.combatpit.com/blog/dumog-filipino-wrestling
 - Master Fighting. (n.d.). Dumog — the Filipino style of wrestling. Retrieved November 26, 2026, from https://masterfighting.com/dumog/

@@ -15,7 +15,6 @@ Under the NCHA Rulebook, each horse-and-rider pair works one cow for 2½ minutes
 ## History
 
 Cutting grew out of the daily work of ranch cowboys separating cattle on horseback, and the first cutting exhibition was held at the Fort Worth Stock Show in 1919 (Wikipedia, n.d.). The National Cutting Horse Association was founded in 1946 in Fort Worth by thirteen horsemen at the Southwestern Exposition and Fat Stock Show, and the first NCHA-sanctioned cutting competition followed in Dublin, Texas, the same year (NCHA, n.d.-b; Wikipedia, n.d.). The sport's most legendary performer was the mare Marion's Girl, world champion in 1954 and 1956 ridden by Buster Welch, who was inducted into the NCHA Hall of Fame in 1962; Welch remains one of the most decorated riders in the sport's history (Wikipedia, n.d.).
-
 ## Sources
 
 - National Cutting Horse Association. (n.d.-a). *2026 NCHA rulebook*. Retrieved November 22, 2026, from https://www.nchacutting.com/

@@ -17,7 +17,6 @@ Kuntao arrived in the archipelago with Chinese and Malay traders from the 9th ce
 ![Traditional arnis sticks used in kuntao training](https://commons.wikimedia.org/wiki/Special:Redirect/file/Arnis_Sticks.jpg?width=420)
 
 *Figure: No machine-readable author provided. Jpogi assumed (based on copyright claims).. (3 October 2006 (according to Exif data)). Traditional arnis sticks used in kuntao training [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Arnis_Sticks.jpg*
-
 ## Sources
 - Pekiti-Tirsia.cz. (n.d.). History of Filipino martial arts — kuntao and silat as roots of Kali. Retrieved November 26, 2026, from https://www.pekiti-tirsia.cz/en/history-of-filipino-martial-arts/
 - Wikipedia. (n.d.-a). Filipino martial arts. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Filipino_martial_arts

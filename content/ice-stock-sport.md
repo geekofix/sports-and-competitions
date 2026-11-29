@@ -13,7 +13,6 @@ All equipment must be IFI-registered: stocks carry a type letter for their weigh
 ## History
 
 The first written mention of ice stock sport dates to shortly before Christmas 1192, when messengers brought news of the capture of Richard the Lionheart to Leopold V, Duke of Austria, who was playing ice stock on the frozen Danube at Vienna; the game was probably also played in Scandinavia by the 13th century, and Pieter Brueghel the Elder's painting *The Hunters in the Snow* (1565) shows players on a frozen pond (Wikipedia, n.d.-a). It became a formal sport only in the 1930s: a German federation was founded in 1934 and German championships began in 1936 (IFI, n.d.-b). The IFI was founded in 1950 in Zurich, the European Championships began in 1951 and the World Championships in 1983 for both men and women; ice stock sport was demonstrated at the 1936 Garmisch-Partenkirchen Winter Olympics (on Lake Riessersee) and again at the 1964 Innsbruck Games (Wikipedia, n.d.-a; IFI, n.d.-b).
-
 ## Sources
 
 - International Federation Icestocksport. (n.d.-a). *IFI official rules book (IER) — team game, target and distance disciplines, equipment*. Retrieved November 22, 2026, from https://www.icestock.sport/

@@ -17,7 +17,6 @@ The earliest known morabaraba diagram is carved in the temple of Kurna, Egypt, c
 ![A game of morabaraba in progress, 2025](https://commons.wikimedia.org/wiki/Special:Redirect/file/Playing_a_game_of_Morabaraba_02.jpg?width=420)
 
 *Figure: KeMang??. (2025-08-16). A game of morabaraba in progress, 2025 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Playing_a_game_of_Morabaraba_02.jpg*
-
 ## Sources
 
 - Gambiter. (n.d.). Morabaraba — rules and strategy of tabletop games (Mind Sports South Africa rules). Retrieved November 26, 2026, from https://gambiter.com/tabletop/Morabaraba.html

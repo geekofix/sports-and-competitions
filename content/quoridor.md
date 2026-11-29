@@ -16,8 +16,7 @@ Invented in 1997 by Mirko Marchesi (published by Gigamic, France); the World Quo
 
 ![A Quoridor game (Czech version)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Quoridor_j%C3%A1t%C3%A9k.jpg?width=420)
 
-*Figure: Ceruza. (2008). A Quoridor game (Czech version) [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Quoridor_játék.jpg*
-
+*Figure: Ceruza. (2008). A Quoridor game (Czech version) [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Quoridor_j%C3%A1t%C3%A9k.jpg*
 ## Sources
 - Gigamic.. (n.d.). Quoridor official rules. Retrieved November 26, 2026, from https://www.gigamic.com
 - Wikipedia.. (n.d.-a). Quoridor. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quoridor
@@ -26,7 +25,7 @@ Invented in 1997 by Mirko Marchesi (published by Gigamic, France); the World Quo
 ### Figure Index
 
 - Matěj Baťha. (4.11. 2007). *Quoridor board in play* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Quoridor_1.jpg (CC BY-SA 2.5)
-- Ceruza. (2008). *A Quoridor game (Czech version)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Quoridor_játék.jpg (CC BY-SA 3.0)
+- Ceruza. (2008). *A Quoridor game (Czech version)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Quoridor_j%C3%A1t%C3%A9k.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

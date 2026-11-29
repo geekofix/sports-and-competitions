@@ -15,7 +15,6 @@ The heptathlon is governed by the World Athletics competition rules and the comb
 ## History
 
 Multi-event competition has roots in the ancient Greek pentathlon, but the modern heptathlon was created for women in the 20th century — a five-event heptathlon was contested at the Olympics from 1964 (won by Irina Press) before being replaced by the current seven-event format at the 1984 Los Angeles Olympics (Wikipedia, n.d.-a). The undisputed icon is Jackie Joyner-Kerrer of the United States, whose world record of 7,291 points, set at the 1988 Seoul Olympics, still stands in 2026, and who also won Olympic gold in 1992 and bronze in 1996 in the long jump; other icons include Jessica Ennis-Hill (née Denise Lewis era) of Great Britain, Olympic champion 2012, and Nafissatou Thiam of Belgium, who has won Olympic gold (2016, 2021) and world titles (2017, 2022) (Wikipedia, n.d.-a, n.d.-b, n.d.-c).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Heptathlon*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Heptathlon

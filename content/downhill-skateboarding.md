@@ -15,7 +15,6 @@ Downhill skateboarding is run under the World Skate downhill regulations and the
 ## History
 
 Downhill skateboarding began in the 1960s and 1970s in Southern California, when surfers and skateboarders — the "sidewalk surfing" scene around Laguna Beach — strapped clay wheels to boards and raced down roads such as Gunsight Mountain, now Signal Hill (Wikipedia, n.d.). The first organized races ran in the mid-1970s, the International Gravity Sports Association (IGSA) was founded to govern the sport, and the discipline grew through the 1980s and 1990s with legendary riders such as Cliff Coleman and later Mischo Erban, who set the world speed record above 130 km/h in 2014 (IGSA, n.d.). Since 2019, World Skate has run official downhill world championships as part of the World Skate Games, adding street luge and inline downhill to the program; the 2026 edition in Asunción crowned the new world champions on Cerro Lambaré in October 2026 (World Skate, n.d.-a). The women's downhill scene has grown steadily, with dedicated women's titles at both World Skate and IGSA events since the 1990s (IGSA, n.d.).
-
 ## Sources
 
 - IGSA. (n.d.). *World Downhill Skateboarding Championship — 2026 season finale, El Salvador*. Retrieved November 22, 2026, from https://worlddownhillskateboardingchampionship.com/

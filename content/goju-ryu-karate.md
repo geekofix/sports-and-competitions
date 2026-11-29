@@ -17,7 +17,6 @@ Gōjū-ryū traces to Kanryō Higaonna (1853–1915) of Naha, Okinawa, who studi
 ![Gōgen Yamaguchi sparring with his son Goshi, 1949](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gogen_and_Goshi.jpg?width=480)
 
 *Figure: Tōkyō Shoten. (1949). Gōgen Yamaguchi (left) in kumite with his son Goshi Yamaguchi [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Gogen_and_Goshi.jpg*
-
 ## Sources
 
 - International Okinawan Goju-ryu Karate-do Federation. (n.d.-a). *History, Miyagi Chōjun, kata curriculum and world events*. Retrieved November 22, 2026, from https://iogkf.com/

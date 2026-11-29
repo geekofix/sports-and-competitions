@@ -15,7 +15,6 @@ The court is 16 × 7 m with a net 1.1 m high (Wikipedia, n.d.-a). Each team fiel
 ## History
 
 Jokgu was invented in 1960 by Republic of Korea Air Force personnel, who adapted foot volleyball into a game playable in barracks and on small courts; it spread through the military and schools in the 1960s and 1970s, and organized play with formal rules began in the following decades (Wikipedia, n.d.-b). The Korea Jokgu Association was founded to run national championships and the professional league, in which more than 1,000 teams now compete (Korea Jokgu Association, n.d.). Internationally, the first World Jokgu Championship in 2022 coincided with the founding of the International Jokgu Federation, and the World Foot Volleyball Championships 2023 in Korea brought the game to a global audience alongside sepak takraw (International Jokgu Federation, n.d.; Wikipedia, n.d.-b). Women's jokgu developed alongside the men's game from the 1980s, and women's world championships are now part of the IJF calendar (Wikipedia, n.d.-b). Because jokgu is a young team sport, its icons are the founding national team captains of the 1960s and the stars of the current Korean professional league (Korea Jokgu Association, n.d.).
-
 ## Sources
 
 - International Jokgu Federation. (n.d.). *Jokgu — world championship since 2022, member nations, rules*. Retrieved November 22, 2026, from https://www.internationaljokgu.org/

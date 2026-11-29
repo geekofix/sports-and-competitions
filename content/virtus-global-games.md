@@ -15,7 +15,6 @@ Athletes must meet the Virtus eligibility criteria for intellectual impairment (
 ## History
 
 INAS was founded in 1986 by Dutch professionals working in intellectual-disability sport; the first INAS Global Games were held in 2004, editions followed in 2009, 2011, 2015 and 2019 (Brisbane), and 2023 in Vichy, France; INAS rebranded as Virtus in 2019 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Virtus. (n.d.). *Virtus — events and Global Games*. Retrieved November 28, 2026, from https://virtus.sport/

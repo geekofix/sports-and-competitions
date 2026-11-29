@@ -13,7 +13,6 @@ Ladies' Gaelic football is played 15 v 15 on a pitch of 130–145 m × 80–90 m
 ## History
 
 Ladies' Gaelic football emerged in the early 1970s as women's teams sought the same facilities and recognition as men's clubs; the Ladies Gaelic Football Association was founded on 18 July 1974 at Hayes' Hotel in Thurles by delegates from Offaly, Kerry, Tipperary and Galway, and the first All-Ireland Senior Ladies' Championship was held the same year, won by Tipperary (Wikipedia, n.d.-b). The association grew steadily through the 1970s and was formally recognized by the Gaelic Athletic Association in 1982, which brought funding, insurance and access to county grounds (Wikipedia, n.d.-b). Since the 1990s the LGFA has run a full championship structure including the National Football League and under-age grades, and the women's game is now played by tens of thousands of registered players across Ireland and abroad (Ladies Gaelic Football Association, n.d.-a). Internationally, the first Ladies' International Rules series against Australia began in the 2010s (Wikipedia, n.d.-b).
-
 ## Sources
 
 - GAA. (n.d.). *Gaelic Athletic Association — governance of Gaelic games incl. ladies' Gaelic football since 1982*. Retrieved November 22, 2026, from https://gaa.ie/

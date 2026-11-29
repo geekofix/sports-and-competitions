@@ -15,7 +15,6 @@ Toastmasters' International Speech Contest, the pathway to the World Championshi
 ## History
 
 Formal oratory descends from the rhetorical traditions of antiquity, and competitive speaking has been part of school and college life since the 19th century, when intercollegiate debating and declamation were main campus spectator sports (Wikipedia, n.d.). Ralph C. Smedley organized the first Toastmasters club at the Bloomington, Illinois YMCA in 1924 (chartered 1932 at Santa Ana, California) and built the organization that now runs the world's largest speech contest; the World Championship of Public Speaking has crowned champions since 1938 (Toastmasters International, n.d.).
-
 ## Sources
 
 - Toastmasters International. (n.d.). *World Championship of Public Speaking — contest pathway club to world final; 2026 champion Dirceu da Silva, Vancouver, 21 August 2026; speech 5–7 minutes, original work*. Retrieved November 23, 2026, from https://www.toastmasters.org/events/world-championship-of-public-speaking

@@ -19,7 +19,6 @@ Kick-scooter racing formalized in the 2000s–2010s alongside the freestyle boom
 ![Kick-scooter relay race (Tretroller-Staffel 2009)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tretroller-Staffel_2009.jpg?width=480)
 
 *Figure: Jennss. (2009-08). Kick-scooter relay race (Tretroller-Staffel 2009) [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Tretroller-Staffel_2009.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Kick scooter racing — World Scooter Championship, Dante Hutchinson 2017, French series, relay races*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Scooter

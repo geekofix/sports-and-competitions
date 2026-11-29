@@ -13,7 +13,6 @@ Under the FA's Laws of Walking Football, players must walk at all times — one 
 ## History
 
 The format was created in 2011 by John Croot at Chesterfield FC Community Trust after older club members asked for a version of football they could still play, and it came to wider public attention in July 2014 through a Barclays television advertisement (Wikipedia, n.d.). From Chesterfield the game spread through county FAs and community trusts across England, then internationally — national associations now exist in around 80 countries, UEFA published a walking football toolkit in 2025, and the Federation of International Walking Football Associations (FIWFA) organizes the World Nations Cup with men's and women's tournaments (Wikipedia, n.d.). Public-health research on staying active in later life underpins its promotion by football bodies worldwide, and it is now one of the fastest-growing community football formats, with Chesterfield's pioneering role marked by a blue plaque in 2024 (Chesterfield FC Community Trust, n.d.).
-
 ## Sources
 
 - Chesterfield FC Community Trust. (n.d.). *Walking football — developed by the Trust as part of the Extra Time Initiative in 2011 to remove running and keep over-50s active; world's first walking football club; blue plaque awarded 2024 marking Chesterfield as the birthplace of the sport*. Retrieved November 23, 2026, from https://cfcct.org.uk/walking-football/

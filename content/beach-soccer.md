@@ -17,7 +17,6 @@ Under the FIFA Laws of Beach Soccer, each team fields five players including the
 ## History
 
 Beach soccer grew out of informal beach football played on the beaches of Rio de Janeiro from the 1940s onward; the Beach Soccer Worldwide (BSWW) organisation codified the first unified rules in 1992 and staged the first world championship in 1995, before FIFA took over the FIFA Beach Soccer World Cup in 2005 in Rio. Brazil became the most successful nation in the sport's history, winning the 2025 Seychelles edition 4–3 over Belarus with a brace from Rodrigo, who also won the Golden Ball as the tournament's best player; Portugal took bronze. The sport debuted at the Youth Olympic Games in Buenos Aires 2018, and women's beach soccer has developed rapidly since, with dedicated World Cup and Mundialito events (FIFA, n.d.-a; Beach Soccer Worldwide, n.d.). Early international fixtures such as the 2008 Solidarity Cup between Israel and Brazil in Netanya show how the game spread beyond its South American heartland (Beach Soccer Worldwide, n.d.).
-
 ## Sources
 
 - Beach Soccer Worldwide. (n.d.). *History and first unified rules 1992*. Retrieved November 21, 2026, from https://www.beachsoccer.com/

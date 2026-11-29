@@ -17,7 +17,6 @@ Routines are performed in the pool to music and include figures, lifts, acrobati
 ## History
 
 The sport began as "water ballet" in the 1890s — Australian Annette Kellerman popularized it around 1907 — and entered the Olympic program at Los Angeles 1984. From Sydney 2000 to Tokyo 2020, Russia and the Russian Olympic Committee won all twelve Olympic gold medals in artistic swimming; since 2022 China has dominated, sweeping the team events at Singapore 2025. The international federation FINA renamed the discipline "artistic swimming" in July 2017 (WA, n.d.-a; Olympics.com, n.d.).
-
 ## Sources
 
 - Olympics.com. (n.d.). *Artistic swimming at the Olympic Games*. Retrieved November 21, 2026, from https://olympics.com/en/sports/artistic-swimming/

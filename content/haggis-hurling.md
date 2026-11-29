@@ -16,8 +16,6 @@ For competition, a haggis must be traditional — sheep's pluck (heart, liver, l
 ## History
 
 Haggis hurling was invented in 1977 by Robin Dunseath as a publicity stunt for the Gathering of the Clans in Edinburgh, with Tom Farmer's World Haggis Hurling Association lending it a mock-serious veneer; the BBC's That's Life! broadcast the event, and Dunseath revealed in 2004 that the whole thing was a joke, with the proceeds donated to charity (BBC, n.d.; Wikipedia, n.d.-a). From the joke grew a real, if tongue-in-cheek, competition circuit: the World Haggis Hurling Championship is held annually at Airth, the Canadian championship takes place in Perth, Ontario, alongside the Kilt Run — 571 participants were registered in 2014 and distances are laser-measured — and the first Belgian event was held in Deurne in 2021 (Wikipedia, n.d.-a). Record holders include Allan Pettigrew (180 ft, Inchmurrin, 1984) and Lorne Coltart (217 ft, Milngavie, 2011), while Garry McClay's 220 ft throw at Ellisland Farm, covered by ITV, is the best-documented modern mark (Guinness World Records, n.d.; Wikipedia, n.d.-a).
-
-
 ## Sources
 
 - BBC. (n.d.). *That's Life! — the haggis hurling story*. Retrieved November 22, 2026, from https://www.bbc.co.uk/

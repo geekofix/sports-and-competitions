@@ -13,7 +13,6 @@ Tennis descends from the 12th-century French jeu de paume (real tennis); lawn te
 ![Serena Williams, 23-time Grand Slam singles champion](https://commons.wikimedia.org/wiki/Special:Redirect/file/Serena_Williams_2013.jpg?width=480)
 
 *Figure: Doha Stadium Plus Qatar (photo: Vinod Divakaran). (2013, February 11). Serena Williams 2013 — Serena Williams, 23-time Grand Slam singles champion, February 2013 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Serena_Williams_2013.jpg*
-
 ## Sources
 
 - Association of Tennis Professionals. (n.d.). *ATP Tour — men's professional tour, rankings and calendar; current leaders Jannik Sinner (world No. 1) and Carlos Alcaraz; 2025 Grand Slam men: Sinner (Australian Open, Wimbledon), Alcaraz (French Open, US Open)*. Retrieved November 23, 2026, from https://www.atptour.com/

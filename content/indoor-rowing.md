@@ -15,7 +15,6 @@ Indoor rowing is performed on the Concept2 RowErg (models PM3, PM4, PM5), which 
 ## History
 
 The Concept2 company was founded in 1981 by the brothers Dick and Peter Dreissigacker in Morrisville, Vermont, USA, and its first indoor rowing machine (the Model A) became the standard ergometer; the first CRASH-B Sprints — Concept2 Rowing and Skiing, held in Boston in 1982 — are regarded as the first indoor rowing championships (Concept2, n.d.-b; Wikipedia, n.d.-a). World Rowing (founded 1892 as FISA) took over the World Rowing Indoor Championships, held in person in Boston from 2018 to 2023 and in Prague in 2024, before the 2026 virtual edition; Concept2's online logbook, with verified erg scores, made global comparison of performances possible (World Rowing, n.d.-a, n.d.-b; Wikipedia, n.d.-a).
-
 ## Sources
 
 - Concept2. (n.d.-a). *Indoor rower (RowErg), verified results and the Concept2 logbook*. Retrieved November 22, 2026, from https://www.concept2.com/

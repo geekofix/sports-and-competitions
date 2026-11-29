@@ -17,7 +17,6 @@ The FIA Formula 3 Sporting Regulations govern the series (FIA, n.d.-c). A race w
 ## History
 
 The modern FIA Formula 3 Championship was created in 2019 when the GP3 Series (founded 2010) merged with the old FIA Formula 3 European Championship; its early champions were Robert Shwartzman (2019), Oscar Piastri (2020), Dennis Hauger (2021), Victor Martins (2022) and Gabriel Bortoleto's generation followed, with Rafael Câmara winning the 2025 title as a rookie before moving to Formula 2 (Wikipedia, n.d.-a; FIA, n.d.-a). The feeder ladder as a whole has shaped generations of stars: Ayrton Senna won the 1983 British Formula 3 title, Max Verstappen dominated the 2014 European Formula 3 championship as a 16-year-old, and Mick Schumacher was the 2018 European F3 champion before reaching F1 (Wikipedia, n.d.-a). Ugo Ugochukwu's 2026 title with Campos Racing continues that tradition of producing future Formula 1 drivers (FIA, n.d.-a).
-
 ## Sources
 
 - F1 Academy. (n.d.). *F1 Academy — the all-female racing series*. Retrieved November 22, 2026, from https://www.f1academy.com/

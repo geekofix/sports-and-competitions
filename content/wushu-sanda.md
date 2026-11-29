@@ -15,7 +15,6 @@ A senior bout is fought on a leitai — an 8 × 8 m platform raised about 80 cm 
 ## History
 
 Sanda's roots lie in centuries of Chinese bare-handed fighting, but modern competitive rules were codified in China in the mid-20th century, with protective gear and weight classes introduced as the sport spread internationally (Wikipedia, n.d.). The International Wushu Federation was founded on 3 October 1990 in Beijing, and the first World Wushu Championships followed in 1991 in Beijing, held biennially since; the 16th edition took place in Fort Worth, Texas, in 2023 and the 17th in Brasília in 2025 (International Wushu Federation, n.d.). Wushu debuted at the 1990 Asian Games in Beijing, and the IOC granted special permission for the Beijing 2008 Wushu Tournament, held 21–24 August 2008 at the Olympic Sports Center Gymnasium with 128 athletes from 43 countries — ten taolu and five sanshou events (Olympedia, n.d.). Wushu was a demonstration sport at the Nanjing 2014 Youth Olympics and becomes an official Youth Olympic sport at Dakar 2026 (International Wushu Federation, n.d.).
-
 ## Sources
 
 - International Wushu Federation. (n.d.). *IWUF — founded 3 October 1990 in Beijing, IOC-recognised 2002; sanda rules: 8 × 8 m leitai, three 2-minute rounds, weight classes, women's sanshou at world championships since 2003; World Wushu Championships biennial since 1991, 17th edition Brasília 2025*. Retrieved November 23, 2026, from https://www.iwuf.org

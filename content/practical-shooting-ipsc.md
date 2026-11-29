@@ -15,7 +15,6 @@ IPSC matches are built from courses of fire with no set stage design: shooters m
 ## History
 
 Practical shooting grew out of informal handgun competitions in 1950s California that sought to develop defensive shooting skills; on 24 May 1976 enthusiasts from around the world met at the International Pistol Conference in Columbia, Missouri, and founded the confederation, electing Colonel Jeff Cooper, the influential shooting instructor, as first IPSC President — remembered as the founding father of the sport (Wikipedia, n.d.-a). The first Handgun World Shoot followed in 1976, won by Jan Foss of Norway; handgun, rifle and shotgun World Shoots now run at three-year intervals, and the Production division arrived in the late 1990s with electronic scoring in the 2010s (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Practical Shooting Confederation. (n.d.). *About IPSC — 100+ regions, USPSA, divisions, Comstock scoring, IROA, world shoots*. Retrieved November 23, 2026, from https://www.ipsc.org/

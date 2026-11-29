@@ -15,7 +15,6 @@ The official rulebook is the IHF Rules of the Game, most recently amended on 1 J
 ## History
 
 Modern team handball was codified in northern Europe at the end of the 19th century — the Danish teacher Holger Nielsen and the German gymnastics teacher Karl Schelenz are credited with the 11-a-side and indoor variants — and the International Amateur Handball Federation (IAHF), the IHF's predecessor, was founded in 1946 in Copenhagen; the first men's World Championship was held in Germany in 1938 and the first women's in Yugoslavia in 1957 (Wikipedia, n.d.-a). Handball entered the Olympic programme for men at Munich 1972 and for women at Montreal 1976, and the World Championships became biennial in the 1990s (Olympics, n.d.; Wikipedia, n.d.-c). Denmark's 2025 IHF Men's World Championship title — the country's first — and their EHF EURO 2026 triumph in Herning on 1 February 2026 (34–27 over Germany, 24 teams, 15 January–1 February 2026, co-hosted with Norway and Sweden) mark the current high point of the men's game (Wikipedia, n.d.-c).
-
 ## Sources
 
 - European Handball Federation. (n.d.). *EHF EURO 2026 and European club competitions*. Retrieved November 22, 2026, from https://www.eurohandball.com/

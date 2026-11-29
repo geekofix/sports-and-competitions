@@ -15,7 +15,6 @@ Pankration was introduced to the ancient Olympic Games in 648 BC as a blend of b
 ![Pankratiasts competing on a Panathenaic amphora, attributed to the Kleophrades Painter](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pankratiasts_competing_on_a_Panathenaic_amphora.png?width=400)
 
 *Figure: Kleophrades Painter. (ca. 500 BC). Pankratiasts competing on a Panathenaic amphora — a single arm leg hold and heave move [Amphora painting]. Rijksmuseum, via Wikimedia Commons. CC0 1.0. https://commons.wikimedia.org/wiki/File:Pankratiasts_competing_on_a_Panathenaic_amphora.png*
-
 ## Sources
 
 - United World Wrestling. (n.d.). *Pankration — modern rules, weight classes, World Pankration Championships since UWW recognition 2010*. Retrieved November 22, 2026, from https://uww.org/

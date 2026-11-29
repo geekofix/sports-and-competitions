@@ -15,7 +15,6 @@ A team may have up to eight players. The trap is a wooden box 22 in long, 5 in w
 ## History
 
 Bat and trap is one of England's oldest pub games, with origins in the early 14th century and its modern form established by 1825; it was once played across southern England but nearly died out before the Kent leagues and the Brighton club revived organised play in the 20th and 21st centuries (Canterbury & District Bat and Trap League, n.d.). The Brighton & Hove club, founded in 2013 around the historic Bat and Ball inn on Ditchling Road, and the long-running Canterbury & District Bat & Trap League, with its Kent Cup and Invicta Cup matches, are now the custodians of the game, and women have always taken part in the mixed pub teams. An American variant of bat and trap developed separately in the United States with its own smaller trap and the "four" rule for hitting the ball over the back line (East Kent Friendly Bat and Trap, n.d.).
-
 ## Sources
 
 - Brighton & Hove Bat and Ball Club. (n.d.). *The Bat and Ball, Brighton*. Retrieved November 21, 2026, from https://www.brightonbatandball.co.uk/

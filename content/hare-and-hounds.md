@@ -15,7 +15,6 @@ Paper-chase running in English schools dates to the 16th century, and the two gr
 ![Lima Hash House Harriers crossing a log bridge, Lunahuana, Peru](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lima_Hash_444_Lunahuana_01.jpg?width=560)
 
 *Figure: Zuta La Rosa, J. (2008, November 1). Lima Hash House Harriers #444 crossing a log bridge during a run in Lunahuana, Peru [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Lima_Hash_444_Lunahuana_01.jpg*
-
 ## Sources
 
 - Hash House Harriers. (n.d.). *About the Hash — founded 1938 in Kuala Lumpur*. Retrieved November 22, 2026, from https://www.hashhouseharriers.com/

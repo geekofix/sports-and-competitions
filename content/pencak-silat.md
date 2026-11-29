@@ -15,7 +15,6 @@ In international competition, PERSILAT sanctions four categories: tanding (full-
 ## History
 
 Structured pencak silat traces its earliest organized roots to the Minangkabau region of West Sumatra in the 6th century, and over the centuries regional schools developed distinctive styles tied to local traditions (UNESCO, 2019). In 1948 the Indonesian Pencak Silat Association (IPSI) was founded in Solo and the unified term "pencak silat" was adopted for the national art. The international federation PERSILAT followed in Jakarta on 11 March 1980, founded jointly with the Malaysian, Singaporean and Bruneian federations. Pencak silat entered the SEA Games in 1987 in Jakarta and the Asian Games in 2018, and in December 2019 the traditions of pencak silat were inscribed by UNESCO on the Representative List of the Intangible Cultural Heritage of Humanity (UNESCO, 2019). Indonesia has dominated the sport's international championships, which PERSILAT stages every two years for juniors and seniors, and the 2011 SEA Games in Jakarta — whose women's and men's tanding finals were photographed at the Padepokan arena — marked the sport's continued growth in the region (Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Pencak Silat Federation (IPSF-PERSILAT). (n.d.). *Rules and regulations*. Retrieved November 22, 2026, from https://worldpencaksilat.org/rules-regulations/

@@ -15,7 +15,6 @@ Kiteboarding competition is governed by the IKA class rules within the World Sai
 ## History
 
 Kite traction on water began with Peter Lynn's experiments in New Zealand in the 1990s, but kitesurfing as a sport took off when Dominique and Bruno Legaignoux of France patented the inflatable, water-relaunchable bridled kite in 1997–98 (Wikipedia, n.d.-b). The first professional tours — the PKRA (from 2001) for freestyle, course racing and wave, and the KSP for wave — structured the sport in the early 2000s, and speed sailing records followed: Sebastien Cattelan broke 50 knots in 2008 and Rob Douglas set the outright wind-powered water speed record of 55.65 knots in 2010 (Wikipedia, n.d.-b). Kiteboarding was included in the Olympic programme for Rio 2016 as course racing and replaced by the hydrofoil Formula Kite class at Paris 2024 (Wikipedia, n.d.-a). Icons of the sport include Gisela Pulido of Spain, ten-time world champion and the dominant female freestyle rider of the 2000s, Robby Naish, the windsurfing legend who became a kitesurfing champion, and the speed record holders Cattelan and Douglas (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Kiteboarding Association (IKA). (n.d.). *IKA — the five kiteboarding disciplines with world rankings and championships*. Retrieved November 22, 2026, from https://kiteclasses.org/

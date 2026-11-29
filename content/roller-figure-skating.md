@@ -15,7 +15,6 @@ Under the World Skate Artistic Technical Rules 2026, quad and inline skaters com
 ## History
 
 Organized roller skating dates to the 19th century, and the international federation — founded in 1924 by Fred Renkewitz and Otto Myer as the FIPR with France, Germany, Great Britain and Switzerland — staged the first Rink Hockey World Championship in Stuttgart in 1936 and the first artistic world title in Washington, D.C., in 1947 (Wikipedia, n.d.-b). The federation was renamed FIRS in the 1960s, organized artistic, rink hockey and speed skating world championships for decades, and became World Skate in 2017 after merging with the ISF (Wikipedia, n.d.-b). Roller skating has repeatedly fed Olympic ice skating: Brian Boitano, Tara Lipinski and Marina Kielmann all trained as artistic roller skaters before winning Olympic ice gold (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Artistic roller skating — quad vs inline skates, boots/plates/wheels/toe stop, disciplines figures, free skating, pairs, solo dance, precision 12–24 skaters; ice champions Boitano, Lipinski, Kielmann started on rollers*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Artistic_roller_skating

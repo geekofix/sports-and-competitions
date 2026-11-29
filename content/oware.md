@@ -17,7 +17,6 @@ Oware is widely believed to be of Ashanti (Akan) origin — the name means “he
 ![Carved oware board with seeds in the starting position](https://commons.wikimedia.org/wiki/Special:Redirect/file/Oware_Board.jpg?width=420)
 
 *Figure: Hasslaebetch. (2021-02-17). Carved oware board with seeds in the starting position [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Oware_Board.jpg*
-
 ## Sources
 
 - Freemancala. (n.d.). Oware rules — tournament rules, grand slam, feeding. Retrieved November 26, 2026, from https://freemancala.com/rules/oware

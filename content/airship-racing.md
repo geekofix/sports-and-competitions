@@ -19,7 +19,6 @@ Airship racing peaked between 1906 and 1914: the Gordon Bennett Aviation Trophy 
 ![Historical print "The Airship Race"](https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Airship_Race_-_DPLA_-_eacdf8b4b9cfd6d252b38e5e5094616d.jpg?width=640)
 
 *Figure: Bartholomew, Charles Lewis 'Bart', 1869-1949. (2024-11-29 21:02:38). Historical print "The Airship Race" [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/The_Airship_Race_-_DPLA_-_eacdf8b4b9cfd6d252b38e5e5094616d.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *Airship records*. Retrieved November 27, 2026, from https://www.fai.org/records

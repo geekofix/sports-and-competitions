@@ -16,8 +16,7 @@ Paper battleship predates the 1931 Milton Bradley board game (a similar paper ga
 
 ![Playing Battleship at a children's hospital, 2016](https://commons.wikimedia.org/wiki/Special:Redirect/file/U.S._Navy_Capt._plays_the_board_game_Battleship_with_a_patient_at_Children%E2%80%99s_Hospital._%2830116294906%29.jpg?width=420)
 
-*Figure: Official U.S. Navy Page from United States of America Sgt. Abbey Perria/1st Marine Logistics Group. (2016-10-06). Playing Battleship at a children's hospital, 2016 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:U.S._Navy_Capt._plays_the_board_game_Battleship_with_a_patient_at_Children’s_Hospital._(30116294906).jpg*
-
+*Figure: Official U.S. Navy Page from United States of America Sgt. Abbey Perria/1st Marine Logistics Group. (2016-10-06). Playing Battleship at a children's hospital, 2016 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:U.S._Navy_Capt._plays_the_board_game_Battleship_with_a_patient_at_Children%E2%80%99s_Hospital._(30116294906).jpg*
 ## Sources
 - Wikipedia.. (n.d.-a). Battleship (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Battleship_(game)
 - Wikipedia.. (n.d.-b). Battleship (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Battleship_(game)
@@ -25,7 +24,7 @@ Paper battleship predates the 1931 Milton Bradley board game (a similar paper ga
 ### Figure Index
 
 - shakko. (2011). *An early-20th-century Battleship board* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Battleship_(game)_early_20th_c._by_shakko.JPG (CC BY-SA 3.0)
-- Official U.S. Navy Page from United States of America Sgt. Abbey Perria/1st Marine Logistics Group. (2016-10-06). *Playing Battleship at a children's hospital, 2016* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:U.S._Navy_Capt._plays_the_board_game_Battleship_with_a_patient_at_Children’s_Hospital._(30116294906).jpg (Public domain)
+- Official U.S. Navy Page from United States of America Sgt. Abbey Perria/1st Marine Logistics Group. (2016-10-06). *Playing Battleship at a children's hospital, 2016* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:U.S._Navy_Capt._plays_the_board_game_Battleship_with_a_patient_at_Children%E2%80%99s_Hospital._(30116294906).jpg (Public domain)
 
 ## Important Links
 

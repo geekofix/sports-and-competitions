@@ -13,7 +13,6 @@ Competing pigeons are entered at the organizing club and transported in speciall
 ## History
 
 Homing pigeons carried messages from antiquity — the practice is documented in ancient Egypt, in medieval Baghdad and as late as 1860, when Paul Reuter used pigeons to carry stock prices between Brussels and Aachen (Wikipedia, n.d.). Competitive racing grew out of this tradition in 19th-century Belgium, where the first long-distance races were held. In Britain, a meeting of pigeon keepers at the White Swan in Leeds on 28 March 1896 led to the formation of the National Homing Union, later the Royal National Homing Union and today's Royal Pigeon Racing Association, which counts around 21,000 members in roughly 1,500 clubs (Royal Pigeon Racing Association, n.d.). The Fédération Columbophile Internationale was founded in 1927 and now groups 71 member federations (Fédération Columbophile Internationale, n.d.). The sport's war record is famous: 32 RPRA pigeons received the Dickin Medal for gallantry, including Gustav, who brought first news of the D-Day landings in 1944 (Wikipedia, n.d.). Racing pigeons' homing ability relies on magnetoreception and other senses refined over thousands of years of breeding (Royal Pigeon Racing Association, n.d.).
-
 ## Sources
 
 - Fédération Columbophile Internationale (FCI). (n.d.). *Race rules and world championships*. Retrieved November 22, 2026, from https://www.pigeonsfci.net/

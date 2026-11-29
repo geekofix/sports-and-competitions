@@ -25,7 +25,6 @@ The game spread to neighbouring nations such as the Cherokee and Seminole, but 1
 ![George Catlin's painting “Ball-play of the Choctaw — Ball Up” (1846–1850)](https://commons.wikimedia.org/wiki/Special:Redirect/file/George_Catlin_-_Ball-play_of_the_Choctaw--Ball_Up_-_Google_Art_Project.jpg?width=480)
 
 *Figure: George Catlin. (1846–1850). George Catlin's painting “Ball-play of the Choctaw — Ball Up” (1846–1850) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:George_Catlin_-_Ball-play_of_the_Choctaw--Ball_Up_-_Google_Art_Project.jpg*
-
 ## Sources
 
 - Choctaw Nation of Oklahoma. (n.d.-a). *Choctaw Nation of Oklahoma — traditional games programme: the World Series of Stickball at Pearl River, Mississippi, and Choctaw Nation stickball teams competing since 2009*. Retrieved November 25, 2026, from https://www.choctawnation.org/

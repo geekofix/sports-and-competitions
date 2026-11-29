@@ -17,7 +17,6 @@ In doubles, two players per side plus one substitute take a court that is smalle
 ## History
 
 Doubles emerged alongside the standardisation of sepak takraw, when officials from Malaysia, Singapore, Thailand and Myanmar met in Kuala Lumpur in 1960 to unify the regional rules, and the compromise name sepak takraw — Malay sepak ("kick") plus Thai takraw ("woven ball") — became established from the 1965 Southeast Asian Peninsular Games, the first international medal edition (Wikipedia, n.d.-a). Men's doubles entered the Asian Games programme at Doha 2006 and women's doubles at Guangzhou 2010; Myanmar's Zaw Zaw Aung and Zaw Lat won the 2014 men's doubles gold in Incheon, and the Myanmar women Kyu Kyu Thin, Phyu Phyu Than and Khin Hnin Wai took the women's doubles title there as well (Wikipedia, n.d.-b). In the King's Cup era the Philippines defeated Brunei 3–2 in an early doubles final, cementing the event's place in the Bangkok championship held annually since 1985 (Wikipedia, n.d.-b). The world governing body, the International Sepaktakraw Federation (ISTAF), was formed in 1988 out of the Asian Sepaktakraw Federation (Wikipedia, n.d.-a).
-
 ## Sources
 
 - ISTAF. (n.d.). *International Sepaktakraw Federation — laws of the game, doubles and team formats, 15-point sets since the 2011 revision*. Retrieved November 23, 2026, from https://www.sepaktakraw.org/

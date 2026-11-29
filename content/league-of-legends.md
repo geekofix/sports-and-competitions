@@ -15,7 +15,6 @@ A standard match is played 5 versus 5 on Summoner's Rift, a symmetrical map with
 ## History
 
 Riot Games was founded in Los Angeles in 2006 by Brandon Beck and Marc Merrill with the goal of building a player-focused games company, and League of Legends launched in October 2009 after a beta (Wikipedia, n.d.-a). The first World Championship was held in June 2011 at DreamHack Jönköping, won by Fnatic, and the event has grown into the most-watched esports final in the world, with the 2024 London final peaking at over 6.9 million concurrent viewers (Wikipedia, n.d.-b). T1 — originally SK Telecom T1 — has been the defining dynasty, and its mid-laner Lee "Faker" Sang-hyeok is widely regarded as the greatest esports player of all time after his fifth world title in 2024 (Wikipedia, n.d.-b). On the women's side, Riot launched dedicated inclusive competitions with the Game Changers program, and the EMEA League of Legends Game Changers: Rising debuted in 2025 before its expanded second edition in 2026, with Eterna as the first champion and G2 Hel as the first all-women team to reach a tier-two regional league final tier (Wikipedia, n.d.-c).
-
 ## Sources
 
 - Insider Gaming. (n.d.). *League of Legends Game Changers Rising 2026 — new format, N.E.O licensing partner, Eterna 2025 champion, G2 Hel*. Retrieved November 22, 2026, from https://insider-gaming.com/league-of-legends-game-changers-rising-2026/

@@ -29,7 +29,6 @@ Early icons include the Netherlands' Jetze Plat, PTWC gold medallist at Rio 2016
 ![ParalympicGB paratriathlon team in training ahead of the Rio 2016 debut](https://commons.wikimedia.org/wiki/Special:Redirect/file/ParalympicGB_Paratriathlon_Team_%2820899573900%29.jpg?width=500)
 
 *Figure: Foreign and Commonwealth Office. (2015, July 30). ParalympicGB paratriathlon team in training ahead of the Rio 2016 debut [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:ParalympicGB_Paratriathlon_Team_%2820899573900%29.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Triathlon results — Paris 2024 Paralympic Games (Pont Alexandre III; sprint distance 750 m swim / 20 km bike / 5 km run)*. Retrieved November 25, 2026, from https://www.olympics.com/en/paris-2024/paralympic-games/results/triathlon

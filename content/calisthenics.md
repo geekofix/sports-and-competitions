@@ -25,10 +25,9 @@ Modern calisthenics grew out of street workout culture: in the 2000s, athletes i
 ![Sven Kohl (Calisthenic Movement) performing a human flag, 2013](https://commons.wikimedia.org/wiki/Special:Redirect/file/Human_Flag_von_Sven_Kohl_%28Calisthenic_Movement%29,_2013.jpg?width=560)
 
 *Figure: Kaiser, D. (2013, June 13). Human Flag von Sven Kohl (Calisthenic Movement), 2013 [Photograph]. Wikimedia Commons. CC BY-SA 3.0 / GFDL. https://commons.wikimedia.org/wiki/File:Human_Flag_von_Sven_Kohl_%28Calisthenic_Movement%29,_2013.jpg*
-
 ## Sources
 
-- Mid-Day. (2026). *From first-timer to world finalist: How Kirsten Varela made calisthenics history for India*. https://www.mid-day.com/buzzfeed/article/from-first-timer-to-world-finalist-how-kirsten-varela-made-calisthenics-history-for-india-10700
+- Mid-Day. (2026). *From first-timer to world finalist: How Kirsten Varela made calisthenics history for India*. Retrieved November 29, 2026, from https://www.mid-day.com/buzzfeed/article/from-first-timer-to-world-finalist-how-kirsten-varela-made-calisthenics-history-for-india-10700
 - World Street Workout and Calisthenics Federation. (n.d.-a). *Calisthenics World Championship 2026 — Riga, official results*. Retrieved November 21, 2026, from https://wswcf.org/
 - World Street Workout and Calisthenics Federation. (n.d.-b). *WSWCF — federation, disciplines (freestyle, power, endurance) and competition rules*. Retrieved November 21, 2026, from https://app.wswcf.org/
 

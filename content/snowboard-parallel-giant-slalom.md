@@ -15,7 +15,6 @@ In parallel giant slalom, riders first qualify individually against the clock on
 ## History
 
 Parallel racing grew out of snowboard alpine racing in the 1980s and 1990s; the FIS added parallel giant slalom to the Olympic programme at Salt Lake City 2002, where Switzerland's Philipp Schöch won the men's gold and France's Karine Ruby — later tragically killed in a mountaineering accident in 2009 — won the women's (Wikipedia, n.d.). The alpine era was defined by riders such as Austria's Andreas Prommegger and Italy's Vic Wild, Olympic champion at Sochi 2014, both now retired, and by the Schöch brothers of Switzerland (Wikipedia, n.d.).
-
 ## Sources
 
 - FIS. (n.d.-a). *FIS alpine snowboard regulations — PGS courses, gates, hard-boot equipment, contact and impeding penalties*. Retrieved November 23, 2026, from https://www.fis-ski.com/

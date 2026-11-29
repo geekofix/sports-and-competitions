@@ -15,7 +15,6 @@ There is no international federation; the sport is organized by the participatin
 ## History
 
 Dahi Handi reenacts the legend of the infant Krishna as a butter thief who stole makhan (butter) from the pots of the gopis of Gokul, and the celebration of Krishna Janmashtami with human pyramids became popular in Maharashtra in the late nineteenth and early twentieth centuries (Wikipedia, n.d.). The Mazgaon mandal in Mumbai built the first nine-tier pyramid in 2008, and the Jai Jawan Govinda Pathak of Thane set the Guinness-recognized 13.35 m record in 2012 (Guinness World Records, n.d.). A variant called Utlotsavam is held at the Tirupati temple, and the festival was paused during the COVID-19 pandemic before returning at full scale (Wikipedia, n.d.).
-
 ## Sources
 
 - Government of Maharashtra. (n.d.). *Dahi Handi — safety guidelines and rules*. Retrieved November 22, 2026, from https://www.maharashtra.gov.in/

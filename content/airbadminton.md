@@ -16,8 +16,6 @@ AirBadminton follows the Laws of Badminton — rally-point scoring to 21, win by
 ## History
 
 The BWF developed AirBadminton between 2018 and 2019 as part of its strategy to grow participation beyond traditional badminton halls, and launched it worldwide in Guangzhou in May 2019. The inaugural BWF AirBadminton World Cup was held in 2025, the sport was included in the ANOC World Beach Games program, and in September 2026 its debut at the World Games 2029 in Karlsruhe was announced (BWF, n.d.-a).
-
-
 ## Sources
 
 - Badminton World Federation. (n.d.-a). *AirBadminton — world championships and events*. Retrieved November 21, 2026, from https://corporate.bwfbadminton.com/air-badminton/

@@ -17,7 +17,6 @@ Designed by Kris Burm in 1998 as part of the GIPF project; it is known for its e
 ![ZERTZ detail view](https://commons.wikimedia.org/wiki/Special:Redirect/file/Zertz_-_detail_1.jpg?width=420)
 
 *Figure: Matěj Baťha. (7.11. 2007). ZERTZ detail view [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Zertz_-_detail_1.jpg*
-
 ## Sources
 - GIPF project.. (n.d.). ZERTZ rules. Retrieved November 26, 2026, from https://www.gipf.com
 - Wikipedia.. (n.d.-a). ZERTZ. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ZERTZ

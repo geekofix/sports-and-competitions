@@ -15,7 +15,6 @@ The core rules of the format, standardized over the years by organizations such 
 ## History
 
 The format was created by the Chicago construction worker and poet Marc Kelly Smith, who wanted to make the poetry reading more like a direct competition between poets and audience, and the first slam series began in November 1984 at the Get Me High Lounge in Chicago, moving in July 1986 to the Green Mill jazz club in Uptown Chicago, where the Uptown Poetry Slam still runs weekly (Poetry Foundation, n.d.). The format spread rapidly: the Ann Arbor Poetry Slam was founded in 1987, Bob Holman began the slams at the Nuyorican Poets Café in New York in 1988, and the first National Poetry Slam was held in San Francisco in 1990 with teams from Chicago and San Francisco (Britannica, n.d.). Poetry Slam, Inc. was established in 1997 to oversee the National Poetry Slam, the Individual World Poetry Slam and the Women of the World Poetry Slam; the organization effectively wound down after 2018, but the movement continues in independent national and international championships, school and youth leagues, and on television, reaching Germany, France, the UK, Australia and beyond — and, in Germany, inclusion in the national UNESCO intangible heritage inventory (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Britannica. (n.d.). *Slam poetry*. Retrieved November 22, 2026, from https://www.britannica.com/art/slam-poetry

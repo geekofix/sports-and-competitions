@@ -19,7 +19,6 @@ Dirt courses for mountainboards grew out of UK and US bike parks in the 2000s; t
 ![Mountainboard on a dirt trail (geograph.org.uk)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mountainboard_-_geograph.org.uk_-_3112055.jpg?width=640)
 
 *Figure: Dave. (2005-07-23). Mountainboard on a dirt trail (geograph.org.uk) [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Mountainboard_-_geograph.org.uk_-_3112055.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Dirtboarding / dirt mountainboard — dirt courses, series, relation to mountainboarding and BMX*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Mountainboarding

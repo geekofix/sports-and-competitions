@@ -15,7 +15,6 @@ WAFF rules adapt the FIFA Laws of the Game: teams have seven players — six out
 ## History
 
 Amputee football grew out of rehabilitation programs in the 1980s: Canadian Don Bennett, inspired in 1982, founded Amputee Soccer International in 1985, and the first international tournament was held in Seattle in 1984. The WAFF was formed in November 2003 as the global governing body and has run World Cups since; Turkey beat Angola 4–1 in the 2022 final in Istanbul. The women's World Cup and the first official women's internationals followed in 2024, and stars such as Marcin Oleksy have brought the sport into the mainstream — his Puskás Award-winning goal in 2022 made him the first amputee footballer to receive the honor (WAFF, n.d.-a; WAFF, n.d.-b).
-
 ## Sources
 
 - World Amputee Football Federation. (n.d.-a). *Rules of the game and history*. Retrieved November 21, 2026, from https://amputeefootball.org/

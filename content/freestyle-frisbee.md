@@ -29,7 +29,6 @@ In 1975 Freddie Haft performed the first nail delay in tournament play at the Am
 ![Ken Westerfield holding a frisbee in 1977, pioneer of freestyle frisbee](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ken_Westerfield_1977.jpg?width=400)
 
 *Figure: Ken Westerfield. (1977, July). Freestyle pioneer Ken Westerfield holding a flying disc, 1977 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Ken_Westerfield_1977.jpg*
-
 ## Sources
 
 - Freestyle Players Association / WFDF. (n.d.). *FPA & WFDF 2026 World Freestyle Flying Disc Championships — bulletin and joint sanctioning*. Retrieved November 26, 2026, from https://wfdf.sport/wp-content/uploads/2026/01/2026-WFC-Bulletin-1.0.pdf

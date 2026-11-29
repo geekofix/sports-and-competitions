@@ -17,7 +17,6 @@ In the FAI classes, F1 free flight models are launched and fly without any physi
 ## History
 
 Aeromodelling began with the pioneers of flight: Samuel Pierpont Langley built steam-powered model aircraft in the 1890s, and the Wright brothers famously tested their ideas with model gliders before building their full-size airplane in 1903. Organized competition grew in the 1920s and 1930s, and the FAI — founded in Paris in 1905 — created its aeromodelling commission (CIAM) to standardize classes and records. After the Second World War, control line and free flight dominated until radio control became reliable in the 1960s and 1970s, opening the sport to the broad range of classes flown today (FAI, n.d.-a; Academy of Model Aeronautics, n.d.).
-
 ## Sources
 
 - Academy of Model Aeronautics. (n.d.). *AMA — Academy of Model Aeronautics*. Retrieved November 21, 2026, from https://www.modelaircraft.org/

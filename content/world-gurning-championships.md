@@ -17,7 +17,6 @@ There are no props: the competitor places their head through the braffin (the br
 ## History
 
 The Egremont Crab Fair dates to 1267, when King Henry III granted the Lord of Egremont a charter to hold an annual harvest festival of crab apples for the poor; the gurning contest grew up alongside the fair's revels and has been a major part of it since at least 1852 (Guinness World Records, n.d.). The championship was initially a combined men's and women's competition, a separate women's category was properly introduced in 1978, and the first junior contest followed in 1979; Marie Quinn of the USA remains the only woman to finish in the top three of the combined era, taking second place in 1974 (Wikipedia, n.d.). Celebrated champions include Gordon Mattinson, who won the men's title ten times between 1967 and 1977, his son Tommy Mattinson — who won the first junior competition at age 11, his first men's title in 1986 and a record 19th in 2024, a Guinness World Record — and long-time women's champion Claire Lister, who took her eighth title in 2024; Anne Woods is another of the contest's legendary multiple winners (Guinness World Records, n.d.; BBC, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - BBC. (n.d.). *Egremont Crab Fair: Meet the champion gurners of Cumbria — 2024 championships: Tommy Mattinson a record 19th men's win, Claire Lister the women's title (her eighth); fair founded 1267; gurning rules little changed*. Retrieved November 23, 2026, from https://www.bbc.com/news/articles/cpw5dryr27qo

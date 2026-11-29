@@ -25,7 +25,6 @@ Competition categories cover men's and women's Open and A/B divisions plus age g
 American handball grew out of the Irish-American communities of New York and Chicago in the late 19th century; the first U.S. national championships were held in 1919 under the Amateur Athletic Union, and the USHA took over in 1950, with four-wall world championships staged since 1968 (Wikipedia, n.d.-c; United States Handball Association, n.d.-c).
 
 One-wall handball became the sport of New York City's public parks, organised by the Inner City Handball Association, and the standalone World Wallball Championships began in Limerick in 2024 before the 2026 edition in New York — “One Wall. One World” — cementing the game's international calendar (United States Handball Association, n.d.-a; Wikipedia, n.d.-c).
-
 ## Sources
 
 - United States Handball Association. (n.d.-a). *2026 World Wallball Championships — New York City, 14–19 September 2026, hosted by the Inner City Handball Association with the World Handball Council and USHA; 391 players in 60 divisions, eight Open titles decided at Central Park North Meadow*. Retrieved November 25, 2026, from https://www.ushandball.org/event/2026-world-wallball-championships/

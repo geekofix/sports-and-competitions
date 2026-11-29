@@ -21,7 +21,6 @@ Ankle-bone games are among the oldest games of the steppe — the bones are cons
 ![Knucklebone (shagai) game played in Mongolia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Knochenspiel_Mongolei.jpg?width=420)
 
 *Figure: Asienreisender. (2018-06-01). Knucklebone (shagai) game played in Mongolia [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Knochenspiel_Mongolei.jpg*
-
 ## Sources
 
 - Correct Mongolia. (n.d.). How to play ankle bone games in 10 ways. Retrieved November 26, 2026, from https://correctmongolia.com/10-ways-to-play-ankle-bone-games/

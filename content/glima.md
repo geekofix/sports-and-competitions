@@ -17,13 +17,12 @@ Under the rules of the Icelandic Glima Association, wrestlers start standing, ci
 ## History
 
 Glima is first recorded in the Icelandic law code *Jónsbók* of 1325, and sagas describe wrestling contests from the Viking Age (c. 800–1050); the oldest preserved description of a glima bout is in the sagas, where the hero Grettir Ásmundarson fought a berserk (Wikipedia, n.d.-a). Modern competitive glima began in 1888 when the society Skjaldarglína Ármann organized the first trouser-grip competition in Iceland — held almost annually since — and in 1905 the belt was introduced, leading to the first *Grettisbelt* championship in 1906; the winner became the "Glima King" (*Glímukóngur*) of Iceland (Wikipedia, n.d.-a). Glima was demonstrated at the 1912 Stockholm Olympics, and the Icelandic Glima Association (founded 1923) codified the rules (Wikipedia, n.d.-a). Among the icons are Jónhannes Jósefsson (1883–1968), who published the first book on glima in 1908 and competed at the 1908 London Olympics in Greco-Roman wrestling, finishing fourth, and Pétur Eyþórsson, Glima King from 2004 to 2012 and a world champion in submission grappling (Wikipedia, n.d.-b).
-
 ## Sources
 
+- Íþrótta- og Ólympíusamband Íslands. (n.d.). *Glima — rules, Grettisbelt and Icelandic Glima Championships*. Retrieved November 22, 2026, from https://www.isl.is/
 - Wikipedia. (n.d.-a). *Glima*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Glima
 - Wikipedia. (n.d.-b). *Glima — history, Jónsbók 1325, Grettisbelt, icons*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Glima
 - World Ethnosport. (n.d.). *Glima — traditional wrestling of Iceland*. Retrieved November 22, 2026, from https://worldethnosport.org/
-- Íþrótta- og Ólympíusamband Íslands. (n.d.). *Glima — rules, Grettisbelt and Icelandic Glima Championships*. Retrieved November 22, 2026, from https://www.isl.is/
 
 ### Figure Index
 

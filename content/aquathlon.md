@@ -15,7 +15,6 @@ The race starts with the first run leg, continues with the swim leg on a marked 
 ## History
 
 Aquathlon's roots lie in the surf-lifesaving and lifeguard racing of 1950s Australia, where athletes combined running and swimming; the first World Championship was held in 1998 in Noosa, Australia, and since 2017 the event has been staged within the World Triathlon Multisport World Championships — most recently in Abu Dhabi in November 2026 (WT, n.d.-a; WT, n.d.-b).
-
 ## Sources
 
 - World Triathlon. (n.d.-a). *Aquathlon — rules and distances*. Retrieved November 21, 2026, from https://triathlon.org/multisports/aquathlon

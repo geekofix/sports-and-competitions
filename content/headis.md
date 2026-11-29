@@ -15,7 +15,6 @@ The official rules are published by HEADIS: play takes place on a standard table
 ## History
 
 René Wegner invented headis in 2006 in the washroom area of a Freibad (outdoor pool) in Kaiserslautern, where the football pitch was occupied but the table-tennis table was free, and play with the head over the net began; the first institution to offer headis courses was the University of the Saarland in 2008 within its university sports programme, and the sport spread through the German student scene — the "adh-Trophy Headis" university championship was held in Kaiserslautern in 2010 and 2011 (Wikipedia, n.d.-a). The first World Cup tournaments were held in 2008, the first World Championship followed in 2006-era Kaiserslautern scene and has run annually since; by 2016 eleven World Cup events with more than 1,000 participants were held, around 100,000 people played headis, and 18 German universities offered it, with clubs such as 1. FC Kaiserslautern and SV Darmstadt 98 also offering training; the sport gained media attention through TV appearances such as TV total and viral internet videos (HEADIS, n.d.-b; Wikipedia, n.d.-a). International partners exist in Switzerland, Belgium, the Netherlands, Czechia, the Dominican Republic, China, Japan and Australia (Wikipedia, n.d.-a).
-
 ## Sources
 
 - HEADIS. (n.d.-a). *Rules of the game*. Retrieved November 22, 2026, from https://www.headis.com/

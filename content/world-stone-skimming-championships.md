@@ -15,7 +15,6 @@ At the Easdale championship, competitors throw from a wooden platform into the q
 ## History
 
 Easdale's slate quarries, worked from the 18th century, were flooded by a great storm in 1881, creating the water arena used today (Wikipedia, n.d.). The first championship was started in 1983 by Albert Baker after a debate in the local pub about who could throw a stone furthest, and after a fallow period it was revived in 1997 by the Eilean Eisdeal association as a fundraiser for the island (World Stone Skimming Championships, n.d.). The event was cancelled in 2020–2022 during the COVID-19 pandemic and resumed in 2023. Record holders Dougie Isaacs (men's distance record and most titles) and Nina Luginbuhl (women's Guinness distance record of 52.5 m in 2018) are the sport's defining icons (Guinness World Records, n.d.).
-
 ## Sources
 
 - Guinness World Records. (n.d.). *Stone skimming records — men's 121.8 m by Dougie Isaacs; women's 52.5 m by Nina Luginbuhl, Abernant Lake, 28 May 2018*. Retrieved November 23, 2026, from https://www.guinnessworldrecords.com

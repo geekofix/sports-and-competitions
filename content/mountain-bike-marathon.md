@@ -12,7 +12,7 @@ Among the 2026 champions, the women lead: Anna Weinbeer of Switzerland, who also
 
 ## Rules
 
-Under UCI mountain bike regulations, XCM races are mass-start events over 60–160 km (typically 70–100 km at the World Championships) with large elevation profiles; the first rider across the line wins, and the winner wears the rainbow jersey until the next World Championships (UCI, n.d.-b). Riders may receive neutral technical assistance and food only in designated feed and technical zones; outside assistance leads to disqualification (UCI, n.d.-b).
+Under UCI mountain bike regulations, XCM races are mass-start events over 60–160 km (typically 70–100 km at the World Championships) with large elevation profiles; the first rider across the line wins, and the winner wears the rainbow jersey until the next World Championships (Union Cycliste Internationale [UCI], n.d.-b). Riders may receive neutral technical assistance and food only in designated feed and technical zones; outside assistance leads to disqualification (UCI, n.d.-b).
 
 Bikes are hardtail or full-suspension mountain bikes meeting the UCI equipment rules, and helmets are mandatory; men and women race separate elite events over the same or slightly shortened course, with under-23 and junior categories at the World Championships; the Olympic mountain bike event is the shorter cross-country (XCO) format, linked below (UCI, n.d.-b; Wikipedia, n.d.-a).
 
@@ -25,7 +25,6 @@ France's Julien Absalon, pictured as French champion in 2003, is one of the icon
 ![Julien Absalon of France, Olympic and world mountain bike champion, as French champion in 2003](https://commons.wikimedia.org/wiki/Special:Redirect/file/Absalon_chpt_France_2003.jpg?width=400)
 
 *Figure: Michel VERON. (2012, July 25). Julien Absalon of France, Olympic and world mountain bike champion, as French champion in 2003 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Absalon_chpt_France_2003.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Cycling at the Paris 2024 Olympic Games — results by discipline (road, track, BMX, mountain bike)*. Retrieved November 25, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling

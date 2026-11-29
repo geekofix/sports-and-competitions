@@ -15,7 +15,6 @@ International blind cricket follows the Laws of Cricket with adaptations: the au
 ## History
 
 Blind cricket developed in special schools in the mid-20th century; the first international match was played between Pakistan and South Africa in 2000, the first World Cup in New Delhi in 1998, and the first Blind T20 World Cup in 2012 (Wikipedia, n.d.-a). Cricket debuted at the 2023 IBSA World Games in Birmingham, where Pakistan beat India in the men's final and India's women beat Australia (Wikipedia, n.d.-b).
-
 ## Sources
 
 - BCEW. (n.d.). *International Blind Cricket Rules*. Retrieved November 28, 2026, from https://bcew.co.uk/international/international-blind-cricket-rules/

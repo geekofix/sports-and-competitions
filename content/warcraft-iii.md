@@ -19,7 +19,6 @@ Warcraft III: Reign of Chaos (2002) defined modern esport RTS alongside StarCraf
 ![WCG 2006 Warcraft III winners podium](https://commons.wikimedia.org/wiki/Special:Redirect/file/WCG_2006_Warcraft_3_Winners.jpg?width=420)
 
 *Figure: Syefri Zulkefli from Shah Alam, Malaysia. (2006-08-27 16:44). WCG 2006 Warcraft III winners podium [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:WCG_2006_Warcraft_3_Winners.jpg*
-
 ## Sources
 
 - Liquipedia. (n.d.) *Warcraft III — WCG medal history (Sky 2005/2006), WCG 2011 grand final, Reforged 2020, current cups*. Retrieved November 27, 2026, from https://liquipedia.net/warcraft/Warcraft_III

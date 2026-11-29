@@ -25,7 +25,6 @@ In the modern era baiga was included in the programme of the World Nomad Games, 
 ![Horses and jockeys racing at the Naadam festival in Mongolia, July 2024](https://commons.wikimedia.org/wiki/Special:Redirect/file/Horse_racing_during_Naadam_festival_in_Mongolia_%2853928830770%29.jpg?width=480)
 
 *Figure: dave massie. (2024, July 10). Horses and jockeys racing at the Naadam festival in Mongolia, July 2024 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Horse_racing_during_Naadam_festival_in_Mongolia_%2853928830770%29.jpg*
-
 ## Sources
 
 - E-history.kz. (n.d.-a). *Baiga and audaryspak at Kazakh national holidays and at the World Nomad Games — horseback wrestling in which two riders try to pull each other out of the saddle*. Retrieved November 25, 2026, from https://e-history.kz/en/news/show/28688

@@ -23,7 +23,6 @@ Equipment: players wear skates, helmets are mandatory for goalkeepers and recomm
 Bandy's modern form was codified in England in the 1880s — the Bandy Association was founded in 1891 in London, and the first international match was played in 1891 between England and the Netherlands — but the game became a national sport in the Nordic countries, especially Sweden, Russia and Finland, where frozen lakes and ponds provided natural rinks. Bandy was a demonstration sport at the first Winter Olympics in Oslo in 1952 (won by Sweden), and the FIB was founded in 1955 in Stockholm with Sweden, Finland, Norway and the Soviet Union as founding members (FIB, n.d.-a).
 
 The men's world championship has been held annually since 1955 (first in Finland), and the women's championship since 2004. Record champions include the Soviet Union/Russia and Sweden in the men's game. On the women's side, Sweden's dominance — including the 2026 title in Pori — has been challenged increasingly by Finland and Russia; the first women's world championship in 2004 was won by Sweden (FIB, n.d.-b). Club bandy's biggest stage is the Swedish Elitserien final, traditionally played in Uppsala before huge crowds, as in the 2021 Villa-Lidköping BK vs AIK final.
-
 ## Sources
 
 - Federation of International Bandy. (n.d.-a). *FIB — Bandy World Championship 2026 Pori and rules*. Retrieved November 21, 2026, from https://www.worldbandy.com/

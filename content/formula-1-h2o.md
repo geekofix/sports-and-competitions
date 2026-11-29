@@ -19,7 +19,6 @@ F1H2O was founded in 1984 by UIM president Bill Braden and promoter Jean-Maurice
 ![F1H2O racer in Indonesia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pembalap_F1H2O_di_Indonesia.jpg?width=640)
 
 *Figure: AntaraTV. (2023-02-24). F1H2O racer in Indonesia [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Pembalap_F1H2O_di_Indonesia.jpg*
-
 ## Sources
 
 - UIM. (2026) *UIM F1H2O Grand Prix of Kyrgyzstan — Issyk-Kul*. Retrieved November 27, 2026, from https://www.uim.sport/

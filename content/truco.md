@@ -16,8 +16,7 @@ Truco originated in the Río de la Plata region in the 19th century (from Spanis
 
 ![An 1811 Spanish deck from Madrid](https://commons.wikimedia.org/wiki/Special:Redirect/file/Baraja_espa%C3%B1ola%2C_%281811%29_Museo_de_Historia_de_Madrid.JPG?width=420)
 
-*Figure: Malopez 21. (2016-04-09). An 1811 Spanish deck from Madrid [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Baraja_española,_(1811)_Museo_de_Historia_de_Madrid.JPG*
-
+*Figure: Malopez 21. (2016-04-09). An 1811 Spanish deck from Madrid [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola,_(1811)_Museo_de_Historia_de_Madrid.JPG*
 ## Sources
 - Pagat.com.. (n.d.). Truco. Retrieved November 26, 2026, from https://www.pagat.com/truco/
 - Wikipedia.. (n.d.-a). Truco. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Truco
@@ -26,7 +25,7 @@ Truco originated in the Río de la Plata region in the 19th century (from Spanis
 ### Figure Index
 
 - Basquetteur. (2014-06-08). *A 40-card Spanish deck used for truco* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Baraja_de_40_cartas.png (CC BY-SA 3.0)
-- Malopez 21. (2016-04-09). *An 1811 Spanish deck from Madrid* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Baraja_española,_(1811)_Museo_de_Historia_de_Madrid.JPG (CC BY-SA 4.0)
+- Malopez 21. (2016-04-09). *An 1811 Spanish deck from Madrid* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola,_(1811)_Museo_de_Historia_de_Madrid.JPG (CC BY-SA 4.0)
 
 ## Important Links
 

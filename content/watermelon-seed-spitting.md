@@ -15,7 +15,6 @@ Contestants receive a supply of fresh watermelon seeds and take turns spitting f
 ## History
 
 The famous contest grew out of Luling, Texas — a major watermelon-growing and shipping centre — whose four-day Watermelon Thump festival has featured seed-spitting championships since 1954, the idea credited to a local school principal, alongside a Watermelon Queen pageant and melon-eating contests (Luling Watermelon Thump, n.d.). The first Guinness world record was adjudicated there in 1989: John Wilkinson of Houston set 65 feet 4 inches, and Luling's Lee Wheelis re-established the record the same year with 68 feet 9 1/8 inches, a mark that still stands (Guinness World Records, n.d.; Texas Highways, n.d.). The pastime has since spread to other watermelon festivals — such as the Pride of the Patch festival in Indiana — where local seed-spitting contests remain a staple of summer fête calendars (Wikipedia, n.d.).
-
 ## Sources
 
 - Guinness World Records. (n.d.). *Longest watermelon seed spit — 68 ft 9 1/8 in by Lee Wheelis, Luling, Texas, 1989; previous mark 65 ft 4 in by John Wilkinson, 1989*. Retrieved November 23, 2026, from https://www.guinnessworldrecords.com/

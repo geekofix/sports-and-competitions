@@ -15,7 +15,6 @@ Hands are ranked from royal flush down through straight flush, four of a kind, f
 ## History
 
 Poker's ancestors include the Persian game of as nas (10th century) and Chinese domino-card games; the game took its modern form in 17th-century France as poque, crossed to New Orleans in the 18th century, and spread on Mississippi riverboats in the 19th century (Wikipedia, n.d.). Texas hold'em developed in the early 20th century in Robstown, Texas, and became the WSOP Main Event format in 1971, when Johnny Moss won the first no-limit hold'em title (Wikipedia, n.d.). Benny Binion founded the WSOP in 1970 and the Poker Hall of Fame followed in 1979 (Wikipedia, n.d.). Deceased icons of the game include Binion (d. 1989), Johnny Moss (d. 1995), Doyle Brunson (d. 2023, ten WSOP bracelets), Stu Ungar (d. 2008) and Amarillo Slim (d. 2012) (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Texas hold'em — origins: as nas, poque, Mississippi riverboats; hold'em developed early 20th century Robstown, Texas; WSOP founded 1970 by Benny Binion at the Horseshoe; hold'em Main Event from 1971 (Johnny Moss); Poker Hall of Fame 1979; hand rankings, blinds, betting rounds, showdown best 5 of 7, split and side pots; minimum age 18/21 by jurisdiction; WSOP Ladies event; icons Binion, Moss, Brunson, Ungar, Amarillo Slim*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Texas_hold_%27em

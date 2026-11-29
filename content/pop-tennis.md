@@ -13,7 +13,6 @@ The court measures 50 feet baseline to baseline and 20 feet across, with the ser
 ## History
 
 POP Tennis was invented in 1898 by Frank Peer Beal, an Episcopal minister in Albion, Michigan, as a recreation for children and a stepping stone to tennis, on a court of 18 by 39 feet — exactly half a tennis court; in 1915 he persuaded New York City's parks department to lay out courts in Washington Square Park in Greenwich Village, the first tournament followed in 1922 and the United States Paddle Tennis Association was formed in 1923 (Wikipedia, n.d.). By 1941 the game was played in almost 500 American cities; Murray Geller's post-war rules modernization enlarged the court and instituted the underhand serve to make the game more attractive to adults, and Scott Freedman won 19 world singles titles in the late 20th century (Wikipedia, n.d.). In 2015–16 the USPTA rebranded the sport as POP Tennis and renamed itself the International POP Tennis Association; today the game is played on public courts across the United States, most famously at the historic courts built in 1962 at Venice Beach, California (International POP Tennis Association, n.d.).
-
 ## Sources
 
 - International POP Tennis Association. (n.d.). *History of POP Tennis, court dimensions, IPTA national championships with women's and men's events*. Retrieved November 23, 2026, from https://www.poptennis.com/

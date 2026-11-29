@@ -4,7 +4,7 @@ Swimming is the sport of racing through water in a pool or open water over set d
 
 ![Sarah Sjöström showing her two gold medals from the 2013 World Championships](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sarah_Sj%C3%B6str%C3%B6m_2013_%28cropped%29.jpg?width=480)
 
-*Figure: Larske. (2013, August 17). Sarah Sjöström 2013 (cropped) — showing her two Barcelona 2013 world medals [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Sarah_Sjöström_2013_(cropped).jpg*
+*Figure: Larske. (2013, August 17). Sarah Sjöström 2013 (cropped) — showing her two Barcelona 2013 world medals [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Sarah_Sj%C3%B6str%C3%B6m_2013_(cropped).jpg*
 
  The aquatic disciplines each have their own page on this site — the four strokes and the medley, open water and marathon swimming, finswimming, artistic swimming, diving, high and cliff diving, freediving, water polo, the underwater sports, lifesaving and Para swimming — e.g. [Freestyle Swimming](freestyle-swimming.html), [Open Water Swimming](open-water-swimming.html), [Diving](diving.html), [Water Polo](water-polo.html), [Freediving](freediving.html) and [Para Swimming](para-swimming.html) — all listed under Important Links.
 
@@ -15,7 +15,6 @@ Pool racing takes place in 50 m long-course (LCM) or 25 m short-course (SCM) poo
 ## History
 
 Competitive swimming emerged in 19th-century Britain — the National Swimming Society held races from the 1830s — and swimming has been on the Olympic programme since Athens 1896 for men and since Stockholm 1912 for women (Wikipedia, n.d.-a). FINA was founded in London in 1908 during the Olympics, and the sport's Olympic icons include the USA's Mark Spitz (nine golds, Munich 1972), the German women of the 1970s–80s, Alexander Popov, Ian Thorpe, Michael Phelps (23 Olympic golds, the most decorated Olympian ever) and, on the women's side, Dawn Fraser, Kornelia Ender, and the sprint queens Inge de Bruijn and Sarah Sjöström (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Olympics. (n.d.). *Olympics — swimming programme since Athens 1896 (men) and Stockholm 1912 (women); Paris 2024 Sarah Sjöström 50 m free gold 23.71 (OR 23.66 in semi) and 100 m free gold (sprint double); Katie Ledecky 14 Olympic medals/9 golds, 18 individual world titles*. Retrieved November 23, 2026, from https://www.olympics.com/en/sports/swimming/
@@ -25,7 +24,7 @@ Competitive swimming emerged in 19th-century Britain — the National Swimming S
 
 ### Figure Index
 
-- Larske. (2013, August 17). *Sarah Sjöström 2013 (cropped)* [Photograph]. Wikimedia Commons. Retrieved November 23, 2026, from https://commons.wikimedia.org/wiki/File:Sarah_Sjöström_2013_(cropped).jpg (CC BY-SA 4.0)
+- Larske. (2013, August 17). *Sarah Sjöström 2013 (cropped)* [Photograph]. Wikimedia Commons. Retrieved November 23, 2026, from https://commons.wikimedia.org/wiki/File:Sarah_Sj%C3%B6str%C3%B6m_2013_(cropped).jpg (CC BY-SA 4.0)
 
 ## Important Links
 

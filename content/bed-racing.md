@@ -19,7 +19,6 @@ The Great Knaresborough Bed Race was first held in 1966 and has run every year s
 ![After the race at the Knaresborough Bed Race](https://commons.wikimedia.org/wiki/Special:Redirect/file/After_the_race_-_geograph.org.uk_-_5426345.jpg?width=480)
 
 *Figure: DS Pugh. (2017, June 10). After the race, Knaresborough Bed Race [Photograph]. Geograph Britain and Ireland. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:After_the_race_-_geograph.org.uk_-_5426345.jpg*
-
 ## Sources
 
 - Great Knaresborough Bed Race. (n.d.). *Race 2026 — course, results and awards*. Retrieved November 21, 2026, from https://www.bedrace.org.uk/

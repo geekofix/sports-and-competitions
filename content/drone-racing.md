@@ -18,12 +18,11 @@ Drone racing is governed internationally by the FAI Sporting Code for the F9U FP
 
 ![Drone Champions League race on the Champs-Élysées in Paris](https://commons.wikimedia.org/wiki/Special:Redirect/file/Race_on_the_Champs-%C3%89lys%C3%A9es_in_Paris.jpg?width=560)
 
-*Figure: Dronechampionsleaguedcl. (2026, February 11). Race on the Champs-Élysées in Paris [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Race_on_the_Champs-Élysées_in_Paris.jpg*
+*Figure: Dronechampionsleaguedcl. (2026, February 11). Race on the Champs-Élysées in Paris [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Race_on_the_Champs-%C3%89lys%C3%A9es_in_Paris.jpg*
 
 ## History
 
 FPV (first-person-view) drone racing grew out of the hobbyist FPV community and began as an amateur competitive sport around 2014 in Australia (Wikipedia, n.d.-a). The first major United States event was the 2015 Fat Shark US National Drone Racing Championships at the California State Fair, won by Australia's Chad Nowak with more than 100 pilots entered (Wikipedia, n.d.-a). Two organizations then shaped the professional era: MultiGP was founded by Chris Thomas in February 2015 in Palm Bay, Florida, and grew into the world's largest chapter-based racing league with a national championship from 2015, while the Drone Racing League was founded in 2015 by Nicholas Horbaczewski, former chief revenue officer of Tough Mudder, launched publicly in January 2016 and began racing in 2016 (MultiGP, n.d.; Drone Racing League, n.d.). The FAI, founded in 1905 as the world air sports federation, integrated the sport and held the first FAI World Drone Racing Championships in Shenzhen, China, 1–4 November 2018, with 128 competitors — including 13 women — from 34 countries (FAI, n.d.-a). Women have been part of the sport since these first championships and now compete at every level, from local chapters to the FAI World Championship (FAI, n.d.-a).
-
 ## Sources
 
 - Drone Racing League. (n.d.). *DRL — league history and spec-drone racing format*. Retrieved November 22, 2026, from https://thedrl.com/
@@ -34,7 +33,7 @@ FPV (first-person-view) drone racing grew out of the hobbyist FPV community and 
 
 ### Figure Index
 
-- Dronechampionsleaguedcl. (2026, February 11). *Race on the Champs-Élysées in Paris* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Race_on_the_Champs-Élysées_in_Paris.jpg (CC BY-SA 4.0)
+- Dronechampionsleaguedcl. (2026, February 11). *Race on the Champs-Élysées in Paris* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Race_on_the_Champs-%C3%89lys%C3%A9es_in_Paris.jpg (CC BY-SA 4.0)
 - Qwentii. (2017, June 4). *Course de drones FPV* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Course_de_drones_FPV_.jpg (CC BY-SA 4.0)
 - Tgarolla. (2025, December 11). *Luisa Rizzo* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Luisa_Rizzo.png (CC0 1.0)
 

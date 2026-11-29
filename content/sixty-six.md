@@ -17,7 +17,6 @@ Sixty-six is documented in Hungary from the 19th century and is played across Ce
 ![Hungarian castle-themed deck](https://commons.wikimedia.org/wiki/Special:Redirect/file/Castles_in_Hungary_Playing-cards.jpg?width=420)
 
 *Figure: Unknown author Unknown author. (2006-05-05). Hungarian castle-themed deck [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Castles_in_Hungary_Playing-cards.jpg*
-
 ## Sources
 - Pagat.com.. (n.d.). Sixty-six. Retrieved November 26, 2026, from https://www.pagat.com/sixtysix/
 - Wikipedia.. (n.d.-a). Sixty-six (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sixty-six_(card_game)

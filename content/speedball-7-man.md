@@ -15,7 +15,6 @@ The speedball 7-man field is 180 ft × 100 ft (about 55 × 30 m), mirrored left-
 ## History
 
 The paintball marker was developed by the Nelson Paint Company in 1965, and the first recorded paintball game was played on 27 June 1981 at H's Ranch in Victoria, Texas, by Charles Gaines and friends; early tournament play used grass fields, and inflatable bunkers — introduced by the French company Sup'Air in 1994 — created the modern speedball look (Wikipedia, n.d.-a). The NPPL was founded in Chicago as a player-run league in the early 2000s and staged the Super 7 from 2003 to 2013 before going bankrupt in 2008; its events reached television when ESPN2 broadcast the 2005 Commander's Cup in Miami in spring 2006 and the XBall/Smart Parts World Championship in fall 2006 (NPPL, n.d.; Wikipedia, n.d.-b). Iconic teams of the era included Dynasty and the Russian Legion, who dominated the mid-2000s XBall circuit (Wikipedia, n.d.-b).
-
 ## Sources
 
 - NPPL. (n.d.). *National Professional Paintball League — Super 7 seven-a-side speedball: 7-minute points, flag hang, eliminations, alive-at-horn points, penalty box*. Retrieved November 23, 2026, from https://www.nppl.com/

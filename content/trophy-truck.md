@@ -19,7 +19,6 @@ The class evolved from the 1970s–80s Class 8 "funco" sand rails and pickups; b
 ![Kyle LeDuc’s 2009 BorgWarner winning Trophy Truck](https://commons.wikimedia.org/wiki/Special:Redirect/file/KyleLeDuc2009BorgWarnerWinningTrophyTruck.jpg?width=640)
 
 *Figure: Royalbroil. (2009-09-06). Kyle LeDuc’s 2009 BorgWarner winning Trophy Truck [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/KyleLeDuc2009BorgWarnerWinningTrophyTruck.jpg*
-
 ## Sources
 
 - SCORE. (n.d.) *SCORE International — Baja 1000*. Retrieved November 27, 2026, from https://www.scoreinternational.com/

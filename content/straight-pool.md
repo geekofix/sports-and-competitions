@@ -15,7 +15,6 @@ Straight pool is played with 15 numbered object balls racked in a diamond and th
 ## History
 
 Straight pool grew out of 19th-century American poolrooms, where 14.1 continuous became the standard championship game of the straight-rail era; the Billiard Congress of America standardized the call-shot rules in the early 20th century (Wikipedia, n.d.). Willie Mosconi, born in Italy in 1913 and raised in Philadelphia, dominated the game from the 1930s, winning 15 world championships between 1941 and 1957 and running a record 526 balls in 1954; other icons of the era include Irving "Crane" Crane, after whom the "Crane shot" is named, and Rudolf "the Wunderkind" Wander, who also held the world title (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Straight pool (14.1 continuous) — 15 balls, call-shot, one point per ball, rerack at one ball remaining, target 150; fouls and three-foul rule; icons Willie Mosconi (15 world titles 1941–1957, 526-ball run 1954), Irving Crane, Rudolf Wander*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Straight_pool

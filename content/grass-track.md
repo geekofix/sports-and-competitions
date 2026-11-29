@@ -19,7 +19,6 @@ Grass track speedway began in Britain in the 1920s when riders raced on farm fie
 ![Speedway motorcycle racing on a grass track, 2003](https://commons.wikimedia.org/wiki/Special:Redirect/file/Trevor_Banks_2003_grasstrack_speedway.jpg?width=640)
 
 *Figure: Pyeongchang. (2003-05-05 21:30:24). Speedway motorcycle racing on a grass track, 2003 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Trevor_Banks_2003_grasstrack_speedway.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Speedway racing / grass track*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Motorcycle_speedway

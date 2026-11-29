@@ -15,8 +15,6 @@ Under the Ból Chumann na hÉireann rules, a course is set on a public road up t
 ## History
 
 Road bowling is documented in Ireland from at least the 17th century — the writer Fintan Lane describes it in his 2005 book Long Bullets — and may have been introduced by Dutch troops during the Williamite War of 1689–91 (Wikipedia, n.d.-b). Until the 19th century the game was also played in Scotland, northern England and North America, surviving today in Boston, Cambridge (New York), West Virginia, New Zealand and elsewhere as an emigrant tradition (Wikipedia, n.d.-b). In Ireland, Ból Chumann na hÉireann was founded in 1954 in Enniskeane, County Cork, to standardize the rules, the first Cork–Armagh inter-county championship was held in 1963, and the first World Championship attracted around 800 bowlers to Cork in 1985 (Wikipedia, n.d.-b). Separate men's and women's All-Ireland championships have been organized since the mid-20th century, and the rules were comprehensively updated in February 2026 (Ból Chumann na hÉireann, n.d.). Because the sport has always been organized around local clubs and county championships rather than individual celebrities, its icons are the great county bowlers of Cork and Armagh whose names are recorded in the championship roll of honor (Wikipedia, n.d.-b).
-
-
 ## Sources
 
 - Ból Chumann na hÉireann. (n.d.). *Rules of road bowling — updated February 2026, All-Ireland championships*. Retrieved November 22, 2026, from https://irishroadbowling.ie/

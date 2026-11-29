@@ -19,7 +19,6 @@ Assetto Corsa's esport roots are the drift scene and European league racing on t
 ![Assetto Corsa Competizione logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Assetto_Corsa_Competizione.png?width=420)
 
 *Figure: Kunos Simulazioni. (2020-09-08). Assetto Corsa Competizione logo [Illustration]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Assetto_Corsa_Competizione.png*
-
 ## Sources
 
 - Kunos Simulazioni. (n.d.) *Assetto Corsa Competizione — official esports and events*. Retrieved November 27, 2026, from https://www.assettocorsa.net/competizione/

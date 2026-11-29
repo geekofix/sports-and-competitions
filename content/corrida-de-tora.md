@@ -4,7 +4,7 @@ Corrida de tora (tora race, "log race") is a relay race of Brazil's indigenous p
 
 ![Corrida de tora log race, Xakriabá indigenous land, 2023](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wiwed%C3%AA%2C_corrida_de_tora_Xakriab%C3%A1.jpg?width=560)
 
-*Figure: Xakriaba. (2023-04-19). Corrida de tora log race, Xakriabá indigenous land, 2023 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Wiwedê,_corrida_de_tora_Xakriabá.jpg*
+*Figure: Xakriaba. (2023-04-19). Corrida de tora log race, Xakriabá indigenous land, 2023 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Wiwed%C3%AA,_corrida_de_tora_Xakriab%C3%A1.jpg*
 
 ## Rules
 
@@ -16,8 +16,7 @@ Carrying heavy trunks is an everyday task in Amazonian villages; the corrida de 
 
 ![Corrida de tora at the 2015 World Indigenous Games, Palmas (PNUD Brasil)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Corrida_de_tora_no_I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas.jpg?width=420)
 
-*Figure: PNUD Brasil. (2015-10-27). Corrida de tora at the 2015 World Indigenous Games, Palmas (PNUD Brasil) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Corrida_de_tora_no_I_Jogos_Mundiais_dos_Povos_Indígenas.jpg*
-
+*Figure: PNUD Brasil. (2015-10-27). Corrida de tora at the 2015 World Indigenous Games, Palmas (PNUD Brasil) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Corrida_de_tora_no_I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas.jpg*
 ## Sources
 - LifeGate. (2015). Corrida de tora among the competitive events of the 2015 World Indigenous Games. Retrieved November 26, 2026, from https://www.lifegate.com/brazil-first-world-indigenous-games-palmas-2015
 - Rainforest Cruises. (n.d.). Brazil hosts World Indigenous Games 2015 — corrida de tora: runners carry a 100 kg log around the track. Retrieved November 26, 2026, from https://www.rainforestcruises.com/jungle-blog/brazil-hosts-world-indigenous-games-2015
@@ -25,8 +24,8 @@ Carrying heavy trunks is an everyday task in Amazonian villages; the corrida de 
 
 ### Figure Index
 
-- Xakriaba. (2023-04-19). *Corrida de tora log race, Xakriabá indigenous land, 2023* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Wiwedê,_corrida_de_tora_Xakriabá.jpg (CC BY-SA 4.0)
-- PNUD Brasil. (2015-10-27). *Corrida de tora at the 2015 World Indigenous Games, Palmas (PNUD Brasil)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Corrida_de_tora_no_I_Jogos_Mundiais_dos_Povos_Indígenas.jpg (CC BY 2.0)
+- Xakriaba. (2023-04-19). *Corrida de tora log race, Xakriabá indigenous land, 2023* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Wiwed%C3%AA,_corrida_de_tora_Xakriab%C3%A1.jpg (CC BY-SA 4.0)
+- PNUD Brasil. (2015-10-27). *Corrida de tora at the 2015 World Indigenous Games, Palmas (PNUD Brasil)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Corrida_de_tora_no_I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas.jpg (CC BY 2.0)
 
 ## Important Links
 

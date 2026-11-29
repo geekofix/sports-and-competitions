@@ -13,7 +13,6 @@ Athletes must have Down syndrome (trisomy 21), verified by the national federati
 ## History
 
 The first Trisome Games were held in 2016 in Italy; Antalya 2024 was the second edition, with the next planned for 2027 (Trisome Games, n.d.).
-
 ## Sources
 
 - Trisome Games. (n.d.). *Trisome Games — international games for athletes with Down syndrome*. Retrieved November 28, 2026, from https://www.trisomegames.org/

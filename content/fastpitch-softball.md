@@ -15,7 +15,6 @@ Fastpitch is played under the WBSC Softball Rules: the field has 60 ft (18.3 m) 
 ## History
 
 Softball was invented in Chicago in 1887 as an indoor version of baseball, named "softball" officially in 1926; fastpitch pitching — the windmill — was popularized by the legendary Eddie Feigner and his King's All-Star teams in the 1930s–50s (Wikipedia, n.d.-a). Women's softball became the first official women's world championship in any sport in 1965 in Mexico, predating the men's by a year, and softball was an Olympic sport from Atlanta 1996 to Beijing 2008, returning at Los Angeles 2028 (Wikipedia, n.d.-b). The International Softball Federation governed the women's game from 1965 until merging into the WBSC in 2013, which introduced the two-stage World Cup format in 2024 (WBSC, n.d.-b). Icons include the American pitcher Jennie Finch, Olympic gold medallist at Athens 2004 whose fastpitch dominance made the sport a television staple, and Japan's Monica Abbott; on the international stage, Japan and the USA have won every Olympic softball gold since 1996 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - WBSC. (n.d.-a). *WBSC softball rules — fastpitch dimensions, pitching, mercy rule and tiebreaker*. Retrieved November 22, 2026, from https://www.wbsc.org/en/organisation/wbsc-events/womens-softball-world-cup

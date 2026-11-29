@@ -15,7 +15,6 @@ Kyokushin competition is knockdown karate: a senior bout lasts three minutes (tw
 ## History
 
 Masutatsu Oyama, born Choi Young-eui on 27 July 1923 in Gimje, Korea, moved to Japan in 1938, trained under Gichin Funakoshi and later under Go Kenki (Neichu) in China, and opened his Oyama Dojo in Mejiro, Tokyo, in 1953 (Wikipedia, n.d.-b). He founded the International Karate Organization (IKO) Kyokushinkaikan in April 1964 in Ikebukuro and organized the first World Open Karate Championship in Tokyo in 1975, held every four years since (International Karate Organization, n.d.-a). Oyama completed the legendary 100-man kumite (100 consecutive full-contact bouts) in 1953; later completers included Steve Arneil, Shokei Matsui and Francisco Filho (Wikipedia, n.d.-b). Oyama died on 26 April 1994; the IKO later split into several organizations, including the Shinkyokushinkai (WKO) founded in the 1990s, while the original IKO continues the World Open (Wikipedia, n.d.-b). In 1993 Oyama's students established Seidokaikan, the school that with Kazuyoshi Ishii produced K-1 kickboxing (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Karate Organization. (n.d.). *Competition rules — knockdown karate, World Open Championships*. Retrieved November 22, 2026, from https://www.kyokushinkaikan.org/

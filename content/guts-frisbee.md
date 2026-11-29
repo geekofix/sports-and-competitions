@@ -31,7 +31,6 @@ The IFT continues at Eagle Harbor — the 61st edition was played in 2018 — wh
 ![Players competing in guts frisbee at the 61st International Frisbee Tournament, Eagle Harbor, 2018](https://commons.wikimedia.org/wiki/Special:Redirect/file/Guts_61st_IFT.jpg?width=560)
 
 *Figure: Twolakesroad. (2018, July 7). A guts frisbee throw at the 61st International Frisbee Tournament, Eagle Harbor, Michigan, 2018 [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Guts_61st_IFT.jpg*
-
 ## Sources
 
 - WFDF. (n.d.). *World Ultimate and Guts Championship — guts discipline under the World Flying Disc Federation*. Retrieved November 26, 2026, from https://wfdf.sport/

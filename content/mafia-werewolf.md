@@ -17,7 +17,6 @@ Invented by Dimitry Davidoff in 1986 in Moscow; the werewolf variant spread in E
 ![Werewolf players sitting in a circle](https://commons.wikimedia.org/wiki/Special:Redirect/file/Circle_of_Werewolf_players.jpg?width=420)
 
 *Figure: Sparr Risher. (2007-03-09). Werewolf players sitting in a circle [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Circle_of_Werewolf_players.jpg*
-
 ## Sources
 - Davidoff, D.. (1986). Mafia (inventor). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dimitry_Davidoff
 - Wikipedia.. (n.d.-a). Mafia (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mafia_(party_game)

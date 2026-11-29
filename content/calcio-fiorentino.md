@@ -23,7 +23,6 @@ Calcio Fiorentino dates back to at least the 16th century; the rules were codifi
 ![A calcio fiorentino game at Piazza Santa Croce, Florence, 1688](https://commons.wikimedia.org/wiki/Special:Redirect/file/Calcio_fiorentino_1688.jpg?width=560)
 
 *Figure: Unknown author. (1688). Calcio fiorentino 1688, from Pietro di Lorenzo Bini (ed.), Memorie del calcio fiorentino [Print]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Calcio_fiorentino_1688.jpg*
-
 ## Sources
 
 - Comune di Firenze. (n.d.). *Calcio storico fiorentino — Piazza Santa Croce, June 2026*. Retrieved November 21, 2026, from https://www.comune.fi.it/

@@ -17,7 +17,6 @@ A long-hitting Schlagball field is about 70 m long and 25 m wide, with a batting
 ## History
 
 Schlagball was codified by Johann Friedrich GutsMuths in his 1796 gymnastics manual "Gymnastik für die Jugend" and spread through German schools and Turnvereine during the 19th century, becoming the most popular German bat-and-ball game until the 1950s; it survives today chiefly in school PE lessons and in the North Sea island tournaments, for example between Spiekeroog and Langeoog, photographed above (Wikipedia, n.d.). The modern competitive ruleset — field dimensions, creases and elimination rules — is maintained by the Protoball project (Protoball, n.d.).
-
 ## Sources
 
 - Protoball. (n.d.). *Schlagball rules — field dimensions, Schlagmal and Fangmal, self-tossed batting, runner elimination by thrown ball or one-handed catch, team sizes, modern competitive ruleset*. Retrieved November 23, 2026, from https://protoball.org/

@@ -15,7 +15,6 @@ Classification assigns 1–7 points per athlete based on functional ability; cre
 ## History
 
 Sailing for disabled athletes developed in the 1980s; it joined the Paralympics in 1996 with the 2.4mR and Sonar, the Hansa 303 joined in 2000, and the RS Venture Connect in 2012; after Rio 2016 the sport left the Paralympic programme (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Sailing at the Summer Paralympics*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Sailing_at_the_Summer_Paralympics

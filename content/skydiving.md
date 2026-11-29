@@ -15,7 +15,6 @@ Competitive skydiving is run under the FAI Sporting Code, Section 5, administere
 ## History
 
 The parachute was sketched by Leonardo da Vinci in the 15th century, but the first descent by parachute was made by André-Jacques Garnerin from a balloon over Paris in 1797, and the first jump from an airplane was made by the American Grant Morton over Los Angeles in 1912 (Wikipedia, n.d.-a). Leslie Irvin founded the Irvin Air Chute Company in 1919 and pioneered the free-fall parachute used by military paratroopers, and formation skydiving began in California in the 1930s, with the first recorded formation jump in 1935 and the "Starfish" formation in 1938 (Wikipedia, n.d.-a). Two icons of the high-altitude era were the American Joseph Kittinger, whose Project Excelsior jump from 31.3 km in 1960 stood as the highest free fall for 52 years, and Felix Baumgartner, whose Red Bull Stratos jump from 38,969 m in 2012 was in turn surpassed by Alan Eustace's 41,419 m stratospheric jump in 2014 (Wikipedia, n.d.-a). The ISC was created within the FAI in 1949 and has run the world championships since (FAI, n.d.-b).
-
 ## Sources
 
 - FAI. (n.d.-a). *Formation skydiving, artistic events, speed, canopy piloting and wingsuit — scoring and classes*. Retrieved November 23, 2026, from https://www.fai.org/

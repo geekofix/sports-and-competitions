@@ -13,7 +13,6 @@ Normal chess movement, but capturing is mandatory if any capture is available; t
 ## History
 
 Suicide chess rules were codified in the 19th century (the 'giveaway' game); the variant gained its modern name and online popularity in the 2000s. World championships are held (e.g. by the World Antichess Championship organizers) (Wikipedia, n.d.-a).
-
 ## Sources
 - Lichess.. (n.d.). Antichess (suicide) rules. Retrieved November 26, 2026, from https://lichess.org/variant/antichess
 - Wikipedia.. (n.d.-a). Antichess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Antichess

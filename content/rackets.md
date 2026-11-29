@@ -23,7 +23,6 @@ Players use a solid wooden racket up to about 30.5 inches (77 cm) long; the serv
 Rackets began in 18th-century London, where debtors in the King's Bench and Fleet prisons played a modified form of fives against the prison walls — a game Charles Dickens later described in The Pickwick Papers; it spread to taverns such as the Belvedere Tavern in Pentonville and to Harrow School in the early 1820s, where the single-wall variant that became squash was developed (Wikipedia, n.d.-b; Wikipedia, n.d.-d).
 
 Queen's Club in London became the sport's headquarters in 1887, the first Amateur Championships were held in 1888 (singles) and 1890 (doubles), the challenge-basis world title dates to 1820 with Robert Mackay as the first champion, and the classic rules manual, The Book of Racquets by C. E. Atkins, appeared in 1872; James Stout of Bermuda, world champion from 2008 to 2017 and winner of the British and US Opens, is regarded as one of the greatest players of the modern era, while Peter Latham remains a legendary name of the 19th century (Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-a).
-
 ## Sources
 
 - North American Racquets Association. (n.d.). *North American Racquets Association — governing body of rackets in North America; US Open and Canadian championships*. Retrieved November 25, 2026, from https://www.northamericanracquets.com/

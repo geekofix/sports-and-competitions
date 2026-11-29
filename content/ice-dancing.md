@@ -27,7 +27,6 @@ British teams dominated the 1950s and 1960s and Soviet teams until the 1990s; No
 ![Gabriella Papadakis and Guillaume Cizeron of France, five-time world and 2022 Olympic champions](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gabriella_Papadakis_%26_Guillaume_Cizeron.jpg?width=360)
 
 *Figure: Goldsgym. (2018, January 20). Gabriella Papadakis and Guillaume Cizeron of France, five-time world and 2022 Olympic champions [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Gabriella_Papadakis_%26_Guillaume_Cizeron.jpg*
-
 ## Sources
 
 - Forbes. (2026, February 11). *2026 Winter Olympics ice dance results: French pair Fournier Beaudry / Cizeron stun Chock / Bates to win gold in Milan (225.82, personal best)*. Retrieved November 25, 2026, from https://www.forbes.com/sites/carolineprice/2026/02/11/olympic-ice-dance-results-french-pair-stuns-chock-and-bates-to-win-gold/

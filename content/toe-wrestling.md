@@ -15,7 +15,6 @@ Bouts take place in the "Toedium", a roughly 8-foot-wide raised ring or podium w
 ## History
 
 Toe wrestling was invented in 1974 by drinkers at the Ye Olde Royal Oak Inn in Wetton, Staffordshire — reportedly men frustrated by England's exit from the 1974 FIFA World Cup, with the first winner said to have been a Canadian visitor (Wikipedia, n.d.). The first official championship followed in 1976, and the event grew into an annual tradition that has now reached its 50th edition (2024), moving between venues in Ashbourne — the Market Place and, in recent years, the Bentley Brook Inn at Fenny Bentley, where the 2025 championship was held on 30 August 2025 (BBC, 2024; Toe Wrestling Championship, n.d.). Long-time campaigners such as the record seven-time champion from Stoke-on-Trent and the Fenny Bentley local Ben Woodroffe, who has contested the event 15 times and won multiple men's titles, turned the pub pastime into an organized international competition that now draws competitors from as far as Australia (BBC, 2024).
-
 ## Sources
 
 - BBC. (2024). *Toe wrestlers to put best foot forward in competition's 50th year — Ashbourne Marketplace, reigning men's champion Ben Woodroffe (Fenny Bentley) seeking a third golden toe, reigning women's champion Lisa "Twinkletoes" Shenton defending her title; podium with side walls, lock toes, push rival's foot to the opposite wall*. BBC News. Retrieved November 23, 2026, from https://www.bbc.com/news/articles/cp8n5qqm456o

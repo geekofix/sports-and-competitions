@@ -15,7 +15,6 @@ In OC6 sprint racing, six paddlers race 500 m, 1,000 m or 2,000 m courses with t
 ## History
 
 Outrigger canoe racing is rooted in the voyaging traditions of Polynesia, Micronesia and Melanesia, where va'a were the principal ocean-going vessels for more than 3,000 years (Wikipedia, n.d.). Modern competitive racing took shape in Hawaii in the late 19th and early 20th centuries with the founding of clubs such as the Outrigger Canoe Club in 1908, and in Tahiti, where the first organized races date to the 1890s (Wikipedia, n.d.). The International Va'a Federation was founded in 1986 and brought the sport to the Pacific Games from 1995; the first IVF Va'a World Championships were held in 1988 in Tahiti, and the World Sprints have been held since 1990 with a standardized OC6 hull (International Va'a Federation, n.d.). Today the sport's heartland is Tahiti, Hawaii, New Zealand and Australia, with strong clubs in France, Italy and the Cook Islands (Wikipedia, n.d.).
-
 ## Sources
 
 - International Canoe Federation. (n.d.). *Canoe sprint and para canoe — va'a classes VL1-VL3*. Retrieved November 22, 2026, from https://www.canoeicf.com/

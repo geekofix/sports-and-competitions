@@ -27,7 +27,6 @@ Age and classification differences: UCI runs Junior (17–18) and elite categori
 BMX itself was born in Southern California in 1971, when kids began racing Schwinn Sting-Ray bicycles on dirt tracks, inspired by the motocross film "On Any Sunday" (1971). Freestyle emerged in the late 1970s in empty swimming pools and skateparks, pioneered by riders such as Ron Wilkerson and the KENS crew; flatland evolved separately in Japan and Europe in the 1980s, with flatland specialists like York Uno and Martti Kuoppa becoming legends (UCI, n.d.-b).
 
 The UCI integrated BMX freestyle into its calendar in the 2010s, launching the UCI BMX Freestyle World Cup in 2016 and the first UCI BMX Freestyle World Championships in 2017 (winners: Logan Martin and Hannah Roberts). BMX freestyle made its Olympic debut at Tokyo 2020, won by Australia's Logan Martin (men) and Britain's Charlotte Worthington (women), and was repeated in Paris 2024 (UCI, n.d.-a; Olympics.com, n.d.). Women have been part of the competitive scene since the 1980s; ahead of her 2024 Olympic gold, China's Deng Yawen had already won silver at Tokyo 2020 as an 18-year-old, and the USA's Hannah Roberts became the first woman to land a 360 tailwhip in competition.
-
 ## Sources
 
 - Olympics.com. (n.d.). *BMX freestyle at the Olympic Games*. Retrieved November 21, 2026, from https://olympics.com/en/sports/bmx-freestyle/

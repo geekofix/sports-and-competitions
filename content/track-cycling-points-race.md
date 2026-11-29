@@ -15,7 +15,6 @@ All riders start together in a mass start; on tracks shorter than 333.33 m an in
 ## History
 
 The points race grew out of the points-scoring sprints of the great six-day races of the 1920s and 1930s at Madison Square Garden and the European indoor velodromes, where intermediate sprints decided placings in long endurance races (Wikipedia, n.d.). It has been a staple of the UCI Track World Championships since the early 20th century and was an Olympic event in its own right from 1964 until 2008 before being folded into the omnium from London 2012 (Wikipedia, n.d.). Among its most famous exponents was France's Franck Perque, the 2004 world champion (Wikipedia, n.d.). At the 2025 UCI Track World Championships in Santiago, Chile, Josh Tarling of Great Britain took the men's title on his elite world debut while Yareli Acevedo of Mexico outsprinted the field — including lapping three times — for the women's rainbow jersey (Union Cycliste Internationale, n.d.).
-
 ## Sources
 
 - Union Cycliste Internationale. (n.d.). *UCI — points race rules: mass start; intermediate sprints every 10 laps on tracks under 333.33 m, every 5 laps on 333.33 m and longer; sprint points 5-3-2-1, doubled (10-6-4-2) in the final sprint; +20 points for gaining a lap, −20 for being lapped; most points wins, laps break ties; lap counter and bell at the finish line; elite distances 40 km men / 25 km women at World Championships, 25/20 km in the omnium; UCI rankings*. Retrieved November 23, 2026, from https://www.uci.org/discipline/track/5bBV0EMQvb3ZiTcXbKFLJz

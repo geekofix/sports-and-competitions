@@ -19,7 +19,6 @@ BlazBlue launched in 2008 as the spiritual successor to Guilty Gear's — create
 ![BlazBlue cosplayers at Fanime 2009](https://commons.wikimedia.org/wiki/Special:Redirect/file/Blazblue_Cosplayers_at_Fanime_2009.jpg?width=640)
 
 *Figure: Andrew Evans. (2009-05-24 13:55:53). BlazBlue cosplayers at Fanime 2009 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Blazblue_Cosplayers_at_Fanime_2009.jpg*
-
 ## Sources
 
 - Arc System Works. (n.d.) *BlazBlue Centralfiction — competitive scene, ARC Revo*. Retrieved November 27, 2026, from https://www.blazblue.com/

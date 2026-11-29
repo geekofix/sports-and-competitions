@@ -15,7 +15,6 @@ The RaceBird is a 7.5 m all-electric hydrofoil built by Victory Marine (design S
 ## History
 
 The series launched with 9 teams and 18 pilots and has grown — team owners include Will Smith, Virat Kohli, Rafael Nadal, LeBron James and Didier Drogba; the UIM E1 Pilot Academy trains new talent (Wikipedia, n.d.). The 2025 season added Doha, Dubrovnik, Lake Maggiore, Lagos (first African round) and Miami, where Team Brady clinched the title (Wikipedia, n.d.).
-
 ## Sources
 
 - UIM. (n.d.) *UIM E1 World Electric Powerboat Series*. Retrieved November 27, 2026, from https://www.uim.sport/

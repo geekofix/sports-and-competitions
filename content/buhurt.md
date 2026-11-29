@@ -27,7 +27,6 @@ Modern armored combat grew out of historical reenactment: the Society for Creati
 ![Combat de behourd — Tournoi des Flandres 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/Combat_de_behourd.jpg?width=560)
 
 *Figure: Road N Troll. (2019, November 8). Combat de behourd, Tournoi des Flandres 2019 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Combat_de_behourd.jpg*
-
 ## Sources
 
 - Buhurt International. (n.d.). *BI — rules, events and world rankings*. Retrieved November 21, 2026, from https://www.buhurtinternational.com/

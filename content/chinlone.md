@@ -15,7 +15,6 @@ In the traditional game, six players form a circle and keep the ball in the air 
 ## History
 
 Chinlone's origins are traced back roughly 1,500 years, to the Pyu city-states and early Bagan period of Myanmar, and it was described by foreign travelers for centuries as a unique Burmese pastime in which a circle of players kept a rattan ball aloft with their feet (Wikipedia, n.d.). The sport was formalized in the 20th century: the first official competition was held in Yangon in 1953 under a rulebook written by U Ah Yein of the Burma Athletic Association, and the annual Waso Chinlone Festival at the Mahamuni Pagoda in Mandalay — whose 98th edition ran for 45 days in 2026 — became the spiritual home of the game, with teams competing in marathon sessions before the pagoda's Buddha image (Wikipedia, n.d.). Chinlone entered the Southeast Asian Games program in 2013 in Myanmar, and again in 2017, 2023 and 2025, where women's teams compete alongside men's (SEA Games Federation, n.d.). Women have always played chinlone — the solo *tapandaing* style performed by women is one of the most graceful forms of the game — and female players are a visible part of every festival circle (Wikipedia, n.d.). No single founder is recorded; the shaping figures are the 1953 rulebook's author U Ah Yein and the generations of master players at Mandalay who preserved the art (Wikipedia, n.d.).
-
 ## Sources
 
 - SEA Games Federation. (n.d.). *Chinlone at the Southeast Asian Games*. Retrieved November 22, 2026, from https://www.seagames.com

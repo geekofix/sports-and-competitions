@@ -15,7 +15,6 @@ In FAI competition, pilots race in solo foot-launch (PF1) and trike (PL1) classe
 ## History
 
 The paramotor was born when British pilot Mike Byrne, inspired by the emerging sport of paragliding, flew a motorized paraglider for the first time on 8 June 1980 in Essex, in a flight of about four and a half minutes; the concept spread through France, Poland and the US during the 1980s, and reliable two-stroke units from French and Polish manufacturers enabled long cross-country flights and altitude records (Wikipedia, n.d.-b). The first FAI-approved World Slalom Championship was held at Aspres-sur-Buëch, France, in 2013 with 80 pilots from 18 countries, followed by Legnica 2015, Faiyum 2018, Strachotín 2022, Bornos 2023 and Lusail 2024, with France, Poland and Qatar becoming the leading nations; the first FAI World Paramotor Endurance Championship followed in 2024 at Manston, England (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Fédération Aéronautique Internationale. (n.d.). *Paramotors and CIMA — classes PF1, PL1, PF1F women's, PL2, PF1E; classic, slalom and endurance championships; records*. Retrieved November 23, 2026, from https://www.fai.org/page/paramotors-0

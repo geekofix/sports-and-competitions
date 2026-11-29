@@ -15,7 +15,6 @@ Under the IPF Technical Rules, the three lifts are performed in the fixed sequen
 ## History
 
 Powerlifting evolved from 19th- and early-20th-century "odd lift" contests — three-attempt formats with a wide range of lifts akin to strongman — standardized first in the United States into the three-lift format (Wikipedia, n.d.-b). The IPF was founded in 1972 and staged the first men's world championships in 1973 and the first women's in 1980; classic (raw) world championships were added as a distinct event in 2012 (Wikipedia, n.d.-a). A parallel federation landscape developed around the IPF, including the drug-tested World Drug-Free Powerlifting Federation founded in 1988, and professional invitational meets such as the SBD Sheffield Powerlifting Championships, inaugurated in 2023, drew arena audiences (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Powerlifting Federation. (2026). *Technical rules book 2026 — lift order, commands, equipment by division, disqualification faults, tie-breaks, IPF points*. Retrieved November 23, 2026, from https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf

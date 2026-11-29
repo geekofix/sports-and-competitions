@@ -17,7 +17,6 @@ Coasteering has no single official rulebook because there is no world federation
 ## History
 
 The sport grew out of British sea-cliff climbing: the term "coasteering" was coined in 1973 by Edward C. Pyatt in his book *Sea Cliff Climbing*, and in 1986 Andy Middleton began running guided coasteering trips from Twr-y-Felin in Pembrokeshire, Wales, combining cliff scrambling with swimming and rock jumping (Wikipedia, n.d.). The activity spread along the Welsh, Cornish, Devon and Scottish coasts in the 1990s, and providers formed the National Coasteering Charter in 2011 with the RNLI and RoSPA to standardize safety after a series of incidents (National Coasteering Charter, n.d.). Iconic venues include Dancing Ledge and Durdle Door in Dorset, the coast of Anglesey and the caves of Northumberland; the sport also took root in New Zealand, where the long coastline suits it, and in Madeira and parts of the US West Coast (Wikipedia, n.d.). Women have been part of coasteering since its beginnings — many of the early guides and record holders of timed routes were women, and today guided groups and races are fully mixed (Wikipedia, n.d.). In 2026 coasteering at Dancing Ledge, Dorset, remains one of the most popular guided outdoor activities in England (Wikipedia, n.d.).
-
 ## Sources
 
 - National Coasteering Charter. (n.d.). *Safety guidance for coasteering providers*. Retrieved November 22, 2026, from https://www.nationalcoasteeringcharter.org.uk

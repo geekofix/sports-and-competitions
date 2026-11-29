@@ -12,7 +12,7 @@ At the 2026 UCI Track Cycling World Championships in Shanghai, 14–18 October 2
 
 ## Rules
 
-Under UCI Regulations Part 3, the elite women's time trial is 500 m and the elite men's 1 km; junior and under-23 riders use shorter distances; at the Olympics each rider contests one timed ride, while World Championships may add a qualification round (UCI, n.d.-b).
+Under UCI Regulations Part 3, the elite women's time trial is 500 m and the elite men's 1 km; junior and under-23 riders use shorter distances; at the Olympics each rider contests one timed ride, while World Championships may add a qualification round (Union Cycliste Internationale [UCI], n.d.-b).
 
 The equipment rules are the track rules — fixed-gear bike, no brakes, minimum weight 6.8 kg, aerodynamic clip-on handlebars allowed, mandatory helmet — and men and women compete in separate classifications on identical equipment standards (UCI, n.d.-b; Wikipedia, n.d.-a).
 
@@ -25,7 +25,6 @@ Earlier icons include Australia's Anna Meares, Olympic sprint champion in 2004, 
 ![Kristina Vogel of Germany, eleven-time world champion including the 500 m time trial](https://commons.wikimedia.org/wiki/Special:Redirect/file/25_12_29_Aida_KV_DSCF0234.jpg?width=420)
 
 *Figure: Ralf Roletschek. (2025, December 30). Kristina Vogel of Germany, eleven-time world champion including the 500 m time trial [Photograph]. Wikimedia Commons. GFDL 1.2. https://commons.wikimedia.org/wiki/File:25_12_29_Aida_KV_DSCF0234.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Track cycling results — Paris 2024 Olympic Games*. Retrieved November 25, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling-track

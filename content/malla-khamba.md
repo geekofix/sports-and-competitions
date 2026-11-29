@@ -19,7 +19,6 @@ In pole malla khamba the athlete wraps hands, arms, legs and feet around the ver
 ## History
 
 Malla khamba originated in Maharashtra, India, with roots traced to the 12th century, and was systematized in the 18th century by the wrestler Balambhat Deodhar, who trained the soldiers of Chhatrapati Shivaji Maharaj with pole exercises for strength and combat fitness (Wikipedia, n.d.-a). The sport declined in the 20th century but was revived from the 1930s onward, especially in Maharashtra and Madhya Pradesh, and was brought into the national sports calendar through the Malkhamb Association of India and the Khelo India program (Wikipedia, n.d.-b). Women's participation grew from the mid-20th century, and the first international Malkhamb World Cup was held in 2019, establishing an international competitive structure (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Malkhamb Association of India. (n.d.). *Malla khamba — national championships, categories, Khelo India program, World Cup*. Retrieved November 22, 2026, from https://kheloindia.gov.in/

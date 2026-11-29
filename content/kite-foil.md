@@ -15,7 +15,6 @@ The Formula Kite class rules are set by World Sailing and administered by the IK
 ## History
 
 Hydrofoil boards entered kiteboarding around 2009, and the IKA developed the Formula Kite class — foil kite plus hydrofoil board — as a high-performance course-racing class, with the first world championships in the early 2010s (Wikipedia, n.d.-a). In 2019 the World Sailing Council selected Formula Kite as the equipment for the kiteboarding events at Paris 2024 (World Sailing, n.d.). At the Paris Olympics in Marseille in August 2024, Valentin Bontus won the men's event and Ellie Aldridge the women's (Wikipedia, n.d.-b). The world title roll of honor includes Maxime Nocher, Nicolas Parlier, Max Maeder (2023 The Hague, 2024 Hyères) and Riccardo Pianosi (2025 Cagliari) on the men's side, and Lauriane Nolot (2023 The Hague) on the women's side (Wikipedia, n.d.-b). Formula Kite remains the Olympic class for Los Angeles 2028 (World Sailing, n.d.). Icons of the class are Max Maeder, Valentin Bontus, Toni Vodišek, Lauriane Nolot and Ellie Aldridge (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Formula Kite (IKA Formula Kite Class). (n.d.). *Formula Kite — class rules, registered equipment, events*. Retrieved November 22, 2026, from https://www.formulakite.org/

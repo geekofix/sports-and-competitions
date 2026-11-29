@@ -19,7 +19,6 @@ FMX began in the 1990s when motocross riders at shows like the X Games (started 
 ![Pedro Moreno in an FMX jump](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pedro_Moreno_Fmx.jpg?width=640)
 
 *Figure: Danimorenofmx. (2020-05-08). Pedro Moreno in an FMX jump [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Pedro_Moreno_Fmx.jpg*
-
 ## Sources
 
 - FIM. (n.d.) *FMX World Championship*. Retrieved November 27, 2026, from https://www.fim-moto.com/

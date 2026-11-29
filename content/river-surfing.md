@@ -15,7 +15,6 @@ River surfing has no single worldwide rulebook; it is organized locally around i
 ## History
 
 Claims of surfing a tidal bore date back to 1955 on the Severn in England, but documented river surfing begins in 1972 on the Eisbach in Munich, where pioneers such as Dieter Deventer have ridden the wave since 1973 (Wikipedia, n.d.-a). The wave became an urban surfing landmark, was officially permitted for surfing in 2010, and has hosted an annual contest ever since; its temporary disappearance after dredging in November 2025 sparked protests and it was restored by 2026 (Wikipedia, n.d.-a). Other milestones are the artificial Mur wave in Graz built in 2001 and rebuilt in 2004, the Almwelle in Salzburg, Montreal's Habitat 67 wave, and bore surfing on the Petitcodiac, whose 24 July 2013 ride set the North American record (Wikipedia, n.d.-b).
-
 ## Sources
 
 - ISA. (n.d.). *International Surfing Association — governance of surfing, World Surfing Games, judging criteria and contest formats used at wave contests*. Retrieved November 23, 2026, from https://www.isasurf.org/

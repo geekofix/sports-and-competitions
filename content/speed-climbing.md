@@ -15,7 +15,6 @@ The IFSC speed wall is 15 m high with a 5-degree overhang and a standardized rou
 ## History
 
 Competitive speed climbing began in 1991 in Frankfurt, Germany, with the first speed competition under the UIAA; the International Council for Competition Climbing took over the world championships in 1997, and the International Federation of Sport Climbing (IFSC) was founded in 2007 to govern the sport (Wikipedia, n.d.). Speed climbing entered the Olympic programme at Tokyo 2020 as part of the combined event and became a standalone medal event at Paris 2024, where the winning times were 6.06 seconds in the women's final and 4.75 in the men's (Wikipedia, n.d.).
-
 ## Sources
 
 - IFSC. (n.d.-a). *IFSC World Championships Seoul 2025 — Mirosław world record 6.03 women's gold, Long Jianguo men's gold; 2025 World Cup overall Katibin and Hunt; world records Watson 4.67 and Mirosław 6.03*. Retrieved November 23, 2026, from https://www.ifsc-climbing.org/

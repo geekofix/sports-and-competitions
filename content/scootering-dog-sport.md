@@ -17,7 +17,6 @@ The dog runs in an X-back or H-back harness attached by a gangline with an elast
 ## History
 
 Dog scootering developed in continental Europe in the 1990s as the snow-free counterpart of sled dog racing, allowing mushers to train and race their dogs year-round on dry trails; it was incorporated into the IFSS dryland programme alongside canicross, bikejoring and skijoring, which the federation has governed internationally since the 2000s, and the VDSV formalised the scooter classes in its German national rulebook (Wikipedia, n.d.; IFSS, n.d.; VDSV, n.d.). The sport is closely related to the older skijoring, in which a dog pulls a cross-country skier (Wikipedia, n.d.).
-
 ## Sources
 
 - IFSS. (n.d.). *International Federation of Sleddog Sports — dryland mushing disciplines: canicross, bikejoring, skijoring and dog scootering; dryland world championships; welfare and veterinary rules*. Retrieved November 23, 2026, from https://ifss.net/

@@ -19,7 +19,6 @@ Indoor enduro debuted in 2000 as a support event at the Barcelona Trial Indoor, 
 ![Motorcycle crossing a log obstacle in an indoor arena, Lievin](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lievin_last_round_superenduro.jpg?width=640)
 
 *Figure: Elias manganelli. (2025-03-08 19:00:21). Motorcycle crossing a log obstacle in an indoor arena, Lievin [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/Lievin_last_round_superenduro.jpg*
-
 ## Sources
 
 - EnduroCross. (n.d.) *Official EnduroCross series*. Retrieved November 27, 2026, from https://endurocross.com/

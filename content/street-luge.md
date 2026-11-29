@@ -15,7 +15,6 @@ A street luge board is at most 122 cm (48 in) long and 30 cm (12 in) wide with f
 ## History
 
 Street luge grew out of the skateboard and luge culture of 1970s Southern California, where riders first lay down on longboards on mountain roads; the first organized street luge events were the EDI Gravity Games in the 1990s, and the IGSA was founded in the late 1990s to sanction racing, bringing street luge to the X Games from 1997 to 2001 (Wikipedia, n.d.). The classic luge class preserves the original wooden-board form, and the sport continues as a world cup series under IGSA and IDF with around 1,200 active riders (IGSA, n.d.).
-
 ## Sources
 
 - IGSA. (n.d.). *International Gravity Sports Association — street luge rules, board specifications, safety equipment, race formats, world cup and around 1,200 licensed riders; men's and women's rankings*. Retrieved November 23, 2026, from https://www.igsa.org/

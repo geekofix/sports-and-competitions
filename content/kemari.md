@@ -15,13 +15,12 @@ In the classical game, eight players stand in a loose circle on a square court o
 ## History
 
 Kemari was introduced to Japan from China during the Asuka period and rose to prominence among the aristocracy of the Heian period, spreading later from the court to the samurai class and townspeople (Nippon.com, n.d.; Wikipedia, n.d.-a). Fujiwara no Narimichi (1097–1169), the "sage of kemari," was famed for his heel kick *ushiro-mari*, which he reportedly used at the Kumano shrines (Wikipedia, n.d.-b). The game's rules and player ranks were codified under Emperor Go-Toba in the early 13th century, and in the late Heian and Kamakura periods both men and women played (Wikipedia, n.d.-b). Kemari declined after the Meiji Restoration in the 19th century; Emperor Meiji, an enthusiast of the game, donated imperial funds so that the Kemari Preservation Society (Shukiku Hozonkai) was established in 1903 (some sources give 1907) to keep the tradition alive (Nippon.com, n.d.; Kokugakuin University, n.d.). Today the society performs the Kemari Hajime at Shimogamo Shrine on 4 January each year — the 2026 ceremony featured eight members on a 15-square-meter court — as well as at Shiramine Jingū in Kyoto (14 April and 7 July) and the Kemari Festival at Tanzan Shrine in Nara (29 April and 3 November) (The Japan News, 2026, January 5; Kokugakuin University, n.d.).
-
 ## Sources
 
-- Japan News (Yomiuri Shimbun). (2026). *Kemari ancient ball game recreated in Japan annual New Year event; 15-square-meter court at Shimogamo Shrine*. https://japannews.yomiuri.co.jp/features/travel-spots/20260105-302216/
+- Japan News (Yomiuri Shimbun). (2026). *Kemari ancient ball game recreated in Japan annual New Year event; 15-square-meter court at Shimogamo Shrine*. Retrieved November 29, 2026, from https://japannews.yomiuri.co.jp/features/travel-spots/20260105-302216/
 - Kokugakuin University. (n.d.). *Kemari and its deep connection to shrines*. Retrieved November 22, 2026, from https://www.kokugakuin.ac.jp/en/article/53496
 - Nippon.com. (n.d.). *Kemari: Japan's ancient ball game of the imperial court*. Retrieved November 22, 2026, from https://www.nippon.com/en/guide-to-japan/cs00057/
-- The Mainichi. (2026). *New Year's display of ancient Japanese football draws visitors to Kyoto shrine — Shukiku Hozonkai, chairman Takashi Yamamoto*. https://mainichi.jp/english/articles/20260105/p2a/00m/0na/017000c
+- The Mainichi. (2026). *New Year's display of ancient Japanese football draws visitors to Kyoto shrine — Shukiku Hozonkai, chairman Takashi Yamamoto*. Retrieved November 29, 2026, from https://mainichi.jp/english/articles/20260105/p2a/00m/0na/017000c
 - Wikipedia. (n.d.-a). *Kemari*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Kemari
 - Wikipedia. (n.d.-b). *Kemari — history, Fujiwara no Narimichi, Emperor Go-Toba, women players, Meiji revival*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Kemari
 

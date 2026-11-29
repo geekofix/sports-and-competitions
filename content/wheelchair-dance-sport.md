@@ -19,7 +19,6 @@ Dancers perform the ten WDSF dances — waltz, tango, Viennese waltz, slow foxtr
 ## History
 
 Wheelchair dancing started in Sweden in 1968, originally for recreation and rehabilitation, with the first competition in 1975 and the first international event in 1977 (Wikipedia, n.d.). World championships have been held biennially since the first edition in Nagano, Japan, in 1998 (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Wheelchair dancesport*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Wheelchair_dancesport

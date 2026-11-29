@@ -17,7 +17,6 @@ Designed by Vlaada Chvátil, published 2015 by Czech Games Edition; won the 2016
 ![Codenames with the key card revealed](https://commons.wikimedia.org/wiki/Special:Redirect/file/Codenames_with_key_card.jpg?width=420)
 
 *Figure: JIP. (2019-10-19). Codenames with the key card revealed [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Codenames_with_key_card.jpg*
-
 ## Sources
 - Czech Games Edition.. (n.d.). Codenames rules. Retrieved November 26, 2026, from https://czechgames.com
 - Wikipedia.. (n.d.-a). Codenames. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Codenames

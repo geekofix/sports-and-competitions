@@ -15,7 +15,6 @@ Natural tracks are typically 400 to 1,200 m long, with a level (unbanked) cross-
 ## History
 
 Natural track luge is the ancient form of the sport: sledding on natural mountain tracks existed for centuries before the first artificial tracks were built in the 19th century, and racing on packed snow roads was a popular winter pastime in the Alpine regions of Austria, Italy, Germany and Switzerland (Wikipedia, n.d.). Organized natural track racing grew in the mid-20th century with national championships and the first international events, and the FIL — founded in 1957 as the world governing body of luge — took over governance of both artificial and natural track disciplines, holding the first FIL World Luge Natural Track Championships in 1979 (International Luge Federation, n.d.-a). Because the Olympic program has used only artificial tracks since 1964, natural track luge remains a non-Olympic but fiercely competitive discipline, dominated traditionally by Austria, Italy and Germany (Wikipedia, n.d.).
-
 ## Sources
 
 - International Luge Federation. (n.d.-a). *Luge — natural track discipline, world championships since 1979, FIL founded 1957*. Retrieved November 22, 2026, from https://www.fil-luge.org/

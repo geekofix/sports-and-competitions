@@ -19,7 +19,6 @@ MultiVersus launched in May 2022 (open beta 2021) by Player First (Warner Bros. 
 ![MultiVersus 2v2 gameplay screenshot](https://commons.wikimedia.org/wiki/Special:Redirect/file/MultiVersus_2v2_real_gameplay_screenshot.png?width=640)
 
 *Figure: Warner Bros. Games. (2022-05-12). MultiVersus 2v2 gameplay screenshot [Screenshot]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:MultiVersus_2v2_real_gameplay_screenshot.png*
-
 ## Sources
 
 - Player First Games / Warner Bros. (n.d.) *MultiVersus — competitive scene, EVO main stage 2022-2024*. Retrieved November 27, 2026, from https://multiversus.com/

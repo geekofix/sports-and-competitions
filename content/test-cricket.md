@@ -19,7 +19,6 @@ The first Test match was played at the Melbourne Cricket Ground from 15 to 19 Ma
 ![Women's Test cricket in Sydney, 1935](https://commons.wikimedia.org/wiki/Special:Redirect/file/Test_cricket_-_women_-_1935.jpg?width=480)
 
 *Figure: Unknown author. (1935). Test cricket - women - 1935 — players of the 2nd Women's Test match, Sydney 1935, incl. Betty Snowball (AUS) and Mary Spear, Joy Partridge (ENG) [Photograph]. Wikimedia Commons. Public domain (Australia). https://commons.wikimedia.org/wiki/File:Test_cricket_-_women_-_1935.jpg*
-
 ## Sources
 
 - International Cricket Council. (n.d.). *ICC — world governing body of cricket; pitch 22 yd × 10 ft; two teams of 11; four innings; up to 5 days (men) / 4 days (women), ca. 90 overs/day; declarations, follow-on, DRS; red ball; World Test Championship points 12 win / 6 tie / 4 draw; rankings*. Retrieved November 23, 2026, from https://www.icc-cricket.com/

@@ -17,7 +17,6 @@ Invented in 1939 in Uruguay (by Segundo Santos and Alberto Serrato); it became a
 ![Canasta melds (a pure and a mixed canasta)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Canasta_sets.jpg?width=420)
 
 *Figure: Achim Raschka. (2025-11-02). Canasta melds (a pure and a mixed canasta) [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Canasta_sets.jpg*
-
 ## Sources
 - Pagat.com.. (n.d.). Canasta. Retrieved November 26, 2026, from https://www.pagat.com/rummy/canasta.html
 - Wikipedia.. (n.d.-a). Canasta. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Canasta

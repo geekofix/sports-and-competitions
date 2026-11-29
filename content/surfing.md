@@ -15,7 +15,6 @@ In a heat, two to four surfers (up to five in early rounds) share the lineup for
 ## History
 
 Surfing (heʻe nalu) originated in Polynesia and was codified in Hawaii, where Duke Kahanamoku — the Olympic swimming champion of 1912, 1920 and 1924 — popularized the sport worldwide with demonstrations in California (1914), Australia (1915) and elsewhere in the early 20th century (Wikipedia, n.d.-a). Competitive surfing grew in California and Australia from the 1960s, and the IPS world tour launched in 1976 with Fred Hemmings and Randy Rarick; icons include Australia's Mark Richards (four titles, 1979–1982), Tom Curren (three), Andy Irons (three), Mick Fanning (three) and Kelly Slater, whose 11 world titles (1992–2011) span the youngest (age 20) and oldest (age 39) champion records (Wikipedia, n.d.-b). On the women's side, Layne Beachley won seven titles (1998–2006) and Stephanie Gilmore a record eight (2007–2024 era) (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Surfing Association. (n.d.). *ISA — 86+ member nations; governs Olympic surfing and World Surfing Games; 2025 WSG El Salvador: women Janire González Etxabarri (ESP), Yolanda Hopkins (POR), Sally Fitzgibbons (AUS); men Dane Henry (AUS); shortboard Olympic format; longboard/bodyboard/SUP divisions*. Retrieved November 23, 2026, from https://isasurf.org/

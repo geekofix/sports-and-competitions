@@ -15,7 +15,6 @@ Races are run in heats of four athletes; the first two across the finish line ad
 ## History
 
 The first Crashed Ice event was held in 2001 in Quebec City, Canada, and Red Bull turned it into a world series that ran until 2019 with famous stops in Quebec City, Edmonton, Belfast and other cities; the ATSX was founded to sanction the sport independently from 2019 and gradually took over the discipline, organizing its own world championship and, from the 2025/26 season, the ATSX Ice Cross World Cup (Wikipedia, n.d.-a, n.d.-b). Early icons include Canada's Cameron Naasz, 2019 world champion, and Kyle Croxall, while Germany's Jasper Felder — a former bandy player — won a record seven Crashed Ice events (Wikipedia, n.d.-b).
-
 ## Sources
 
 - All Terrain Skate Cross Federation. (n.d.). *ATSX competition rules — heats of four, levels 1000/500/250/100, world ranking and world championship*. Retrieved November 22, 2026, from https://www.atsx.org/

@@ -19,7 +19,6 @@ Power kiting developed from Rogallo's flexible-wing research (1940s–60s, NASA 
 ![Diagram of crosswind kite power system types](https://commons.wikimedia.org/wiki/Special:Redirect/file/Scheme_of_crosswind_kite_power_system_types.png?width=420)
 
 *Figure: AweCrosswind. (2013-06-02). Diagram of crosswind kite power system types [Illustration]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Scheme_of_crosswind_kite_power_system_types.png*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Power kite — types (foil/LEI), history from Rogallo parawing and Jalbert, pull/size records, safety rules*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Power_kite

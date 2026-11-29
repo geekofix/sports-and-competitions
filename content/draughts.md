@@ -19,7 +19,6 @@ International draughts is played under the FMJD Laws of the Game (FMJD, n.d.-a).
 ## History
 
 Draughts is one of the oldest board games, with roots in ancient Egypt and Mesopotamia, and the 10 × 10 form of international draughts took shape in the Netherlands between 1550 and 1700 (Wikipedia, n.d.-a). The first world championship was played in France in 1885, and since 1948 the FMJD — founded in 1947 — has organized the men's World Championship, with the women's World Championship added in 1973 (FMJD, n.d.-a; Wikipedia, n.d.-b). Icons of the women's game include Elena Mikhailovskaya, who won the first three women's world titles from 1973 to 1977, Latvia's Zoja Golubeva, record holder with the most world titles, and Russia's Darya Tkachenko, five-time world champion (Wikipedia, n.d.-b). On the men's side, the Dutch champions of the mid-twentieth century and later Soviet and Russian grandmasters such as Alexei Chizhov, a ten-time world champion, and Alexander Schwarzman shaped the modern game (Wikipedia, n.d.-b). Computer draughts advanced rapidly from the 1990s, and in 2012 Alexander Schwarzman beat the program Maximus in a celebrated match (Wikipedia, n.d.-b).
-
 ## Sources
 
 - ERR. (2026). *Ukraine's Viktoria Motrichko retains women's world draughts title in Tallinn*. Retrieved November 22, 2026, from https://news.err.ee/1610199250/ukraine-s-viktoria-motrichko-retains-women-s-world-draughts-title-in-tallinn

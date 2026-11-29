@@ -19,7 +19,6 @@ The vertical kilometer as a formalized race emerged in the 1990s within the skyr
 ![Runner climbing with poles at the vertical kilometer (Dolomites)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Delorenzi.jpg?width=640)
 
 *Figure: RobertoDelorenzi97. (2021-06-26). Runner climbing with poles at the vertical kilometer (Dolomites) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Delorenzi.jpg*
-
 ## Sources
 
 - Fast and Light. (2025) *Bonnet’s vertical kilometre breakthrough — 27:21 at Fully*. Retrieved November 27, 2026, from https://fastandlight.ch/en/bonnets-vertical-mile-breakthrough/

@@ -19,7 +19,6 @@ Ed Boon and John Tobias created Mortal Kombat in 1992; it sparked the 1990s US S
 ![Mortal Kombat 11 logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mortal-kombat-11-logo.png?width=640)
 
 *Figure: NetherRealm Studios. (2019-04-23). Mortal Kombat 11 logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Mortal-kombat-11-logo.png*
-
 ## Sources
 
 - NetherRealm Studios. (n.d.) *Mortal Kombat 1 — Kombat League, competitive rules*. Retrieved November 27, 2026, from https://www.mortalkombat.com/

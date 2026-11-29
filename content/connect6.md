@@ -13,7 +13,6 @@ Connect6 is a connection game invented in 2008 by Professor I-Chen Wu at Nationa
 ## History
 
 Designed in 2008 in Taiwan to balance the first-move advantage of gomoku/renju by giving the second player two stones per move; the Connect6 world championship is organized since 2009 (Wikipedia, n.d.-a).
-
 ## Sources
 - Wikipedia.. (n.d.-a). Connect6. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect6
 - Wikipedia.. (n.d.-b). Connect6. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect6

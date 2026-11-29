@@ -29,7 +29,6 @@ Box lacrosse grew out of the Indigenous stick games of North America and was cod
 ![Box lacrosse goaltender in action](https://commons.wikimedia.org/wiki/Special:Redirect/file/Box_lacrosse_goalkeeper.jpg?width=560)
 
 *Figure: DMighton (Devan Mighton). (2007, July 9). Box lacrosse goalkeeper [Photograph]. Wikimedia Commons. GFDL / CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Box_lacrosse_goalkeeper.jpg*
-
 ## Sources
 
 - National Lacrosse League. (n.d.). *NLL — 2025–26 season, NLL Finals 2026 and 2026–27 season*. Retrieved November 21, 2026, from https://www.nll.com/

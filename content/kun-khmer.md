@@ -17,7 +17,6 @@ Angkor-period bas-reliefs (9th–12th centuries) show clinch fighting, knee and 
 ![Knee strike in the clinch during a Kun Khmer fight](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kneestrike_kun_khmer.jpg?width=420)
 
 *Figure: AlexaForward. (2023-09-03). Knee strike in the clinch during a Kun Khmer fight [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg*
-
 ## Sources
 - Combat Culture. (2026). What is Kun Khmer? Cambodia's art of kickboxing (incl. Feb 2026 World Championship, Sep 2026 Asian Championship). Retrieved November 26, 2026, from https://combatcultureusa.com/what-is-kun-khmer/
 - Khmer Boxing Phnom Penh. (2026). Kun Khmer: rules and rituals (rounds, ring, legal techniques). Retrieved November 26, 2026, from https://khmerboxingphnompenh.com/guides/kun-khmer-rules-rounds-and-rituals/

@@ -17,7 +17,6 @@ A standard ISDS course begins with the outrun, a wide arc of roughly 400 yards (
 ## History
 
 The International Sheep Dog Society was founded in 1906 and has run an international trial every year since, with separate national trials for England, Scotland and Wales from 1922 and for Ireland from 1961 (Wikipedia, n.d.-a). The World Sheepdog Trials, held every three years, began in 2002 at Bala, Wales; the 2017 edition at Hoogwoud in the Netherlands was won by Norway's Jaran Knive with his dog Gin, the 2020 edition was postponed because of the pandemic, and the 2023 edition at Dromore crowned Petter Landfald and Max (Wikipedia, n.d.-b). The modern Border Collie descends almost entirely from Old Hemp, born in 1893 and owned by Adam Telfer of Wales, who died in 1901 and is regarded as the foundation sire of the breed (Wikipedia, n.d.-a).
-
 ## Sources
 
 - ISDS. (n.d.). *International Sheep Dog Society — Rules for Trials, course elements (outrun, lift, fetch, drive, shedding, single, pen), World Sheepdog Trials*. Retrieved November 23, 2026, from https://www.isds.org/

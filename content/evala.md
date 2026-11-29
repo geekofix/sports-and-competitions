@@ -6,9 +6,9 @@ Evala is the traditional wrestling of the Kabyè people of Togo, a form of West 
 
 *Figure: TALAKA Ankou. (2009-07-18). Evala wrestler, Togo [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Evala.jpg*
 
-![Evala (traditional wrestling) in the Kabyè region, Togo, 2025](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lutte_traditionnelle_dénommée_Evala_en_pays_Kabyè_au_Togo.jpg?width=480)
+![Evala (traditional wrestling) in the Kabyè region, Togo, 2025](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lutte_traditionnelle_d%C3%A9nomm%C3%A9e_Evala_en_pays_Kaby%C3%A8_au_Togo.jpg%3Fwidth=480)
 
-*Figure: Charles Dark. (2025-07-19). Evala (traditional wrestling) in the Kabyè region, Togo, 2025 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lutte_traditionnelle_dénommée_Evala_en_pays_Kabyè_au_Togo.jpg*
+*Figure: Charles Dark. (2025-07-19). Evala (traditional wrestling) in the Kabyè region, Togo, 2025 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lutte_traditionnelle_d%C3%A9nomm%C3%A9e_Evala_en_pays_Kaby%C3%A8_au_Togo.jpg*
 
 ## Rules
 
@@ -25,7 +25,7 @@ Evala is rooted in Kabyè warrior initiation rites; the modern tournament format
 ### Figure Index
 
 - TALAKA Ankou. (2009-07-18). *Evala wrestler, Togo* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Evala.jpg (CC BY-SA 4.0)
-- Charles Dark. (2025-07-19). *Evala (traditional wrestling) in the Kabyè region, Togo, 2025* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Lutte_traditionnelle_dénommée_Evala_en_pays_Kabyè_au_Togo.jpg (CC BY-SA 4.0)
+- Charles Dark. (2025-07-19). *Evala (traditional wrestling) in the Kabyè region, Togo, 2025* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Lutte_traditionnelle_d%C3%A9nomm%C3%A9e_Evala_en_pays_Kaby%C3%A8_au_Togo.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

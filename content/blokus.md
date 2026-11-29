@@ -13,7 +13,6 @@ Blokus is a polyomino placement game invented in 1997 by Bernard Tavitian (Franc
 ## History
 
 Invented by Bernard Tavitian in 1997 and published by Mattel; it it became a classic family game with world championships (World Blokus Championship) (Wikipedia, n.d.-a).
-
 ## Sources
 - Mattel.. (n.d.). Blokus rules. Retrieved November 26, 2026, from https://www.mattel.com
 - Wikipedia.. (n.d.-a). Blokus. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Blokus

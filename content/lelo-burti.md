@@ -15,7 +15,6 @@ The disciplines Burti competed in each have their own rulebooks. In Formula One 
 ## History
 
 Burti came up through Brazilian karting and the single-seater ladder — Formula Chevrolet, Formula Renault and Formula 3 — before stepping into Formula One with Jaguar Racing for the 2000 season, where he was teammate of Eddie Irvine (Wikipedia, n.d.-a). He remained with Jaguar in 2001, then moved to Brazilian domestic racing, where he became a fixture of the Stock Car Pro Series driving for Peugeot and other manufacturers, and represented Brazil in the A1 Grand Prix nations cup (Wikipedia, n.d.-a). His crowning individual result came at the 2008 Race of Champions at Wembley, which he won ahead of Sébastien Loeb and other world champions (Wikipedia, n.d.-a). His idol and the defining icon of Brazilian motorsport was Ayrton Senna, the three-time Formula One world champion from São Paulo, whose 1991–1994 title years Burti grew up watching (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Luciano Burti — born 1975 São Paulo, Jaguar F1 2000–2001, 26 GP, Stock Car, A1GP, 2008 Race of Champions winner*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Luciano_Burti

@@ -25,7 +25,6 @@ After the break the table is "open" until a player legally pockets a ball; that 
 ![Earl Strickland at the pool table](https://commons.wikimedia.org/wiki/Special:Redirect/file/Earl_Strickland.JPG?width=300)
 
 *Figure: RailbirdJAM (photo: D. Hoppe, Poolpics by Hoppe). (n.d.). Earl Strickland [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Earl_Strickland.JPG*
-
 ## Sources
 
 - Cue Sports International. (n.d.). *Official rules of play*. Retrieved November 21, 2026, from https://www.playcsipool.com/
@@ -34,7 +33,7 @@ After the break the table is "open" until a player legally pockets a ball; that 
 - World Pool-Billiard Association. (n.d.-a). *Rankings*. Retrieved November 21, 2026, from https://wpapool.com/rankings/
 - World Pool-Billiard Association. (n.d.-b). *World champions*. Retrieved November 21, 2026, from https://wpapool.com/world-champions/
 - World Pool-Billiard Association. (n.d.-c). *World Pool-Billiard Association*. Retrieved November 21, 2026, from https://wpapool.com/
-- World Pool-Billiard Association. (2025). *Rules of play* (effective September 15, 2025). https://wpapool.com/wp-content/uploads/2025/09/2025.09.15-WPA-Rules.pdf
+- World Pool-Billiard Association. (2025). *Rules of play* (effective September 15, 2025). Retrieved November 29, 2026, from https://wpapool.com/wp-content/uploads/2025/09/2025.09.15-WPA-Rules.pdf
 
 ### Figure Index
 

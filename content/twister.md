@@ -17,7 +17,6 @@ Invented by Charles Foley in 1966 (with Harold Funtime); Milton Bradley publishe
 ![A Twister game in Avezzano, Italy, 2021](https://commons.wikimedia.org/wiki/Special:Redirect/file/Twister_Avezzano.jpg?width=420)
 
 *Figure: Marica Massaro. (2021-08-07). A Twister game in Avezzano, Italy, 2021 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Twister_Avezzano.jpg*
-
 ## Sources
 - Hasbro/Milton Bradley.. (n.d.). Twister rules. Retrieved November 26, 2026, from https://www.hasbro.com
 - Wikipedia.. (n.d.-a). Twister (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Twister_(game)

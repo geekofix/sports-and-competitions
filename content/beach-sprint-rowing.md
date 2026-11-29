@@ -15,7 +15,6 @@ In a beach sprint race the athlete runs from a start line on the beach into the 
 ## History
 
 Coastal rowing has deep roots in the surfboat and gig-racing traditions of Australia, Britain and the Basque Country, but the modern beach sprint format was codified by World Rowing, which staged the first World Beach Sprint Championships in 2015 in Italy and has run them annually, adding the discipline to the Youth Olympic Games at Buenos Aires 2018 (International Olympic Committee [IOC], n.d.). The 2019 South American Beach Games in Rosario included coastal rowing events won by Argentina, and in 2026 the International Olympic Committee confirmed the coastal solo and mixed double events for the Los Angeles 2028 Olympic programme, making Qingdao 2026 the last world finals before the Olympic debut (World Rowing, n.d.-a). Women's events have been part of the world championships from the first editions, and the 2026 finals in Qingdao set new participation records with 52 nations (World Rowing, n.d.-b).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Coastal rowing at the Olympic Games — debut Los Angeles 2028*. Retrieved November 21, 2026, from https://www.olympics.com/en/sports/rowing/

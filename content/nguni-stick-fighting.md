@@ -13,7 +13,6 @@ Bouts are fought in a circle; strikes with the stick to the shield, arm or body 
 ## History
 
 Stick fighting was part of Nguni warrior training from at least the 19th century — Shaka's regiments drilled with sticks — and survives today as a cultural sport at events like the Reed Dance and at Lesedi Cultural Village (Wikipedia, n.d.).
-
 ## Sources
 
 - TraditionalSports.org. (n.d.). *Stick fighting traditions of southern Africa*. Retrieved November 26, 2026, from https://www.traditionalsports.org/

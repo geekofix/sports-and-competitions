@@ -17,7 +17,6 @@ Riders race on a basic snow shovel: seated in the scoop facing the handle, leani
 ## History
 
 Competitive shovel racing grew out of 1970s New Mexico ski resorts, where lift operators and other workers slid down on shovels after their shifts; it reached the zenith of its popularity as a Winter X Games event in 1997, but the Games organisers removed it afterwards when athlete Justin Williams was killed during the 1997 competition (Wikipedia, n.d.-b). Angel Fire Resort hosted the annual World Championship Shovel Races — the 40th edition in January 2019 — dropped the event in 2005 because of liability, and resumed it in 2010 after banning the super-modified sleds; the resort ultimately stopped hosting the races around 2024 for budget reasons (Wikipedia, n.d.-b; Wikipedia, n.d.-a). The sport also appeared in the opening scene of the 1946 Frank Capra film It's a Wonderful Life, and today it lives on in community events such as the Beaver County Snow Shovel Riding Championship (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Angel Fire Resort — alpine ski resort opened 1966 in Angel Fire, New Mexico; hosted the annual World Championship Shovel Races (40th edition January 2019)*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Angel_Fire_Resort

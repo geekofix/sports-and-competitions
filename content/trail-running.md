@@ -19,7 +19,6 @@ Competitive trail running grew from the fell races of northern England and the S
 ![Women's podium at the 2016 Zegama-Aizkorri mountain race: Megan Kimmel, Oihana Kortazar, Yngvild Kaspersen](https://commons.wikimedia.org/wiki/Special:Redirect/file/Megan_Kimmel,_Oihana_Kortazar,_Yngvild_Kaspersen_%28Zegama_2016%29.jpg?width=480)
 
 *Figure: Prentsa Aldundia (Gipuzkoako Foru Aldundia). (2016, May 22). Women's podium at the 2016 Zegama-Aizkorri mountain race: Megan Kimmel, Oihana Kortazar, Yngvild Kaspersen [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Megan_Kimmel,_Oihana_Kortazar,_Yngvild_Kaspersen_%28Zegama_2016%29.jpg*
-
 ## Sources
 
 - International Trail Running Association. (n.d.-a). *ITRA — trail running points, race calendar and world rankings*. Retrieved November 25, 2026, from https://itra.run/

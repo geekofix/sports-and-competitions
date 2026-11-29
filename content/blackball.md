@@ -17,7 +17,6 @@ Blackball uses a black 8-ball instead of the American 8: after the break, the ta
 ## History
 
 Blackball evolved from English billiards and early pool in the United Kingdom in the early 20th century, spreading through the British Commonwealth and Ireland, where it is still played in pubs and clubs; the black 8-ball set and rounded "mushroom" pockets distinguish it from American 8-ball. The World Pool-Billiard Association formalized Blackball as an official discipline and has run the WPA Blackball World Championships since the 2000s; the 2026 edition in London was the largest yet, with 15 nations (WPA, n.d.-b). Women's world championships have been part of the event for years, and the youth programme has grown steadily, producing stars such as Calvin Creach, the 2026 Youth World Grand Prix winner (WPA, n.d.-b).
-
 ## Sources
 
 - World Pool-Billiard Association. (n.d.-a). *WPA Blackball (English 8-ball) rules of play*. Retrieved November 21, 2026, from https://www.wpa-pool.com/

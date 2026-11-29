@@ -15,7 +15,6 @@ Big air is contested on a course dominated by one huge jump — at Livigno Snow 
 ## History
 
 Big air grew out of the 1990s freestyle snowboard scene, when riders began building single huge jumps for photo and video shoots; ESPN X Games added a big air event in 2001, and the FIS brought big air onto the World Cup programme in the early 2000s before adding it to the Olympic programme at PyeongChang 2018 (Wikipedia, n.d.). Norway's Terje Håkonsen, the most influential rider of his generation, pioneered progressive grabbed tricks and famously boycotted the Nagano 1998 Olympics over the Olympic format before stepping away from competition (Wikipedia, n.d.). America's Travis Rice set the standard for double-corks and massive video parts through the 2000s and 2010s before retiring from competition (Wikipedia, n.d.).
-
 ## Sources
 
 - FIS. (n.d.-a). *Freestyle snowboard big air — Olympic programme since PyeongChang 2018, course and kicker specifications, qualification and final runs*. Retrieved November 23, 2026, from https://www.fis-ski.com/

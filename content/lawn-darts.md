@@ -19,7 +19,6 @@ Lawn darts first appeared in the United Kingdom in the late 1950s as "flying hor
 ![A lawn dart in mid-throw toward the target ring](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lawndartsthrow.jpg?width=560)
 
 *Figure: /dave/null. (2008-07-05 19:23). A lawn dart in mid-throw toward the target ring [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Lawndartsthrow.jpg*
-
 ## Sources
 
 - CPSC. (1988) *CPSC Votes Lawn Dart Ban (news release, 25 May 1988)*. Retrieved November 27, 2026, from https://www.cpsc.gov/Newsroom/News-Releases/1988/CPSC-Votes-Lawn-Dart-Ban

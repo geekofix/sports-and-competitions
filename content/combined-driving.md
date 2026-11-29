@@ -4,7 +4,7 @@ Combined driving is the equestrian discipline in which a single driver (the "dri
 
 ![Boyd Exell driving at the CHI Genève 2013](https://commons.wikimedia.org/wiki/Special:Redirect/file/CHI_Gen%C3%A8ve_2013_-_20131214_-_Boyd_Exell.jpg?width=480)
 
-*Figure: Bucco-Lechat, C. (2013, December 14). CHI Genève 2013 - 20131214 - Boyd Exell [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:CHI_Genève_2013_-_20131214_-_Boyd_Exell.jpg*
+*Figure: Bucco-Lechat, C. (2013, December 14). CHI Genève 2013 - 20131214 - Boyd Exell [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:CHI_Gen%C3%A8ve_2013_-_20131214_-_Boyd_Exell.jpg*
 
 ![Combined driving — four-in-hand team in the marathon phase, Kwieki 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/00_Combined_driving_00.jpg?width=560)
 
@@ -19,7 +19,6 @@ Combined driving is governed by the FEI Driving Rules, the official rulebook of 
 ## History
 
 Horse driving as a sport formalized in the 19th century with the coaching clubs of Britain and the continent, and the FEI — founded on 24 May 1921 in Lausanne by ten national federations — made combined driving one of its seven disciplines (FEI, n.d.). The first FEI World Championship for four-in-hand was held in 1972, and the biennial world championships became the sport's pinnacle; the 2026 edition in Aachen's Soers arena was the latest, run alongside the other FEI world championships (FEI, 2026). The most iconic figure of the modern era is Boyd Exell of Australia (born 29 July 1972), who between 2008 and 2026 won eight consecutive individual four-in-hand world titles — a record streak — plus Olympic team bronze medals at London 2012 and Tokyo 2020 and 11 World Cup finals; his Belgian rival Dries Degrieck and the American Chester Weber, silver and bronze in Aachen 2026, complete the podium dynasty (FEI, 2026; Wikipedia, n.d.-a). On the women's side, drivers such as the members of the Swiss and Dutch championship teams have medalled at world level, and the open category means women's achievements are recorded in the same rankings as the men's (FEI, 2026). The Chardon family of the Netherlands — Bram, Ijsbrand and Koos de Ronde's teammates — are the dynasty of team driving, gold in Aachen 2026 (FEI, 2026).
-
 ## Sources
 
 - FEI. (n.d.). *Driving rules*. Retrieved November 22, 2026, from https://www.fei.org
@@ -29,7 +28,7 @@ Horse driving as a sport formalized in the 19th century with the coaching clubs 
 
 ### Figure Index
 
-- Bucco-Lechat, C. (2013, December 14). *CHI Genève 2013 - 20131214 - Boyd Exell* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:CHI_Genève_2013_-_20131214_-_Boyd_Exell.jpg (CC BY-SA 3.0)
+- Bucco-Lechat, C. (2013, December 14). *CHI Genève 2013 - 20131214 - Boyd Exell* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:CHI_Gen%C3%A8ve_2013_-_20131214_-_Boyd_Exell.jpg (CC BY-SA 3.0)
 - Kontrola. (2012, May 20). *00 Combined driving 00* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:00_Combined_driving_00.jpg (CC BY-SA 4.0)
 
 ## Important Links

@@ -15,7 +15,6 @@ At World Aquatics Championships, men dive from a 27 m platform and women from a 
 ## History
 
 Cliff diving has roots in the Hawaiian tradition of *lele kawa* — diving into water from high cliffs — which King Kahekili II of Maui is said to have demonstrated around 1770 to prove his courage, and in the famous La Quebrada cliff divers of Acapulco, Mexico, who have leapt from 27–35 m cliffs into a narrow sea inlet since the 1930s (Wikipedia, n.d.-b). The Red Bull Cliff Diving World Series was launched in 2006 and became the premier 27 m/20 m competition, and in 2013 FINA (now World Aquatics) added high diving to the World Championships in Barcelona — the first world champions were Colombia's Orlando Duque (590.20 points from 27 m) and the USA's Cesilie Carlton (211.60 points from 20 m), with the first FINA High Diving World Cup following in Kazan in 2014 (Duque again; the USA's Rachelle Simpson won the women's title) (Wikipedia, n.d.-a, n.d.-b). The sport's icons include Orlando Duque (born 1974 in Cali), five-time world champion and the first man to win the Barcelona title, and Britain's Gary Hunt (born 1984), a seven-time Red Bull Cliff Diving world champion (Red Bull Cliff Diving, n.d.; Wikipedia, n.d.-b).
-
 ## Sources
 
 - Red Bull Cliff Diving. (n.d.). *Cliff Diving World Series — events, format and champions*. Retrieved November 22, 2026, from https://www.redbull.com/cliffdiving

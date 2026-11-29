@@ -4,7 +4,7 @@ Quarto is a 4x4x4x4 deduction game invented in 1991 by Swiss mathematician Rolan
 
 ![Quarto as a large outdoor game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Quarto%C7%83_als_Gro%C3%9Fspiel.png?width=560)
 
-*Figure: Ankermast. (2024-08-21). Quarto as a large outdoor game [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Quartoǃ_als_Großspiel.png*
+*Figure: Ankermast. (2024-08-21). Quarto as a large outdoor game [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Quarto%C7%83_als_Gro%C3%9Fspiel.png*
 
 ## Rules
 
@@ -17,7 +17,6 @@ Invented by Roland Siegwalt in 1991 (Switzerland) and published by Gigamic; it b
 ![A Quarto set](https://commons.wikimedia.org/wiki/Special:Redirect/file/QuartoSpiel.JPG?width=420)
 
 *Figure: Unknown author. (2005-04-20). A Quarto set [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:QuartoSpiel.JPG*
-
 ## Sources
 - Gigamic.. (n.d.). Quarto rules. Retrieved November 26, 2026, from https://www.gigamic.com
 - Wikipedia.. (n.d.-a). Quarto (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quarto_(board_game)
@@ -25,7 +24,7 @@ Invented by Roland Siegwalt in 1991 (Switzerland) and published by Gigamic; it b
 
 ### Figure Index
 
-- Ankermast. (2024-08-21). *Quarto as a large outdoor game* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Quartoǃ_als_Großspiel.png (CC BY 4.0)
+- Ankermast. (2024-08-21). *Quarto as a large outdoor game* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Quarto%C7%83_als_Gro%C3%9Fspiel.png (CC BY 4.0)
 - Unknown author. (2005-04-20). *A Quarto set* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:QuartoSpiel.JPG (CC BY-SA 3.0)
 
 ## Important Links

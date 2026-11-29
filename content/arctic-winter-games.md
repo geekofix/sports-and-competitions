@@ -17,7 +17,6 @@ The Games were founded in 1970 through the initiative of Alaska Governor Wally H
 ![Gold medal ice hockey match — Team Yukon vs Team Alaska, Arctic Winter Games 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gold_Medal_Hockey_Match_-_Arctic_Winter_Games_%28March_14,_2008%29_%282335085249%29.jpg?width=560)
 
 *Figure: Xander from Yellowknife, NT, Canada. (2008, March 14). Team Yukon and Team Alaska in the gold medal hockey match at the 2008 Arctic Winter Games — Alaska won 3–2 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Gold_Medal_Hockey_Match_-_Arctic_Winter_Games_%28March_14,_2008%29_%282335085249%29.jpg*
-
 ## Sources
 
 - Arctic Winter Games. (n.d.-a). *AWG 2026 Whitehorse and AWG 2028 Fairbanks*. Retrieved November 21, 2026, from https://awg2026.org/

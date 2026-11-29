@@ -27,7 +27,6 @@ Daigo Umehara ("The Beast"), six-time EVO champion across multiple games and ind
 ![The crowd at EVO 2008, the Evolution Championship Series fighting-game tournament](https://commons.wikimedia.org/wiki/Special:Redirect/file/EVO_2008_Championship_Series_-_Crowd.jpg?width=560)
 
 *Figure: Chris Ainsworth. (2008, August 9). The crowd at the EVO 2008 Evolution Championship Series in Las Vegas [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:EVO_2008_Championship_Series_-_Crowd.jpg*
-
 ## Sources
 
 - Capcom. (n.d.). *EVO Japan 2026 recap — 7,683 players (Guinness record, biggest single-game fighting tournament), Yamaguchi champion; Capcom Pro Tour Premier events feed Capcom Cup 13 ($1M)*. Retrieved November 26, 2026, from https://sf.esports.capcom.com/cpt-news/c15934/

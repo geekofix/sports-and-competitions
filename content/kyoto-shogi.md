@@ -13,7 +13,6 @@ Kyoto shogi is a 5x5 shogi variant of the Kyoto/Osaka region with unusual pieces
 ## History
 
 Kyoto shogi belongs to the family of small-board shogi variants (5x5) that flourished in the Kansai region from the Edo period; modern rule sheets document its initial position (Wikipedia, n.d.-a).
-
 ## Sources
 - Wikipedia.. (n.d.-a). Kyoto shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kyoto_sh%C5%8Dgi
 - Wikipedia.. (n.d.-b). Kyoto_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kyoto_sh%C5%8Dgi

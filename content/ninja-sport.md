@@ -15,7 +15,6 @@ In Ninja Speed, the athlete runs a linear course of about 12 obstacles (FISO com
 ## History
 
 The format originated with SASUKE, first broadcast in Japan in 1997, where 100 competitors faced a four-stage obstacle course; the franchise was exported as Ninja Warrior and aired in more than 160 countries (Wikipedia, n.d.-a). Outside television, ninja gyms and leagues emerged in the 2010s: the National Ninja League (now World Ninja League) and the Ultimate Ninja Athlete Association were both founded in 2015, each running season-long series that culminate in world finals (Wikipedia, n.d.-b). World Obstacle (FISO), founded in Lausanne in the 2010s as the international federation for obstacle sports, recognized Ninja alongside OCR, gained GAISF observer status in 2021, and staged World Championships; in 2026 its members voted to integrate into the UIPM, which in May 2026 also agreed with SASUKE producer TBS to use ninja-style obstacles in the LA 2028 modern pentathlon event (Wikipedia, n.d.-a; World Obstacle, n.d.-a).
-
 ## Sources
 
 - Ultimate Ninja Athlete Association. (n.d.). *Rules — course rules and scoring*. Retrieved November 22, 2026, from https://www.ultimateninja.net/rules

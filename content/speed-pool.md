@@ -15,7 +15,6 @@ In speed pool, the player breaks the racked fifteen balls and then pockets them 
 ## History
 
 Timed pool games emerged from exhibition and bar play in American pool halls in the 1990s; the International Speed Pool Challenge, broadcast on ESPN in the early 2000s, turned speed pool into a televised spectacle with a set-based match format of straight pool and 8-ball and a straight-pool tiebreaker (Wikipedia, n.d.-a). The World Pool-Billiard Association codified speed pool within its competition rules context (WPA, n.d.). No single founder is recorded — the game grew organically out of timed exhibition play before formal competition (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Speed pool — International Speed Pool Challenge on ESPN in the early 2000s, straight-pool and 8-ball sets, straight-pool tiebreak, men's and women's competition*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Speed_pool

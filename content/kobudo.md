@@ -15,7 +15,6 @@ Kobudo is practiced through kata — fixed, pre-arranged forms for each weapon �
 ## History
 
 Weapon arts developed in the Ryukyu Kingdom from the 14th century onward, fed by trade and envoys from China and Southeast Asia; after the Satsuma invasion of 1609 and the weapons prohibitions that followed, peasants and fishermen disguised their arms as everyday tools — the origin of the kobudo weapons (Wikipedia, n.d.-b). In the early 20th century, masters such as Yabiku Moden and his student Taira Shinken (1897–1970) traveled the islands collecting and preserving weapon kata in preservation societies, and after World War II Taira founded the Ryukyu Kobudo Hozon Shinko Kai in 1955 to safeguard the 42 kata (Wikipedia, n.d.-b). Matayoshi Shinkō (1888–1947) developed the separate Matayoshi line of kobudo, Chogi Kishaba and Kenwa Mabuni helped carry the art into the mainstream Japanese budō of the Shōwa era, and the Nippon Budokan (founded 1899) became the institutional home of kobudō in Japan, with the Nihon Kobudo Kyokai established there on 17 February 1979 (Nihon Kobudo Kyokai, n.d.-a). The art spread worldwide from the 1960s, with early demonstrations in the United States in Chicago in 1963 (World Budokan, n.d.-a).
-
 ## Sources
 
 - Nihon Kobudo Kyokai. (n.d.). *Kobudo — history, disciplines and the Nihon Kobudo Kyokai founded 1979*. Retrieved November 22, 2026, from https://www.kobudo.jp/

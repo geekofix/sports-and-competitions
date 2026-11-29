@@ -17,7 +17,6 @@ Bao is a centuries-old game of the Swahili coast, played on carved wooden boards
 ![Carved bao board from Zanzibar with seeds](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bao_board_from_zanzibar.jpg?width=420)
 
 *Figure: Víktor Bautista i Roca. (n.d.). Carved bao board from Zanzibar with seeds [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Bao_board_from_zanzibar.jpg*
-
 ## Sources
 
 - UltraBoardGames. (n.d.). How to play mancala (bao and omweso variants). Retrieved November 26, 2026, from https://www.ultraboardgames.com/mancala/game-rules.php

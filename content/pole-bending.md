@@ -15,7 +15,6 @@ The standard pattern uses six poles set in a straight line 21 feet apart, with t
 ## History
 
 Pole bending grew out of the timed "games" or playday events of American riding clubs and 4-H programs, where it and barrel racing served as youth events that rewarded quick, agile horses rather than brute speed (Wikipedia, n.d.). It became institutionalized through the National High School Rodeo Association, whose rulebook fixes the 21-foot pattern used across the sport, and through breed associations: American Quarter Horses dominate the event nationally, with American Paint Horses and Appaloosas also strong, and the AQHA stages pole bending at its world-level youth shows (Equine Info Exchange, n.d.). Successful pole horses combine a short, quick stride with frequent lead changes every 21 feet; many trainers, following the practice of AQHA professionals, school young speed-event horses on poles before barrels because the weaving teaches rate and control. The event remains a fixture of high-school and college rodeo, 4-H shows and gymkhanas across North America, with girls' divisions as prominent as boys' (Equine Info Exchange, n.d.).
-
 ## Sources
 
 - Equine Info Exchange. (n.d.). *Pole bending: Pattern, distances, rules and training*. Retrieved November 22, 2026, from https://equineinfoexchange.com/articles/pole-bending-pattern-distances-rules-and-training

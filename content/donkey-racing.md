@@ -15,7 +15,6 @@ Derby rules follow the welfare code: donkeys must be trained and suitable, rider
 ## History
 
 Seaside donkey rides and derbies have been a British seaside tradition since the 19th century; today the derbies are run at racecourses and fêtes mainly as charity fundraisers, under local-authority licensing of animal activities (The Donkey Sanctuary, n.d.; Watson et al., 2026).
-
 ## Sources
 
 - The Donkey Sanctuary. (n.d.). *Working donkeys — guidelines for riding and donkey derbies*. Retrieved November 28, 2026, from https://www.thedonkeysanctuary.org.uk/for-professionals/professional-resources/working-donkeys

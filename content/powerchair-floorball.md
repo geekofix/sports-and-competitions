@@ -15,7 +15,6 @@ Standard IFF floorball rules apply — 3 × 20-minute periods, 5 outfield player
 ## History
 
 Wheelchair floorball developed from floorball and powerchair hockey in Sweden in the 2000s; the ParaGames Breda 2011 tournament was the first international manual-wheelchair floorball event, and powerchair floorball World Cups have been held since the 2010s (ICWF, n.d.).
-
 ## Sources
 
 - ICWF. (n.d.). *Wheelchair Floorball — International Committee of Wheelchair Floorball*. Retrieved November 28, 2026, from https://wheelchairfloorball.info/

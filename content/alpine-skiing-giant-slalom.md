@@ -29,7 +29,6 @@ Giant slalom joined the Olympic program at Garmisch-Partenkirchen 1936 and the F
 ![Women's giant slalom podium at PyeongChang 2018 — Shiffrin (gold), Mowinckel (silver), Brignone (bronze)](https://commons.wikimedia.org/wiki/Special:Redirect/file/2018_PyeongChang_Womens_Giant_Slalom.jpg?width=560)
 
 *Figure: Catholympique. (2018, February 15). Women's giant slalom podium, PyeongChang 2018: Mikaela Shiffrin (USA, gold, centre), Ragnhild Mowinckel (NOR, silver, left) and Federica Brignone (ITA, bronze, right) [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:2018_PyeongChang_Womens_Giant_Slalom.jpg*
-
 ## Sources
 
 - International Ski and Snowboard Federation. (n.d.-a). *Alpine skiing — World Cup and results*. Retrieved November 21, 2026, from https://www.fis-ski.com/

@@ -13,7 +13,6 @@ Standard chess, plus the king may win by occupying any of the four central squar
 ## History
 
 The variant dates to the 19th century and is a standard online variant; world championships on lichess (Wikipedia, n.d.-a).
-
 ## Sources
 - Lichess.. (n.d.). King of the Hill rules. Retrieved November 26, 2026, from https://lichess.org/variant/kingOfTheHill
 - Wikipedia.. (n.d.-a). King of the Hill (chess variant). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/King_of_the_Hill_(chess_variant)

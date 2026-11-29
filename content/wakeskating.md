@@ -15,7 +15,6 @@ The defining rule is the equipment: no bindings — the rider's shoes stand free
 ## History
 
 Wakeskating evolved in the 1990s out of wakeboarding culture as riders — many of them skateboarders — began removing the bindings to bring skate tricks to the water; the first purpose-built wakeskates, smaller gripped decks, were popularized by board manufacturers in the late 1990s and early 2000s, and the sport grew a devoted scene around cable parks and boat sessions, with its own film and contest culture alongside wakeboarding's boom (Wikipedia, n.d.). Because a wakeskate can be ridden like a small surf/skate hybrid off the wake as well as on features, it became the entry point for many skateboarders into towed water sports, and it remains a distinct discipline contested at world wake series events (World Wake Association, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Wakeskating — binding-free adaptation of wakeboarding that emerged in the 1990s from wakeboarders' experiments with skateboard-style decks; grip-taped/foam-top boards; ollie-based trick vocabulary; cable-park and boat contests*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Wakeskating

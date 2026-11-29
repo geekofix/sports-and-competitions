@@ -23,7 +23,6 @@ Technique matters more than lung volume: contestants chew the gum until soft, pr
 ## History
 
 Chewing gum itself was invented in 1928 by Walter Diemer, an accountant at the Fleer Chewing Gum Company in Philadelphia, who developed the first successful bubble gum, marketed as Dubble Bubble — the same brand Chad Fell used for his 2004 record (Encyclopaedia Britannica, n.d.). Bubble blowing as a pastime became a fad in the United States in the 1940s–50s, and by the 1990s organized bubble-blowing contests with measured records were common at fairs and on television; Guinness World Records began listing the largest bubblegum bubble in the 1990s. Chad Fell's 50.8 cm bubble of April 24, 2004, remains the benchmark more than two decades later, while Susan Montgomery Williams' 58 cm assisted bubble of 1994 stands as the largest ever measured (GWR, n.d.-a) (GWR, n.d.-b).
-
 ## Sources
 
 - Encyclopaedia Britannica. (n.d.). *Chewing gum*. Retrieved November 21, 2026, from https://www.britannica.com/topic/chewing-gum

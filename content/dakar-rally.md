@@ -15,7 +15,6 @@ Under the ASO/FIA regulations, each edition comprises a prologue and around twel
 ## History
 
 Thierry Sabine started the first Paris–Dakar on 31 December 1978, and the first edition finished in Dakar on 1 January 1979 with 170 participants; the first winner was Cyril Neveu on a Yamaha motorcycle (ASO, n.d.-b). The rally became famous through winners such as the "Dakar Phoenix" — motorcycle winners Stéphane Peterhansel (six motorcycle and eight car titles, 14 overall) and car legends like Ari Vatanen and Pierre Lartigue (ASO, n.d.-b). The 2008 edition was cancelled for security reasons, and from 2009 to 2019 the race was held in South America; since 2020 it has run in Saudi Arabia until the 2026 edition (ASO, n.d.-b; Wikipedia, n.d.).
-
 ## Sources
 
 - Amaury Sport Organisation. (n.d.-a). *Dakar 2026 — results and classifications*. Retrieved November 22, 2026, from https://www.dakar.com/

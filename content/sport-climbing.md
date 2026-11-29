@@ -17,7 +17,6 @@ World Climbing sanctions three disciplines with distinct rulebooks: in lead, ath
 ## History
 
 Competitive climbing began in the 1980s, with the first international competition held in Bardonecchia, Italy, in 1985, and the International Council for Competition Climbing (ICC) was founded in 1989 before becoming the IFSC in 2007 under the International Olympic Committee's recognition; climbing reached the Olympic program at Tokyo 2020 (Wikipedia, n.d.-b). Icons of the sport now retired from elite competition include France's Catherine Destivelle, the first woman to climb grade 8b and a three-time world champion in the 1990s; America's Lynn Hill, who in 1993 made the first free ascent of The Nose on El Capitan in Yosemite, one of the hardest big-wall climbs in the world; and Spain's Patxi Usobiaga, world champion in lead in the 1990s and 2000s (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Sport climbing at the 2024 Summer Olympics and 2025 World Championships — Janja Garnbret titles, Oriane Bertone, Seo Chae-hyun, Aleksandra Mirosław speed world record 6.03; icons Catherine Destivelle, Lynn Hill, Patxi Usobiaga*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Sport_climbing_at_the_2024_Summer_Olympics

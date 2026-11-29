@@ -15,7 +15,6 @@ The match table has a playing surface of 2.84 × 1.42 m (10 ft × 5 ft) with 3.5
 ## History
 
 Carom billiards developed from 18th- and 19th-century French and English table games; straight rail gave way to balkline and finally to three-cushion, the most demanding discipline, in the late 19th century (Wikipedia, n.d.-a). The international federation lineage began with the UIFAB, founded in 1923, and the Union Mondiale de Billard (UMB) was formally founded on 1 June 1959 in Madrid; the first world three-cushion championship was held in Reims, France, in 1928 and won by the Egyptian Edmond Soussa (1898–1989), who collected eleven world titles across carom disciplines (Wikipedia, n.d.-b). Record icons include Raymond Ceulemans of Belgium (b. 1937), with a record 61 world championship titles in carom disciplines, and Sweden's Torbjörn Blomdahl (b. 1962), an eight-time three-cushion world champion who retired from the elite game (Wikipedia, n.d.-b). The Three-Cushion World Cup was founded in 1986 by German patron Werner Bayer and became the sport's showcase series; after a dispute the 1992 and 1993 world titles were later declared unofficial, and the UMB today co-founded the World Confederation of Billiards Sports (WCBS) together with the pool and snooker bodies (Union Mondiale de Billard, n.d.; Wikipedia, n.d.-b).
-
 ## Sources
 
 - Confédération Européenne de Billard. (n.d.). *CEB — European carom billiards confederation (31 member nations), organizer of the European Three-cushion Championship*. Retrieved November 23, 2026, from https://www.eurobillard.org/

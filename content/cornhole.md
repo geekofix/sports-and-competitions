@@ -15,7 +15,6 @@ Under the official ACO rules — followed worldwide — a regulation court is 8 
 ## History
 
 Cornhole's roots lie in 19th-century American tossing games; the modern game with plywood boards and corn-filled bags was standardized in the United States in the late 20th century, and the game exploded in popularity from the 2000s onward as organized leagues formed (Wikipedia, n.d.). The American Cornhole Organization was founded to certify equipment, maintain official rules and run the World Series of Cornhole culminating in the ACO World Championships, while the American Cornhole League emerged in the 2020s as the professional tour and self-described worldwide governing body, drawing hundreds of thousands of players, ESPN television coverage and a 2026 World Championships with more than $800,000 in prize money (ACO, n.d.; ACL, n.d.). The most successful professional of the 2020s is Jamie Graham "Teddy G", whose fourth Pro Singles world title at the 2026 ACL World Championships in Rock Hill made him the most decorated champion of the league era (ACL, n.d.).
-
 ## Sources
 
 - American Cornhole League. (n.d.). *ACL rules and regulations, event schedule and 2026 World Championships results*. Retrieved November 22, 2026, from https://www.iplaycornhole.com/

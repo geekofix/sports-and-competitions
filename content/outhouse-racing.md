@@ -11,7 +11,6 @@ A team typically consists of three to five members: one rider who must remain se
 ## History
 
 The Great Klondike International Outhouse Race began in 1977 as part of Dawson City's Labour Day celebrations during the Klondike Gold Rush anniversary, when local teams raced wheeled outhouses — a nod to the outdoor toilets of the 1898 Gold Rush era — down Front Street (Dawson City, n.d.; Wikipedia, n.d.). The event became an international draw, with teams arriving from across Canada, the United States and overseas, and has been described as one of the most hilarious traditions in the Yukon (Klondike Visitors Association, n.d.). Copycat outhouse races spread to Cochrane and Almonte, Ontario, Bristol, Connecticut, and many other towns, each with its own festival framing (Wikipedia, n.d.).
-
 ## Sources
 
 - Dawson City. (n.d.). *The Great Klondike International Outhouse Race — rules and route*. Retrieved November 22, 2026, from https://dawsoncity.ca/event/the-great-international-klondike-outhouse-race/

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Ear weight is a WEIO strength event: a heavy weight (traditionally up to several kilograms, modern standardized weights) is suspended from a loop behind the ear, and the athlete holds it for as long as possible; longest time wins (WEIO, n.d.). At the 2026 WEIO Frank M. Lane (Kotzebue) held 1,012 lb 4.5 oz equivalent record mark in the men's event (ICT News, 2026). Contested by men and women. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
+Ear weight is a WEIO strength event: a heavy weight (traditionally up to several kilograms, modern standardized weights) is suspended from a loop behind the ear, and the athlete holds it for as long as possible; longest time wins (World Eskimo Indian Olympics [WEIO], n.d.). At the 2026 WEIO Frank M. Lane (Kotzebue) held 1,012 lb 4.5 oz equivalent record mark in the men's event (ICT News, 2026). Contested by men and women. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
 
 ![Ear weight and strength events at the 2014 World Eskimo-Indian Olympics, Fairbanks](https://commons.wikimedia.org/wiki/Special:Redirect/file/2014_World_Eskimo-Indian_Olympics.jpg?width=480)
 
@@ -13,7 +13,6 @@ The weight hangs from an ear loop; the athlete stands upright and the time stops
 ## History
 
 Ear weight grew from traditional tests of endurance at WEIO, which began in 1961; it remains one of the most spectacular WEIO events (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

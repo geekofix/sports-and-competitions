@@ -17,7 +17,6 @@ Para ice hockey follows the IIHF rulebook with modifications defined by World Pa
 ## History
 
 Sledge hockey was invented in the early 1960s at a rehabilitation centre in Stockholm, Sweden, when two Swedish players fitted skate blades under a sled and used sticks with pick ends, and a five-team championship was held in Stockholm in 1969 (Wikipedia, n.d.-b). International competition began in 1971 with five European teams, and the sport spread to Great Britain in 1981, Canada in 1982, the United States in 1990, and Estonia and Japan in 1993 (Wikipedia, n.d.-b). It appeared as a demonstration sport at the Örnsköldsvik 1976 Winter Paralympics and became a full medal sport at Lillehammer 1994, where Sweden won gold; it has been mixed-gender since Vancouver 2010, and the IPC renamed it Para ice hockey on 30 November 2016 (Wikipedia, n.d.-b). Among the sport's icons is the American Rico Roman, a three-time Paralympic gold medallist who also served in the US Army, alongside fellow American Josh Sweeney, both retired from the international game (Wikipedia, n.d.-b). Declan Farmer, with five Paralympic golds between 2014 and 2026 for the United States, is another defining figure of the modern era (Wikipedia, n.d.-a).
-
 ## Sources
 
 - IPC. (n.d.-a). *Milano Cortina 2026 Paralympic Winter Games — sledge hockey at PalaItalia Milan, 7–15 March 2026; World Para Ice Hockey Championships*. Retrieved November 23, 2026, from https://www.paralympic.org/ice-hockey

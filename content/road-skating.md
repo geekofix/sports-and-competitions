@@ -19,7 +19,6 @@ Inline road racing began in the 1980s with the first inline marathons; the Berli
 ![Inline skater at km 18 of the Linz Marathon](https://commons.wikimedia.org/wiki/Special:Redirect/file/Linz_Marathon_Inlineskating_Jakob_Ulreich_km_18.JPG?width=640)
 
 *Figure: Ailura. (2012-04-22 09:04:29). Inline skater at km 18 of the Linz Marathon [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Linz_Marathon_Inlineskating_Jakob_Ulreich_km_18.JPG*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Inline skating road racing — Berlin Marathon history, World Inline Cup, Linz marathon, world records sub-1:03*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Inline_speed_skating

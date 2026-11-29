@@ -15,7 +15,6 @@ Competitive rowing races are staged over the standard 2,000 m course in straight
 ## History
 
 Organized rowing began in 18th-century England with the Doggett's Coat and Badge race (from 1715), and the first university boat race, Oxford–Cambridge, was held in 1829 (Wikipedia, n.d.-a). FISA was founded in 1892 to standardize rules and distances, the European Championships began in 1893, and the World Rowing Championships have been held annually since 1962 (Wikipedia, n.d.-a). Icons of the sport include the USA's John B. Kelly Sr. (1920 Olympic single-sculls champion and father of Grace Kelly), Britain's Sir Steve Redgrave, the only rower to win five Olympic gold medals (1984–2000), the Czech Ondřej Synek and New Zealand's Māhe Drysdale, and on the women's side Romania's Elisabeta Lipă, who won five Olympic golds between 1984 and 2004, Germany's Kathrin Boron and Australia's Kim Crow (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Rowing (sport) — oars in rowlocks vs paddles, Doggett's Coat and Badge 1715, Oxford–Cambridge 1829, FISA 1892, Olympics 1900 men and 1976 women, World Championships since 1962, boat classes 1x/2-/2x/4-/4x/4+/8+, sweep vs sculling, lightweight limits, head races; icons Kelly, Redgrave, Synek, Drysdale, Lipă, Boron, Crow*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Rowing_(sport)

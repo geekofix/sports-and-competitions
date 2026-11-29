@@ -21,7 +21,6 @@ Archery has been central to Mongol life for millennia — the earliest surviving
 ![Mongolian archers at the Naadam festival, 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mongolia_Naadam_Archers.JPG?width=420)
 
 *Figure: Taylor Weidman/The Vanishing Cultures Project. (2012-07-04). Mongolian archers at the Naadam festival, 2012 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Mongolia_Naadam_Archers.JPG*
-
 ## Sources
 
 - Atarn. (n.d.). The Naadam archery competition. Retrieved November 26, 2026, from https://www.atarn.org/mongolian/mn_nat_arch/messenger.htm

@@ -15,7 +15,6 @@ Competitive Rocket League is played 3v3 on the standardized Soccar pitch, with 5
 ## History
 
 Psyonix, founded in 2000 by Dave Hagewood, released its first game, Supersonic Acrobatic Rocket-Powered Battle-Cars, in 2008, and Rocket League — its sequel combining car football with rocket boost — followed on 9 July 2015 and became one of the most successful esports titles, passing 40 million players by 2018 (Psyonix, n.d.; Wikipedia, n.d.-b). The RLCS launched in 2016 with season 1 won by iBUYPOWER Cosmic, and the world championship roll of honor is headed by legendary players: Kaydop, a four-time world champion (2018, 2021, 2022, 2024), Fairy Peak!, the 2019 world champion, M0nkey M00n and Turbo (Wikipedia, n.d.-b). The 2025 world championship at LDLC Arena in Lyon on 14 September 2025 was won by NRG — At0mic, Daniel and BeastMode — who beat Team Falcons 4–1, while Karmine Corp, with Vatira, Atow and Juicy, dominated the 2026 season's early majors before Falcons' Fort Worth triumph (Wikipedia, n.d.-a; Wikipedia, n.d.-b).
-
 ## Sources
 
 - BLAST. (n.d.). *RLCS — Rocket League Championship Series organized by BLAST; formats 3v3/2v2/1v1; minimum age 15; women's circuits alongside the open event*. Retrieved November 23, 2026, from https://www.blast.tv/

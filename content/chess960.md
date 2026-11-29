@@ -17,7 +17,6 @@ Fischer proposed the variant in 1996 in Buenos Aires; it is also called Fischera
 ![FIDE World Fischer Random Chess Championship 2019 — Carlsen vs Caruana](https://commons.wikimedia.org/wiki/Special:Redirect/file/FIDE_World_FR_Chess_Championship_2019_-_Carlsen_v_Caruana.jpg?width=420)
 
 *Figure: Lennart Ootes. (2019-10-29). FIDE World Fischer Random Chess Championship 2019 — Carlsen vs Caruana [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:FIDE_World_FR_Chess_Championship_2019_-_Carlsen_v_Caruana.jpg*
-
 ## Sources
 - FIDE.. (n.d.). Chess960 / Fischer random chess rules. Retrieved November 26, 2026, from https://www.fide.com
 - Wikipedia.. (n.d.-a). Chess960. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chess960

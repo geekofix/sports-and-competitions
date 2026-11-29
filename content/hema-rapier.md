@@ -15,7 +15,6 @@ HEMA rapier is fenced with blunted steel rapiers or smallswords (flexible thrust
 ## History
 
 The rapier evolved in the 16th century from the civilian sidearm of the Renaissance into a thrusting weapon optimized for the duel; the Spanish school of destreza, founded by Gerard Thibault d'Anvers and systematized by Pacheco de Narváez and later Salvator Fabris, dominated theory, while the Italian masters Agrippa and Capo Ferro (both 1553) and Saviolo (1595) codified the rapier in print, and the English masters Silver and Swetnam contributed in the early 17th century (Wikipedia, n.d.-a, n.d.-b). By about 1715 the rapier gave way to the smallsword in fashionable civilian use, and fencing masters turned to the épée and foil of sport fencing; the rapier remained in use by the Pontifical Swiss Guard, which still trains with it today (Wikipedia, n.d.-c). The modern HEMA revival of rapier and smallsword began in the 1990s and 2000s alongside the longsword revival, and today rapier is fenced competitively at dedicated brackets of Swordfish, Longpoint, SoCal Swordfight and other major HEMA events (Wikipedia, n.d.-b).
-
 ## Sources
 
 - HEMA Alliance. (n.d.). *Rapier and smallsword — weapons, protection and tournament rulesets*. Retrieved November 22, 2026, from https://www.hemaalliance.com/

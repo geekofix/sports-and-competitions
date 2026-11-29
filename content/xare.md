@@ -13,7 +13,6 @@ Xare is played in a trinquet about 28.5 m long, whose left wall and sloping roof
 ## History
 
 Basque pelota consolidated in the 19th century in the Basque Country and spread to Argentina, Uruguay and the United States, where it was an Olympic demonstration sport at Paris 1924 and Barcelona 1992 (Wikipedia, n.d.). The International Federation of Basque Pelota was founded on 19 May 1929 in Buenos Aires by delegates from the Basque Country, Argentina, Uruguay and France, with its headquarters in Pamplona (International Federation of Basque Pelota, n.d.). The Basque Pelota World Championships have been held since 1952 and World Cup editions ran from 1995 to 2021, with xare among the trinquet disciplines alongside frontenis and rubber pelota (Wikipedia, n.d.). The wooden ring of the xare is one of the most distinctive pieces of sporting equipment in the pelota family, and the discipline remains a living part of Basque sporting heritage.
-
 ## Sources
 
 - International Federation of Basque Pelota. (n.d.). *FIPV — founded 19 May 1929 in Buenos Aires, seat in Pamplona; four modalities and fourteen disciplines across 30, 36 and 54 m frontons and the trinquet; xare as a trinquet discipline*. Retrieved November 23, 2026, from https://www.fipv.net

@@ -18,8 +18,6 @@ The field is a rectangle of 70 × 36 m, and each team has six players on the fie
 ## History
 
 World Lacrosse's General Assembly began developing sixes in 2018 through the Blue Skies Working Group chaired by vice-president Steve Stenersen; the rules were approved on 15 November 2020 and the format announced on 18 May 2021 (Wikipedia, n.d.). Its first major international showcase was the 2022 World Games in Birmingham, Alabama, where the United States won men's gold and Japan took bronze; the 2025 World Games in Chengdu added a women's tournament (China eighth), and the IOC's approval on 16 October 2023 put sixes on the LA28 programme with six teams per gender (Wikipedia, n.d.; Olympics, n.d.). Continental qualification for 2027 and LA28 ran through 2026 — Europe in Salou (Israel and Great Britain won the women's and men's titles), Pan-America in Oshawa (United States won both), Asia-Pacific on the Sunshine Coast and Africa in Johannesburg — and the 2027 World Lacrosse Sixes Championships in Colorado Springs, 4–10 October 2027, will decide the Olympic berths (Wikipedia, n.d.; LA28, n.d.).
-
-
 ## Sources
 
 - LA28. (n.d.). *Lacrosse at the Los Angeles 2028 Olympic Games — sixes format, 6 men's and 6 women's teams; qualification via 2027 World Lacrosse Sixes Championships (top four per gender plus host), Colorado Springs, 4–10 October 2027*. Retrieved November 23, 2026, from https://la28.org/

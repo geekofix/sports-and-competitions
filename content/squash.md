@@ -15,7 +15,6 @@ The court measures 9.75 m long by 6.4 m wide, with a front wall out line 4.57 m 
 ## History
 
 Squash developed in the early 19th century at Harrow School in England, where boys hit a ball against the walls of confined courtyards, and the first dedicated squash courts were built at Harrow in 1864; the International Squash Rackets Federation was founded in 1947 and is today the World Squash Federation (Wikipedia, n.d.-a). Icons of the sport now retired include Pakistan's Jahangir Khan, who won six world titles and ten British Open titles and went 555 competitive matches unbeaten between 1981 and 1986; his compatriot Jansher Khan, eight-time world champion; New Zealand's Susan Devoy, who dominated the women's game in the 1980s; Australia's Heather McKay, unbeaten in international competition from 1962 to 1981 with 16 British Open titles; and Malaysia's Nicol David, eight-time world champion between 2005 and 2014 who retired in 2019 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - PSA World Tour. (n.d.). *PSA World Tour — rankings, tournaments, world championships and year-end finals; best-of-five format*. Retrieved November 23, 2026, from https://www.psasquashtour.com/

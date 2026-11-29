@@ -15,7 +15,6 @@ Snooker Plus follows the standard WPBSA rules of snooker — same table, same 15
 ## History
 
 Snooker Plus was devised by Joe Davis — the 15-time world champion who had dominated the game from 1927 to 1946 — and publicly introduced on 26 October 1959 in an effort to raise scoring and excitement (Wikipedia, n.d.-b). The News of the World newspaper sponsored the only tournament in the format, held at Burroughes Hall in London in October–November 1959 as a round robin of 25-frame matches; Joe Davis won the event, Fred Davis finished second and John Pulman third (Wikipedia, n.d.-b). Despite the champion's backing, the format failed to catch on with players or audiences and was never revived; Joe Davis remains the only Snooker Plus tournament winner in history (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Joe Davis — 15 world titles 1927–1946, creator of Snooker Plus*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Joe_Davis_(snooker_player)

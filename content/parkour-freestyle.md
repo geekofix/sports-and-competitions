@@ -15,7 +15,6 @@ In a freestyle competition under the FIG Parkour World Cup and World Championshi
 ## History
 
 Freestyle grew out of the same Parisian roots as parkour in the late 1980s and 1990s, when the founding Yamakasi group in Lisses — including David Belle, Sébastien Foucan and Charles Perrière — trained together and some members emphasized acrobatic, expressive movement over pure efficiency (Wikipedia, n.d.-a). Foucan later coined the term "freerunning" in the 2003 BBC documentary Jump London, and the style spread worldwide through films, commercials and early internet videos, with Foucan appearing in Madonna's 2006 "Jump" music video (Wikipedia, n.d.-a). When the FIG formalized competitive parkour in 2017, it defined two disciplines — speedrun and freestyle — and freestyle became a medal event at the FIG Parkour World Cup from 2018 and at the 2022 World Games in Birmingham, where the first world-level medals in the discipline were awarded (International Gymnastics Federation, n.d.). The World Freerunning & Parkour Federation, founded earlier by the freerunning community, continues to document the style's history and organize community events (World Freerunning & Parkour Federation, n.d.).
-
 ## Sources
 
 - International Gymnastics Federation. (n.d.). *Parkour — freestyle discipline, World Cup and World Championships rules*. Retrieved November 22, 2026, from https://www.gymnastics.sport/

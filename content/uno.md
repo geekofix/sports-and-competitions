@@ -17,7 +17,6 @@ Invented by Merle Robbins in 1971 (the name from Spanish 'one', (after the Spani
 ![A Uno deck](https://commons.wikimedia.org/wiki/Special:Redirect/file/Baraja_de_UNO.JPG?width=420)
 
 *Figure: Unknown author. (2005-06-09). A Uno deck [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Baraja_de_UNO.JPG*
-
 ## Sources
 - Mattel.. (n.d.). Uno rules. Retrieved November 26, 2026, from https://www.mattel.com
 - Wikipedia.. (n.d.-a). Uno. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Uno

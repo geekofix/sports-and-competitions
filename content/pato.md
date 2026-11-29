@@ -15,7 +15,6 @@ The modern game is played on a rectangular grass pitch about 80 to 220 m long an
 ## History
 
 Pato originated in the 17th century on the Argentine pampas, where gauchos fought over a basket containing a live duck, trying to carry it to their own estancia; the earliest documented accounts date to around 1610, and the naturalist Félix de Azara described a game in Buenos Aires in the 1790s (Wikipedia, n.d.-a). The game's violence, including deaths from trampling and knife fights, led to repeated bans: a Catholic priest denied Christian burial to players killed in 1796, and the government prohibited the game in 1822 (Traditional Sports, n.d.). In 1937 Alberto de Castillo Posse revived it with rules modeled on polo, designed the modern saddle and the six-handled ball, and the ban was repealed in 1938. The Argentine Pato Federation was founded in 1941 and the first Abierto Argentino de Pato was played the same year, won by Los Corrales. President Juan Perón declared pato the national sport by decree 17468 of 16 September 1953 (Wikipedia, n.d.-a). The Campo de Argentina del Pato near Buenos Aires hosts the top championships, and in 2006 the Argentine federation agreed with the International Horseball Federation to adapt horseball rules to pato regulations for international play (World Ethnosport Organization, n.d.).
-
 ## Sources
 
 - Federación Argentina de Pato. (n.d.). *Reglamento oficial del pato deportivo y campeonato femenino*. Retrieved November 22, 2026, from https://www.pato.org.ar/

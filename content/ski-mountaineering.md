@@ -15,7 +15,6 @@ The ISMF governs the sport worldwide and sanctions the World Cup, World Champion
 ## History
 
 Competitive ski mountaineering grew out of military mountain skiing in the Alps in the 1920s and 1930s, with early races such as the Trofeo Mezzalama, first held in 1933 across the Italian Alps, and the Patrouille des Glaciers, first run in 1943 (Wikipedia, n.d.-b). The International Ski Mountaineering Federation (ISMF) was founded in 1991 and has organized the World Championships since the early 1990s; the sport appeared as a demonstration discipline at the Albertville 1992 Winter Olympics before its full Olympic debut at Milano Cortina 2026 (Wikipedia, n.d.-b). France's Pierre Gignoux and Switzerland's Jean-Daniel Masserey dominated the 1990s, while Italy's Martina Valmassoi and France's Laëtitia Roux — six individual world titles between 2015 and 2021 before retiring — defined the modern women's era (Wikipedia, n.d.-b). The 2026 Olympic premiere in Bormio marked the culmination of three decades of ISMF development (Wikipedia, n.d.-a).
-
 ## Sources
 
 - ISMF. (n.d.-a). *ISMF World Cup 2025–26 (20th season), 2025 World Championships Morgins and Olympic programme Milano Cortina 2026*. Retrieved November 23, 2026, from https://www.ismf-skimo.org/

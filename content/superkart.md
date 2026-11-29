@@ -15,7 +15,6 @@ The premier class, 250 cc International (formerly Formula E), uses a 250 cc two-
 ## History
 
 Superkart was born in 1970s Britain, when enthusiasts fitted 250 cc motorcycle engines and gearboxes into kart chassis; the CIK (now CIK-FIA) created a world championship that ran until 1995, and the European Superkart Championship followed (Wikipedia, n.d.). British and European drivers dominated the early decades, and the class became famous for its extreme speed on long straights — the lap records at circuits like Laguna Seca still stand from the superkart era (Wikipedia, n.d.).
-
 ## Sources
 
 - FIA Karting. (n.d.). *CIK-FIA — superkart classes 250 cc International (min weight 218 kg incl. driver), 125 cc gearbox, 80 cc; European Superkart Championship (250 cc) and Superkart Single-Cylinder Cup; circuits ≥1500 m; women drivers eligible*. Retrieved November 23, 2026, from https://www.fiakarting.com/

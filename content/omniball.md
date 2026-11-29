@@ -19,7 +19,6 @@ Omniball was developed in Germany in the early 2010s as a school and club sport 
 ![Trampoline hall activity — the Omniball playing surface](https://commons.wikimedia.org/wiki/Special:Redirect/file/Vakantieactiviteiten_voor_de_jeugd_in_Amsterdamse_Rai,_trampoline-springen,_Bestanddeelnr_928-7019.jpg?width=640)
 
 *Figure: Rob Bogaerts / Anefo. (1976-07-20). Trampoline hall activity — the Omniball playing surface [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/Vakantieactiviteiten_voor_de_jeugd_in_Amsterdamse_Rai,_trampoline-springen,_Bestanddeelnr_928-7019.jpg*
-
 ## Sources
 
 - Omniball. (n.d.) *Omniball — official rules*. Retrieved November 27, 2026, from https://www.omniball.de/

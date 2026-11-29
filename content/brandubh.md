@@ -17,7 +17,6 @@ Brandubh is described in medieval Irish literature (e.g. the 12th–14th century
 ![Amber gaming pieces from the Kuddby boat burial](https://commons.wikimedia.org/wiki/Special:Redirect/file/Aska_in_Kuddby%2C_amber_gaming_pieces_from_a_9th_century_AD_boat_burial.jpg?width=420)
 
 *Figure: Mrund. (2005-09-01). Amber gaming pieces from the Kuddby boat burial [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Aska_in_Kuddby,_amber_gaming_pieces_from_a_9th_century_AD_boat_burial.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Brandubh. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Brandubh
 - Wikipedia.. (n.d.-b). Brandubh. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Brandubh

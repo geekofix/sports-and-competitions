@@ -17,7 +17,6 @@ Under the FIS freestyle slopestyle rules, the course is about 450–700 m long w
 ## History
 
 Slopestyle emerged from the new-school freestyle movement of the late 1990s–2000s, combining street-style rail tricks with big-kick jumps, and joined the Olympic program at Sochi 2014, won by the USA's Sage Kotsenburg and Canada's Dara Howell (Wikipedia, n.d.-a). Norway's Øystein Bråten took the men's title at PyeongChang 2018 and the USA's Alex Hall at Beijing 2022; Canada's Mark McMorris and the USA's Devin Logan are among the discipline's best-known names, with Norway's Johanne Killi and Switzerland's Sarah Höfflin (2018 Olympic champion) leading the women's era (Wikipedia, n.d.-a). Birk Ruud's 2026 Olympic victory in Livigno added to his 2022 Olympic bronze, and Mathilde Gremaud followed her 2022 Olympic silver with the 2026 gold (Wikipedia, n.d.-a; Olympics, n.d.).
-
 ## Sources
 
 - FIS. (n.d.-a). *2025–26 FIS Freestyle Ski World Cup — slopestyle calendar, results and Crystal Globes*. Retrieved November 22, 2026, from https://www.fis.ski/discipline/freestyle-skiing

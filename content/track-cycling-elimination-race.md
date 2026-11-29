@@ -15,7 +15,6 @@ All riders start together after a neutralized lap; on a standard 250 m track the
 ## History
 
 The elimination format descends from the "devil" races of the great indoor six-day meetings of the 1920s and 1930s, where the last rider each lap was eliminated; it entered the omnium at the 2010 UCI Track Cycling World Championships and the Olympic programme with the omnium at London 2012, and was added as a standalone Olympic event for women and men at Paris 2024 (Wikipedia, n.d.). New Zealand's Campbell Stewart (b. 1995), a long-time omnium and elimination specialist, retired in 2025 after taking silver in the world final in Santiago — the "perfect retirement gift" for Elia Viviani, who won his third elimination world title in four years there (Wikipedia, n.d.). Ireland's Lara Gillespie won the women's world title at the same 2025 championships in Santiago, 22–26 October 2025, the first Irish rider to do so (Wikipedia, n.d.).
-
 ## Sources
 
 - Olympics. (n.d.). *Olympics — track cycling programme; elimination race as a standalone Olympic event for women and men since Paris 2024 and part of the omnium since London 2012*. Retrieved November 23, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling-track

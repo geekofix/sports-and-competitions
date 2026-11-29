@@ -17,7 +17,6 @@ Banqi derives from xiangqi and is played throughout China (played in Temple of H
 ![Banqi players at Temple of Heaven Park, Beijing](https://commons.wikimedia.org/wiki/Special:Redirect/file/Banqi_players_at_Temple_of_Heaven_Park.jpg?width=420)
 
 *Figure: Daniel Case. (2014-03-31). Banqi players at Temple of Heaven Park, Beijing [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Banqi_players_at_Temple_of_Heaven_Park.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Banqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Banqi
 - Wikipedia.. (n.d.-b). Banqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Banqi

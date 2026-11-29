@@ -15,7 +15,6 @@ A session in the zurkhaneh is led by the morshed, who beats the zarb (clay goble
 ## History
 
 The zurkhaneh tradition fuses pre-Islamic Persian warrior training with the pahlavani code of chivalry and later Sufi spirituality; the 13th-century pahlevan and poet Pouria-ye Vali is regarded as the founder who structured the modern zurkhaneh, and the gyms flourished in their present form during the Safavid and Qajar eras (Wikipedia, n.d.). UNESCO inscribed the pahlevani and zurkhaneh rituals on the intangible heritage list on November 16, 2010, and the International Zurkhaneh Sports and Koshti Pahlavani Federation — established on October 10, 2004 and today counting 72 member countries — runs the world zurkhaneh championships and works to standardize koshti pahlavani rules internationally (International Zurkhaneh Sports Federation, n.d.; UNESCO, n.d.).
-
 ## Sources
 
 - International Zurkhaneh Sports Federation. (n.d.). *IZSF — founded October 10, 2004, with 72 member countries; world governing body for zurkhaneh sports and koshti pahlavani; organizes world championships and standardizes rules*. Retrieved November 23, 2026, from https://www.izsf.net/en/

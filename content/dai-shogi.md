@@ -17,7 +17,6 @@ Dai shogi was the prestige variant of the Muromachi and early Edo periods; the 1
 ![1904 woodblock print of a dai shogi game](https://commons.wikimedia.org/wiki/Special:Redirect/file/A_Russian_civilian_gets_upset_during_a_game_of_dai_shogi%2C_while_his_Japanese_opponent_appears_confident_of_victory_LCCN2009630498.jpg?width=420)
 
 *Figure: Kobayashi Kiyochika. (1904). 1904 woodblock print of a dai shogi game [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:A_Russian_civilian_gets_upset_during_a_game_of_dai_shogi,_while_his_Japanese_opponent_appears_confident_of_victory_LCCN2009630498.jpg*
-
 ## Sources
 - Kobayashi Kiyochika. (1904). Dai shogi woodblock print. Public domain via Library of Congress.
 - Wikipedia.. (n.d.-a). Dai shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dai_sh%C5%8Dgi

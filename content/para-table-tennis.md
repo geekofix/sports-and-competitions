@@ -29,7 +29,6 @@ Para table tennis follows the standard ITTF rules with a few adaptations, mainly
 ## History
 
 Table tennis for athletes with disabilities dates back to the 1950s in Britain, where Stoke Mandeville Hospital used the game in rehabilitation; it entered the first Paralympic Games in Rome in 1960 (International Paralympic Committee, n.d.). The International Paralympic Committee governed the sport until 2007, when the ITTF took over para table tennis as the first international federation to govern both able-bodied and para disciplines (Wikipedia, n.d.-d). The roots of the sport go back to Sir Ludwig Guttmann's Stoke Mandeville Games of 1948, which grew into the first Paralympic Games in Rome 1960 — table tennis has been on the Paralympic program ever since, making it one of the founding sports of the Paralympic movement (International Paralympic Committee, n.d.). The World Para Table Tennis Championships run on the ITTF calendar alongside the able-bodied world championships (ITTF, n.d.).
-
 ## Sources
 
 - Comité Paralympique et Sportif Français. (n.d.). *Flora Vautier — paralympienne*. Retrieved November 28, 2026, from https://france-paralympique.fr/paralympiens/flora-vautier/

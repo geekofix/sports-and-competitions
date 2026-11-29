@@ -12,12 +12,11 @@ Under the FIS freestyle competition rules, the dual moguls course mirrors the si
 
 ![Moguls duel at the FIS World Cup finals in Megève 2015](https://commons.wikimedia.org/wiki/Special:Redirect/file/FIS_Moguls_World_Cup_2015_Finals_-_Meg%C3%A8ve_-_20150315_-_Alexandr_Smyshlyaev,_Mikael_Kingsbury_et_Philippe_Marquis.jpg?width=560)
 
-*Figure: Clément Bucco-Lechat. (2015, March 15). FIS Moguls World Cup 2015 Finals - Megève - 20150315 - Alexandr Smyshlyaev, Mikael Kingsbury et Philippe Marquis [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:FIS_Moguls_World_Cup_2015_Finals_-_Megève_-_20150315_-_Alexandr_Smyshlyaev,_Mikael_Kingsbury_et_Philippe_Marquis.jpg*
+*Figure: Clément Bucco-Lechat. (2015, March 15). FIS Moguls World Cup 2015 Finals - Megève - 20150315 - Alexandr Smyshlyaev, Mikael Kingsbury et Philippe Marquis [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:FIS_Moguls_World_Cup_2015_Finals_-_Meg%C3%A8ve_-_20150315_-_Alexandr_Smyshlyaev,_Mikael_Kingsbury_et_Philippe_Marquis.jpg*
 
 ## History
 
 Dual moguls was introduced to the FIS Freestyle Ski World Cup in 2010, when the parallel-course format was added alongside classic moguls, and it reached the Olympic program only at Milano Cortina 2026, where it made its debut with Mikaël Kingsbury's victory (Wikipedia, n.d.-a; Olympics, n.d.). The format's history is intertwined with moguls itself, which became an Olympic medal sport at Albertville 1992: the early icons were France's Edgar Grospiron (1992 Olympic champion), Canada's Jean-Luc Brassard (1994) and the USA's Jonny Moseley, whose 1998 Nagano victory with an innovative grab changed the sport, and on the women's side the USA's Donna Weinbrecht (1992) and Canada's Jenn Heil, who won Olympic silver in 2010 in the same Games where dual moguls debuted at World Cup level (Wikipedia, n.d.-a). Kingsbury, with more than 80 World Cup wins and the 2026 dual moguls Olympic title, is the discipline's record holder (FIS, n.d.-a).
-
 ## Sources
 
 - FIS. (n.d.-a). *2025–26 FIS Freestyle Ski World Cup — dual moguls calendar, results and Crystal Globes*. Retrieved November 22, 2026, from https://www.fis.ski/discipline/freestyle-skiing
@@ -27,7 +26,7 @@ Dual moguls was introduced to the FIS Freestyle Ski World Cup in 2010, when the 
 
 ### Figure Index
 
-- Clément Bucco-Lechat. (2015, March 15). *FIS Moguls World Cup 2015 Finals - Megève - 20150315 - Alexandr Smyshlyaev, Mikael Kingsbury et Philippe Marquis* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:FIS_Moguls_World_Cup_2015_Finals_-_Megève_-_20150315_-_Alexandr_Smyshlyaev,_Mikael_Kingsbury_et_Philippe_Marquis.jpg (CC BY-SA 3.0)
+- Clément Bucco-Lechat. (2015, March 15). *FIS Moguls World Cup 2015 Finals - Megève - 20150315 - Alexandr Smyshlyaev, Mikael Kingsbury et Philippe Marquis* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:FIS_Moguls_World_Cup_2015_Finals_-_Meg%C3%A8ve_-_20150315_-_Alexandr_Smyshlyaev,_Mikael_Kingsbury_et_Philippe_Marquis.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

@@ -12,7 +12,7 @@ Among the 2026 world champions, the women lead: Marlen Reusser of Switzerland (p
 
 ## Rules
 
-Under UCI road regulations, time trial riders start at intervals of one to two minutes in reverse order of ranking; drafting or slipstreaming behind another rider is forbidden — a rider being overtaken must move aside and may not follow the overtaking rider (UCI, n.d.-c). Equipment is regulated: the bicycle must weigh at least 6.8 kg, aerodynamic handlebar extensions (triathlon/aero bars) and disc or full-disc wheels are permitted, and a helmet is mandatory (UCI, n.d.-c; Wikipedia, n.d.-a).
+Under UCI road regulations, time trial riders start at intervals of one to two minutes in reverse order of ranking; drafting or slipstreaming behind another rider is forbidden — a rider being overtaken must move aside and may not follow the overtaking rider (Union Cycliste Internationale [UCI], n.d.-c). Equipment is regulated: the bicycle must weigh at least 6.8 kg, aerodynamic handlebar extensions (triathlon/aero bars) and disc or full-disc wheels are permitted, and a helmet is mandatory (UCI, n.d.-c; Wikipedia, n.d.-a).
 
 Distances at the World Championships and Olympics are around 40–50 km for elite men and women (39.2 km at Montreal 2026 for both), shorter for under-23 and junior categories; timing is electronic to the thousandth of a second, and the start order and course are fixed by the organizer; men and women race on the same or parallel courses in separate classifications, and team time trials also exist at the World Championships (UCI, n.d.-c; Wikipedia, n.d.-a, n.d.-b).
 
@@ -25,7 +25,6 @@ Spain's Miguel Induráin, pictured during the 1993 Tour de France, is the discip
 ![Miguel Induráin of Spain, five-time Tour de France winner and 1996 Olympic time trial champion, at the 1993 Tour de France](https://commons.wikimedia.org/wiki/Special:Redirect/file/Miguel_Indur%C3%A1in_Tour_de_France_1993.jpg?width=420)
 
 *Figure: Eric HOUDAS. (2021, November 6). Miguel Induráin of Spain, five-time Tour de France winner and 1996 Olympic time trial champion, at the 1993 Tour de France [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Miguel_Indur%C3%A1in_Tour_de_France_1993.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Cycling at the Paris 2024 Olympic Games — results by discipline (road, track, BMX, mountain bike)*. Retrieved November 25, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling

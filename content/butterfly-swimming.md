@@ -23,7 +23,6 @@ The butterfly stroke developed in the 1930s when swimmers and coaches — notabl
 ![Michael Phelps of the USA winning his eighth gold medal at the Beijing 2008 Olympics, including the 100 m butterfly world record of 49.45 s (Rio 2016)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Michael_Phelps_wins_8th_gold_medal.jpg?width=520)
 
 *Figure: Bryan Allison. (2008, August 17). Michael Phelps of the USA winning his eighth gold medal at the Beijing 2008 Olympics, including the 100 m butterfly world record of 49.45 s (Rio 2016) [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Michael_Phelps_wins_8th_gold_medal.jpg*
-
 ## Sources
 
 - BBC Sport. (2025, July 27). *World Aquatics Championships: Summer McIntosh wins fourth gold as Leon Marchand lands medley double*. Retrieved November 25, 2026, from https://www.bbc.com/sport/swimming/articles/ckgynk5pe4ro

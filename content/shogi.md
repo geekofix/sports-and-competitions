@@ -17,7 +17,6 @@ The board has 81 squares and each player starts with 20 pieces — king, rook, b
 ## History
 
 Shogi descended from the Chinese game xiangqi, which reached Japan via Korea between the 6th and 8th centuries, and by the 16th century the modern hon-shogi with piece drops was established in Japan (Wikipedia, n.d.-a). The Meijin title system began in 1937, and its first holder was Yoshio Kimura (1905–1986), who won the title eight times, became a Lifetime Meijin and served as the first president of the Japan Shogi Association in 1947–48 (Wikipedia, n.d.-d). Yoshiharu Habu (born 1970) became the first player in history to hold all seven titles simultaneously in 1996, set the all-time record of 81 major titles in 2012, and received Japan's People's Honour Award in 2018 before retiring from professional play in 2022 (Wikipedia, n.d.-d).
-
 ## Sources
 
 - JSA. (n.d.). *Japan Shogi Association — rules of shogi, promotion and drops, eight major titles, women's professional system, rankings*. Retrieved November 23, 2026, from https://www.shogi.or.jp/

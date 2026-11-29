@@ -19,7 +19,6 @@ Legal hit zones run from the neck down to the hips — never the head, and never
 The film *The Salute of the Jugger* (1989), starring Rutger Hauer, depicted the game in a post-apocalyptic setting, and the first documented real match took place in the summer of 1993 at a live-action role-play event in Heidelberg, Germany (Wikipedia, n.d.-a). The first tournament outside role-play was held in Hamburg in 1995, the first German championship in Berlin in 1998, and the German Jugger League (GJL) was founded in 2003 (Wikipedia, n.d.-a).
 
 The first international tournament took place in Hamburg on 20 May 2007, when the Irish team Setanta played Northern German teams; the 2008 German Open in Berlin was the first two-continent event, with Australia's Red Backs Brisbane and Ireland's Setanta Dublin joining (Wikipedia, n.d.-a). The 2014 “World Masters” in Villingen-Schwenningen drew 64 teams — the largest jugger tournament to that date — and the 2019 Jugger World Cup was held in Darmstadt (Wikipedia, n.d.-a).
-
 ## Sources
 
 - jugger.org. (n.d.). *Jugger rulebook (German rulebook, English version)*. Retrieved November 28, 2026, from https://www.jugger.org/

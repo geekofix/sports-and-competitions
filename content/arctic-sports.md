@@ -15,7 +15,6 @@ In the two-foot high kick, the athlete jumps with both feet together and kicks a
 ## History
 
 The games descend from the hunting and survival skills of Arctic peoples — jumping, pulling and balancing on ice and snow — and were formalized as competitions in the 20th century: the World Eskimo-Indian Olympics began in Fairbanks in 1961, with women's events added in 1970, and the Arctic Winter Games have included Arctic sports in their program since the first Games in 1970. Lou Lefaive of Alaska, a multiple high-kick world champion, is one of the most iconic athletes of the tradition (AWG, n.d.-b; WEIO, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.-a). *Arctic sports — events and rules*. Retrieved November 21, 2026, from https://arcticwintergames.net/

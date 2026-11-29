@@ -17,7 +17,6 @@ Invented in 1909 in Brooklyn/New York by Elwood T. Baker ; it became a US classi
 ![Navy officers playing gin rummy, Bikini 1947](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mr_J_P_Pflueger%2C_Jr%2C_LT_V_H_Dower_and_CDR_O_H_Marix_playing_a_game_of_gin-rummy%2C_Bikini_Island%2C_1947_%28DONALDSON_177%29.jpeg?width=420)
 
 *Figure: United States Navy. (1947 date ). Navy officers playing gin rummy, Bikini 1947 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Mr_J_P_Pflueger,_Jr,_LT_V_H_Dower_and_CDR_O_H_Marix_playing_a_game_of_gin-rummy,_Bikini_Island,_1947_(DONALDSON_177).jpeg*
-
 ## Sources
 - Pagat.com.. (n.d.). Gin rummy. Retrieved November 26, 2026, from https://www.pagat.com/rummy/ginrummy.html
 - Wikipedia.. (n.d.-a). Gin rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gin_rummy

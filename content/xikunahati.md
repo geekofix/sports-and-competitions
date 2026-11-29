@@ -4,7 +4,7 @@ Xikunahati (jikunahati) is the head-only football of Brazil's indigenous peoples
 
 ![2015 World Indigenous Games in Palmas, Brazil — xikunahati (head-ball) on the programme](https://commons.wikimedia.org/wiki/Special:Redirect/file/I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_%2821724196344%29.jpg?width=560)
 
-*Figure: PNUD Brasil. (2015-10-20). 2015 World Indigenous Games in Palmas, Brazil — xikunahati (head-ball) on the programme [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(21724196344).jpg*
+*Figure: PNUD Brasil. (2015-10-20). 2015 World Indigenous Games in Palmas, Brazil — xikunahati (head-ball) on the programme [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(21724196344).jpg*
 
 ## Rules
 
@@ -13,7 +13,6 @@ Xikunahati is played with football-goal rules adapted to head-only play: two tea
 ## History
 
 Head-ball games exist in several indigenous cultures of the Americas; xikunahati was showcased at the first World Indigenous Games (Palmas, 23 Oct–1 Nov 2015, ~2,000 athletes, 23 countries, 50 ethnic groups), photographed with Paresi players heading the ball. It remains a staple of Brazilian indigenous games and the 2017 Maskwacis (Canada) edition (Wikipedia, n.d.).
-
 ## Sources
 - Cultural Survival. (n.d.). A gathering of nations: first World Indigenous Games 2015 — xikunahity, 100m rustic race, spear toss. Retrieved November 26, 2026, from https://www.culturalsurvival.org/publications/cultural-survival-quarterly/gathering-nations-first-ever-world-indigenous-games-held
 - LifeGate. (2015). World Indigenous Games 2015, Palmas — Paresi head-ball (jikunahati) photo report. Retrieved November 26, 2026, from https://www.lifegate.com/brazil-first-world-indigenous-games-palmas-2015
@@ -21,7 +20,7 @@ Head-ball games exist in several indigenous cultures of the Americas; xikunahati
 
 ### Figure Index
 
-- PNUD Brasil. (2015-10-20). *2015 World Indigenous Games in Palmas, Brazil — xikunahati (head-ball) on the programme* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Indígenas_(21724196344).jpg (CC BY 2.0)
+- PNUD Brasil. (2015-10-20). *2015 World Indigenous Games in Palmas, Brazil — xikunahati (head-ball) on the programme* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:I_Jogos_Mundiais_dos_Povos_Ind%C3%ADgenas_(21724196344).jpg (CC BY 2.0)
 
 ## Important Links
 

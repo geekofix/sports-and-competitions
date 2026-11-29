@@ -15,7 +15,6 @@ Wallyball is played on a standard racquetball court 40 ft (12 m) long, 20 ft (6 
 ## History
 
 Joe Garcia devised wallyball at the Calabasas Racquetball Club in 1979 while looking for games to fill court time, experimenting with a volleyball on an empty court; by the end of 1979 he had formalized the rules, registered the name and started Wallyball Inc., and equipment makers (AMF Voit, with the "Official Wallyball" in 1981) followed (Wikipedia, n.d.; Wallyball Information Network, n.d.). The American Wallyball Association was formed in 1979 and has organized US championships for men's, women's and coed teams; the world's first official Wallyball Championships were sanctioned December 5–7, 1980, at the Rollout Racquetball Club in Northridge, California, with an exhibition match featuring basketball legend Wilt Chamberlain (Wikipedia, n.d.). Rally scoring was officially adopted in 1989, and in 2000 Steve Fuhrman codified ball-handling guidelines with USA Volleyball (Wikipedia, n.d.). A related Kansas game, Deckerball (created by a teacher and student Mark Decker), is considered a predecessor (Wallyball Information Network, n.d.).
-
 ## Sources
 
 - Rules of Sport. (n.d.). *Wallyball rules — racquetball court 40 × 20 ft with a 3-ft net; ball 25–27 in circumference; walls legal on the serving side*. Retrieved November 23, 2026, from https://www.rulesofsport.com/sports/wallyball.html

@@ -16,8 +16,6 @@ In timed napping contests such as Tokyo's Matt Race, competitors lie on mattress
 ## History
 
 Napping competitions have been held in Spain since the 2010s as part of Madrid's siesta culture — the "Dormilón" championship stages public napping sessions in the capital — and Chinese "lie-flat" endurance contests became popular in the 2010s and 2020s, with the Baotou 2024 event won after 33 hours 35 minutes (Wikipedia, n.d.). The concept reached mainstream international media on 5 October 2026 with the Koala "Matt Race" in Tokyo, whose 2 million yen prize and roughly 47,000 applicants showed the commercial appeal of organized sleep (The Japan Times, 2026; AFP, 2026). The scientific backdrop is the famous 1964 experiment in which 17-year-old Randy Gardner of San Diego stayed awake for 264.4 hours (11 days) under medical supervision — a Guinness-recognized record that demonstrated the dangers of sleep deprivation and that organizers of sleeping contests now cite as the reason to keep events short and supervised (Guinness World Records, n.d.). Women have taken part in napping and lie-flat contests from the beginning, and the mixed-gender format of the Tokyo event continues that tradition (AFP, 2026).
-
-
 ## Sources
 
 - AFP. (2026). *Ready, set, snooze: Japan holds sleeping championship*. Retrieved November 22, 2026, from https://www.afp.com/en/

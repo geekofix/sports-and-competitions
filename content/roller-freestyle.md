@@ -15,7 +15,6 @@ In park and street, riders get two runs of 40–60 seconds on a course of bowls,
 ## History
 
 Aggressive inline skating grew out of skateboarding culture in the late 1980s and 1990s, when riders began grinding handrails and stairs on inline skates; the X Games added aggressive inlines in 1995, and the discipline flourished at events like the X Games and the ASA/ASA tour before World Skate consolidated it as roller freestyle (Wikipedia, n.d.-a). Freestyle slalom skating developed from the same inline scene, with the IFSA (International Freestyle Skating Association) organizing international slalom competitions from the late 1990s; World Skate now runs the Inline Freestyle and Roller Freestyle commissions with annual world championships and a world ranking (Wikipedia, n.d.-b; World Skate, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Aggressive inline skating — grinds, slides, aerials on rails/stairs/parks/vert, X Games 1995, history of roller freestyle*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Aggressive_inline_skating

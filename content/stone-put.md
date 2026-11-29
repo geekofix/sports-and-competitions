@@ -17,7 +17,6 @@ In the Braemar stone event the 22 lb (10 kg) stone (heavier stones up to about 2
 ## History
 
 Stone putting is one of the oldest Highland games heavies, with roots in the strength contests of the Scottish clans; the Braemar Gathering has staged the event since the 19th century, and the Pleasanton games since 1866 made it a staple of the American Scottish festival scene (Wikipedia, n.d.-a). The Swiss Steinstossen at the Unspunnenfest dates to the 13th century origins of that festival in Interlaken, where throwing the 83.5 kg *Unspunnenstein* was a farmers' strength contest; Germany adopted the 15 kg iron block throw as an athletics event in 1860, and the Toledo German-American Festival has continued the tradition in the US since 1989, with Kevin Marx setting 4.66 m there in 2009 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Stone put — Braemar stone 22 lb standing throw, open stone 16 lb with glide from toe board; three attempts; measurement rules; Pleasanton games since 1866; women's stones 8–12 lb; masters classes*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Stone_put

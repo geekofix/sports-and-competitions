@@ -17,7 +17,6 @@ Lancashire wrestling was the dominant professional style in northern England fro
 ![Edwin Bibby, catch-as-catch-can world champion — 1888 cigarette card](https://commons.wikimedia.org/wiki/Special:Redirect/file/Edwin_Bibby%2C_Catch_as_Catch_Can-_Wrestler%2C_from_World%27s_Champions%2C_Second_Series_%28N43%29_for_Allen_%26_Ginter_Cigarettes_MET_DP839307.jpg?width=420)
 
 *Figure: Lindner, Eddy &amp; Claus / Allen &amp; Ginter. (1888date QS:P571,+1888-00-00T00:00:00Z/9). Edwin Bibby, catch-as-catch-can world champion — 1888 cigarette card [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Edwin_Bibby,_Catch_as_Catch_Can-_Wrestler,_from_World's_Champions,_Second_Series_(N43)_for_Allen_&_Ginter_Cigarettes_MET_DP839307.jpg*
-
 ## Sources
 - Scientific Wrestling. (n.d.). Catch Hold (England) — Lancashire wrestling and catch-as-catch-can history. Retrieved November 26, 2026, from https://www.scientificwrestling.com/public/Catch-HoldEngland.cfm
 - Wikipedia. (n.d.-a). Catch wrestling. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Catch_wrestling

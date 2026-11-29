@@ -15,7 +15,6 @@ Each duel takes place in a marked circle; the attacker whips the rope-launched t
 ## History
 
 Spinning-top duels are documented in the Malay world from the Malacca Sultanate period onward; the giant tops of Terengganu became famous national symbols, and competitive gasing is organized today by the Malaysian Gasing Association with school and festival championships (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Gasing*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Gasing

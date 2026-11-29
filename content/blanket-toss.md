@@ -12,12 +12,11 @@ Blanket toss (nalukataq) is the signature Inuit event: a competitor stands in th
 
 ## Rules
 
-The blanket is made of walrus hide or bearded seal skin with rope loops for handles; 40–50 pullers toss in unison on a count. Judges score balance, height and form; the athlete must land on their feet to keep the score. One-foot/two-foot takeoff variants exist at some games (WEIO, n.d.).
+The blanket is made of walrus hide or bearded seal skin with rope loops for handles; 40–50 pullers toss in unison on a count. Judges score balance, height and form; the athlete must land on their feet to keep the score. One-foot/two-foot takeoff variants exist at some games (World Eskimo Indian Olympics [WEIO], n.d.).
 
 ## History
 
 Nalukataq originated in the whaling celebration after a successful hunt — the crew was tossed to spot whales and to celebrate, throwing candy to the crowd. It became a formal competition at the first Arctic Winter Games medal programme in 1974 and at WEIO from 1961 (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

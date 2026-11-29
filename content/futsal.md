@@ -15,7 +15,6 @@ Under the FIFA Futsal Laws of the Game 2025/26, a match is played on a rectangul
 ## History
 
 Futsal traces its organized origins to 1930 in Montevideo, Uruguay, where Juan Carlos Ceriani devised the indoor five-a-side game for the YMCA, taking the court size from basketball and rules from football, handball, basketball and water polo; the first written rules were produced in Brazil in the 1950s, and the Federação Internacional de Futsal (FIFUSA, founded 1971 in São Paulo) organized the first Futsal World Championship in 1982, also in São Paulo (Wikipedia, n.d.-a). When FIFA took over the international game in 1989, it held the first FIFA Futsal World Championship in the Netherlands, won by Brazil, and the sport has since been dominated by Brazil, Spain and Portugal — Brazil won the 2024 World Cup in Uzbekistan, and in 2025 the Philippines hosted the first FIFA Futsal Women's World Cup, won by Brazil over Portugal 3–0 (FIFA, n.d.-b; Wikipedia, n.d.-c). In Europe, UEFA has run the European Championship since 1996 (six teams), expanded to 16 teams in 2022, and the 2026 edition in the Baltics and Slovenia ended with Spain's 5–3 final win over Portugal in Ljubljana (UEFA, n.d.-a; Wikipedia, n.d.-b). Futsal was a demonstration sport at the 2018 Youth Olympics and a medal sport at the Chengdu 2025 World Games (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIFA. (n.d.-a). *Futsal Laws of the Game 2025/26*. Retrieved November 22, 2026, from https://www.fifa.com/tournaments/futsalworldcup

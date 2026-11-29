@@ -19,7 +19,6 @@ Downhill inline skating began in the 1990s in the Alps and the US (California ca
 ![Downhill inline skater racing (Inlinedownhill)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Inlinedownhill.JPG?width=640)
 
 *Figure: AREA78. (2004-07-30). Downhill inline skater racing (Inlinedownhill) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Inlinedownhill.JPG*
-
 ## Sources
 
 - IGSA. (n.d.) *IGSA downhill skating — World Cup, safety rules (leather suit, full-face helmet), categories*. Retrieved November 27, 2026, from https://www.igsa.org/

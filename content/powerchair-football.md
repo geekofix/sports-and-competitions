@@ -15,7 +15,6 @@ Matches are played between two teams of four players, including the goalkeeper, 
 ## History
 
 Powerchair football was first played in France in the 1970s by teachers who wanted students with physical disabilities to play football; a league system with three divisions and 30 teams developed there, while Canada devised a similar game called power soccer independently, which spread to Japan (Wikipedia, n.d.). In January 2005, 24 representatives from seven nations met in Le Chesnay, France, to form the International Powerchair Football Association, and in July 2006 delegates in Atlanta finalized a constitution and renamed the body FIPFA (FIPFA, n.d.). The first FIPFA World Cup was held in Tokyo in 2007, won by the United States over France on penalties; the USA won again in Paris 2011, France won in Kissimmee 2017 and Sydney 2023, and the 2026 edition in Buenos Aires made it France's third title (Wikipedia, n.d.).
-
 ## Sources
 
 - FIPFA. (n.d.). *Fédération Internationale de Powerchair Football Association — rules of play, 4v4 on basketball court, two-on-one and three-in-the-area rules, World Cup*. Retrieved November 23, 2026, from https://fipfa.com/

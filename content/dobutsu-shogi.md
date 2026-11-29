@@ -4,7 +4,7 @@ Dobutsu shogi ('animal shogi') is the 3x4 children's game invented by profession
 
 ![Dobutsu shogi set](https://commons.wikimedia.org/wiki/Special:Redirect/file/D%C5%8Dbutsu_Sh%C5%8Dgi_Set-01.jpg?width=560)
 
-*Figure: Immanuel Giel. (2013-10-13). Dobutsu shogi set [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Dōbutsu_Shōgi_Set-01.jpg*
+*Figure: Immanuel Giel. (2013-10-13). Dobutsu shogi set [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:D%C5%8Dbutsu_Sh%C5%8Dgi_Set-01.jpg*
 
 ## Rules
 
@@ -17,7 +17,6 @@ Madoka Kitao designed dobutsu shogi in 2008 to teach children shogi; it is now u
 ![Dobutsu shogi board (public domain)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Doubutsu-shogi.jpg?width=420)
 
 *Figure: Rui314 ( talk ). (2010-01-19). Dobutsu shogi board (public domain) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Doubutsu-shogi.jpg*
-
 ## Sources
 - Kitao, M.. (2008). Dobutsu shogi (designer). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Madoka_Kitao
 - Wikipedia.. (n.d.-a). D%C5%8Dbutsu_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi
@@ -25,7 +24,7 @@ Madoka Kitao designed dobutsu shogi in 2008 to teach children shogi; it is now u
 
 ### Figure Index
 
-- Immanuel Giel. (2013-10-13). *Dobutsu shogi set* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Dōbutsu_Shōgi_Set-01.jpg (CC BY-SA 3.0)
+- Immanuel Giel. (2013-10-13). *Dobutsu shogi set* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:D%C5%8Dbutsu_Sh%C5%8Dgi_Set-01.jpg (CC BY-SA 3.0)
 - Rui314 ( talk ). (2010-01-19). *Dobutsu shogi board (public domain)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Doubutsu-shogi.jpg (Public domain)
 
 ## Important Links

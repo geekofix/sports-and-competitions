@@ -15,7 +15,6 @@ A beach wrestling bout takes place in a circular sand area 6 m in diameter and l
 ## History
 
 Beach wrestling as a UWW discipline began with the first world championships in 2006 in Turkey, and it has since become a staple of multi-sport beach events, debuting at the Youth Olympic Games at Dakar 2026 in November 2026 (International Olympic Committee [IOC], n.d.). The United States was an early adopter, staging beach wrestling at its World Team Trials from 2010 — the 2010 Rochester trials featured a lightweight division bout between Anthony Gallton and Robert Teet — and American teams have since competed regularly at UWW world events (UWW, n.d.-a). Women's beach wrestling has been part of the world programme since the early editions, with national squads such as the United States women, who won the 2026 U20 team title in Katerini, and Senegal's women, who took three Dakar 2026 Youth Olympic titles, showing the rapid growth of the women's side (UWW, n.d.-b).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Beach wrestling at the Dakar 2026 Youth Olympic Games*. Retrieved November 21, 2026, from https://www.olympics.com/en/olympic-games/dakar-2026

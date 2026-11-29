@@ -25,7 +25,6 @@ Germany's Tobias Wendl and Tobias Arlt, pictured with their trophies at the 2026
 ![Germany's doubles pair Tobias Wendl and Tobias Arlt, the most decorated Olympic lugers ever, celebrating at the 2026 Altenberg World Cup](https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-03-07_Ebersp%C3%A4cher_Luge_World_Cup_2025-26_%E2%80%93_Altenberg_%E2%80%93_Men%27s_Doubles_World_Cup_by_Sandro_Halank%E2%80%93069.jpg?width=560)
 
 *Figure: Sandro Halank. (2026, March 7). Germany's doubles pair Tobias Wendl and Tobias Arlt, the most decorated Olympic lugers ever, celebrating at the 2026 Altenberg World Cup [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2026-03-07_Ebersp%C3%A4cher_Luge_World_Cup_2025-26_%E2%80%93_Altenberg_%E2%80%93_Men%27s_Doubles_World_Cup_by_Sandro_Halank%E2%80%93069.jpg*
-
 ## Sources
 
 - International Luge Federation. (n.d.-a). *FIL — International Luge Federation, founded 1957; rules, homologated tracks, World Cup and World Championships*. Retrieved November 25, 2026, from https://www.fil-luge.org/

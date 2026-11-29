@@ -19,7 +19,6 @@ Mountainboarding emerged from landboarding in the late 1990s in the UK, where de
 ![Fat Face World Freestyle Mountain Board Championships (geograph)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Fat_Face_World_Freestyle_Mountain_Board_Championships_-_geograph.org.uk_-_82818.jpg?width=420)
 
 *Figure: Ivan Taylor. (2005-07-08). Fat Face World Freestyle Mountain Board Championships (geograph) [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Fat_Face_World_Freestyle_Mountain_Board_Championships_-_geograph.org.uk_-_82818.jpg*
-
 ## Sources
 
 - ATB. (n.d.) *Mountainboarding — downhill/boardercross/slopestyle formats, world championships*. Retrieved November 27, 2026, from https://www.atbu.co.uk/

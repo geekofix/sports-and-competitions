@@ -23,7 +23,6 @@ Slalom as a competitive discipline emerged in the United States in the late 1950
 ![Jon Franklin of Australia negotiating a buoy on the AWSA slalom course in 2021](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jon_Franklin_AWSA_slalom.jpg?width=420)
 
 *Figure: Stillskiracing. (2021, January 11). Jon Franklin of Australia negotiating a buoy on the AWSA slalom course in 2021 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jon_Franklin_AWSA_slalom.jpg*
-
 ## Sources
 
 - International Waterski & Wakeboard Federation. (n.d.-a). *2025 IWWF World Waterski Championships, Recetto (ITA), 26–31 August 2025*. Retrieved November 25, 2026, from https://iwwf.sport/world-title-events/iwwfopenworlds2025/

@@ -13,7 +13,6 @@ Teams of 10 players (mixed-gender divisions exist) play seven innings on a hard-
 ## History
 
 Wheelchair softball began in the USA in the 1970s, the NWSA was founded in 1976, and the sport has grown to dozens of teams with national championships and the international world series (Wikipedia, n.d.).
-
 ## Sources
 
 - NWSA. (n.d.). *National Wheelchair Softball Association — rules and world series*. Retrieved November 28, 2026, from https://www.wheelchairsoftball.org/

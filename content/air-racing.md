@@ -19,7 +19,6 @@ Air racing predates circuit motorsport: the Gordon Bennett Cup races from 1906 a
 ![The L-29 "Viper" winning Jet Gold at the Reno Air Races 2009](https://commons.wikimedia.org/wiki/Special:Redirect/file/RAR2009_-_Viper_wins_Jet_Gold.jpg?width=560)
 
 *Figure: ShakataGaNai. (2009, September 20). Viper wins Jet Gold at the Reno Air Races 2009 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:RAR2009_-_Viper_wins_Jet_Gold.jpg*
-
 ## Sources
 
 - FAI — World Air Sports Federation. (n.d.). *Air racing — classes, licences and records*. Retrieved November 21, 2026, from https://www.fai.org/

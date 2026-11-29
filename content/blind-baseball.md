@@ -15,7 +15,6 @@ The game is played on a grass field with six blindfolded fielders and a blindfol
 ## History
 
 Beep baseball began in Colorado in the 1960s; the NBBA was founded in 1976 and has held a World Series every August since, with teams now in the US, Puerto Rico, Canada and Taiwan (Baseball Hall of Fame, n.d.; Wikipedia, n.d.-a). The sport also has a following in France, Germany and Italy (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Baseball Hall of Fame. (n.d.). *Sounds of the game make beep baseball a hit*. Retrieved November 28, 2026, from https://baseballhall.org/discover/short-stops/sounds-of-the-game

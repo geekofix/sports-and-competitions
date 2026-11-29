@@ -16,8 +16,6 @@ Play starts like standard dodgeball: two teams face each other across a centre l
 ## History
 
 Prisonball descends from the folk tradition of dodgeball-type schoolyard and gym games that spread through American and European physical-education programs in the 20th century; the German Völkerball ("nation ball"), played with a single ball and a jailed "king", is essentially the same game known in continental Europe since the 19th century, and French balle au prisonnier is its standard school form (Wikipedia, n.d.-a). In the United States the variant thrives in schoolyards and summer camps under countless regional names, while formalized dodgeball organizations such as the World Dodgeball Federation play standardized rules (Wikipedia, n.d.-b).
-
-
 ## Sources
 
 - PE Scholar. (2014). *Dodgeball variations* (PDF) — prisonball and related variants. Retrieved November 23, 2026, from https://www.pescholar.com/wp-content/uploads/2014/03/Dodgeball-variations.pdf

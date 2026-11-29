@@ -15,7 +15,6 @@ Under the GAA rules, the pitch is a 70 m square with four bases 25 m apart; team
 ## History
 
 Rounders originates in England, most likely from the older game of stool ball, and the first printed rules appeared in William Clarke's The Boy's Own Book in 1828, which also described an early form of baseball (Wikipedia, n.d.). Associations were set up in Liverpool and Scotland in 1889, and the first nationally formalized rules were drawn up by the GAA in Ireland in 1884, where rounders (cluiche corr) is one of the four official GAA sports alongside Gaelic football, hurling and handball (Wikipedia, n.d.). Play in Ireland faded for decades until 1958, when the Antrim club Erin's Own staged the first formal match under the GAA Official Guide, led by promoter Peadar Ó Tuatáin; the Tailteann Games had kept the game alive earlier in the 20th century (Wikipedia, n.d.). In Britain the National Rounders Association was formed in 1943 and now governs the English game (Rounders England, n.d.).
-
 ## Sources
 
 - GAA. (n.d.). *GAA Rounders — rules formalized 1884, 70 × 70 m pitch, bases 25 m apart, max nine players, five substitutions, five innings (seven in All-Ireland SF/final), three outs per half, good ball knee-to-shoulder, three good balls, sliotar 22.7–25.5 cm, bats 70–110 cm × 7 cm, extra innings and replays for ties; All-Ireland championships junior/intermediate/senior, single-sex and mixed teams, 2026 championships*. Retrieved November 23, 2026, from https://gaa.ie/

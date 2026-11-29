@@ -18,8 +18,6 @@ BLV tennis keeps normal tennis scoring, though sets may be shortened or timed; b
 ## History
 
 Blind tennis was created in 1984 in Japan by Miyoshi Takei (c. 1942–2011), who went on to win the Japanese national championship sixteen times in its first 21 years; the sport now has IBTA member countries across Africa, the Americas, Asia, Europe and Oceania. The International Blind Tennis Association was founded in 2014 and has organized world championships since, with Australia dominating the team event, notably at the IBSA World Games in Birmingham 2023, where BLV tennis was one of ten sports (IBTA, n.d.-a). In 2023, blind tennis was also showcased in exhibition matches at the Australian Open to raise its profile. The 2025 MoUs with IBSA and the ITF marked the sport's integration into the international sports movement, culminating in the IBSA Blind Tennis Committee formed in August 2026 (ITF, n.d.-a).
-
-
 ## Sources
 
 - International Blind Tennis Association. (n.d.-a). *IBTA World Championships 2026, Vilnius — classes and rules*. Retrieved November 21, 2026, from https://www.ibsasports.org/

@@ -15,7 +15,6 @@ Two teams — singles or doubles — stand beside one target and throw toward th
 ## History
 
 Washer pitching grew out of informal rural American recreation; oral tradition traces it to players who lacked horseshoes or horseshoe stakes and instead threw hardware washers at cups or cans sunk into the ground (Wikipedia, n.d.). Through the twentieth century it spread across the American South and Midwest, developing regional variants, and in recent decades it has gained standardized kits, league play and championship tournaments run by organized bodies such as the American Washers Association, which documents the game's origins and promotes competitive play (American Washers Association, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - American Washers Association. (n.d.). *Origin of washers and tournament rules — the game grew from rural American recreation when players without horseshoes threw hardware washers at cups or cans; standardized kits, distances and scoring tables for league and tournament play*. Retrieved November 23, 2026, from https://washers.org/

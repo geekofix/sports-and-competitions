@@ -1,14 +1,14 @@
 ## Basic Information
 
-Laamb (Wolof; French: lutte sénégalaise, lutte avec frappe) is Senegal's national sport: folk wrestling in a sandy circular arena where — uniquely among West African traditions — hand blows (frappe) are allowed in addition to grappling; a bout ends when a wrestler is knocked down, touches the ground with hand, knee or back, or is ejected from the ring (CNGL, n.d.; Wikipedia, n.d.). It is governed by the Comité National de Gestion de la Lutte (CNGL), with the Arène Nationale in Pikine (20,000 seats, opened 2018) as its temple and the Roi des Arènes (King of the Arenas) title since 1984; on 5 April 2026 Sa Thiès defeated Modou Lô at the Arène Nationale to take the crown (Senegal Activities, 2026; Wikipedia, n.d.). Women's laamb exists but faces social resistance in the predominantly Muslim country, per the Oxford Research Encyclopedia (Spear, 2024). Within the combat sports family on this site, its closest relatives are [Kokawa](kokawa.html), [Evala](evala.html), [Oil Wrestling](oil-wrestling.html), [Belt Wrestling](belt-wrestling.html), [Wrestling](wrestling.html), [Beach Wrestling](beach-wrestling.html); the related pages are listed under Important Links.
+Laamb (Wolof; French: lutte sénégalaise, lutte avec frappe) is Senegal's national sport: folk wrestling in a sandy circular arena where — uniquely among West African traditions — hand blows (frappe) are allowed in addition to grappling; a bout ends when a wrestler is knocked down, touches the ground with hand, knee or back, or is ejected from the ring (Comité National de Gestion de la Lutte [CNGL], n.d.; Wikipedia, n.d.). It is governed by the Comité National de Gestion de la Lutte (CNGL), with the Arène Nationale in Pikine (20,000 seats, opened 2018) as its temple and the Roi des Arènes (King of the Arenas) title since 1984; on 5 April 2026 Sa Thiès defeated Modou Lô at the Arène Nationale to take the crown (Senegal Activities, 2026; Wikipedia, n.d.). Women's laamb exists but faces social resistance in the predominantly Muslim country, per the Oxford Research Encyclopedia (Spear, 2024). Within the combat sports family on this site, its closest relatives are [Kokawa](kokawa.html), [Evala](evala.html), [Oil Wrestling](oil-wrestling.html), [Belt Wrestling](belt-wrestling.html), [Wrestling](wrestling.html), [Beach Wrestling](beach-wrestling.html); the related pages are listed under Important Links.
 
-![Laamb bout at Bercy, Paris, 2013 — Mame Balla and Pape Mor Lô](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lutte_sénégalaise_Bercy_2013_-_Mame_Balla-Pape_Mor_Lô_-_32.jpg?width=560)
+![Laamb bout at Bercy, Paris, 2013 — Mame Balla and Pape Mor Lô](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lutte_s%C3%A9n%C3%A9galaise_Bercy_2013_-_Mame_Balla-Pape_Mor_L%C3%B4_-_32.jpg%3Fwidth=560)
 
-*Figure: Pierre-Yves Beaudouin. (2013-06-08). Laamb bout at Bercy, Paris, 2013 — Mame Balla and Pape Mor Lô [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Lutte_sénégalaise_Bercy_2013_-_Mame_Balla-Pape_Mor_Lô_-_32.jpg*
+*Figure: Pierre-Yves Beaudouin. (2013-06-08). Laamb bout at Bercy, Paris, 2013 — Mame Balla and Pape Mor Lô [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Lutte_s%C3%A9n%C3%A9galaise_Bercy_2013_-_Mame_Balla-Pape_Mor_L%C3%B4_-_32.jpg*
 
-![Young wrestler celebrating victory with dance steps at the Dialaw Festival, Senegal](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jeune_lutteur_célébrant_sa_victoire_par_des_pas_de_danse_au_Dialaw_Festival.jpg?width=480)
+![Young wrestler celebrating victory with dance steps at the Dialaw Festival, Senegal](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jeune_lutteur_c%C3%A9l%C3%A9brant_sa_victoire_par_des_pas_de_danse_au_Dialaw_Festival.jpg%3Fwidth=480)
 
-*Figure: M.GADJ!. (2026-04-26). Young wrestler celebrating victory with dance steps at the Dialaw Festival, Senegal [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jeune_lutteur_célébrant_sa_victoire_par_des_pas_de_danse_au_Dialaw_Festival.jpg*
+*Figure: M.GADJ!. (2026-04-26). Young wrestler celebrating victory with dance steps at the Dialaw Festival, Senegal [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jeune_lutteur_c%C3%A9l%C3%A9brant_sa_victoire_par_des_pas_de_danse_au_Dialaw_Festival.jpg*
 
 ## Rules
 
@@ -27,8 +27,8 @@ Laamb roots in the Serer people's warrior training and initiation rites (the wor
 
 ### Figure Index
 
-- Pierre-Yves Beaudouin. (2013-06-08). *Laamb bout at Bercy, Paris, 2013 — Mame Balla and Pape Mor Lô* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Lutte_sénégalaise_Bercy_2013_-_Mame_Balla-Pape_Mor_Lô_-_32.jpg (CC BY-SA 3.0)
-- M.GADJ!. (2026-04-26). *Young wrestler celebrating victory with dance steps at the Dialaw Festival, Senegal* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Jeune_lutteur_célébrant_sa_victoire_par_des_pas_de_danse_au_Dialaw_Festival.jpg (CC BY-SA 4.0)
+- Pierre-Yves Beaudouin. (2013-06-08). *Laamb bout at Bercy, Paris, 2013 — Mame Balla and Pape Mor Lô* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Lutte_s%C3%A9n%C3%A9galaise_Bercy_2013_-_Mame_Balla-Pape_Mor_L%C3%B4_-_32.jpg (CC BY-SA 3.0)
+- M.GADJ!. (2026-04-26). *Young wrestler celebrating victory with dance steps at the Dialaw Festival, Senegal* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Jeune_lutteur_c%C3%A9l%C3%A9brant_sa_victoire_par_des_pas_de_danse_au_Dialaw_Festival.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

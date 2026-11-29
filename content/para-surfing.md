@@ -2,7 +2,7 @@
 
 Para surfing (adaptive surfing) is surfing for athletes with physical or visual impairments, governed internationally by the International Surfing Association (ISA) with its own classification system aligned with IPC standards; the ISA has run World Para Surfing Championships annually since 2015 (ISA, n.d.; Wikipedia, n.d.). Athletes compete in nine classes: Stand 1–3 (upper-limb, below-knee and above-knee standing), Kneel, Sit (waveski), Prone 1–2 and Visual Impairment 1–2 (IBSA B1 / B2–B3) (Wikipedia, n.d.).
 
-The 2026 ISA World Para Surfing Championship was held at DSRT Surf in Palm Desert, California, from 19–22 November 2026, with 50 women in the field (36 %) and equal places for men and women in every class since 2017; the Association of Adaptive Surfing Professionals (AASP), founded in 2022, runs a professional world tour (ISA, n.d.). In January 2023 the IPC confirmed para surfing's competitive viability for the Paralympic movement, but it was not selected for Los Angeles 2028 (Wikipedia, n.d.).
+The 2026 ISA World Para Surfing Championship was held at DSRT Surf in Palm Desert, California, from 19–22 November 2026, with 50 women in the field (36 %) and equal places for men and women in every class since 2017; the Association of Adaptive Surfing Professionals (AASP), founded in 2022, runs a professional world tour (International Surfing Association [ISA], n.d.). In January 2023 the IPC confirmed para surfing's competitive viability for the Paralympic movement, but it was not selected for Los Angeles 2028 (Wikipedia, n.d.).
 
 
 
@@ -15,7 +15,6 @@ Para surfers ride the same waves in heats of up to four athletes, judged on a 1�
 ## History
 
 Organized adaptive surfing grew from the 1980s in California and Hawaii; the ISA took over the technical governance of para surfing, published a classification system and rulebook, and ran the first World Para Surfing Championship in 2015, with 69 competitors from 18 nations; the 2023 edition featured 180 athletes from 27 nations (ISA, n.d.). The three most successful athletes in championship history — Victoria Feige (Canada), Bruno Hansen (Denmark) and Felipe 'Kizu' Lima (Brazil) — hold six gold medals each (ISA, n.d.).
-
 ## Sources
 
 - International Surfing Association. (n.d.). *Para Surfing — classification, rulebook and World Para Surfing Championship*. Retrieved November 28, 2026, from https://isasurf.org/learning/para-surfing/

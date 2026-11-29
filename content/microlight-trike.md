@@ -19,7 +19,6 @@ The microlight trike was developed in the late 1970s from the hang glider: the F
 ![Ultralight trike in flight over the countryside](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ultralight_trike,_18-RY.jpg?width=640)
 
 *Figure: Cjp24. (2018-08-15 18:37:28). Ultralight trike in flight over the countryside [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Ultralight_trike,_18-RY.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *Microlights and paramotors — records*. Retrieved November 27, 2026, from https://www.fai.org/page/cima-records

@@ -31,7 +31,6 @@ Among the most successful athletes are Jin Jong-oh of South Korea, whose three O
 ![Jin Jong-oh of South Korea winning the men's 10 m air pistol final at the London 2012 Olympic Games](https://commons.wikimedia.org/wiki/Special:Redirect/file/KOCIS_London_Korea_Jinjongoh_Shooting_06_%287683325808%29.jpg?width=480)
 
 *Figure: Korea.net / Korean Culture and Information Service (Korean Olympic Committee). (2012, July 29). Jin Jong-oh winning the gold medal in the men's 10 m air pistol final at the London 2012 Olympic Games [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:KOCIS_London_Korea_Jinjongoh_Shooting_06_(7683325808).jpg*
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Shooting*. Olympics.com. Retrieved November 21, 2026, from https://olympics.com/en/sports/shooting/

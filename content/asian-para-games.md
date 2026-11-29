@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Asian Para Games (Para Asiad) are the quadrennial multi-sport event of the Asian Paralympic Committee (APC) for para-athletes from Asia — the second-largest multi-sport event after the Paralympics (APC, n.d.; Wikipedia, n.d.-a). The first edition was held in Guangzhou, China, in 2010 with about 2,500 athletes from 45 nations in 19 sports (Wikipedia, n.d.-a).
+The Asian Para Games (Para Asiad) are the quadrennial multi-sport event of the Asian Paralympic Committee (APC) for para-athletes from Asia — the second-largest multi-sport event after the Paralympics (IPC, 2023; Wikipedia, n.d.-a). The first edition was held in Guangzhou, China, in 2010 with about 2,500 athletes from 45 nations in 19 sports (Wikipedia, n.d.-a).
 
 The 5th Asian Para Games were held in Aichi-Nagoya, Japan, from 18–24 October 2026 with 18 sports and an expected 3,600–4,000 athletes from the 45 Asian NPCs; Doha, Qatar, hosts the 2030 edition (Wikipedia, n.d.-a; IPC, 2023). The Asian Youth Para Games have been held since 2009 (first in Tokyo; 2025 in Dubai) (Wikipedia, n.d.-b).
 
@@ -10,17 +10,16 @@ Among the multi-sport events and games festivals on this site, its closest relat
 
 ## Rules
 
-Athletes compete under the IPC classification system in the sports on the programme; the Games follow the Paralympic model with the same venues as the Asian Games where possible (APC, n.d.).
+Athletes compete under the IPC classification system in the sports on the programme; the Games follow the Paralympic model with the same venues as the Asian Games where possible (IPC, 2023).
 
 ## History
 
 The Asian Para Games succeeded the FESPIC Games, dissolved in 2006; editions: Guangzhou 2010, Incheon 2014, Jakarta 2018, Hangzhou 2022 (held 2023), Aichi-Nagoya 2026, Doha 2030 (Wikipedia, n.d.-a).
-
 ## Sources
 
+- IPC. (2023). *Sport programme announced for Aichi-Nagoya 2026 Asian Para Games*. Retrieved November 28, 2026, from https://www.paralympic.org/news/sport-programme-announced-aichi-nagoya-2026-asian-para-games
 - Wikipedia. (n.d.-a). *Asian Para Games*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Asian_Para_Games
 - Wikipedia. (n.d.-b). *Asian Youth Para Games*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Asian_Youth_Para_Games
-- IPC. (2023). *Sport programme announced for Aichi-Nagoya 2026 Asian Para Games*. Retrieved November 28, 2026, from https://www.paralympic.org/news/sport-programme-announced-aichi-nagoya-2026-asian-para-games
 
 ## Important Links
 

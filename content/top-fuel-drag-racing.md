@@ -15,7 +15,6 @@ Since 2008 the professional distance is 1,000 ft (305 m) — shortened from the 
 ## History
 
 Organized drag racing grew out of 1950s Southern California hot-rodding, and Wally Parks — founder of *Hot Rod* magazine — created the National Hot Rod Association in March 1951 to sanction the sport safely; the first NHRA Nationals were held in 1955 at Great Bend, Kansas (Wikipedia, n.d.-b). "Big Daddy" Don Garlits, driving his dragsters "Swamp Rat", became the first driver to exceed 200 mph in 1964 and set numerous elapsed-time records over a career spanning five decades (Wikipedia, n.d.-b). Shirley Muldowney (b. 1940) broke the sport's gender barrier in 1973 as the first woman licensed to drive a Top Fuel dragster, went on to win 18 NHRA national events and three Top Fuel world championships (1977, 1980, 1982), and later became a team owner (Wikipedia, n.d.-b). Other icons include Connie Kalitta (1938–2004), "the Minnesota Catalpa" Tony Schumacher, a record seven-time Top Fuel champion, and John Force, with 16 Funny Car titles (Wikipedia, n.d.-b).
-
 ## Sources
 
 - National Hot Rod Association. (n.d.). *NHRA — national governing body of drag racing in the U.S. (founded March 1951 by Wally Parks); official rulebook; Mission Foods Drag Racing Series, U.S. Nationals Brainerd; Christmas-tree start (0.400 s pro classes), red-light fouls, elimination ladder; Top Fuel technical rules (500 cu in supercharged V8, up to 90% nitromethane, ~11,000 hp, parachutes, engine rebuild between rounds)*. Retrieved November 23, 2026, from https://www.nhra.com/

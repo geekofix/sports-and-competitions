@@ -15,7 +15,6 @@ Korfball is played by two teams of eight — four female and four male players �
 ## History
 
 The game was devised in 1902 by Nico Broekhuysen, a Dutch teacher working at the Nääs school in Sweden, who adapted ringboll — invented by August Nääs in Finland in 1901 — so that boys and girls could play together, and introduced it at the 1902 gymnastics course in Nääs (Wikipedia, n.d.-a). It spread quickly in the Netherlands and Belgium, was a demonstration sport at the 1920 Antwerp and 1928 Amsterdam Olympic Games, and the International Korfball Federation (IKF) was founded on 11 June 1933 in Antwerp with eleven founding nations; its headquarters moved to Utrecht (Wikipedia, n.d.-b). The first World Championship was held in The Hague in 1978 and has been held every four years since, the sport entered the World Games in 1985 (Santa Clara), and the IOC granted full recognition in 1993 (Wikipedia, n.d.-b). Beach korfball was added to the international programme in the 2010s, with the first Beach Korfball World Championship in 2019 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Korfball Federation. (n.d.-a). *About the International Korfball Federation — founded 1933, members, IOC recognition, 2026 events*. Retrieved November 22, 2026, from https://korfball.sport/

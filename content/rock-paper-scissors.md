@@ -15,7 +15,6 @@ Under the WRPSA ruleset v1.0, the referee — or both players together — calls
 ## History
 
 Hand games of this type have roots in Han-dynasty China, and the Japanese variant jan-ken spread through Asia before reaching Europe in the 20th century (Wikipedia, n.d.-a). Competitive play began with the World RPS Society in Toronto, where Douglas and Graham Walker organized world championships from 2002 to 2009, including the 320-competitor 2003 event with a C$5,000 prize, a 2004 broadcast on Fox Sports Net and their Official RPS Strategy Guide published by Simon & Schuster in 2004 (Wikipedia, n.d.-a). The USARPS League then ran its own Las Vegas events at Mandalay Bay from 2006 to 2008 with a $50,000 prize won by Matti Leshem (Wikipedia, n.d.-a). Since 2015 the WRPSA has professionalized the game with its rulebook, rankings and online Opens, and its best-known champion is Ken "Whitey" Watson, who defeated Keisuke Honda in a Pepsi-sponsored Japan event broadcast on ESPN8 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Rock paper scissors — rules and history, jan-ken, competitive play: World RPS Society Toronto 2002–2009 (2003: 320 competitors, C$5,000), USARPS Las Vegas 2006–2008 $50,000 Leshem, Christie's/Sotheby's 2005, US federal judge 2006, 2018 referee, Zhejiang University 2014 study*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Rock_paper_scissors

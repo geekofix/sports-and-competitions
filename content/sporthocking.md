@@ -16,8 +16,6 @@ Sporthocking has no single international federation yet; the rules are set by th
 ## History
 
 Sporthocking was invented in 2007 in Germany by the brothers Michael and Stephen Landschutz, who first demonstrated stool tricks at juggling conventions and founded the official Sporthocking team; the sport spread through German youth and festival culture, described as a mix of skateboarding and sitting down, and is now practiced in ranked individual and team categories (The Local Germany, 2025; Topend Sports, n.d.). Early adopter Hannes Roth, a member of the official team run by the Landschutz brothers, helped popularize the sport at juggling conventions (Topend Sports, n.d.).
-
-
 ## Sources
 
 - The Local Germany. (2025). *Jugger to Sporthocking: six off-the-wall German sports everybody should try — Sporthocking invented 2007 by brothers Michael and Stephen Landschutz; stool tricks combining rhythmic gymnastics, skateboarding and breakdance*. Retrieved November 23, 2026, from https://www.thelocal.de/20251007/jugger-to-sporthocking-six-off-the-wall-german-sports-everybody-should-try

@@ -17,7 +17,6 @@ Players must complete the 12 fairways in order, striking the ball with the malle
 ## History
 
 Woodball was invented in 1990 by Weng Ming-hui (with Kuang-chu Young) in Shilin, Taipei, who wanted to convert a hillside property so his retired father could play golf leisurely; he spent two further years formalising the rules, and the ball, 9.5 cm across, was modelled on a spherical staircase railing decoration while the mallet head and the two-post gate with its crossbar took their shapes from a Taiwan Beer bottle and a wine glass (Taipei Times, n.d.). Weng founded the Chinese Taipei Woodball Association in 1993 and promoted the game in schools; the Asian Woodball Association and the International Woodball Federation were then established in Taipei, and the first World University Championship was held in 2004 (Wikipedia, n.d.). The Olympic Council of Asia added woodball to the Asian Beach Games programme in 2008 (beach woodball was last played in 2016), the 2025 SEA Games in Thailand staged the sport for the first time at a regional games, and the World Cup Championship has now run ten editions, the latest in Malaysia in 2026 (Wikipedia, n.d.).
-
 ## Sources
 
 - International Woodball Federation. (n.d.). *Woodball — 12 fairways about 6 m wide; gate pass completes a fairway, ball touching the gate adds one stroke; out of bounds placed one woodball length outside; stroke order, gate and out-of-turn penalties; singles, doubles, mixed and team formats*. Retrieved November 23, 2026, from https://iwbf-woodball.org/

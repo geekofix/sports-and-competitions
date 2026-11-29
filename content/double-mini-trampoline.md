@@ -19,7 +19,6 @@ DMT is conducted under the FIG Technical Regulations (FIG, n.d.-b). Each competi
 ## History
 
 The double mini-trampoline was invented around 1970 in the United States by Robert F. Bollinger — the "father of the DMT" — together with George Nissen, the inventor of the modern trampoline, and it was first demonstrated at the 1976 AAU championships in Tulsa, Oklahoma, which hosted the first DMT world championships (Wikipedia, n.d.). The bed was widened to its current 92 cm in the mid-1990s through the work of German coach Horst Kunze and the Eurotramp company, making multi-somersault skills safer and more spectacular (Wikipedia, n.d.). The FIG has governed the discipline since the 1990s, the World Championships include DMT alongside trampoline and tumbling since 1999, and the discipline is part of The World Games program (FIG, n.d.-b). On the women's side, the discipline has produced enduring stars from the United States, Canada and Russia, with the U.S. women's team successfully defending its world title at Nanjing 2026 (FIG, n.d.-a).
-
 ## Sources
 
 - FIG. (n.d.-a). *39th Trampoline and Tumbling World Championships Nanjing 2026 — results*. Retrieved November 22, 2026, from https://www.gymnastics.sport/

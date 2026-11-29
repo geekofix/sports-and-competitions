@@ -15,7 +15,6 @@ In the standard 28 m individual format (kinteki), each archer shoots four arrows
 ## History
 
 Kyūdō descends from kyūjutsu, the archery of the samurai, which was practiced as a battlefield skill and later as a ceremonial and spiritual discipline; the name kyūdō ("the way of the bow") was officially adopted in 1919 in place of kyūjutsu (Wikipedia, n.d.-b). After World War II the Dai Nippon Butoku Kai's archery section was reorganized, and the All Nippon Kyudo Federation was formed in 1949, publishing the Kyudo Kyohon in 1953 as the standard training text (All Nippon Kyudo Federation, n.d.-a). The International Kyudo Federation was founded in May 2006 with the aim of spreading kyūdō worldwide and bidding for Olympic inclusion, and has since organized the World Kyudo Taikai in Tokyo (2010), Paris (2014), Tokyo (2018) and Tokyo (2022), plus the Kyudo World Cup beginning in 2013 — the second edition was held in Paris in July 2014 (International Kyudo Federation, n.d.-a).
-
 ## Sources
 
 - All Nippon Kyudo Federation. (n.d.). *ANKF — founded 1949, 47 prefectural federations, Kyudo Kyohon, competitions and gradings*. Retrieved November 22, 2026, from https://www.kyudo.jp/

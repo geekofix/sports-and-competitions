@@ -15,7 +15,6 @@ A game is played by two teams of twelve, though the numbers are flexible and the
 ## History
 
 Despite a supposed manuscript of rules from 1585, the game was in fact invented in the mid-1960s: the claimed 1585 rules are a hoax, and the Suffolk county archivist could find no evidence of the game before 1966, when it was revived for the summer fête in Beccles, Suffolk, by a group of apprentice printers (Wikipedia, n.d.-a). Pathé News filmed a game at Beccles in 1966, the game then appeared on the television programmes The Eamonn Andrews Show and Michael Bentine's All Square — Bentine called it "nurdling" — and for a period it became a popular pub game across England (Wikipedia, n.d.-a). It has since been played annually in Ufford and Beccles in Suffolk and at the Lewes Arms in Sussex, and it is a fixture of the Cotswold Olimpick Games, a celebration of Cotswold sports and pastimes founded in 1963 (Wikipedia, n.d.-a). The game even featured in a 1967 licensing hearing when the Waveney Valley Dwile Flonking Association applied for a licence extension (Wikipedia, n.d.-a).
-
 ## Sources
 
 - BBC. (n.d.). *The art of dwile flonking*. Retrieved November 22, 2026, from https://www.bbc.com/suffolk/going_out/pubs/2003/09/dwile_flonking/introduction.shtml

@@ -15,7 +15,6 @@ Under the IMGA Rule Book 2026, a team fields four riders, each riding a set of t
 ## History
 
 Mounted games evolved from cavalry training: tent pegging was practiced by mounted riders since at least the 4th century BC and spread with the Eurasian empires; the competitive sport crystallized in the 19th century, when George Gribble organized a military tournament in Dublin in 1868 and Queen Victoria donated a silver cup for the champion (Wikipedia, n.d.-b). Tent pegging became one of the ten disciplines recognized by the FEI, is contested at the Asian Games, and remains a stronghold in India and Pakistan; the ITPF was founded in 2013 and has run a World Cup since 2014 — won by South Africa in Oman in 2014, by Saudi Arabia in George, South Africa in 2023, and by Saudi Arabia again in 2026, with Saudi rider Hassan Asiri the individual world champion (Wikipedia, n.d.-a; Wikipedia, n.d.-b). The IMGA's mounted games championships continue the tradition of the British cavalry games, in which teams of riders compete in a program of races and skill games (IMGA, n.d.).
-
 ## Sources
 
 - IMGA. (n.d.). *IMGA Rule Book 2026 — games and race list; World Championship 2025 Lamotte (France); European Team Championship 2026 La Bonde (10 teams incl. first-time Czechia U12); World Pairs Championship 2026 Corné; World Individual Championship 2026 Luhmühlen 27 July–2 August*. Retrieved November 22, 2026, from https://mounted-games.org/

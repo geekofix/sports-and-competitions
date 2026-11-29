@@ -17,7 +17,6 @@ Mehen boards and pieces survive from the Old Kingdom (Dynasties 3â€“6, c. 2750â€
 ![A Mehen board from the 2nd dynasty, Egypt](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jeu_de_Mehen.jpg?width=420)
 
 *Figure: Mazapan3210. (2023-02-22). A Mehen board from the 2nd dynasty, Egypt [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jeu_de_Mehen.jpg*
-
 ## Sources
 - Oriental Institute Museum.. (n.d.). Mehen snake game, Egypt, Old Kingdom (Daderot, CC0).
 - Wikipedia.. (n.d.-a). Mehen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mehen

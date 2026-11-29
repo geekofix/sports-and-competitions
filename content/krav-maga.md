@@ -15,7 +15,6 @@ Because Krav Maga is a self-defense system and not a sport, it has no competitio
 ## History
 
 Imi Lichtenfeld, born 26 May 1910 in Budapest and died 9 January 1998 in Netanya, grew up in Bratislava, where in the 1930s he defended Jewish neighborhoods against anti-Semitic street gangs and became a champion boxer and wrestler (Wikipedia, n.d.-a). He fled Europe in 1940 on the last ship out, reached the British Mandate of Palestine, and from 1944 trained fighters of the Haganah and Palmach in wrestling, swimming and close combat (Wikipedia, n.d.-b). In 1948, when the State of Israel was founded, he became chief instructor of Krav Maga at the IDF's Wingate Institute, a post he held for about 20 years until retiring in 1964; he then adapted the system for police and civilians (Wikipedia, n.d.-a). He founded the Israeli Krav Maga Association (IKMA) on 22 October 1978, and in 1996 — at his request — his senior students Eyal Yanilov, Avi Moyal and others established the International Krav Maga Federation (IKMF); Yanilov left in 2010 to found Krav Maga Global (KMG), and the American branch became Krav Maga Worldwide (International Krav Maga Federation, n.d.-a; Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Krav Maga Federation. (n.d.). *About the IKMF — founded 1996, grading system Practitioner/Graduate/Expert, curricula*. Retrieved November 22, 2026, from https://kravmaga-ikmf.com/

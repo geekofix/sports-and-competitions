@@ -4,7 +4,7 @@ Konane ('Hawaiian checkers') is the traditional jumping game of Hawaii played on
 
 ![Konane being played at Puʻuhonua o Hōnaunau National Historical Park](https://commons.wikimedia.org/wiki/Special:Redirect/file/Konane_at_Pu%CA%BBuhonua_o_H%C5%8Dnaunau_National_Historical_Park.jpg?width=560)
 
-*Figure: Nobody(not jj). (Taken on 2). Konane being played at Puʻuhonua o Hōnaunau National Historical Park [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Konane_at_Puʻuhonua_o_Hōnaunau_National_Historical_Park.jpg*
+*Figure: Nobody(not jj). (Taken on 2). Konane being played at Puʻuhonua o Hōnaunau National Historical Park [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Konane_at_Pu%CA%BBuhonua_o_H%C5%8Dnaunau_National_Historical_Park.jpg*
 
 ## Rules
 
@@ -17,7 +17,6 @@ Konane is ancient in Hawaii (documented in 19th-century accounts); it is a cousi
 ![Learning konane — NPS photo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hawaiian_checkers_-_konane_%2840829470781%29.jpg?width=420)
 
 *Figure: Hawai‘i Volcanoes NPS. (Taken on 8). Learning konane — NPS photo [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Hawaiian_checkers_-_konane_(40829470781).jpg*
-
 ## Sources
 - Hawai'i Volcanoes NPS. (n.d.). Learn konane (Hawaiian checkers). Retrieved November 26, 2026, from https://www.nps.gov/havo
 - Wikipedia.. (n.d.-a). Konane. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Konane
@@ -25,7 +24,7 @@ Konane is ancient in Hawaii (documented in 19th-century accounts); it is a cousi
 
 ### Figure Index
 
-- Nobody(not jj). (Taken on 2). *Konane being played at Puʻuhonua o Hōnaunau National Historical Park* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Konane_at_Puʻuhonua_o_Hōnaunau_National_Historical_Park.jpg (CC BY-SA 4.0)
+- Nobody(not jj). (Taken on 2). *Konane being played at Puʻuhonua o Hōnaunau National Historical Park* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Konane_at_Pu%CA%BBuhonua_o_H%C5%8Dnaunau_National_Historical_Park.jpg (CC BY-SA 4.0)
 - Hawai‘i Volcanoes NPS. (Taken on 8). *Learning konane — NPS photo* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Hawaiian_checkers_-_konane_(40829470781).jpg (Public domain)
 
 ## Important Links

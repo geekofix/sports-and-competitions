@@ -15,7 +15,6 @@ In snowboard cross, four to six riders race simultaneously down a course — the
 ## History
 
 Snowboard cross was invented as "boardercross" in 1991 at Blackcomb Mountain in British Columbia, Canada, where the first course of jumps and berms was built that year; ESPN X Games added boardercross in 1997, and the FIS staged the first snowboard cross World Championships the same year (Wikipedia, n.d.). The discipline debuted at the Turin 2006 Winter Olympics, where Seth Wescott of the United States and Tanja Frieden of Switzerland won the first gold medals (Wikipedia, n.d.). Retired icons of the sport include Wescott, who repeated as Olympic champion at Vancouver 2010, Pierre Vaultier of France (Sochi 2014 and PyeongChang 2018) and Eva Samková of Czechia (Sochi 2014) (Wikipedia, n.d.).
-
 ## Sources
 
 - FIS. (n.d.-a). *FIS snowboard cross regulations — qualification, heats, semi-finals, big and small final, contact penalties, mixed team event*. Retrieved November 23, 2026, from https://www.fis-ski.com/

@@ -13,7 +13,6 @@ A swamp soccer match runs two 10-minute halves with six players per side (five o
 ## History
 
 The idea was born in 1998 in Hyrynsalmi when Jyrki Väänänen proposed playing football in the local bog, inspired by cross-country skiers' bog training; the first Finnish championship the same year attracted 13 teams, the European Championship began in 1999 and the World Championship in 2000 (Swamp Soccer World Championships, n.d.). The game spread to the UK, Turkey, Iceland, Sweden, Russia and Brazil — by 2020 roughly 260 teams worldwide played organized swamp soccer, with the Dunoon, Scotland, World Cup (2004–2015) the biggest international event outside Finland (Wikipedia, n.d.).
-
 ## Sources
 
 - Swamp Soccer World Championships. (n.d.). *Suopotkupallo MM-kisat — invented 1998 Hyrynsalmi, Kainuu, Finland (Jyrki Väänänen, "Swamp Baron"); first Finnish championship 1998 (13 teams); European champs 1999; World Championships since 2000 at Vuorisuo bog (Ukkohalla), 2025 edition 18–20 July, ~200 teams/2000+ players; UK World Cup Dunoon 2004–2015 (100+ teams/25 countries), Istanbul 2016; rules: 2×10 min halves, 6 players (5+GK), unlimited subs, no offside, pitch 60×35 m, penalty area 5 m, GK holds ball within 3 m, restarts by dropping ball on foot, min 4 players, mixed series ≥2 female players, fair-play oath; men's/women's/mixed divisions*. Retrieved November 23, 2026, from https://www.suopotkupallo.fi/

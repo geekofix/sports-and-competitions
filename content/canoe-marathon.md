@@ -19,7 +19,6 @@ Marathon canoe racing has roots in the voyageur canoe brigades of North America 
 ![Hank McGregor winning the 2005 Berg River Canoe Marathon](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hank_McGregor.jpg?width=480)
 
 *Figure: Morne72. (2005, July 16). Hank McGregor winning the Berg River Canoe Marathon [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hank_McGregor.jpg*
-
 ## Sources
 
 - ICF / Paddle Worldwide. (n.d.). *Canoe marathon — discipline page, rules and results database*. Retrieved November 22, 2026, from https://www.canoeicf.com/disciplines/canoe-marathon

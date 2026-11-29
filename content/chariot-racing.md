@@ -19,7 +19,6 @@ Chariot racing's mythical origin is the funeral games for Patroclus described in
 ![Chariot race on an Attic black-figure hydria by the Priam Painter, ca. 510 BC](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chariot_race_Met_L.1999.10.12.jpg?width=560)
 
 *Figure: Nguyen, M.-L. (2011). Chariot race, shoulder of an Attic black-figure hydria attributed to the Priam Painter, ca. 510 BC [Photograph]. Metropolitan Museum of Art, L.1999.10.12. CC BY 2.5. https://commons.wikimedia.org/wiki/File:Chariot_race_Met_L.1999.10.12.jpg*
-
 ## Sources
 
 - Metropolitan Museum of Art. (n.d.). *Hydria with chariot race (L.1999.10.12)*. Retrieved November 22, 2026, from https://www.metmuseum.org/art/collection/search/254034

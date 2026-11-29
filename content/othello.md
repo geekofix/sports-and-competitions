@@ -15,7 +15,6 @@ The board starts with four discs in the center in a diagonal pattern, two black 
 ## History
 
 Reversi was invented in England in 1883, one version by Lewis Waterman and another by John W. Mollett, and it spread quickly across Europe and America (Wikipedia, n.d.). The name Othello and the modern rules were established in Japan in 1971 when Goro Hasegawa, a schoolboy, had the idea of marketing the game as "Othello" — named after Shakespeare's play because of the flipping of allegiances — and the game was launched commercially in 1973 (Wikipedia, n.d.). The first World Othello Championship was held in Tokyo in 1977 and has been held annually since, dominated at first by Japanese players such as Yoshio Ishiguro and later by Europeans; the WOF was founded to govern the international game (World Othello Federation, n.d.-b; Wikipedia, n.d.). Today top-level play is supported by computer analysis, and the WOF publishes the official world ranking list (World Othello Federation, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Othello (board game)*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Reversi

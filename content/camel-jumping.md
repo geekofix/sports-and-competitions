@@ -18,12 +18,10 @@ For a contest, camels of similar height are lined up closely in a single row and
 ## History
 
 The sport is said to have begun generations ago as a dare between two Zaraniq tribesmen haggling over the price of a camel. It remained a tribal tradition in the Tihama desert for centuries, declined during much of the 20th century, and has been revived among younger tribe members in recent decades (Smithsonian Magazine, n.d.). Photojournalists such as Adam Reynolds (Smithsonian) and Ed Ou documented the jumpers in the 2000s and 2010s, bringing international attention — Reuters photographs showed camel jumping at the Sanaa Summer Festival in 2013, and in 2016 The World (PRX) reported on camel festivals combining wrestling, racing, jumping and beauty contests (The World, 2016). The jumpers are famous throughout Yemen for their speed, strength and courage, and the sport is accompanied by traditional singing and dancing; as of 2026, amid the war in Yemen, only informal contests in tribal areas continue (Topend Sports, n.d.).
-
-
 ## Sources
 
 - Smithsonian Magazine. (n.d.). *The sport of camel jumping* (photo essay by Adam Reynolds). Retrieved November 21, 2026, from https://www.smithsonianmag.com/travel/the-sport-of-camel-jumping-54958431/
-- The World (PRX). (2016). *Camel festivals: Wrestling, racing, jumping and a beauty contest*. https://theworld.org/stories/2016/07/30/camel-festivals-wrestling-racing-jumping-and-beauty-contest
+- The World (PRX). (2016). *Camel festivals: Wrestling, racing, jumping and a beauty contest*. Retrieved November 29, 2026, from https://theworld.org/stories/2016/07/30/camel-festivals-wrestling-racing-jumping-and-beauty-contest
 - Topend Sports. (n.d.). *Camel jumping in Yemen — rules and records*. Retrieved November 21, 2026, from https://www.topendsports.com/sport/unusual/camel-jumping.htm
 
 ### Figure Index

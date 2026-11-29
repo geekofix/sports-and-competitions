@@ -15,7 +15,6 @@ Racers use Atlantic giant pumpkins large enough to hold a seated adult; the frui
 ## History
 
 The first pumpkin regatta was organized by Danny Dill and held in 1999 at Lake Pesaquid in Windsor, Nova Scotia, at times entered by Canadian Olympic rower Silken Laumann; the idea spread quickly across North America — Goffstown, New Hampshire by 2001, the West Coast Giant Pumpkin Regatta at Tualatin, Oregon from 2004, and events on Lake Mendota in Wisconsin from 2005 (Wikipedia, n.d.). The Damariscotta event was started in 2005 by Buzz Pinkham, the first person to captain a pumpkin in the town's harbour, and Billy Clark, and became an official town festival with weigh-offs, a parade and a derby (Bangor Daily News, 2025).
-
 ## Sources
 
 - Bangor Daily News. (2025). *How 2 locals started Damariscotta's tradition of racing pumpkin boats — Buzz Pinkham and Billy Clark 2005*. Retrieved November 23, 2026, from https://www.bangordailynews.com/2025/10/03/midcoast/midcoast-culture/damariscotta-pumpkinfest-regatta-history/

@@ -29,11 +29,10 @@ Wrestling has been part of Mongol military training and festivals since at least
 ![Tömöriin Artag, Mongolian wrestler and 1968 Olympic silver medalist](https://commons.wikimedia.org/wiki/Special:Redirect/file/T%C3%B6m%C3%B6riin_Artag.jpg?width=420)
 
 *Figure: Livirix. (2010, July 24). Tömöriin Artag, Mongolian wrestler [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:T%C3%B6m%C3%B6riin_Artag.jpg*
-
 ## Sources
 
 - Guinness World Records. (n.d.). *Most wrestlers in a Mongolian wrestling tournament — 6,002 at Naadam 2011*. Retrieved November 21, 2026, from https://www.guinnessworldrecords.com/
-- UNESCO. (2010). *Naadam, Mongolian traditional festival* (Representative List of the Intangible Cultural Heritage of Humanity). https://ich.unesco.org/en/RL/naadam-mongolian-traditional-festival-00395
+- UNESCO. (2010). *Naadam, Mongolian traditional festival* (Representative List of the Intangible Cultural Heritage of Humanity). Retrieved November 29, 2026, from https://ich.unesco.org/en/RL/naadam-mongolian-traditional-festival-00395
 - United World Wrestling. (n.d.). *UWW — Mongolian wrestling (bokh) and member federations*. Retrieved November 21, 2026, from https://uww.org/
 - World Nomad Games. (n.d.). *Mongol Bokh at the World Nomad Games*. Retrieved November 21, 2026, from https://worldnomadgames.org/en
 

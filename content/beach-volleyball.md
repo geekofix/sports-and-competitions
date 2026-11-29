@@ -19,7 +19,6 @@ Under the FIVB Beach Volleyball Rules, a match is best of three sets: sets one a
 ## History
 
 Beach volleyball originated in Santa Monica, California, in the 1920s, where six-a-side games were played on the sand for fun; the two-player doubles format was popularized in the 1930s and 1940s, the FIVB began promoting the sport internationally in the 1980s, the first FIVB World Championship was held in Rio de Janeiro in 1997, and beach volleyball entered the Olympic programme at Atlanta 1996 (International Olympic Committee [IOC], n.d.). The most decorated player is American Karch Kiraly, the only athlete to win Olympic gold in both indoor volleyball (1984, 1988) and beach volleyball (1996 with Kent Steffes); on the women's side, the American pair Misty May-Treanor and Kerri Walsh won three consecutive Olympic gold medals (2004, 2008, 2012). At Paris 2024 the Swedish men Åhman and Hellvig and the Brazilians Ana Patrícia and Duda won gold, and it was the first Olympics on which the United States won no beach volleyball medal (FIVB, n.d.-b).
-
 ## Sources
 
 - Fédération Internationale de Volleyball. (n.d.-a). *Beach Pro Tour 2026*. Retrieved November 21, 2026, from https://www.volleyballworld.com/beachvolleyball/

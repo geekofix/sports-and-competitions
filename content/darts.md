@@ -8,7 +8,7 @@ Darts is a precision throwing sport in which players ("darters") throw small poi
 
 ![Luke Littler at Premier League Darts Night 8 in Berlin, 26 March 2026](https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93079.jpg?width=480)
 
-*Figure: Sandro Halank. (2026, March 26). 2026-03-26 Premier League Darts – Night 8 – Berlin 2026 by Sandro Halank–079 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_–_Night_8_–_Berlin_2026_by_Sandro_Halank–079.jpg*
+*Figure: Sandro Halank. (2026, March 26). 2026-03-26 Premier League Darts – Night 8 – Berlin 2026 by Sandro Halank–079 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93079.jpg*
 
  Within the target and precision sports family on this site, its closest relatives are [Shooting](shooting.html), [10m Air Pistol Shooting](10m-air-pistol-shooting.html), [10m Air Rifle Shooting](10m-air-rifle-shooting.html), [25m Pistol Shooting](25m-pistol-shooting.html), [25m Rapid Fire Pistol Shooting](25m-rapid-fire-pistol-shooting.html); the related pages are listed under Important Links.
 
@@ -23,7 +23,6 @@ Darts grew out of medieval archery practice and soldiers throwing spears at wine
 ![Phil Taylor, 16-time world darts champion](https://commons.wikimedia.org/wiki/Special:Redirect/file/Phil_Taylor_darts_player.jpg?width=480)
 
 *Figure: Josie George. (2013, October 27). Phil Taylor darts player [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Phil_Taylor_darts_player.jpg*
-
 ## Sources
 
 - Professional Darts Corporation. (n.d.-a). *2026 PDC World Darts Championship — Littler defends the title*. Retrieved November 22, 2026, from https://www.pdc.tv/
@@ -35,7 +34,7 @@ Darts grew out of medieval archery practice and soldiers throwing spears at wine
 ### Figure Index
 
 - George, J. (2013, October 27). *Phil Taylor darts player* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Phil_Taylor_darts_player.jpg (CC BY-SA 2.0)
-- Halank, S. (2026, March 26). *2026-03-26 Premier League Darts – Night 8 – Berlin 2026 by Sandro Halank–079* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_–_Night_8_–_Berlin_2026_by_Sandro_Halank–079.jpg (CC BY-SA 4.0)
+- Halank, S. (2026, March 26). *2026-03-26 Premier League Darts – Night 8 – Berlin 2026 by Sandro Halank–079* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93079.jpg (CC BY-SA 4.0)
 - Oche180. (2026, July 26). *Beau Greaves 2026* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Beau_Greaves_2026.png (CC BY 4.0)
 
 ## Important Links

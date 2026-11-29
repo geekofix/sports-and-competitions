@@ -15,7 +15,6 @@ Kata at WKF level is governed by the WKF Kata Competition Rules, version 2026.0,
 ## History
 
 The kata of modern karate descend from the fighting forms of Okinawa's Shuri-te and Naha-te lineages, such as Kusanku and Passai (Wikipedia, n.d.-a). In the early 20th century Ankō Itosu (1831–1915) created the five Pinan kata (later renamed Heian) and simplified other forms so that karate could be taught as physical education in Okinawan schools from 1901 (Wikipedia, n.d.-b). Gichin Funakoshi (1868–1957) standardized and renamed these forms — Heian Shodan through Godan — for his Shotokan school and taught them at the first Shotokan dojo in Mejiro, Tokyo, from 1936; his son Yoshitaka Funakoshi (1906–1975) further developed the curriculum (Wikipedia, n.d.-b). The WKF, founded in 1970, codified the international kata list that today numbers about 102 forms from many styles (World Karate Federation, n.d.-a). Kata entered the Olympic program at Tokyo 2020, where Sandra Sánchez of Spain won the women's gold and Damián Quintero silver, and Ryo Kiyuna of Japan the men's gold (International Olympic Committee, n.d.). Icons of the discipline include Itosu, Funakoshi and the Olympic champion Sandra Sánchez, a multiple world champion (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Karate at the Olympic Games — kata events, Tokyo 2020*. Retrieved November 22, 2026, from https://www.olympics.com/en/olympic-games/olympic-sports?slug=karate

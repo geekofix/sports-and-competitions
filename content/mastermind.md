@@ -17,7 +17,6 @@ Invented by Mordecai Meirowitz in 1970 (inspired by the earlier bulls-and-cows c
 ![Mastermind game pieces](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mastermind_game_pieces.png?width=420)
 
 *Figure: Skip223. (2014-04-12). Mastermind game pieces [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Mastermind_game_pieces.png*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Mastermind (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mastermind_(board_game)
 - Wikipedia.. (n.d.-b). Mastermind (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mastermind_(board_game)

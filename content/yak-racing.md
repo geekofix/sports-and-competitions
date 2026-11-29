@@ -15,7 +15,6 @@ Race formats are set by each festival's organising community: yaks run in heats 
 ## History
 
 Yak racing belongs to the pastoral cultures of the Himalayas and the Tibetan Plateau, where the yak has been the essential pack animal for millennia, and race days have accompanied monastery and summer festivals for centuries (Wikipedia, n.d.). In China, yak racing became an integral part of the Jyekundo (Yushu) Horse Festival in 2006 — held 20 km south of Jyekundo near Batang with more than 20,000 spectators — and of the 19-day Darma Festival at Gyantse and the Damxung Horse Festival (Dajyur); on the Qinghai–Tibetan plateau, annual yak races celebrate the harvest at the Wangguo Festival in August (Wikipedia, n.d.). In Mongolia, the traditional Yak Festival near Lake Terkhiin Tsagaan Nuur in the Khangai Mountains is held on the first two days of August, and the Yak Festival at Bat-Ölzii in the Orkhon Valley on 23 July combines yak racing, yak polo and beauty contests (View Mongolia, n.d.). The sport sits alongside Naadam's famous cross-country horse races of 15–30 km, which use child jockeys aged 5 to 13 (Travel All Mongolia, n.d.).
-
 ## Sources
 
 - Travel All Mongolia. (n.d.). *Travel All Mongolia — Mongolian festival events: Naadam horse racing 15–30 km with child jockeys aged 5–13, and yak-herder awards including Best-Decorated Yak*. Retrieved November 23, 2026, from http://www.travelallmongolia.com/tourist-events.html

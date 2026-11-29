@@ -17,7 +17,6 @@ Bare-knuckle fighting is documented in Burmese records from the Pagan Kingdom er
 ![Cloth hand-wraps after a chin-lone/lethwei bout, 2016](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lethwei_bloody_handwraps.png?width=420)
 
 *Figure: Lethwei Master. (2016-08-21). Cloth hand-wraps after a chin-lone/lethwei bout, 2016 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lethwei_bloody_handwraps.png*
-
 ## Sources
 - Black Belt Magazine. (n.d.). Inside lethwei: Myanmar's ancient bare-knuckle tradition (chin-lone village roots). Retrieved November 26, 2026, from https://www.blackbeltmag.com/post/inside-lethwei-myanmar-s-ancient-bare-knuckle-tradition
 - Lethwei World. (n.d.). Why lethwei is called bare-knuckle if fighters wrap their hands. Retrieved November 26, 2026, from https://lethweiworld.com/why-is-lethwei-called-bare-knuckle-if-fighters-wrap-their-hands/

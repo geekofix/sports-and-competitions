@@ -19,7 +19,6 @@ DBFZ launched in February 2018 on the anime license by — with Android 21 as a 
 ![Android 21 — Dragon Ball FighterZ character art](https://commons.wikimedia.org/wiki/Special:Redirect/file/Androide_21_-_Dragon_Ball_FighterZ.png?width=480)
 
 *Figure: Bandai Namco Entertainment America. (2022-02-20). Android 21 — Dragon Ball FighterZ character art [Illustration]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Androide_21_-_Dragon_Ball_FighterZ.png*
-
 ## Sources
 
 - Bandai Namco / Arc System Works. (n.d.) *Dragon Ball FighterZ — World Tour, EVO main stage*. Retrieved November 27, 2026, from https://dbfz.bn-ent.com/

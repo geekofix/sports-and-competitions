@@ -33,7 +33,6 @@ On the women's side, Catherine Destivelle made the era's most famous female free
 ![Catherine Destivelle at the 2017 Bilbao Mendi Film Festival](https://commons.wikimedia.org/wiki/Special:Redirect/file/BILBAO_MENDI_FILM_FESTIVAL_2017_CATHERINE_DESTIVELLE_%280_36%29.png?width=400)
 
 *Figure: Mendi Film. (2017, December 13). French climber Catherine Destivelle at the Bilbao Mendi Film Festival 2017 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:BILBAO_MENDI_FILM_FESTIVAL_2017_CATHERINE_DESTIVELLE_(0_36).png*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Alex Honnold — El Capitan free solo 3 June 2017; Taipei 101 free solo 25 January 2026*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Alex_Honnold

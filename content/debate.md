@@ -16,8 +16,6 @@ In the World Schools format, teams consist of three to five speakers, all aged b
 ## History
 
 School debating championships began in Australia, and the first World Schools' Debating Championship was held in 1988 during Australia's Bicentennial celebrations, won by Canada; the "World Schools" name was adopted at the 1991 edition in Edinburgh (Wikipedia, n.d.). The championship has since grown into the largest school debating event on earth, rotating host countries across six continents, with the 2026 Nairobi edition marking its debut in East Africa (WSDC, n.d.-b). Because the competition is team-based, no individual icons dominate the record books, but national powerhouses such as Canada, India, Australia, England and the United States have defined its history (Wikipedia, n.d.).
-
-
 ## Sources
 
 - Wikipedia. (n.d.). *World Schools Debating Championships*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/World_Schools_Debating_Championships

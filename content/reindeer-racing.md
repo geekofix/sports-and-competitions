@@ -15,7 +15,6 @@ Each racing team is a reindeer and a skier-jockey: the jockey, wearing Nordic sk
 ## History
 
 For centuries the Sámi harnessed reindeer and strapped on Nordic skis as a means of winter travel across the snow — snørekjøring, "ski driving" — and competition grew naturally out of herding communities racing each other (Skijor International, n.d.). Organized racing took shape in the mid-20th century: the first Finnish Reindeer Championship was held at Inari in 1959, and the Norwegian championship has been staged in Tromsø since 2004 as the finale of Sámi Week, now drawing thousands of spectators to the city center, with a related event at Kautokeino (Wikipedia, n.d.; MSM, n.d.). Races are also held at Jokkmokk in Sweden and at Nadym in Russia, keeping reindeer racing a living part of Sámi and northern herding culture (Wikipedia, n.d.).
-
 ## Sources
 
 - MSM. (n.d.). *Sámi Week in Tromsø — Norwegian championship in reindeer racing; 201 m sprint; world record 14.96 s (Anders Nils K. Eira); up to 60 km/h; photo finishes up to 2,000 fps; held since 2004*. Retrieved November 23, 2026, from https://msm.no/en/sami-week/

@@ -17,7 +17,6 @@ Ox-drawn stone pulling comes from agricultural life — oxen were the farm's eng
 ![Contest stones for idi dema (ox pulling) in Astigarraga, Gipuzkoa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Astigarraga_idi_dema_harriak.JPG?width=420)
 
 *Figure: Josu Goñi Etxabe. (2007-05-27). Contest stones for idi dema (ox pulling) in Astigarraga, Gipuzkoa [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Astigarraga_idi_dema_harriak.JPG*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.-a). Basque rural sports (idi probak). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports

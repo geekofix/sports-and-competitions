@@ -15,7 +15,6 @@ The court is 18 × 9 m, divided by a net set at 2.43 m for men's competition and
 ## History
 
 William G. Morgan created volleyball in 1895 at the International YMCA Training School in Holyoke, Massachusetts, originally calling it "Mintonette"; the game spread through the YMCA network to Asia and Europe in the early 1900s, and the FIVB was founded in Paris in 1947, with world championships beginning in 1949 for men (Prague) and 1952 for women (Moscow) (Wikipedia, n.d.). Volleyball joined the Olympic programme at Tokyo 1964, and beach volleyball followed at Atlanta 1996 (Wikipedia, n.d.). The modern era has been shaped by the great national teams — the Soviet Union's men, Brazil's men and women, the United States women's dynasty of the 1980s–2000s and today's dominant Italian squads, whose men and women both won world titles in 2025 (Wikipedia, n.d.).
-
 ## Sources
 
 - FIVB. (n.d.). *Official rules of the game — court 18 × 9 m; net height 2.43 m men / 2.24 m women; six players; serve from behind the end line; maximum three touches (block not counted); rally point scoring, best of five sets to 25 (win by two), fifth set to 15; libero rules, rotation, six substitutions per set, attack line, video challenge; world governing body since 1947*. Retrieved November 23, 2026, from https://www.fivb.com/

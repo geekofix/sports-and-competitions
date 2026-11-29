@@ -15,7 +15,6 @@ Under the official WKTL rules, competition knives must be at least 13.5 inches (
 ## History
 
 Knife throwing has roots in circus and vaudeville performance of the 19th and 20th centuries, when throwers such as David "The Yak" Adamovich made it a staple act (Wikipedia, n.d.-a). The European competitive tradition organized itself around clubs such as EuroThrowers, whose October 2005 contest in Pullman City, Germany, is documented with arbiter-scored targets (www.knifethrowing.info via Wikimedia Commons, 2005). The modern commercial league era began with the World Axe Throwing League (WATL), established in 2017 as the governing body for axe throwing; venue owners then created the World Knife Throwing League in 2021 to bring knife throwing under the same international standard, with sanctioned venues across the US, Canada and the UK (World Knife Throwing League, n.d.-b; Wikipedia, n.d.-b). World championships have been held annually — the 4th in Appleton, Wisconsin in 2025 and the 5th (WKTC V) in Tulsa, Oklahoma in 2026, broadcast on ESPN (Wikipedia, n.d.-b).
-
 ## Sources
 
 - WATL (World Axe Throwing League). (n.d.). *Official rules and tournaments — WATL, sister league of the WKTL*. Retrieved November 22, 2026, from https://worldaxethrowingleague.com/

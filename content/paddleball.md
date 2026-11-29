@@ -13,7 +13,6 @@ In four-wall paddleball, two players (singles), three (cutthroat) or four (doubl
 ## History
 
 Four-wall paddleball was invented in 1930 by Earl Riskey at the University of Michigan, who used wooden paddles from paddle tennis on the intramural handball courts and found that a de-fuzzed tennis ball had the right bounce (Wikipedia, n.d.-a). The game spread through Michigan and the Midwest in the 1930s-1950s, with national tournaments at Ann Arbor's Intramural Sports Building; the Riskey Trophy is still awarded for service to the game (Wikipedia, n.d.-a). One-wall paddleball developed in New York City in the 1960s-1970s, where outdoor handball walls were adapted for paddle play; the US Paddleball Association (founded 1960) and later the revived USPA (2005, headed by Henry Marquez) have governed the sport (Wikipedia, n.d.-b). Champions such as eight-time national champion Mike Wisniewski of Bay City, Michigan, and one-wall legend Howard Hammer kept the competitive scene alive (Wikipedia, n.d.-a).
-
 ## Sources
 
 - USPA. (n.d.). *United States Paddleball Association — official rules and national championships*. Retrieved November 22, 2026, from https://uspaddleball.org/

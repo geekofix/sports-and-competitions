@@ -17,7 +17,6 @@ Invented by Tom Braunlich in 1977 in Minnesota; the Pente World Championship ran
 ![The hat pattern used in Pente](https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Hat_Pente.jpg?width=420)
 
 *Figure: T0afer. (2021-02-11). The hat pattern used in Pente [Diagram]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:The_Hat_Pente.jpg*
-
 ## Sources
 - Pente.com.. (n.d.). Pente rules and history. Retrieved November 26, 2026, from https://www.pente.com
 - Wikipedia.. (n.d.-a). Pente (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Pente_(game)

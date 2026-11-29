@@ -19,7 +19,6 @@ Paraclimbing grew out of adaptive climbing programs of the 1990s; the first IFSC
 ![Paraclimber on the speed wall at the 2018 IFSC World Championships in Innsbruck (RP3 class)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Climbing_World_Championships_2018_Paraclimbing_RP3_%28BT0A5218%29.jpg?width=640)
 
 *Figure: Simon Legner (User:simon04). (2018-09-13 18:11:58). Paraclimber on the speed wall at the 2018 IFSC World Championships in Innsbruck (RP3 class) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Climbing_World_Championships_2018_Paraclimbing_RP3_(BT0A5218).jpg*
-
 ## Sources
 
 - IFSC. (n.d.) *IFSC para climbing — competition rules, classes B1–B3/RP1–RP3, world championships*. Retrieved November 27, 2026, from https://www.ifsc-climb.org/

@@ -15,7 +15,6 @@ Athletes compete in sport classes specific to each discipline (e.g. T/F classes 
 ## History
 
 Sir Ludwig Guttmann organized the 1948 Stoke Mandeville Games for 16 injured WWII veterans; Rome 1960 was the first edition officially recognized as the Paralympic Games, and the IPC was founded in 1989 (Wikipedia, n.d.).
-
 ## Sources
 
 - IPC. (n.d.). *International Paralympic Committee — Paralympic Games*. Retrieved November 28, 2026, from https://www.paralympic.org/

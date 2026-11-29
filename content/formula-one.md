@@ -21,7 +21,6 @@ Grand Prix motor racing began with the 1906 French Grand Prix at Le Mans, organi
 ![Ayrton Senna's Lotus 98T at Autosport International, January 1994](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lotus_98T_Ayrton_Senna_NEC_Jan_1994_%2851897761474%29.jpg?width=560)
 
 *Figure: Tony Hisgett. (1994, January 1). Lotus 98T Ayrton Senna NEC Jan 1994 (51897761474) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Lotus_98T_Ayrton_Senna_NEC_Jan_1994_(51897761474).jpg*
-
 ## Sources
 
 - F1 Academy. (n.d.). *F1 Academy — the all-female racing series*. Retrieved November 22, 2026, from https://www.f1academy.com/

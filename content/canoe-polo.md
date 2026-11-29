@@ -23,7 +23,6 @@ Under the ICF Canoe Polo rules, the pitch is 35 × 23 m, marked by floating boun
 ## History
 
 Canoe ball games have been played in Great Britain since the late 19th century — *Punch* magazine pictured "Polo on the Sea" in 1875 — and early forms were played in the US and Europe in the early 20th century. The modern sport was born at a demonstration at the National Canoe Exhibition at the Crystal Palace, London, in 1970; the British Canoe Union's national subcommittee developed the framework, the first English national championship was held in 1971, and the ICF published its first universal rules in 1986. Canoe polo was a demonstration sport at the 1987 Duisburg worlds of canoeing, the first European Championship was held in 1993 in the UK, and the first ICF World Championship in 1994, with worlds every two years since (Wikipedia, n.d.; ICF, n.d.). Canoe polo appeared at the World Games from 2005. In India, university coach Muhammad Yusuf started canoe polo at the University of Kashmir in 2008 on Nigeen Lake (Wikipedia, n.d.).
-
 ## Sources
 
 - ICF / Paddle Worldwide. (n.d.). *Canoe polo — discipline page and rules*. Retrieved November 22, 2026, from https://www.canoeicf.com/disciplines/canoe-polo

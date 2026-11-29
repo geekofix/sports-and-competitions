@@ -17,7 +17,6 @@ The official rulebook is the FIG Code of Points, renewed every Olympic cycle —
 ## History
 
 Modern artistic gymnastics was codified in the 19th century — Friedrich Ludwig Jahn's turnen in Germany and Swedish gymnastics shaped the apparatus — and the FIG was founded in 1881 in Liège; men's artistic gymnastics has been on the Olympic programme since the first modern Games in Athens 1896, women joined in Amsterdam 1928, and the first World Championships were held in Antwerp in 1903 for men, with women added in Budapest in 1934 (Wikipedia, n.d.-a, n.d.-c). Among the icons are Nadia Comăneci of Romania, who scored the first perfect 10.0 in Olympic history at Montreal 1976 and won five Olympic gold medals, Kohei Uchimura of Japan, who won the all-around at the 2012 and 2016 Olympics and is regarded as the greatest male gymnast of his era, and Simone Biles of the United States, the most decorated gymnast in World Championship history (Wikipedia, n.d.-a, n.d.-c).
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Artistic gymnastics — apparatus, Code of Points 2025–2028 and technical regulations*. Retrieved November 22, 2026, from https://www.gymnastics.sport/

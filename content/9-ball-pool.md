@@ -25,7 +25,6 @@ Under WPA rules the cue ball must contact the lowest-numbered ball on the table 
 ![Efren Reyes at the World 9-Ball Pool Championship in Doha, 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Efren_Reyes_in_the_World_9-Ball_Pool_Championship_%283%29.jpg?width=400)
 
 *Figure: Doha Stadium Plus Qatar (photo: V. Divakaran). (2012, June 23). Efren Reyes in the World 9-Ball Pool Championship (3) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Efren_Reyes_in_the_World_9-Ball_Pool_Championship_(3).jpg*
-
 ## Sources
 
 - Cue Sports International. (n.d.). *Official rules of play*. Retrieved November 21, 2026, from https://www.playcsipool.com/
@@ -34,7 +33,7 @@ Under WPA rules the cue ball must contact the lowest-numbered ball on the table 
 - World Pool-Billiard Association. (n.d.-a). *Rankings*. Retrieved November 21, 2026, from https://wpapool.com/rankings/
 - World Pool-Billiard Association. (n.d.-b). *World champions*. Retrieved November 21, 2026, from https://wpapool.com/world-champions/
 - World Pool-Billiard Association. (n.d.-c). *World Pool-Billiard Association*. Retrieved November 21, 2026, from https://wpapool.com/
-- World Pool-Billiard Association. (2025). *Rules of play* (effective September 15, 2025). https://wpapool.com/wp-content/uploads/2025/09/2025.09.15-WPA-Rules.pdf
+- World Pool-Billiard Association. (2025). *Rules of play* (effective September 15, 2025). Retrieved November 29, 2026, from https://wpapool.com/wp-content/uploads/2025/09/2025.09.15-WPA-Rules.pdf
 
 ### Figure Index
 

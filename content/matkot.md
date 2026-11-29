@@ -17,7 +17,6 @@ Matkot has no formal rulebook, points or winners in its classic form: the cooper
 ## History
 
 Matkot has been played on the beaches of Tel Aviv since the 1920s, during the British Mandate period; a 1932 painting by the Israeli artist Nahum Gutman shows two young men with rounded paddles hitting a ball on a Tel Aviv beach, the earliest visual documentation (Wikipedia, n.d.-b; Times of Israel, n.d.). No one knows who invented the game: some players trace it to Jewish immigrants from Libya, others to Poland — one story derives the word matkot from the Polish matka, "mother," as in the smack a mother gives (Haaretz, n.d.). The game became a fixture of Israeli beach culture, with unofficial leagues at every beach, nicknames for playing styles such as Bat Yam power-hitting, and a small matkot museum in Tel Aviv run by veteran player Morris Zadok, who teaches the game at the Wingate Institute (Haaretz, n.d.; Hadassah Magazine, n.d.). The Brazilian cousin frescobol emerged independently on the beaches of Rio de Janeiro in the 1940s–1950s, differing mainly in using teardrop-shaped rackets and a louder, solid ball (Wikipedia, n.d.-a).
-
 ## Sources
 
 - CBC News. (n.d.). *Tic-tac-tic: Matkot is the sound of summer on Israel's beaches*. Retrieved November 22, 2026, from https://www.cbc.ca/news/world/tic-tac-tic-matkot-is-the-sound-of-summer-on-israel-s-beaches-1.4805966

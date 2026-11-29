@@ -17,7 +17,6 @@ Boulette is documented in northern France (Avesnes) and Brittany/Provence from t
 ![A boule bretonne boulodrome at Lac du Bel Air, Priziac](https://commons.wikimedia.org/wiki/Special:Redirect/file/Boulodrome_pour_jeux_de_boules_type_Boule_bretonne_au_Lac_du_Bel_Air_de_Priziac.jpg?width=420)
 
 *Figure: Esus bzh. (2018-08-25). A boule bretonne boulodrome at Lac du Bel Air, Priziac [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Boulodrome_pour_jeux_de_boules_type_Boule_bretonne_au_Lac_du_Bel_Air_de_Priziac.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Boule bretonne. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Boule_bretonne
 - Wikipedia.. (n.d.-b). Boulette (jeu). Retrieved November 26, 2026, from https://fr.wikipedia.org/wiki/Boulette_(jeu)

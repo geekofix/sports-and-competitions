@@ -15,7 +15,6 @@ Halfpipe runs are judged out of 100 points by a panel on amplitude, difficulty, 
 ## History
 
 Halfpipes evolved from the 1980s freestyle snowboard scene — Tom Sims built early halfpipes in the early 1980s — and ESPN X Games added halfpipe in 1995; the FIS brought halfpipe to the Olympic programme at Nagano 1998, where Switzerland's Gian Simmen and Germany's Nicola Thost won the first gold medals, while Norway's Terje Håkonsen famously boycotted the Games in protest of the Olympic format (Wikipedia, n.d.). Retired icons of the pipe include America's Shaun White, who won three Olympic golds (2006, 2010, 2018) and landed the first double McTwist 1260 in competition, Australia's Torah Bright (Vancouver 2010), America's Hannah Teter (Turin 2006) and Kelly Clark, a four-time X Games champion (Wikipedia, n.d.).
-
 ## Sources
 
 - FIS. (n.d.-a). *Freestyle snowboard halfpipe — Olympic programme since Nagano 1998, competition format, qualification and final runs*. Retrieved November 23, 2026, from https://www.fis-ski.com/

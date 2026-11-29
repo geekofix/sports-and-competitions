@@ -17,7 +17,6 @@ The 9th-century Historia Brittonum (Nennius) mentions boys "playing at ball" (pi
 ![Mob football engraving, 1721 — a cognate medieval mass game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mobfooty.jpg?width=420)
 
 *Figure: Unknown authorUnknown author. (1721). Mob football engraving, 1721 — a cognate medieval mass game [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Mobfooty.jpg*
-
 ## Sources
 - Wikipedia. (n.d.-a). Cnapan. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Cnapan
 - Wikipedia. (n.d.-b). Hurling the silver ball (Cornish hurling, cnapan cognate). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hurling_the_Silver_Ball

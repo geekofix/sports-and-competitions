@@ -19,7 +19,6 @@ Shooting with black powder arms was universal before smokeless powder appeared i
 ![Black powder firearm discharge at a historical reenactment shoot, Poland 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/2019_Strza%C5%82_z_broni_czarnoprochowej_2.jpg?width=640)
 
 *Figure: Jacek Halicki. (2019-09-15 12:05). Black powder firearm discharge at a historical reenactment shoot, Poland 2019 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/2019_Strza%C5%82_z_broni_czarnoprochowej_2.jpg*
-
 ## Sources
 
 - MLAIC. (n.d.) *Muzzle Loaders Associations International Committee*. Retrieved November 27, 2026, from https://www.mlaic.org/

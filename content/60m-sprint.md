@@ -19,7 +19,6 @@ The 60 m is run in lanes from a crouch start with starting blocks; since 2010 a 
 ## History
 
 Indoor world-level competition began with the 1985 World Indoor Games in Paris, which became the biennial World Indoor Championships from 1987; the 60 m has been contested at every edition (Wikipedia, n.d.-c). Sprint icons of the indoor season include Carl Lewis, who set world indoor records in the 1980s, and Christian Coleman, whose 6.37 in 2018 remains the world record (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *60 metres*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/60_metres

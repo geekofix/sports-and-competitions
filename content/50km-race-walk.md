@@ -27,7 +27,6 @@ The 50 km walk joined the Olympic programme for men at Los Angeles 1932, after t
 ![Liu Hong of China, 50 km race walk world record holder (3:59:15, Huangshan 2019), pictured in 2013](https://commons.wikimedia.org/wiki/Special:Redirect/file/Liu_flying.JPG?width=380)
 
 *Figure: Сиддик из ПТУ. (2014, February 4). Liu Hong of China, 50 km race walk world record holder (3:59:15, Huangshan 2019), pictured in 2013 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Liu_flying.JPG*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

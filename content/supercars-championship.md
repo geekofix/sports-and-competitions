@@ -15,7 +15,6 @@ Gen3 cars — Ford Mustang, Chevrolet Camry (and from 2026 Toyota Camry) — use
 ## History
 
 The Australian Touring Car Championship began in 1960, and the Armstrong 500 at Phillip Island became the Bathurst 1000 at Mount Panorama in 1963, growing to 1000 km and 161 laps in 1973 (Wikipedia, n.d.-b). Peter Brock — "the King of the Mountain" — won the Bathurst 1000 a record nine times and defined the sport for a generation, alongside rivals Dick Johnson and Allan Moffat; Jamie Whincup holds the record for drivers' titles, and Shane van Gisbergen won four championships between 2016 and 2023 (Wikipedia, n.d.-a). The series raced as "V8 Supercars" from 1997 and was renamed the Supercars Championship in 2017 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Supercars. (n.d.). *Supercars Championship — Gen3 Ford Mustang/Chevrolet Camry/Toyota Camry (from 2026); sprint + endurance format; Finals Series with overall drivers', Sprint Cup and Enduro Cup titles; 2025 champion Chaz Mostert, Sprint Cup Broc Feeney, Enduro Cup Payne/Tander; teams Triple Eight (13th), manufacturers Chevrolet; 2024 Will Brown; 2023 Brodie Kostecki*. Retrieved November 23, 2026, from https://www.supercars.com/

@@ -45,7 +45,6 @@ Among the players who shaped the modern era are Shane Van Boening, Dennis Orcull
 ![Ga-Young Kim of South Korea, women's world ten-ball champion 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kim_Ga-young_2013-1.jpg?width=480)
 
 *Figure: Jung, Y. H. (U.S. Army). (2013, December 20). Ga-Young Kim, women's world ten-ball champion 2012, playing an exhibition game [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Kim_Ga-young_2013-1.jpg*
-
 ## Sources
 
 - Cue Sports International. (n.d.). *Official rules of play*. Retrieved November 21, 2026, from https://www.playcsipool.com/
@@ -54,7 +53,7 @@ Among the players who shaped the modern era are Shane Van Boening, Dennis Orcull
 - World Pool-Billiard Association. (n.d.-a). *Rankings*. Retrieved November 21, 2026, from https://wpapool.com/rankings/
 - World Pool-Billiard Association. (n.d.-b). *World champions*. Retrieved November 21, 2026, from https://wpapool.com/world-champions/
 - World Pool-Billiard Association. (n.d.-c). *World Pool-Billiard Association*. Retrieved November 21, 2026, from https://wpapool.com/
-- World Pool-Billiard Association. (2025). *Rules of play* (effective September 15, 2025). https://wpapool.com/wp-content/uploads/2025/09/2025.09.15-WPA-Rules.pdf
+- World Pool-Billiard Association. (2025). *Rules of play* (effective September 15, 2025). Retrieved November 29, 2026, from https://wpapool.com/wp-content/uploads/2025/09/2025.09.15-WPA-Rules.pdf
 
 ### Figure Index
 

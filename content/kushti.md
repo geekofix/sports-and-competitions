@@ -15,7 +15,6 @@ Kushti is fought in a circular mud pit of clay mixed with oil, ghee and turmeric
 ## History
 
 Wrestling in India dates back millennia — malla-yuddha is described in ancient texts — and kushti as a distinct style emerged in the 16th–17th centuries under Mughal rule, blending Indian and Persian traditions at imperial courts such as that of Akbar (Wikipedia, n.d.-b). The sport reached its golden age in the 19th and early 20th centuries, when pehlwans like the Great Gama (Ghulam Muhammad, 1878–1963), the "Rustam-e-Zamana" who remained undefeated for more than 50 years, became national heroes, alongside later icons Dara Singh (1928–2012) and Kartar Singh (Wikipedia, n.d.-b). During the colonial era and after independence, akharas across Punjab, Haryana and Maharashtra kept the tradition alive, and the Wrestling Federation of India was set up to organize modern dangal competition (Wrestling Federation of India, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Pehlwani (kushti) — akhara, mud pit, langot, no strikes*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Pehlwani

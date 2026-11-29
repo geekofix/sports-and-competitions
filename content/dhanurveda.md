@@ -19,7 +19,6 @@ Vedic hymns (Rigveda, Yajurveda, Atharvaveda) celebrate the bow, and the Mahabha
 ![Study of an Indian archer with bow, c. 1750 (Walters Art Museum)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Indian_-_Study_of_an_Archer_-_Walters_W885.jpg?width=420)
 
 *Figure: Unknown author. (c. 1750). Study of an Indian archer with bow, c. 1750 (Walters Art Museum) [Painting]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Indian_-_Study_of_an_Archer_-_Walters_W885.jpg*
-
 ## Sources
 
 - Prabhu Kedwar. (n.d.). Dhanurveda — the ancient Sanskrit treatise on warfare and archery. Retrieved November 26, 2026, from https://prabhukedwar.in/dhanurveda

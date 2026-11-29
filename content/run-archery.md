@@ -15,7 +15,6 @@ Under the World Archery rulebook (Book 6, Miscellaneous Archery Rounds, effectiv
 ## History
 
 Run archery was developed during the 1990s by European archery associations as a summer analogue of ski archery (itself part of biathlon history); from 2000 national championships spread to Russia, Hungary, the Netherlands and Germany, and in 2003 run archery was officially admitted as a World Archery discipline (Wikipedia, n.d.-a). The Run Archery European Cup has been organized by World Archery Europe since 2019, with editions in Nové Město nad Metují (Czechia), Sherwood Forest (England, 2024) and Paris (2025) (Wikipedia, n.d.-b). Early winners included Russians Oskar Shaimuratov and Olga Ukolova (2019), and the discipline has grown through clubs in Germany, France, Czechia and the United Kingdom (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Run archery — developed in the 1990s by European archery associations, World Archery discipline since 2003; 16 cm target at 18 m; penalty loops; bow in hand while running*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Run_archery

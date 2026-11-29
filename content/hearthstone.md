@@ -19,7 +19,6 @@ Hearthstone launched in March 2014 (developed by Team 5) and became the biggest 
 ![2015 Hearthstone World Championship Europe final](https://commons.wikimedia.org/wiki/Special:Redirect/file/2015_HWC_-_Europe_Championship_-_03.jpg?width=560)
 
 *Figure: xReDeYe. (2015-10-03 10:32:09). 2015 Hearthstone World Championship Europe final [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:2015_HWC_-_Europe_Championship_-_03.jpg*
-
 ## Sources
 
 - Blizzard. (n.d.) *Hearthstone esports — World Championship, Masters Tour, conquest format*. Retrieved November 27, 2026, from https://hearthstone.blizzard.com/en-us/esports/

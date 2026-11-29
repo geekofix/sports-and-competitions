@@ -15,7 +15,6 @@ Beach paravolley is played 3 v 3 on a sand court; in the sitting format the net 
 ## History
 
 Sitting volleyball was invented in the Netherlands in 1956 by the Dutch disabled sports movement and became a Paralympic sport in 1980; beach paravolley emerged as a beach adaptation in the 2010s, and World ParaVolley now runs a Beach ParaVolley development programme with zonal championships aiming at a world championship (World ParaVolley, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Sitting volleyball*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Sitting_volleyball

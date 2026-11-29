@@ -17,7 +17,6 @@ Dairy transport by hand was everyday work in the Basque mountains until the mid-
 ![An old metal milk can on a farm fence](https://commons.wikimedia.org/wiki/Special:Redirect/file/Old_metal_milk_can_on_a_fence%2C_Milton_of_Ardtalnaig_-_geograph.org.uk_-_3123637.jpg?width=420)
 
 *Figure: Alan O'Dowd. (2012-09-09). An old metal milk can on a farm fence [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Old_metal_milk_can_on_a_fence,_Milton_of_Ardtalnaig_-_geograph.org.uk_-_3123637.jpg*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.-a). Basque rural sports (untziketariak). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports

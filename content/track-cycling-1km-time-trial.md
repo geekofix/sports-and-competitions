@@ -12,7 +12,7 @@ At the 123rd UCI Track Cycling World Championships on Chongming Island, Shanghai
 
 ## Rules
 
-Under UCI Regulations Part 3, the time trial is ridden over 1 km for elite men and 500 m for elite women (shorter distances for junior and under-23 categories); each rider starts alone from the start gate, and at the Olympic Games every rider contests a single timed ride, while World Championships may run qualification and final rounds for large fields (UCI, n.d.-b).
+Under UCI Regulations Part 3, the time trial is ridden over 1 km for elite men and 500 m for elite women (shorter distances for junior and under-23 categories); each rider starts alone from the start gate, and at the Olympic Games every rider contests a single timed ride, while World Championships may run qualification and final rounds for large fields (Union Cycliste Internationale [UCI], n.d.-b).
 
 The bike must meet the track equipment rules — fixed gear, no brakes, minimum weight 6.8 kg, drop or aerodynamic handlebars with clip-ons permitted for time trials — and a helmet is mandatory; men and women compete in separate classifications, and the event is part of the Olympic and World Championship programme alongside the 500 m women's event (UCI, n.d.-b; Wikipedia, n.d.-a).
 
@@ -25,7 +25,6 @@ On the women's side the 500 m time trial has been dominated by Germany's Kristin
 ![Sir Chris Hoy of Great Britain, 2008 Olympic 1 km time trial champion and six-time Olympic gold medallist](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chris_Hoy_2008.jpg?width=420)
 
 *Figure: johnthescone. (2008, March 27). Sir Chris Hoy of Great Britain, 2008 Olympic 1 km time trial champion and six-time Olympic gold medallist [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Chris_Hoy_2008.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Track cycling results — Paris 2024 Olympic Games*. Retrieved November 25, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling-track

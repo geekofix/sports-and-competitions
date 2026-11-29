@@ -17,7 +17,6 @@ Wrestling is among the oldest sports, depicted in ancient Greek art and part of 
 ![Wrestling at the 2016 Summer Olympics — 85 kg men's Greco-Roman bout](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wrestling_at_the_2016_Summer_Olympics_%E2%80%93_85_kg_Men%27s_Greco-Roman_10.jpg?width=560)
 
 *Figure: Hassanzadeh, M. / Tasnim News Agency. (2016, August 16). Wrestling at the 2016 Summer Olympics — 85 kg men's Greco-Roman bout (Saeid Akhlaghi vs Robert Kudla), Rio de Janeiro [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Wrestling_at_the_2016_Summer_Olympics_%E2%80%93_85_kg_Men%27s_Greco-Roman_10.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Wrestling — Greco-Roman at the Olympic Games*. Retrieved November 22, 2026, from https://www.olympics.com/en/sports/wrestling/

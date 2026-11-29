@@ -16,8 +16,6 @@ The FIVB 3x3 snow rules define the game: three starters and one substitute per t
 ## History
 
 The 3x3 game grew out of the Austrian origins of snow volleyball: after Martin Kaswurm's 2008 initiative in Wagrain, a local tour in 2009 and Austrian federation recognition in 2011, the CEV adopted the sport in 2015, ran the first European Tour in 2016 and staged the first European Championships in March 2018 at Wagrain-Kleinarl, Austria (Wikipedia, n.d.). A Snow Volleyball Night demonstration at the Austria House during the PyeongChang 2018 Winter Olympics raised the sport's international profile, and the FIVB launched the inaugural World Tour in 2019 with stops in Wagrain, Kronplatz and Bariloche, Argentina (Wikipedia, n.d.).
-
-
 ## Sources
 
 - FIVB. (n.d.-a). *Snow Volleyball Rules — 3x3 format: 3 starters plus 1 substitute, best of 3 sets to 15, substitutions, timeouts, contacts and fouls*. Retrieved November 23, 2026, from https://www.fivb.com/snow-volleyball/

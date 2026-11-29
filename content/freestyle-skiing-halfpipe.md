@@ -17,7 +17,6 @@ Under the FIS freestyle halfpipe rules, the superpipe is a U-shaped structure ab
 ## History
 
 Ski halfpipe evolved from skateboarding and surfing halfpipes in the 1990s; the USA's Simon Dumont built the first 22 ft (6.7 m) superpipe in 2001 and pioneered the double cork, while Tanner Hall became the face of the new-school era with his 2002 X Games exploits (Wikipedia, n.d.-a). The discipline joined the Olympic program at Sochi 2014, won by the USA's Joss Christensen and Canada's Justine Dufour-Lapointe (Wikipedia, n.d.-a). Among the icons are the USA's Kelly Clark, four-time Olympian and 2010 silver medalist, Sarah Conrad, and Canada's Cassie Sharpe, 2022 Olympic champion, while Japan's Ayumu Hirano collected three consecutive Olympic silvers (2014–2022) (Wikipedia, n.d.-a). At Milano Cortina 2026, Alex Ferreira added Olympic gold to his 2018 and 2022 silver medals, and Eileen Gu defended her halfpipe title after Beijing 2022 (Wikipedia, n.d.-a; Olympics, n.d.).
-
 ## Sources
 
 - FIS. (n.d.-a). *2025–26 FIS Freestyle Ski World Cup — halfpipe calendar, results and Crystal Globes*. Retrieved November 22, 2026, from https://www.fis.ski/discipline/freestyle-skiing

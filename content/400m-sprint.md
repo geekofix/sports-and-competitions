@@ -23,7 +23,6 @@ The 400 m has been on the Olympic programme since Athens 1896 and is the event m
 ![Marie-José Pérec of France at the 1996 Atlanta Olympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Marie-Jo_Perec_Atlanta_1996.jpg?width=320)
 
 *Figure: sd_ukrm. (1996, July). Marie-José Pérec of France at the 1996 Atlanta Olympics [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Marie-Jo_Perec_Atlanta_1996.jpg*
-
 ## Sources
 
 - Olympics. (n.d.-a). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

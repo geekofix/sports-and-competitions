@@ -15,7 +15,6 @@ Thang-ta originated in ancient Kangleipak (present-day Manipur), where legend sa
 ![Thang-Ta practitioner from Manipur](https://commons.wikimedia.org/wiki/Special:Redirect/file/Thang-Ta.jpg?width=480)
 
 *Figure: Dazlious. (2008, June 14). Thang-Ta — practitioner of thang-ta, the martial art from Manipur, India [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Thang-Ta.jpg*
-
 ## Sources
 
 - Thang-Ta Federation of India. (n.d.). *Thang-Ta Federation of India — government-registered national governing body (Regd. No. S. 38532 of 2001), HQ New Delhi; member of the Asian Thang-Ta Federation (ATTF) and World Thang-Ta Federation (WTTF); rules for the four disciplines (Ta-khousarol, Thanghairol, Sarit-Sarak, Thengkourol); men's and women's divisions; national championships*. Retrieved November 23, 2026, from https://thangtafederation.com/

@@ -19,7 +19,6 @@ Rivals of Aether launched in 2017 (early access 2015) by Aether Studios (former 
 ![Esports World Cup 2026 entrance](https://commons.wikimedia.org/wiki/Special:Redirect/file/2026_Esports_World_Cup_entrance.jpg?width=640)
 
 *Figure: PeaceSeekers. (2026-07-25 11:37:48). Esports World Cup 2026 entrance [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:2026_Esports_World_Cup_entrance.jpg*
-
 ## Sources
 
 - Aether Studios. (n.d.) *Rivals of Aether / Rivals 2 — competitive scene, Genesis/Riptide*. Retrieved November 27, 2026, from https://www.rivalsofaether.com/

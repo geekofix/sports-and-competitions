@@ -15,7 +15,6 @@ In accuracy landing the jumper aims for a target disc (electronic or 2–3 cm ce
 ## History
 
 The first documented parachute descent from a balloon was made by André-Jacques Garnerin over Paris on 22 October 1797, and Leslie Irvin made the first intentional freefall jump from an airplane on 28 April 1919 with a manually operated ripcord (Wikipedia, n.d.-a). Sport parachuting expanded after the Second World War, and the FAI began ratifying records and championships in the 1950s (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FAI. (n.d.). *FAI Sporting Code Section 5 — Parachuting (ISC disciplines and competition rules)*. Retrieved November 28, 2026, from https://www.fai.org/commission/isc

@@ -11,7 +11,6 @@ Contestants take turns jumping from a platform or the pit edge into a shallow pi
 ## History
 
 The Redneck Games were started in 1996 by Mac Davis, general manager of radio station WQZY-FM in East Dublin, Georgia, after commentators said the 1996 Atlanta Olympics would be run by "rednecks" (Wikipedia, n.d.-a). The first Redneck Summer Games drew about 5,000 people — more than double the town's population — and the mud pit belly flop quickly became one of its most photographed events (Wikipedia, n.d.-a). The games ran annually until 2021 and have been revived since, spawning copycat events such as the Canadian Redneck Games; the belly flop contest has been won by both women and men, including winners such as Ron Johnson (2002) and Andrew Fremming (2006) (Wikipedia, n.d.-a; Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Redneck Games*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Redneck_Games

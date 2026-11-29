@@ -19,7 +19,6 @@ The NBA 2K League launched in 2018 as a joint NBA/2K venture with 17 NBA-affilia
 ![NBA 2K3 (2002) official logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/NBA_2k3_%282002%29_logo_official_%28SGDB_24883%29.png?width=640)
 
 *Figure: NBA 2k3 (uploaded by yst). (circa 2002date QS:P,+2002-00-00T00:00:00Z/9,P1480,Q5727902). NBA 2K3 (2002) official logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:NBA_2k3_(2002)_logo_official_(SGDB_24883).png*
-
 ## Sources
 
 - NBA 2K League. (n.d.) *NBA 2K League — 2026 season, teams, format*. Retrieved November 27, 2026, from https://nba2kleague.nba.com/

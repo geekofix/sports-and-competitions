@@ -17,7 +17,6 @@ Marble games are ancient in South Asia — bujal bazi with sheep knucklebones is
 ![Boy flicking a marble in a village in Gujarat, India](https://commons.wikimedia.org/wiki/Special:Redirect/file/Boy_playing_marbles_in_Gujarat_village.jpg?width=420)
 
 *Figure: Abhisek Sarda. (2011-11-01). Boy flicking a marble in a village in Gujarat, India [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Boy_playing_marbles_in_Gujarat_village.jpg*
-
 ## Sources
 
 - Ishva. (2020). 9 Indian board games you should know. Retrieved November 26, 2026, from https://ishva.co/9-indian-board-games-you-should-know/

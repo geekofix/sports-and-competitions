@@ -17,7 +17,6 @@ Pelota is played on a fronton consisting of a flat playing wall (frontis), a lef
 ## History
 
 Pelota descends from the medieval jeu de paume and was played in the Basque Country from at least the Middle Ages, with the first codified rules appearing in the 19th century; the game travelled with Basque emigrants to Argentina, Uruguay, Mexico, Chile and the United States, where the fronton became a social institution. The FIPV was founded in Buenos Aires in 1929, the first World Championships were held in San Sebastián in 1952, and pelota appeared at the Paris 1900 Olympics as a demonstration sport and again as a demonstration sport at the Mexico City 1968 and Barcelona 1992 Games (FIPV, n.d.-b). Frontenis, the racket variant, was codified in Mexico in the early 20th century. On the women's side, female pelotaris have competed internationally since the late 20th century, and the 2026 Mundial in Buenos Aires and Colonia del Sacramento marked a milestone with women's events in several modalities and the debut of a Basque women's national team (FIPV, n.d.-a).
-
 ## Sources
 
 - Fédération Internationale de Pelote Basque. (n.d.-a). *FIPV — modalities and history*. Retrieved November 21, 2026, from https://www.fipv.net/

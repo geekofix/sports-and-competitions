@@ -15,7 +15,6 @@ The player rents or buys steel balls at the counter, sits at a machine and uses 
 ## History
 
 Pachinko descends from the British wall game "bagatelle" and the French "billard japonais" (corkscrew), which arrived in Osaka in the 1920s as "pachinko" — an onomatopoeia for the rattling of the balls (Wikipedia, n.d.). The modern vertical machine with the characteristic pin field was developed in Nagoya around 1948, and parlors spread rapidly after World War II; the 1948 amusement-business law brought them under police regulation (Wikipedia, n.d.). By the 1990s-2000s more than 30,000 parlors operated across Japan, making pachinko a multi-billion-yen industry; "pachi-slo" hybrid machines with slot-machine reels arrived in the 1990s (Wikipedia, n.d.). Machines and parlors are made by companies such as Sankyo, Kyoraku, Heiwa and Universal (Wikipedia, n.d.).
-
 ## Sources
 
 - National Police Agency of Japan. (n.d.). *Regulation of pachinko parlors under the Act on Control and Improvement of Amusement Business (1948)*. Retrieved November 22, 2026, from https://www.npa.go.jp/

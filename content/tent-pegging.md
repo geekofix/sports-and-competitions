@@ -15,7 +15,6 @@ Tent pegging's roots reach back to at least the 4th century BC on the Indian sub
 ![Tent pegging at a tournament in South Africa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tentpegging_Individual_Sword.jpg?width=480)
 
 *Figure: Xenophon16. (2016, April 21). Tentpegging Individual Sword — tent pegging competition at a tournament in South Africa [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Tentpegging_Individual_Sword.jpg*
-
 ## Sources
 
 - Fédération Equestre Internationale. (n.d.). *FEI — tent pegging recognized as an FEI discipline in 2004; FEI regulations and demonstration at the World Equestrian Games 2014 in Normandy*. Retrieved November 23, 2026, from https://www.fei.org/

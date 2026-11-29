@@ -19,7 +19,6 @@ Speed flying emerged in the early 2000s in the French Alps when paragliders bega
 ![Speedflying wing close to the ground](https://commons.wikimedia.org/wiki/Special:Redirect/file/Speedflying.jpg?width=320)
 
 *Figure: Pastelitodepapa. (2012-09-04 13:11:48). Speedflying wing close to the ground [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/Speedflying.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *Hang gliding & paragliding — CIVL records*. Retrieved November 27, 2026, from https://www.fai.org/records

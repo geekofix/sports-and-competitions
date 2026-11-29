@@ -27,7 +27,6 @@ Modern race walking emerged from 19th-century pedestrianism — long-distance co
 ![Awarding ceremony of the women's 20 km race walk at the 2013 World Championships in Moscow](https://commons.wikimedia.org/wiki/Special:Redirect/file/Women%27s_20_kilometres_walk_on_2013_World_Championships_awarding_ceremony.jpg?width=560)
 
 *Figure: Yarotsky, V. (2026, June 15). Awarding ceremony of the women's 20 km race walk at the 2013 World Championships in Moscow [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Women%27s_20_kilometres_walk_on_2013_World_Championships_awarding_ceremony.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

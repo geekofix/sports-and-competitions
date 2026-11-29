@@ -15,7 +15,6 @@ Seni competition is governed by the International Pencak Silat Competition Rules
 ## History
 
 Artistic forms have been part of pencak silat since the art's village origins, where jurus were taught as flowing sequences and performed at ceremonies with gamelan-style accompaniment (UNESCO, 2019). When PERSILAT was founded in Jakarta on 11 March 1980, seni was established as a formal competition category beside tanding, and the international rulebook was developed jointly by the four founding national federations of Indonesia, Malaysia, Singapore and Brunei (International Pencak Silat Federation, n.d.). Seni entered the Southeast Asian Games with the wider pencak silat program at the 1987 SEA Games in Jakarta and remains a medal sport, with Indonesia traditionally strongest but Vietnam, Thailand, Singapore and Malaysia all winning medals (Wikipedia, n.d.). The recognition of the traditions of pencak silat by UNESCO in December 2019 highlighted the artistic aspect of the discipline as a core element of the heritage (UNESCO, 2019).
-
 ## Sources
 
 - International Pencak Silat Federation (IPSF-PERSILAT). (n.d.). *Rules and regulations*. Retrieved November 22, 2026, from https://worldpencaksilat.org/rules-regulations/

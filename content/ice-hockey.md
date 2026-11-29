@@ -15,7 +15,6 @@ Under the IIHF rulebook, the rink is 60 × 30 m with rounded corners, divided by
 ## History
 
 Modern ice hockey developed in Canada in the mid-19th century: the first recorded organized game was played on 3 March 1875 at the Victoria Skating Rink in Montreal, organized by James Creighton, whose codified rules (six players, a puck, goals) form the basis of today's game (Wikipedia, n.d.-a). The IIHF was founded on 15 May 1908 in Paris by France, Belgium, Switzerland and Great Britain; the Stanley Cup, first awarded in 1893, became the oldest professional sports trophy in North America, and the National Hockey League was founded in 1917 (Wikipedia, n.d.-a). Ice hockey has been an Olympic men's sport since the 1920 Antwerp Games and a women's sport since Nagano 1998; the IIHF Women's World Championship has been held since 1990 (Wikipedia, n.d.-b). Icons of the men's game include Canada's Wayne Gretzky ("The Great One", holder of the NHL's scoring records), Gordie Howe, Bobby Orr and Maurice Richard; icons of the women's game include Canada's Hayley Wickenheiser, the USA's Angela Ruggiero (four Olympic medals) and Manon Rhéaume, who in 1992 became the first woman to play in an NHL exhibition game (Wikipedia, n.d.-a, n.d.-b).
-
 ## Sources
 
 - International Ice Hockey Federation. (n.d.-a). *IIHF rulebook — rink, teams, game procedure, penalties*. Retrieved November 22, 2026, from https://www.iihf.com/

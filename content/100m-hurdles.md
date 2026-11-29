@@ -23,7 +23,6 @@ Sprint hurdling grew out of 19th-century flat sprinting and steeplechase racing 
 ![Sally Pearson of Australia, 2012 Olympic 100 m hurdles champion, pictured in 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sally_Pearson_in_August_2012.jpg?width=420)
 
 *Figure: Bidgee. (2012, August 20). Sally Pearson of Australia, 2012 Olympic 100 m hurdles champion, pictured in 2012 [Photograph]. Wikimedia Commons. CC BY-SA 3.0 au. https://commons.wikimedia.org/wiki/File:Sally_Pearson_in_August_2012.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

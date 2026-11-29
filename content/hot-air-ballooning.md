@@ -15,7 +15,6 @@ Balloons are classified by the FAI into AX classes according to envelope volume 
 ## History
 
 Hot air ballooning began with the Montgolfier brothers, Joseph-Michel and Jacques-Étienne Montgolfier of Annonay, France, whose hot-air balloon made the first public manned flight on 21 November 1783 in Paris, carrying Jean-François Pilâtre de Rozier and the Marquis d'Arlandes for about 25 minutes over the city (Wikipedia, n.d.-a). Competitive ballooning started with the Gordon Bennett Cup, created in 1906 by the newspaper publisher James Gordon Bennett Jr. — the first race was won by the American Frank Lahm — and revived in 1983 after a long hiatus; the FAI's Ballooning Commission (CIA) has organized the World Hot Air Balloon Championships since 1973 and the World Gas Balloon Championship (Wikipedia, n.d.-b). Icons of the sport include the Montgolfier brothers, Pilâtre de Rozier and d'Arlandes, and the Swiss Bertrand Piccard, who with Brian Jones completed the first nonstop balloon circumnavigation of the globe in March 1999 in the Breitling Orbiter 3 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Fédération Aéronautique Internationale. (n.d.-a). *Ballooning — CIA sporting code, AX classes, tasks and world rankings*. Retrieved November 22, 2026, from https://www.fai.org/ballooning

@@ -16,8 +16,6 @@ An official CarJitsu bout takes place inside a stationary, standard-size car wit
 ## History
 
 Vik Mikheev began organizing small CarJitsu tournaments among friends in October 2020 to study how jiu-jitsu applies in a confined space, and posted videos of the bouts on his YouTube channel, which drew millions of views (MixedMartialArts.com, n.d.; Wikipedia, n.d.). The first official tournament was held on 25 October 2020 at Midwest Defense LLC in Wamego, Kansas, co-organized by Mikheev and the gym's owner, Buck Peddicord, specifically to test jiu-jitsu applications in vehicles (MixedMartialArts.com, n.d.). The Pro League Network, co-founded by Mike Salvaris, then acquired the rights and built the CarJitsu Championship into a televised league, filmed from autumn 2022 in Branson, Missouri, with its first live broadcast in March 2024 and its ESPN "Ocho" appearance and New Jersey betting legalization in 2024; the Dubai showdown in February 2026 marked its first event abroad (Wikipedia, n.d.). The concept also spread to Russia, where Mikheev's videos sparked a full-blown championship scene (Wikipedia, n.d.).
-
-
 ## Sources
 
 - Defector. (2026). *CarJitsu is precisely as dumb as it sounds*. Retrieved November 22, 2026, from https://defector.com/carjitsu-is-precisely-as-dumb-as-it-sounds

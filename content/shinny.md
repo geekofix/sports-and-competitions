@@ -19,7 +19,6 @@ The name derives from the Scottish game of shinty — shinny was a common name f
 ![Boys picking teams for a game of shinny in Sarnia, Ontario, 1908](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sarnia_Shinny.jpg?width=420)
 
 *Figure: John Boyd. (1908-12-29). Boys picking teams for a game of shinny in Sarnia, Ontario, 1908 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Sarnia_Shinny.jpg*
-
 ## Sources
 
 - City of Toronto. (n.d.) *Outdoor skating rinks and shinny programs*. Retrieved November 27, 2026, from https://www.toronto.ca/services-payments/venues-permits-locations/skating-outdoor-rinks/

@@ -15,7 +15,6 @@ Under the official PDFA rules, two teams of two play on a field with the two can
 ## History
 
 The game's precursor, "Garbage Can Frisbee," was played in the late 1970s in Tonawanda, New York, by a group including Mogensen, Raymond, Kopasz and Heron (Wikipedia, n.d.-a). In the late 1980s Charles Sciandra and Paul Swisher formalized the game in Buffalo, New York, giving it the name KanJam (Wikipedia, n.d.-a). KanJam LLC was founded in 2006, when Swisher sold a share of the company to Mitchel Rubin, and the brand grew into a backyard and tournament staple across North America and Europe (Wikipedia, n.d.-a). The Professional Discflect Association was founded in 2009 to govern competitive play and has run the annual World Championship and Klassic in North Tonawanda since (Professional Discflect Association, n.d.-a). In 2020 the sport was rebranded as "Discflect" — a blend of "disc" and "deflect" — with the PDFA overseeing all competitive aspects (Professional Discflect Association, n.d.-a). Among the most successful teams in the history of the World Championship are Dorkus Malorkus with four titles, the Rebel Survivors and the Sole Survivors; the 2014 champions were the Stallion Survivors, and Ross Urugbezi was the 2019 individual standout (Wikipedia, n.d.-b).
-
 ## Sources
 
 - KanJam. (n.d.). *Kan Jam events — PDFA Discflect World Championship, Buffalo NY*. Retrieved November 22, 2026, from https://www.kanjam.com/pages/events

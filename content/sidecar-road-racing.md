@@ -17,7 +17,6 @@ The FIM Sidecar World Championship runs two classes: Superside (up to 600 cc sin
 ## History
 
 The first sidecar race is credited to 1923, when Freddie Dixon with passenger Walter Denny lapped a Douglas banking sidecar at over 53 mph; sidecar racing at Monza is documented in the 29 April 1923 Critérium des side-cars photographed by Agence Rol, and the TT first ran a sidecar class in the 1920s with championship status from 1954 (Wikipedia, n.d.-a). The FIM included sidecars in its inaugural 1949 world championship, and they remained a championship class continuously — the TT class ran 1954–1976 before the world title moved fully to short circuits; the F2 production class was added in 1990 and prototypes were banned in 1980 (FIM, n.d.; Wikipedia, n.d.-b). England's Tim Reeves won the sidecar world championship eight times, the Ryan and Callum Crowe brothers won four straight Sidecar TTs through 2025, and the Birchall brothers hold the 2023 lap record of 120.645 mph with the Crowes' 121.021 mph outright record in 2025 (Wikipedia, n.d.-a; Isle of Man TT Races, n.d.).
-
 ## Sources
 
 - FIM. (n.d.). *FIM Sidecar World Championship — championship class since 1949, Superside cut from 1000 cc to 600 cc in 2017, F2 600 cc production class since 1990, 1980 prototype ban, driver and passenger licences, first female world champion in a non-segregated FIM discipline, 2026 TT Sidecar class suspended 28 May 2026, production-derived engines from 2027*. Retrieved November 23, 2026, from https://www.fim-moto.com/

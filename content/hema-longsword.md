@@ -15,7 +15,6 @@ Longsword bouts are fought with steel federschwert simulators of roughly 1.2–1
 ## History
 
 The German longsword tradition is first documented in the Codex Germanicus 3227a (c. 1389) and the rhymed Zettel attributed to Johannes Liechtenauer (c. 1430s); the glossators known as the Five Masters — Sigmund Ringeck, Jud Lew, Andres Lignitzer and others — commented on the Zettel in the 15th and 16th centuries, and Joachim Meyer systematized the art in his 1570 Gründtliche Beschreibung der Kunst des Fechtens (Wikipedia, n.d.-a, n.d.-b). The longsword was the standard sidearm of the German Landsknechte and burgher militias in the 15th and 16th centuries, fought in judicial duels and on the battlefield, before giving way to the rapier and smallsword in the 17th century (Wikipedia, n.d.-c). The modern HEMA revival of the longsword began in the 1990s with online transcriptions and early clubs, and by the 2010s dedicated longsword tournaments such as Swordfish (Gothenburg, since 2011), Longpoint (Baltimore) and the Örebro Open had established a worldwide competitive circuit (Wikipedia, n.d.-a).
-
 ## Sources
 
 - HEMA Alliance. (n.d.). *Longsword — weapons, protection and tournament rulesets*. Retrieved November 22, 2026, from https://www.hemaalliance.com/

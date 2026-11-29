@@ -19,7 +19,6 @@ Soul Blade launched in 1996 (Project Soul); the series is known for 8-way run an
 ![Soulcalibur VI logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Soul_Calibur_VI_logo.png?width=560)
 
 *Figure: TUFKAC. (2020-01-11). Soulcalibur VI logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Soul_Calibur_VI_logo.png*
-
 ## Sources
 
 - Bandai Namco. (n.d.) *Soulcalibur VI — competitive scene, EVO slot*. Retrieved November 27, 2026, from https://www.bandainamcoent.com/games/soulcalibur

@@ -16,8 +16,6 @@ In dog skijoring, governed internationally by the International Sled Dog Racing 
 ## History
 
 Skijoring takes its name from the Norwegian skikjøring, "ski driving", practised in the 19th century, and it appeared at the Nordic Games of 1901, 1905 and 1909 (Wikipedia, n.d.-b). It was a demonstration sport at the first Winter Olympics in Chamonix 1924 and again at St. Moritz 1928, where on 12 February 1928 eight skiers were towed behind horses on the frozen lake and the podium was swept by the hosts — Rudolf Wettstein, Bibi Torriani and Henryk Mückenbrunn (Wikipedia, n.d.-b). Torriani, also an Olympic bobsledder, became one of the best-known exponents of the sport. The White Turf in St. Moritz, first held in 1907, remains the most famous horse-skijoring event, and in North America skijoring spread with European settlers, becoming a staple of Rocky Mountain winter carnivals such as Leadville (Wikipedia, n.d.-a). Dog skijoring developed alongside sled-dog racing in the 20th century and now has its own international championship structure under ISDRA and ESDRA (ISDRA, n.d.).
-
-
 ## Sources
 
 - ISDRA. (n.d.). *Dog skijoring — race rules, one-dog and two-dog classes, equipment and world championships*. Retrieved November 23, 2026, from https://www.isdra.org/

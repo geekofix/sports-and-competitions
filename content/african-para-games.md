@@ -13,7 +13,6 @@ The Games follow the Paralympic model with IPC classification; sports are those 
 ## History
 
 The AfPC decided in 2017 to create a stand-alone African multi-para-sport event; Ghana was endorsed as host in 2021, and the first edition took place in Accra in 2023 (Wikipedia, n.d.).
-
 ## Sources
 
 - African Paralympic Committee. (n.d.). *African Para Games*. Retrieved November 28, 2026, from https://www.africanparalympic.org/

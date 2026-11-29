@@ -13,7 +13,6 @@ Standard chess plus: each time you give check, a counter increments; three check
 ## History
 
 Popularized online in the 2000s (chess.com '3-check' and lichess 'threeCheck'); world championships are held online (Wikipedia, n.d.-a).
-
 ## Sources
 - Lichess.. (n.d.). Three-check rules. Retrieved November 26, 2026, from https://lichess.org/variant/threeCheck
 - Wikipedia.. (n.d.-a). Three-check chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Three-check_chess

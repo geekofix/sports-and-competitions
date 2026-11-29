@@ -17,7 +17,6 @@ Scopa is documented in Italy from the 18th century and is the national game (the
 ![An Italian Modiano deck used for scopa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Scopa.jpg?width=420)
 
 *Figure: No machine-readable author provided. Krankman assumed (based on copyright claims).. (28 Septemb). An Italian Modiano deck used for scopa [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Scopa.jpg*
-
 ## Sources
 - FIS.. (n.d.). Federazione Italiana Scopa — rules. Retrieved November 26, 2026, from https://www.federazionescopa.it
 - Wikipedia.. (n.d.-a). Scopa. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Scopa

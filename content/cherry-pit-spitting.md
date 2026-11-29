@@ -15,7 +15,6 @@ At sanctioned contests each competitor is given three fresh cherries — organiz
 ## History
 
 The modern competitive era began in 1974 when Herb Teichman, owner of the Tree-Mendus Fruit Farm in Eau Claire, Michigan, organized the first International Cherry Pit-Spitting Championship to draw visitors to his farm stand; the contest grew into an international event and ran for 45 years, ending in 2019 when the farm was sold (Wikipedia, n.d.-a). Rick "Pellet Gun" Krause won the men's title 19 times, and his sister Marlene Krause took the women's title seven times; in 2004 Brian "Young Gun" Krause set the Guinness world record of 28.51 m (93 ft 6.5 in) in the standard event and 33.62 m in freestyle on the same day (Guinness World Records, n.d.; Wikipedia, n.d.-a). In Germany, cherry pit spitting (*Kirschkern-Weitspucken*) has been contested as a world championship at the Annakirmes in Düren since the 1970s, and the National Cherry Festival in Traverse City, Michigan — whose 100th edition was celebrated in 2026 — has long included a pit-spit contest (Wikipedia, n.d.-a). The tradition of spitting cherry pits after eating the fruit is far older than any contest and is found across cherry-growing regions of Europe and North America (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Guinness World Records. (n.d.). *Cherry pit spitting world record*. Retrieved November 22, 2026, from https://www.guinnessworldrecords.com

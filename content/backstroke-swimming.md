@@ -27,7 +27,6 @@ Backstroke was swum at the second modern Olympics in Paris 1900 — won by Germa
 ![Pieter van den Hoogenband of the Netherlands, three-time Olympic backstroke champion (2000, 2004), pictured in 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pieter_van_den_Hoogenband_%282008-08-25%29.jpg?width=480)
 
 *Figure: McSmit. (2008, August 25). Pieter van den Hoogenband of the Netherlands, three-time Olympic backstroke champion (2000, 2004), pictured in 2008 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Pieter_van_den_Hoogenband_%282008-08-25%29.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Olympics — swimming programme, events and results since Athens 1896*. Retrieved November 25, 2026, from https://www.olympics.com/en/sports/swimming/

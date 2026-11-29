@@ -13,7 +13,6 @@ Only three catches are legal for the header — both horns, the head, or one hor
 ## History
 
 Team roping developed from the ranch practice of roping cattle between two riders and became a standard PRCA event in the 20th century (Wikipedia, n.d.).
-
 ## Sources
 
 - PRCA. (n.d.). *PRCA Rule Book 2026 — team roping rules*. Retrieved November 28, 2026, from https://www.prorodeo.org/

@@ -17,7 +17,6 @@ Nonograms were popularized by Japanese publisher Nikoli in the 1980s–90s; Nint
 ![A nonogram illustration diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lipu_tenpo_nanpa_ma_-_sitelen_Non_01.png?width=420)
 
 *Figure: kulupu pi lipu tenpo. (2023-08-24). A nonogram illustration diagram [Diagram]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lipu_tenpo_nanpa_ma_-_sitelen_Non_01.png*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Nonogram. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nonogram
 - Wikipedia.. (n.d.-b). Nonogram. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nonogram

@@ -17,7 +17,6 @@ Piquet appeared in France in the 16th century (Rabelais mentions piquet); Meisso
 ![Meissonier's 1861 painting 'A Game of Piquet'](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ernest_Meissonier_-_A_Game_of_Piquet.jpg?width=420)
 
 *Figure: Jean-Louis-Ernest Meissonier. (1861 date ). Meissonier's 1861 painting 'A Game of Piquet' [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Ernest_Meissonier_-_A_Game_of_Piquet.jpg*
-
 ## Sources
 - Meissonier, J.-L.-E.. (1861). A Game of Piquet (public domain painting).
 - Pagat.com.. (n.d.). Piquet. Retrieved November 26, 2026, from https://www.pagat.com/piquet/

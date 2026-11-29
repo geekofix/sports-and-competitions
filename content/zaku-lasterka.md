@@ -17,7 +17,6 @@ Sack racing appears in Basque festa programmes from the late 19th century and re
 ![Sack race at the Long Marston Village Show, 2009](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sack_Race_at_the_Long_Marston_Village_Show%2C_2009_-_geograph.org.uk_-_1425889.jpg?width=420)
 
 *Figure: Chris Reynolds. (2009-08-01). Sack race at the Long Marston Village Show, 2009 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Sack_Race_at_the_Long_Marston_Village_Show,_2009_-_geograph.org.uk_-_1425889.jpg*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.-a). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports

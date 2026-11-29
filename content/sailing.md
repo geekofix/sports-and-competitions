@@ -17,7 +17,6 @@ Racing is governed by the Racing Rules of Sailing (RRS), published every four ye
 ## History
 
 Organized yacht racing began in 1815 with the founding of the New York Yacht Club, and the America's Cup was first contested in 1851 around the Isle of Wight, won by the schooner *America* (Wikipedia, n.d.-d). Sailing has been an Olympic sport since 1900 (with women first competing in 1900 as crew). The International Yacht Racing Union was founded in London in 1907 by 14 nations and became World Sailing in 2015 (World Sailing, n.d.). The 2023 Sailing World Championships in The Hague combined all Olympic classes and qualified nations for Paris 2024 (Wikipedia, n.d.-b). Retired icons include the American Dennis Conner, the first sailor to win and lose the America's Cup; New Zealand's Peter Burling, who with Blair Tuke won 49er gold in 2016 and silver in 2020 and 2024; and Britain's Ben Ainslie, the most decorated Olympic sailor of all time with five medals across five Games from 1996 to 2016 (Wikipedia, n.d.-d).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Sailing — Olympic since 1900; RRS low-point scoring, medal race, starting flags, right-of-way rules; classes from Optimist to maxi yachts*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Sailing

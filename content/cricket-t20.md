@@ -15,7 +15,6 @@ The first Twenty20 match was played in England in 2003 between Hampshire and Sus
 ![ICC World T20 match between Bangladesh and South Africa at Newlands, Cape Town](https://commons.wikimedia.org/wiki/Special:Redirect/file/2007t20.jpg?width=560)
 
 *Figure: Warrenski. (2007, November 4). 2007t20 — ICC World T20 match between Bangladesh and South Africa in Cape Town [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:2007t20.jpg*
-
 ## Sources
 
 - International Cricket Council. (n.d.-a). *Playing conditions for T20I matches*. Retrieved November 22, 2026, from https://www.icc-cricket.com/

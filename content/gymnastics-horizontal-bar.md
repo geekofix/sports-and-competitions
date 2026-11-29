@@ -23,7 +23,6 @@ The horizontal bar descends from the 19th-century *Reck* and has been an Olympic
 ![Herman Weingaertner of Germany on the horizontal bar at the first modern Olympics in Athens 1896 — the first Olympic high bar champion](https://commons.wikimedia.org/wiki/Special:Redirect/file/Herman_Weingaertner_on_horizontal_bar_1896_Summer_Olympics.JPG?width=340)
 
 *Figure: Albert Meyer. (2012, January 4). Herman Weingaertner of Germany on the horizontal bar at the first modern Olympics in Athens 1896 — the first Olympic high bar champion [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Herman_Weingaertner_on_horizontal_bar_1896_Summer_Olympics.JPG*
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Code of Points 2025–2028 (MAG and WAG) — D-score + E-score, element tables, judging*. Retrieved November 25, 2026, from https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20MAG%20Code%20of%20Points%202025-2028.pdf

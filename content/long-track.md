@@ -19,7 +19,6 @@ Longtrack ice speedway developed in the Netherlands and Germany in the 1960s–7
 ![Jawa ice track racer detail, 1980](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jawa_1980_Ice_track_racer_1.jpg?width=420)
 
 *Figure: Piero at Dutch Wikipedia. (5 March 2005 (original upload date)). Jawa ice track racer detail, 1980 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Jawa_1980_Ice_track_racer_1.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Ice speedway / longtrack*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Ice_speedway

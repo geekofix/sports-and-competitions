@@ -25,7 +25,6 @@ Weightlifting for athletes with disabilities has been part of the Paralympic pro
 ![Siamand Rahman of Iran with his Rio 2016 medal](https://commons.wikimedia.org/wiki/Special:Redirect/file/Siamand_Rahman_Rio2016.jpg?width=420)
 
 *Figure: Tasnim News Agency. (2016, September 14). Siamand Rahman of Iran with his Rio 2016 medal [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Siamand_Rahman_Rio2016.jpg*
-
 ## Sources
 
 - International Paralympic Committee. (2026, April 13). *Bangkok 2026: China lead the way with gold medal success — Wenjun Zhu's 158 kg Asian record in +86 kg; Paralympic champions Zhe Cui (-41 kg) and Lingling Guo (-45 kg, 125 kg world record) take golds*. Retrieved November 25, 2026, from https://www.paralympic.org/news/bangkok-2026-china-lead-way-asia-oceania-open-championships

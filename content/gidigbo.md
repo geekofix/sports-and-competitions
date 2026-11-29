@@ -13,7 +13,6 @@ Played on a small board or a grid drawn in the sand, with pebbles or seeds as co
 ## History
 
 Gidigbo belongs to the ancient West African sowing-game tradition documented by ethnographers since the 19th century; it remains a common children's game in Nigeria and Benin (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Mancala-style sowing games of West Africa*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mancala

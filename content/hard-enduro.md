@@ -15,7 +15,6 @@ The FIM Hard Enduro World Championship is run under the FIM Sporting and Technic
 ## History
 
 Hard enduro grew out of trials and enduro racing in the 1970s — the Gilles Lalay Classic in France and, from the mid-1970s, the Roof of Africa in Lesotho, which became the archetypal "hard" race over mountain terrain; the Erzbergrodeo in Austria, the brainchild of Martin Freinademetz with Karl Katoch around 1995, turned the idea into a mass spectacle on the Erzberg mountain, now attracting tens of thousands of riders (Wikipedia, n.d.-a, n.d.-c). The FIM formalized the discipline with the Hard Enduro World Championship, and today's icons include Graham Jarvis of New Zealand, who won the Roof of Africa a record nine times and was still a front-runner at 51, Wade Young of South Africa, and Alfredo Gomez of Spain, a two-time Erzbergrodeo winner (Wikipedia, n.d.-b, n.d.-c).
-
 ## Sources
 
 - Fédération Internationale de Motocyclisme. (n.d.-a). *Hard Enduro World Championship 2026 — regulations and calendar*. Retrieved November 22, 2026, from https://fim-hardenduro.com/

@@ -15,7 +15,6 @@ The playing laws follow the men's game with defined modifications: AFLW teams fi
 ## History
 
 Women have played Australian rules football since the earliest years of the code — matches were recorded in Western Australia as early as 1915 — and state leagues formed through the late twentieth century, beginning with the Victorian Women's Football League in 1981, followed by the West Australian Women's Football League in 1988 and the South Australian Women's Football League in 1991; the AFL Women's National Championships were inaugurated in 1992 (Wikipedia, n.d.). The AFL assumed control of the women's game in 2010 with the aim of professionalising it, exhibition matches followed in 2013, and the national AFLW competition launched in 2017 (National Museum of Australia, n.d.). The league has since expanded to all 18 clubs, seasons have lengthened, prize money was raised to equal the men's competition from 2023, and the player cohort is now fully professional; among its icons is Erin Phillips — three-time premiership player, two-time league best and fairest and two-time grand final best on ground — who retired in 2023 after 66 matches for Adelaide and Port Adelaide (Wikipedia, n.d.).
-
 ## Sources
 
 - AFL. (n.d.). *AFL Women's — national women's competition governed by the AFL; laws of the game continuous with the men's code; club structure and drafts*. Retrieved November 23, 2026, from https://www.afl.com.au/

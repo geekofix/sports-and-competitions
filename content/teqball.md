@@ -15,7 +15,6 @@ Teqball is played on a curved table 3 m long and 1.7 m wide, standing 0.76 m hig
 ## History
 
 Gábor Borsányi conceived teqball in 2014 in Budapest, and the first table was built the same year; the sport was unveiled to the public in Budapest in 2016 with Ronaldinho presenting it internationally (Wikipedia, n.d.). FITEQ was founded on 28 March 2017, the first Teqball World Championships were held in Budapest in 2019 with 160 athletes from 58 countries, and the sport received OCA recognition in 2018, ANOCA recognition in 2019 and full GAISF membership in 2020 (FITEQ, n.d.; Wikipedia, n.d.). It was a medal sport at the 2023 European Games in Kraków, won its first Asian Games medals at Aichi-Nagoya 2026, and returned to Budapest for the 9th World Championships on 1–6 December 2026 (Asian Games Aichi-Nagoya 2026, n.d.; FITEQ, n.d.).
-
 ## Sources
 
 - Asian Games Aichi-Nagoya 2026. (n.d.). *Teqball at the 20th Asian Games — first medal sport debut at Aichi-Nagoya 2026 (19 September–4 October 2026), Higashi Sports Center; FITEQ has 150+ national federations; size-5 ball, curved table, body parts except hands and arms*. Retrieved November 23, 2026, from https://www.aichi-nagoya2026.org/sport/teqball/

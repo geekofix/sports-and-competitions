@@ -17,7 +17,6 @@ Barton-Wright, born in India, studied jujutsu and judo in Japan in the 1890s (am
 ![Suffragette learning jiujitsu, 1910 — women's self-defence from the Bartitsu Club tradition](https://commons.wikimedia.org/wiki/Special:Redirect/file/Suffragette-that-knew-jiujitsu.jpg?width=420)
 
 *Figure: Arthur Wallis Mills. (1910-06-06). Suffragette learning jiujitsu, 1910 — women's self-defence from the Bartitsu Club tradition [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Suffragette-that-knew-jiujitsu.jpg*
-
 ## Sources
 - Bartitsu Society. (n.d.). The origins of Bartitsu — Barton-Wright, Pearson's Magazine 1899, the Bartitsu Club, women's self-defence. Retrieved November 26, 2026, from https://bartitsusociety.com/the-origins-of-bartitsu/
 - Wikipedia. (n.d.-a). Bartitsu. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bartitsu

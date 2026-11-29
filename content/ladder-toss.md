@@ -15,7 +15,6 @@ Two ladders, each with three rungs, stand 15 ft (about 5 paces / 4.6 m) apart on
 ## History
 
 Robert G. Reid of Hanover, Pennsylvania, conceived the game around 1999, filed the patent application in November 1999 and was granted the U.S. patent in 2002; in March 2005 he sold the commercial rights to Ladder Golf LLC, which staged the first sponsored tournament in San Diego in April 2005 (Wikipedia, n.d.-b; Ladder Golf LLC, n.d.-a). The game spread rapidly through backyard and tailgate culture in the 2000s, helped by cheap mass-produced sets, and is now a standard companion game at cornhole tournaments and outdoor parties; it has never been governed by an international federation and remains a recreational game with house-rule variations (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Ladder Golf LLC. (n.d.). *Official rules of Ladder Golf — ladders, bolas, scoring to 21, bust rule*. Retrieved November 22, 2026, from https://www.laddergolf.com/

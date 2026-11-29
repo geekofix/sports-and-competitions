@@ -17,7 +17,6 @@ Under the WGU Official Rules (revised effective 1 April 2025), the court is 20 m
 ## History
 
 Gateball was invented in 1947 by Kazunobu Suzuki, a wood-industry worker in Memuro, Hokkaido, who adapted croquet rules using wooden balls and mallets because rubber was scarce after World War II; he designed the game for young people, and it spread when a physical-education instructor introduced gates into women's societies and elderly clubs in Kumamoto in the late 1950s, with the Kumamoto Gateball Association founded in 1962 and a national demonstration in 1976 (Wikipedia, n.d.-a). The Japan Gateball Union was founded in 1984 under its first president, the shipping magnate Ryōichi Sasakawa, and the World Gateball Union followed in Tokyo in 1985 with founding members from Japan, China, South Korea, Chinese Taipei, Brazil and the United States (WGU, n.d.-b; Wikipedia, n.d.-a). The first World Championship was held at Maruyama Stadium in Sapporo in 1986, with editions in Yokohama 1987, São Paulo 1988, Nagoya 1989, Seoul 1990, Wakayama 1994, Honolulu 1998, Toyama 2002, Jeju 2006, Shanghai 2010, Niigata 2014 and São Paulo 2018 (WGU, n.d.-b). Gateball was an exhibition sport at the 6th World Games in Akita in 2001, won by a young Japanese team (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Gateball*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Gateball

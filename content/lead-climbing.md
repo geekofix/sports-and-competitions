@@ -19,7 +19,6 @@ In senior competition, qualification is climbed on two routes with a 6-minute ti
 ## History
 
 Competition climbing grew out of rock climbing and alpine culture: the International Council for Competition Climbing was created inside the UIAA in 1997, and the IFSC became its independent successor in 2007, gaining full IOC recognition in 2010 (World Climbing, n.d.-b; Wikipedia, n.d.-b). The first world championships were held under UIAA auspices in 1991, and climbing debuted at the Olympic Games at Tokyo 2020 (Wikipedia, n.d.-b). Among the shaping icons are Lynn Hill of the United States, who in 1993 became the first person to free climb the Nose of El Capitan; Austria's Angela Eiter, four-time world champion who in 2017 became the first woman to climb grade 9b; Czech Adam Ondra, who in September 2017 made the first ascent of Silence, graded 9c — the first of that grade; and Chris Sharma of the United States, who in 2013 climbed La Dura Dura, then the hardest sport route in the world (Wikipedia, n.d.-b). On the women's side, Janja Garnbret has been the dominant figure of the 2020s, with multiple world titles and Olympic gold at Paris 2024 (Wikipedia, n.d.-c).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Lead climbing*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Lead_climbing

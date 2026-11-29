@@ -15,7 +15,6 @@ The modern omnium comprises four races in fixed order — scratch race, tempo ra
 ## History
 
 The omnium was reintroduced to the UCI Track World Championships in 2007 for men and 2009 for women after the Belgian six-day star Patrick Sercu lobbied the UCI for its return after a 40-year absence, and it replaced the individual pursuit and points race in the Olympic programme at London 2012 — a change criticized by pursuer Rebecca Romero, who could not defend her Olympic title (Wikipedia, n.d.). Olympic champions include Lasse Norman Hansen (2012) and Elia Viviani (2016) in the men's event and Laura Kenny (2012, 2016, 2020) and Jennifer Valente (2020, 2024) in the women's (Wikipedia, n.d.; Olympics, n.d.). Laura Kenny, Britain's most decorated female Olympian with five golds, retired in 2021; Matt Walls won the men's omnium gold at Tokyo 2020 and Benjamin Thomas at Paris 2024 (Wikipedia, n.d.).
-
 ## Sources
 
 - Olympics. (n.d.). *Olympics — track cycling programme; omnium at the Games since London 2012; Paris 2024 omnium champions Jennifer Valente (USA, women) and Benjamin Thomas (FRA, men)*. Retrieved November 23, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling-track

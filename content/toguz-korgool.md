@@ -19,7 +19,6 @@ Mancala-type sowing games have been played on the steppe for centuries — the w
 ![Togyzkumalak set — the Kazakh cognate of toguz korgool](https://commons.wikimedia.org/wiki/Special:Redirect/file/Togyzkumalak.jpg?width=420)
 
 *Figure: Erasyl Balkybek. (2016-09-29). Togyzkumalak set — the Kazakh cognate of toguz korgool [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Togyzkumalak.jpg*
-
 ## Sources
 
 - ilovekg.com. (n.d.). Toguz Korgool in Kyrgyzstan. Retrieved November 26, 2026, from https://ilovekg.com/en/culture/toguz-korgool/

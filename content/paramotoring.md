@@ -19,7 +19,6 @@ The paramotor was born in the early 1980s when British pilot Mike Byrne combined
 ![Paramotor wing on the ground, ready for launch](https://commons.wikimedia.org/wiki/Special:Redirect/file/Powered_Paraglider-001.jpg?width=640)
 
 *Figure: Leo za1. (2012-05-12). Paramotor wing on the ground, ready for launch [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Powered_Paraglider-001.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *Paramotors — CIMA*. Retrieved November 27, 2026, from https://www.fai.org/page/paramotors-0

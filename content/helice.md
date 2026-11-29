@@ -19,7 +19,6 @@ Helice shooting originated in the Mediterranean in the early 20th century with l
 ![Clay pigeon shooting stand (Wurftaubenschießstand), Schlosspark Plaue](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tontaubenschie%C3%9Fstand_Schlosspark_Plaue.jpg?width=640)
 
 *Figure: Gregor Rom. (2019-02-09 10:03:09). Clay pigeon shooting stand (Wurftaubenschießstand), Schlosspark Plaue [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Tontaubenschie%C3%9Fstand_Schlosspark_Plaue.jpg*
-
 ## Sources
 
 - FITASC. (n.d.) *Competitions — helices ZZ calendar 2025*. Retrieved November 27, 2026, from https://www.fitasc.com/uk/print-calendar/?year=2025&discipline=0

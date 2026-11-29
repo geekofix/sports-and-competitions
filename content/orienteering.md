@@ -15,7 +15,6 @@ Each competitor receives a specially prepared orienteering map only at the start
 ## History
 
 Modern orienteering was born in Sweden and Norway in the late 19th century, when military exercises using map and compass evolved into civilian competitions; the first public orienteering race was held in Norway in 1897, and Sweden's "25-manna" relay began in 1919 (Wikipedia, n.d.). The International Orienteering Federation was founded on 21 May 1961 in Copenhagen with ten member nations, and the first World Orienteering Championships were held in Norway in 1966 (International Orienteering Federation, n.d.). Scandinavian pioneers such as the Swedish champion Ulrik Salén and Norway's first great female orienteer, Ingrid Hadler, made the sport truly international; Hadler won three relay world titles in the 1970s (Wikipedia, n.d.). Today the IOF counts more than 70 member federations, and the sport is strongest in the Nordic countries, Switzerland, France and Central Europe (International Orienteering Federation, n.d.).
-
 ## Sources
 
 - International Orienteering Federation. (n.d.). *Orienteering — disciplines, competition formats, World Championships; founded 1961 Copenhagen*. Retrieved November 22, 2026, from https://orienteering.sport/

@@ -19,7 +19,6 @@ The series began in 2006 (Company of Heroes, Relic/THQ), became the leading WWII
 ![Company of Heroes 3 exhibition stand at Gamescom 2022, Cologne](https://commons.wikimedia.org/wiki/Special:Redirect/file/Company_of_Heroes_3_exhibition_stand_at_Gamescom_2022_in_Cologne,_Germany_%2852759811991%29.jpg?width=640)
 
 *Figure: dronepicr. (2022-08-24 14:49). Company of Heroes 3 exhibition stand at Gamescom 2022, Cologne [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Company_of_Heroes_3_exhibition_stand_at_Gamescom_2022_in_Cologne,_Germany_(52759811991).jpg*
-
 ## Sources
 
 - Liquipedia. (n.d.) *Company of Heroes 3 — competitive formats, commanders, world championship*. Retrieved November 27, 2026, from https://liquipedia.net/companyofheroes

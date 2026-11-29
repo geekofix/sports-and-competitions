@@ -13,7 +13,6 @@ The competitor runs a set slalom course against the clock; each displaced cone a
 ## History
 
 Wheelchair slalom has been contested at international wheelchair games since the 1980s, including demonstration events at the Paralympics; it remains a World Abilitysport developing discipline with world cup events (World Abilitysport, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Wheelchair slalom*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Wheelchair_slalom

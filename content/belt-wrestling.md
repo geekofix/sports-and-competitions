@@ -15,7 +15,6 @@ In the international styles, contestants wear a jacket, trousers and a belt (kus
 ## History
 
 Belt wrestling appears in the Epic of Gilgamesh (circa 2000 BC), where Gilgamesh and Enkidu grapple by the belt, and one of the oldest illustrations of wrestling is a bronze statuette from Khafaji near Baghdad, dated to about 2600 BC and now in the National Museum of Iraq; Chinese chronicles of the 11th century and the scholar Avicenna also describe belt wrestling (UWW, n.d.-a). The modern international version was started in 2001 by Bayaman Erkinbayev in Kyrgyzstan — Erkinbayev, later a member of parliament, was assassinated in 2005 — and was developed with Rif Gaynanov until 2005, when the ways separated into the styles now called Alysh and Kurash; UWW (FILA) recognised alysh in 2008, and the IBWA world championships have run since 2002 (International Belt Wrestling Association, n.d.). Women's belt wrestling has been part of the international programme since the early IBWA editions, with Turkmenistan's Zuhra Madraimova and Nasiba Surkiewa among the 2017 world champions, and the sport is a permanent fixture of the World Nomad Games in Kyrgyzstan (International Federation of Wrestling on Belts Alysh, n.d.).
-
 ## Sources
 
 - International Belt Wrestling Association. (n.d.). *IBWA World Belt Wrestling Championships — history and weight classes*. Retrieved November 21, 2026, from https://www.ibwa.org/

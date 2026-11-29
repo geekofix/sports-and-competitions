@@ -15,7 +15,6 @@ Field lacrosse is played 10 v 10 (three attackers, three midfielders, three defe
 ## History
 
 Indigenous peoples of northeastern North America played stick-and-ball games for centuries; French Jesuit missionaries in the 17th century named the Haudenosaunee game "la crosse" after the stick (crosse) resembling a bishop's crozier (Wikipedia, n.d.-b). Modern lacrosse was codified in Canada: George Beers and the Montreal Lacrosse Club published the first written rules in 1867, the sport was an Olympic medal event at St. Louis 1904 and London 1908, and the International Lacrosse Federation (men) was founded in 1986 with the women's federation (IFWLA) dating to 1972 (Wikipedia, n.d.-b). The two federations merged on 30 September 2008 into World Lacrosse, headquartered in Colorado Springs, which gained IOC recognition in 2021; the Premier Lacrosse League (PLL) launched in 2019 as the top professional outdoor league, and the IOC approved sixes lacrosse for Los Angeles 2028 on 16 October 2023 (World Lacrosse, n.d.-a; Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Lacrosse*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Lacrosse

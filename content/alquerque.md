@@ -17,7 +17,6 @@ Alquerque came to Spain with the Moors (11th c.) and is shown in the 1283 Libro 
 ![Men playing alquerque in the 1283 Libro de los juegos](https://commons.wikimedia.org/wiki/Special:Redirect/file/Alquerque_in_Libro_de_los_juegos.jpg?width=420)
 
 *Figure: Alfonso X of Castile and Leon. (1283). Men playing alquerque in the 1283 Libro de los juegos [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Alquerque_in_Libro_de_los_juegos.jpg*
-
 ## Sources
 - Alfonso X of Castile. (1283). Libro de los juegos — alquerque illustration (public domain).
 - Wikipedia.. (n.d.-a). Alquerque. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Alquerque

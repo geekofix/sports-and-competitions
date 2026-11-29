@@ -27,7 +27,6 @@ Cliff diving has roots in the Hawaiian tradition of *lele kawa* — King Kahekil
 ![Orlando Duque of Colombia, five-time world high diving champion and first men's world champion in 2013, at a Red Bull Cliff Diving event in Boston in 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Orlando-Duque_Boston-2012.jpg?width=420)
 
 *Figure: Madeleine Ball / madprime. (2012, August 25). Orlando Duque of Colombia, five-time world high diving champion and first men's world champion in 2013, at a Red Bull Cliff Diving event in Boston in 2012 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Orlando-Duque_Boston-2012.jpg*
-
 ## Sources
 
 - Red Bull Cliff Diving. (n.d.). *Cliff Diving World Series — events, format, King Kahekili Trophy and champions*. Retrieved November 25, 2026, from https://www.redbull.com/cliffdiving

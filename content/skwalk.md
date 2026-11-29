@@ -19,7 +19,6 @@ Ski walking as exercise was formalized by the Finnish physiologist Mauri Repo fr
 ![Ski-walking material by Mauri Repo, 1989](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mauri-Repo-academic-nordic-walking-material_1989.jpg?width=420)
 
 *Figure: The Finnish Workers` Sport Federation TUL. (1989-07-19). Ski-walking material by Mauri Repo, 1989 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Mauri-Repo-academic-nordic-walking-material_1989.jpg*
-
 ## Sources
 
 - FIS. (n.d.) *FIS Skwalk World Cup — competition regulations*. Retrieved November 27, 2026, from https://www.fis-ski.com/en/disciplines/skwalk

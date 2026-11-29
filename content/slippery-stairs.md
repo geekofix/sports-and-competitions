@@ -16,8 +16,6 @@ The rules are deliberately simple and set by each organiser: a staircase of 10�
 ## History
 
 The undoukai — school sports day — tradition in Japan dates to March 1873, when the naval academy Kaigun Heigakuryou in Tsukiji, Tokyo, held the first such festival on the initiative of the Scottish engineer Archibald Douglas (Wikipedia, n.d.-a). The practice spread to schools and universities across Japan, and slippery stairs emerged as one of the most crowd-pleasing undoukai events, alongside tug-of-war and three-legged races (Japan Times, n.d.). Japan's national Health and Sports Day, celebrated on the second Monday of October since 1966 — the anniversary of the Tokyo 1964 Olympics — gave the school festival a fixed national date (Wikipedia, n.d.-b). Japanese game shows popularised the event internationally from the 2010s, and a 2017 Japan Times report documented its viral spread (Japan Times, n.d.). In 2026 the American sports entertainment format "Ocho", featuring a soap-covered staircase race, was staged on ESPN's Primetime Chaos Tour, bringing the game to a US audience (ESPN, n.d.).
-
-
 ## Sources
 
 - ESPN. (n.d.). *Primetime Chaos Tour 2026 — the "Ocho" slippery-stairs event in the United States*. Retrieved November 23, 2026, from https://www.espn.com/

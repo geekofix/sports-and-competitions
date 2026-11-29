@@ -17,7 +17,6 @@ Gomoku is documented in China (wuziqi) from the 17th century and in Japan from t
 ![A 5-in-a-row game position](https://commons.wikimedia.org/wiki/Special:Redirect/file/5_in_a_row_%283204502117%29.jpg?width=420)
 
 *Figure: Marcus Quigmire from Florida, USA. (2009-01-17). A 5-in-a-row game position [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:5_in_a_row_(3204502117).jpg*
-
 ## Sources
 - Renju International Federation.. (n.d.). Gomoku rules and world championships. Retrieved November 26, 2026, from https://www.renju.net
 - Wikipedia.. (n.d.-a). Gomoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gomoku

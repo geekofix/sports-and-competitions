@@ -19,7 +19,6 @@ The court measures 10 × 6 m with an attack line 2 m from the centre line, and t
 ## History
 
 Sitting volleyball was invented in the Netherlands in 1956 by combining elements of the German game Sitzball, and the first international match was played in 1967; it joined the Paralympic programme for men at Rome 1960 and for women at Arnhem 1980, and standing volleyball left the programme after 2000 (Wikipedia, n.d.-a). Iran and Bosnia and Herzegovina have dominated the men's event — they met in the gold-medal match five times between 2000 and 2024, with Iran winning eight titles in all — while China, the Netherlands and the United States have led the women's event; at Paris 2024 the finals were Iran over Bosnia 3–1 in the men's final and the USA over China 3–1 in the women's final (IPC, n.d.; Wikipedia, n.d.-b).
-
 ## Sources
 
 - IPC. (n.d.). *Sitting volleyball at the Paralympic Games — Paris 2024, Arena Paris Nord, Villepinte, 29 August–7 September 2024: men's final Iran 3–1 Bosnia and Herzegovina (8th gold, MVP Morteza Mehrzadselakjani), women's final USA 3–1 China (MVP Heather Erickson), Canada women's bronze 3–0 Brazil (first women's medal)*. Retrieved November 23, 2026, from https://www.paralympic.org/

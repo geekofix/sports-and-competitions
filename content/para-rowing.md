@@ -29,7 +29,6 @@ Adaptive events joined the World Rowing Championships in 2002 (classes LTA, TA a
 ![LTA mixed coxed four final at the 2010 World Rowing Championships](https://commons.wikimedia.org/wiki/Special:Redirect/file/LTAMix4%2B_final_%285178547590%29.jpg?width=500)
 
 *Figure: Joanne from London, UK. (2010, November 4). LTA mixed coxed four final at the 2010 World Rowing Championships [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:LTAMix4%2B_final_%285178547590%29.jpg*
-
 ## Sources
 
 - Hear The Boat Sing. (2026, September 1). *2026 World Rowing Championships — results — PR1 W1x Anna Sheremet (UKR) 9:48.91 gold; PR1 M1x Benjamin Pritchard (GBR) gold; PR2 Mix2x Germany; PR3 Mix4+ USA*. Retrieved November 25, 2026, from https://heartheboatsing.com/2026/09/01/2026-world-rowing-championships-results/

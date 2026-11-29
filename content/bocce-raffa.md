@@ -15,7 +15,6 @@ Raffa is played on a court about 27.5 m long and 4 m wide, surrounded by boards;
 ## History
 
 Raffa developed in northern Italy in the 19th century as a variant of bocce with a running, rolling throw; the CBI was founded in Chiasso in 1983 and has organized world championships since, with the 2022 joint raffa/volo worlds in Mersin, Turkey, gathering 52 teams from 37 countries — the largest bocce world championship to date (CBI, n.d.-a). The 2009 Bevagna world championship reunited raffa and volo at a single event after years of separate editions. The women's game has grown through continental championships and the youth pipeline, with girls' teams now standard at European juniors (CBI, n.d.-b).
-
 ## Sources
 
 - Confederazione Boccistica Internazionale. (n.d.-a). *Raffa world championships and 2026 international calendar (Taranto, Chlef, Predazzo)*. Retrieved November 21, 2026, from https://cbi-prv.org/

@@ -15,7 +15,6 @@ A game consists of four 15-minute quarters on a field 120 yards (360 ft) long an
 ## History
 
 American football evolved from rugby and association football in the United States in the late 19th century; Walter Camp — the "Father of American Football" — shaped the modern game with his rule changes of the 1880s (the line of scrimmage, the down-and-distance system, 11 players per side). The American Professional Football Association was founded in Canton, Ohio, in 1920 and renamed the NFL in 1922; the first Super Bowl was played in 1967. Among the most iconic figures are quarterback Tom Brady, with a record seven Super Bowl titles, coach Vince Lombardi, after whom the trophy is named, and running back Jim Brown (NFL, n.d.-b). The women's game has grown through the IFAF women's world championships and US professional leagues since the 1970s (IFAF, n.d.-a).
-
 ## Sources
 
 - International Federation of American Football. (n.d.-a). *IFAF — women's football and world championships*. Retrieved November 21, 2026, from https://ifaf.org/

@@ -15,7 +15,6 @@ Athletes must be under 1.50 m and meet the IDSF eligibility rules for their grow
 ## History
 
 The first international competition for people of short stature was held in 1986; the first World Dwarf Games followed in 1993 in Chicago, with editions in Peterborough 1997, Toronto 2001, Rambouillet 2005, Belfast 2009, East Lansing 2013, Guelph 2017, Cologne 2023 and Australia 2027 (Wikipedia, n.d.).
-
 ## Sources
 
 - IDSF. (n.d.). *International Dwarf Sports Federation — World Dwarf Games*. Retrieved November 28, 2026, from https://www.idsf.org/

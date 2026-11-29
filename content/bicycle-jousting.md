@@ -21,7 +21,6 @@ Two jousters ride toward each other on a marked course, each armed with a lance;
 Jousting itself grew out of medieval martial training and became a tournament sport in the 12th century; the breakaway balsa-wood lance widely used in modern competitive jousting was developed around 1973 by John Waller (Wikipedia, n.d.-b). Tall-bike jousting is commonly considered to have been introduced by Jake Houle and Lil' Bob of the Hard Times / Black Label Bike Club in New York, whose annual Brooklyn event became internationally famous (Wikipedia, n.d.-c).
 
 Bicycle jousting spread to Amsterdam, where jousts are held every summer in the Vondelpark, and to London, where in October 2026 artist Jack Carden and actor Cameron Carnegie-Brown staged a tournament on Lime rental e-bikes in London Fields, Hackney (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Bicycle jousting*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Bicycle_jousting

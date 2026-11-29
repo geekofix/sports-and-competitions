@@ -17,7 +17,6 @@ Lifting hay and straw bales was everyday farm work; competitive bale lifting at 
 ![Traditional straw bale stacking, Ainville](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bale_stacking%2C_Ainville_-_geograph.org.uk_-_50713.jpg?width=420)
 
 *Figure: Richard Webb. (2005-09-08). Traditional straw bale stacking, Ainville [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Bale_stacking,_Ainville_-_geograph.org.uk_-_50713.jpg*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports

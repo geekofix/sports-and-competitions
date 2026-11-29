@@ -13,7 +13,6 @@ World map of 42 territories in 6 continents; setup by territory allocation; each
 ## History
 
 Invented by French film director Albert Lamorisse in 1957 ; published by Miro in France; Milton Bradley 1959 US; the probability plot photo documents its math; world championships are held (Wikipedia, n.d.-a).
-
 ## Sources
 - Hasbro/Milton Bradley.. (n.d.). Risk rules. Retrieved November 26, 2026, from https://www.hasbro.com
 - Wikipedia.. (n.d.-a). Risk (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Risk_(game)

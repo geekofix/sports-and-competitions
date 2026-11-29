@@ -15,7 +15,6 @@ In the classic Gundersen method, each athlete takes one jump (two jumps in some 
 ## History
 
 Nordic combined originated in Norway in the late 19th century, where soldiers and civilians combined ski jumping and cross-country skiing over the winter terrain; the first recorded competition is the Holmenkollen event of 1892, and the sport debuted at the first Winter Olympics in Chamonix 1924 (International Olympic Committee, n.d.; Wikipedia, n.d.). Norway dominated the early decades, with Thorleif Haug one of the most successful athletes of the era — three Olympic golds in 1924 — and later East Germany and Germany became the leading nations (Wikipedia, n.d.). The FIS Nordic Combined World Cup has been held since the 1983-84 season, and women's events at senior World Championship level were introduced in 2021, with the Olympic debut at Beijing 2022 (International Ski and Snowboard Federation, n.d.-a). German athletes such as Eric Frenzel, a three-time Olympic champion (2014-2018), defined the modern era before the current generation (Wikipedia, n.d.).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Nordic combined at the Olympic Winter Games — since Chamonix 1924, Beijing 2022 women's debut*. Retrieved November 22, 2026, from https://www.olympics.com/en/olympic-games/olympic-sports?slug=nordic-combined

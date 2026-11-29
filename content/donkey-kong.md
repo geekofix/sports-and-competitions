@@ -19,7 +19,6 @@ Shigeru Miyamoto designed Donkey Kong in 1981 (named after the stubborn ape); th
 ![Donkey Kong arcade cabinet](https://commons.wikimedia.org/wiki/Special:Redirect/file/Donkey_Kong_arcade.jpg?width=320)
 
 *Figure: Joshua Driggs (ZapWizard) (take photo), bayo (remove the background). (2005-08-13). Donkey Kong arcade cabinet [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Donkey_Kong_arcade.jpg*
-
 ## Sources
 
 - Twin Galaxies. (n.d.) *Donkey Kong high-score records and world championship history*. Retrieved November 27, 2026, from https://www.twingalaxies.com/

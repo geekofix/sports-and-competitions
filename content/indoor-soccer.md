@@ -15,7 +15,6 @@ Under the FIFA Futsal Laws of the Game 2025/26, each team fields five players in
 ## History
 
 Futsal was invented in the 1930s in Montevideo, Uruguay, by the Uruguayan physical-education teacher Juan Carlos Ceriani Gravier, who combined rules of football, handball, water polo and basketball so that boys at the YMCA could play indoors on a basketball-sized court (Wikipedia, n.d.-b). The game spread through South America and Europe, and the Federación Internacional de Fútbol de Salón (FIFUSA) was founded in 1971 (Wikipedia, n.d.-b). The name futsal was coined at the 1985 FIFUSA World Championship in Madrid, from the Spanish fútbol sala and Portuguese futebol de salão, and FIFA took over international governance, holding the first FIFA Futsal World Championship in the Netherlands in 1989 (Wikipedia, n.d.-b). The AMF was founded in 2002/2003 as the successor of FIFUSA and continues to run its own world championships (Asociación Mundial de Futsal, n.d.). Among the icons of the sport are the Brazilian Falcão (Manuel Tobias Pereira, born 1959 in São Paulo), voted best player at four FIFA Futsal World Cups, and Ricardinho (Ricardo Lucas Figueredo, born 1976), another Brazilian legend of the indoor game; on the women's side, the 2025 FIFA Futsal Women's World Cup in the Philippines marked a new era with Spain, Portugal and Brazil leading (FIFA, n.d.-a; Wikipedia, n.d.-b).
-
 ## Sources
 
 - Asociación Mundial de Futsal. (n.d.). *AMF — Futsal World Championships and AMF rulebook*. Retrieved November 22, 2026, from https://www.amfutsal.com/

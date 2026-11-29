@@ -15,7 +15,6 @@ Jodo is practiced in keikogi and hakama (All Japan Kendo Federation, n.d.). The 
 ## History
 
 According to tradition, Muso Gonnosuke Katsuyoshi (1585–1662) was defeated in a duel by the swordsman Miyamoto Musashi, after which he retreated to Dazaifu in Kyushu, devised the short staff — the jo — and won the rematch; he then served as martial-arts instructor to the Kuroda clan of Chikuzen (Fukuoka) until the early 1900s (Wikipedia, n.d.-b). Shinto Muso-ryu thus became one of the classical koryu, and in 1968 Shimizu Takaji, the 25th headmaster, created the standardized Seitei Jodo kata set — twelve forms and twelve kihon — which the All Japan Kendo Federation adopted, leading to the first All Japan Jodo Championship in 1974 (All Japan Kendo Federation, n.d.; Wikipedia, n.d.-b). The FIK brought jodo, kendo and iaido under one international federation, and the first European Jodo Championship was held in Bologna in 2005 (Fédération Internationale de Kendo, n.d.). Among the icons are Muso Gonnosuke Katsuyoshi, the legendary founder, and Shimizu Takaji, the modernizer of the kata curriculum (Wikipedia, n.d.-b).
-
 ## Sources
 
 - All Japan Kendo Federation. (n.d.). *Jodo — Seitei Jodo kata, All Japan Jodo Championship since 1974, ZNKR*. Retrieved November 22, 2026, from https://www.kendo.or.jp/

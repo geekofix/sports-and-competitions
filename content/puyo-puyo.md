@@ -19,7 +19,6 @@ Puyo Puyo debuted in 1991 on Sega's Mega Drive and arcade hardware; it became a 
 ![Puyo Puyo logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Puyo_Puyo_logo.png?width=420)
 
 *Figure: Sonic Team/Sega. (circa 2017date QS:P,+2017-00-00T00:00:00Z/9,P1480,Q5727902). Puyo Puyo logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Puyo_Puyo_logo.png*
-
 ## Sources
 
 - Sega. (n.d.) *Puyo Puyo — official competitive rules and world championship*. Retrieved November 27, 2026, from https://puyo.sega.com/

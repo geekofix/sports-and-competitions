@@ -17,7 +17,6 @@ Gorodki is documented in Russia from at least the 17th century and was a favouri
 ![Engraving of men playing gorodki, 1918](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gorodki.jpg?width=480)
 
 *Figure: Zemtsov, A. E. (1918). Playing gorodki [Engraving]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Gorodki.jpg*
-
 ## Sources
 
 - International Federation of Gorodki Sport. (n.d.). *Rules of gorodki and world championships*. Retrieved November 22, 2026, from https://www.gorodki.org/IFGS/index.htm

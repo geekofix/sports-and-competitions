@@ -19,7 +19,6 @@ Kite landboarding grew out of kite buggying and landboarding in the 2000s, with 
 ![Kite-skating (landboarding) on Newgale beach, Wales](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kite-skating_%28also_called_landboarding%29_on_Newgale_beach_-_geograph.org.uk_-_1524938.jpg?width=420)
 
 *Figure: Andy F. (2009-09-25). Kite-skating (landboarding) on Newgale beach, Wales [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Kite-skating_(also_called_landboarding)_on_Newgale_beach_-_geograph.org.uk_-_1524938.jpg*
-
 ## Sources
 
 - KLB. (n.d.) *KLB — race, freestyle and jump formats, safety and class rules*. Retrieved November 27, 2026, from https://www.kite-landboarding.com/

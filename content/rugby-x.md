@@ -16,10 +16,9 @@ Rugby X is played under its own Laws administered by World Rugby: five players p
 
 After coaching Fiji to Olympic sevens gold at Rio 2016, New Zealander Ben Ryan developed Rugby X with World Rugby and the RFU as a shorter, faster spectacle; the inaugural RugbyX tournament was held at the O2 Arena in London on 29 October 2019 (Wikipedia, n.d.). The format has since been showcased at further arena events, with national and invitational teams competing in the men’s and women’s tournaments (Wikipedia, n.d.; World Rugby, n.d.). Ryan’s idea was to keep the continuous, open play of sevens while removing the stop-start set pieces that slow the game down (Wikipedia, n.d.).
 
-![Rugby match played with reduced team sizes, the sevens format Rugby X is based on](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rugby_U14,_Havířov-Ostrava_x_Jimi_Vyškov,_Rugby_aréna_TJ_Sokol_Mariánské_Hory,_Mariánské_Hory,_Ostrava,_Moravskoslezský_kraj_01.jpg?width=640)
+![Rugby match played with reduced team sizes, the sevens format Rugby X is based on](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rugby_U14,_Hav%C3%AD%C5%99ov-Ostrava_x_Jimi_Vy%C5%A1kov,_Rugby_ar%C3%A9na_TJ_Sokol_Mari%C3%A1nsk%C3%A9_Hory,_Mari%C3%A1nsk%C3%A9_Hory,_Ostrava,_Moravskoslezsk%C3%BD_kraj_01.jpg%3Fwidth=640)
 
-*Figure: Fry72 (Karel Frydrýšek). (2026-10-11 12:24:02). Rugby match played with reduced team sizes, the sevens format Rugby X is based on [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Rugby_U14,_Havířov-Ostrava_x_Jimi_Vyškov,_Rugby_aréna_TJ_Sokol_Mariánské_Hory,_Mariánské_Hory,_Ostrava,_Moravskoslezský_kraj_01.jpg*
-
+*Figure: Fry72 (Karel Frydrýšek). (2026-10-11 12:24:02). Rugby match played with reduced team sizes, the sevens format Rugby X is based on [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Rugby_U14,_Hav%C3%AD%C5%99ov-Ostrava_x_Jimi_Vy%C5%A1kov,_Rugby_ar%C3%A9na_TJ_Sokol_Mari%C3%A1nsk%C3%A9_Hory,_Mari%C3%A1nsk%C3%A9_Hory,_Ostrava,_Moravskoslezsk%C3%BD_kraj_01.jpg*
 ## Sources
 
 - Wikipedia. (n.d.) *Rugby X*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Rugby_X
@@ -28,7 +27,7 @@ After coaching Fiji to Olympic sevens gold at Rio 2016, New Zealander Ben Ryan d
 ### Figure Index
 
 - Nick Richards. (2019-10-29 16:54:50). *RugbyX event at the O2 Arena in London, 29 October 2019* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:RugbyX_at_the_O2_Arena_2019-10-29.jpg (CC BY-SA 2.0)
-- Fry72 (Karel Frydrýšek). (2026-10-11 12:24:02). *Rugby match played with reduced team sizes, the sevens format Rugby X is based on* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Rugby_U14,_Havířov-Ostrava_x_Jimi_Vyškov,_Rugby_aréna_TJ_Sokol_Mariánské_Hory,_Mariánské_Hory,_Ostrava,_Moravskoslezský_kraj_01.jpg (CC BY-SA 4.0)
+- Fry72 (Karel Frydrýšek). (2026-10-11 12:24:02). *Rugby match played with reduced team sizes, the sevens format Rugby X is based on* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Rugby_U14,_Hav%C3%AD%C5%99ov-Ostrava_x_Jimi_Vy%C5%A1kov,_Rugby_ar%C3%A9na_TJ_Sokol_Mari%C3%A1nsk%C3%A9_Hory,_Mari%C3%A1nsk%C3%A9_Hory,_Ostrava,_Moravskoslezsk%C3%BD_kraj_01.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

@@ -19,7 +19,6 @@ Cross country running has roots in the 19th-century English fell races and was f
 ![Women's senior race at the 2024 World Athletics Cross Country Championships in Belgrade](https://commons.wikimedia.org/wiki/Special:Redirect/file/Women_Senior_Race_at_2024_World_Athletics_Cross_Country_Championships_in_Belgrade,_Serbia.jpg?width=480)
 
 *Figure: Sorabicus, L. (2024, March 30). Women's senior race at the 2024 World Athletics Cross Country Championships in Belgrade [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Women_Senior_Race_at_2024_World_Athletics_Cross_Country_Championships_in_Belgrade,_Serbia.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Cross country running*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Cross_country_running

@@ -27,7 +27,6 @@ A runner who reaches home scores a point for her team; teams alternate between b
 ## History
 
 Brännboll is a traditional Swedish folk game whose name means "burning ball", referring to the burn rule; it has been played in Sweden since at least the 19th century and is strongly associated with the city of Umeå in northern Sweden. The Brännbollsyran ("brännboll frenzy") festival in Umeå has been organized since 1974 and has grown into the Brännbollscupen, with more than 300 teams and over 3,000 players at recent editions — widely described as the unofficial world championship of the game (Brännbollsyran, n.d.-a) (Brännbollsyran, n.d.-b). Since the festival is combined with music events organized by Homerun Festivals, brännboll today sits at the intersection of sport and youth culture in Sweden; the 2026 festival weekend ran June 5–7, 2026 (Brännbollsyran, n.d.-b).
-
 ## Sources
 
 - Brännbollsyran. (n.d.-a). *Brännbollscupen 2026 — teams, schedule and results*. Retrieved November 21, 2026, from https://cup.brannbollsyran.com/

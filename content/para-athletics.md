@@ -29,7 +29,6 @@ Dominant icons include Australia's Louise Sauvage, who won four track gold medal
 ![Antonio Maglio and Sir Ludwig Guttmann among the protagonists of the Rome 1960 Paralympic Games](https://commons.wikimedia.org/wiki/Special:Redirect/file/Paralimpiadi_di_Roma_1960_-_Tra_i_protagonisti_Antonio_Maglio_e_Ludwig_Guttmann.jpg?width=360)
 
 *Figure: INAIL. (2021, April 11). Antonio Maglio and Sir Ludwig Guttmann among the protagonists of the Rome 1960 Paralympic Games [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Paralimpiadi_di_Roma_1960_-_Tra_i_protagonisti_Antonio_Maglio_e_Ludwig_Guttmann.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics results — Paris 2024 Paralympic Games (Stade de France)*. Retrieved November 25, 2026, from https://www.olympics.com/en/paris-2024/paralympic-games/results/athletics

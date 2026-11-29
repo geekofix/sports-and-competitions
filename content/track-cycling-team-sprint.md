@@ -15,7 +15,6 @@ Two teams race head-to-head against the clock from a flying start on opposite si
 ## History
 
 The team sprint has been an Olympic event for men since Sydney 2000 and for women since London 2012, and it has been part of the UCI Track World Championships for decades (Olympics, n.d.). Britain's teams of Sir Chris Hoy, Jason Kenny and Matthew Crampton dominated the 2000s and early 2010s with Olympic golds in 2008 and 2012, while the German powerhouse teams of Robert Förstemann, Stefan Nimke, René Enders and Maximilian Levy — visible on the 2011 world podium — set the benchmark with huge leg strength (Wikipedia, n.d.). The Netherlands, with Harrie Lavreysen, Jeffrey Hoogland and Roy van den Berg, has been the dominant force of the 2020s, winning both Olympic and world team sprint titles, and New Zealand's women, led by Ellesse Andrews, took Olympic gold at Paris 2024 (Olympics, n.d.; Union Cycliste Internationale, n.d.). On the women's side, Germany's Kristina Vogel (retired after her 2018 crash) and Miriam Welte (retired) and Britain's Victoria Pendleton (retired) were the icons of the 2000s and 2010s (Wikipedia, n.d.).
-
 ## Sources
 
 - Olympics. (n.d.). *Olympics — team sprint: men's event since Sydney 2000, women's since London 2012; Paris 2024 women's gold New Zealand (incl. Ellesse Andrews)*. Retrieved November 23, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling-track

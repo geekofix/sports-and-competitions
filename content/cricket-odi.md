@@ -15,7 +15,6 @@ The first ODI was played on 5 January 1971 at the Melbourne Cricket Ground betwe
 ![The Cricket World Cup trophy after Australia's 2023 victory](https://commons.wikimedia.org/wiki/Special:Redirect/file/World_cup_2023.jpg?width=360)
 
 *Figure: Haridas, H. (2023, December 28). World cup 2023 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:World_cup_2023.jpg*
-
 ## Sources
 
 - International Cricket Council. (n.d.-a). *ODI playing conditions and regulations*. Retrieved November 22, 2026, from https://www.icc-cricket.com/

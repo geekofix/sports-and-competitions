@@ -15,7 +15,6 @@ Under IBJJF no-gi rules, athletes score points for takedowns, guard passes, moun
 ## History
 
 Brazilian jiu-jitsu was originally a gi art, but vale tudo and early MMA contests in Brazil (from the 1920s onward) forced fighters to grapple without clothing grips, developing the no-gi game (Wikipedia, n.d.). The 10th Planet Jiu-Jitsu school, founded by Eddie Bravo in 2003, popularized no-gi training in the United States (Wikipedia, n.d.). The Abu Dhabi Combat Club (ADCC), founded in 1998 by Sheikh Tahnoon Bin Zayed Al Nahyan together with his instructor Nelson Monteiro, created the biennial Submission Wrestling World Championship in Abu Dhabi (first edition 1998), which became the most prestigious no-gi event in the world (ADCC, n.d.; Wikipedia, n.d.). The IBJJF added a No-Gi World Championship to its calendar alongside the gi Worlds, and women's divisions were added to both as the sport grew (IBJJF, n.d.-b). Champions such as Royler Gracie, who characterized ADCC as the beginning of "the modern era of submission grappling", and later Andre Galvao defined the early era of the sport (Wikipedia, n.d.).
-
 ## Sources
 
 - ADCC. (n.d.). *ADCC rules and regulations*. Retrieved November 22, 2026, from https://adcombat.com/adcc-rules-regulations/

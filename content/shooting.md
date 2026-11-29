@@ -17,7 +17,6 @@ Rifle and pistol events are shot at paper or electronic targets from set distanc
 ## History
 
 The first ISSF World Shooting Championships were held in 1897, and the International Shooting Sport Federation itself was founded on 17 July 1907 in Zürich by seven national federations, originally as the Union Internationale de Tir, taking its present ISSF name in 1998 (Wikipedia, n.d.-a). Shooting has appeared at every modern Olympic Games from 1896 except 1904 and 1928, and its roll of retired icons includes Germany's Ralf Schumann, three-time Olympic rapid fire pistol champion (1996, 2004, 2008), China's Zhu Qinan (10 m air rifle gold 2004) and Du Li (10 m air rifle gold 2004 and multiple world titles), and Russia's Sergei Alifirenko (rapid fire pistol gold 2000) (Wikipedia, n.d.-a). The women's programme was separated from the open events in the 1980s and 1990s, airgun events joined the Olympics from 1984, and mixed team events debuted at Tokyo 2020 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - ISSF. (n.d.). *International Shooting Sport Federation — rules and regulations, events, equipment, calendar, World Championships and World Cup*. Retrieved November 23, 2026, from https://www.issf-sports.org/

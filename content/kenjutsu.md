@@ -15,7 +15,6 @@ Kenjutsu has no competitive point system: training consists of set kata — pair
 ## History
 
 The koryū sword schools emerged in the Muromachi period (1336–1573) and flourished in the Edo period (1603–1868) (Wikipedia, n.d.-b). Iizasa Chōisai Ienao founded Tenshin Shōden Katori Shintō-ryū at Katori Shrine in 1447 — the oldest martial art still practiced in its original form, designated an Intangible Cultural Asset on 6 March 1960 (Katori Jingu, n.d.; Wikipedia, n.d.-b). Tsukahara Bokuden (1489–1571) founded the Kashima Shin-ryū and developed the concept of *mutekatsu* — victory without a pre-emptive strike (Wikipedia, n.d.-b). Miyamoto Musashi (about 1584–1645), Japan's most famous swordsman, founded the Hyōhō Niten Ichi-ryū (Two Heavens as One) school and wrote the *Book of Five Rings* (*Gorin no Sho*) in 1645 (Wikipedia, n.d.-b). After the Haitōrei edict of 1876 and the collapse of the samurai class, the koryū nearly died out but were preserved by dedicated masters; the Nihon Kobudō Kyōkai was established to safeguard them, and the Kokusai Bujin Renmei now links koryū practitioners internationally (Nihon Kobudo Kyokai, n.d.-a; Kokusai Bujin Renmei, n.d.). Icons of kenjutsu are Iizasa Chōisai Ienao, Tsukahara Bokuden and Miyamoto Musashi (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Katori Jingu (Katori Shrine). (n.d.). *Tenshin Shōden Katori Shintō-ryū — founded 1447 by Iizasa Chōisai Ienao; Intangible Cultural Asset 1960*. Retrieved November 22, 2026, from https://www.katori-jinja.or.jp/

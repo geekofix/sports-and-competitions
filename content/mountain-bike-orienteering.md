@@ -23,7 +23,6 @@ MTBO emerged in the Nordic countries in the 1990s, when orienteers began using m
 ![Emily Benham at the 2008 World MTB Orienteering Championships](https://commons.wikimedia.org/wiki/Special:Redirect/file/Emily_Benham_GBR078.jpg?width=480)
 
 *Figure: Andersen, T. V. (2008, September 12). Emily Benham GBR078 — Emily Benham, ten-time individual world champion, at the 2008 World MTB Orienteering Championships [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Emily_Benham_GBR078.jpg*
-
 ## Sources
 
 - International Orienteering Federation. (n.d.-a). *Mountain bike orienteering (MTBO) — disciplines; WMTBOC first held 2002, annual since 2004 (except 2020); ISMTBOM map specification*. Retrieved November 22, 2026, from https://orienteering.sport/

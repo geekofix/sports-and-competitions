@@ -19,7 +19,6 @@ Folkrace began in Sweden in the 1950s–60s as farmers and mechanics raced old V
 ![Folkrace Volvo on the gravel oval](https://commons.wikimedia.org/wiki/Special:Redirect/file/Folkrace_%284957302350%29.jpg?width=640)
 
 *Figure: bengt-re from Sweden. (2010-09-04 12:36). Folkrace Volvo on the gravel oval [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Folkrace_%284957302350%29.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Folkrace*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Folkrace

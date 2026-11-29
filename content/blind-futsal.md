@@ -15,7 +15,6 @@ Futsal B1 follows the FIFA futsal rules (5-a-side including goalkeeper, 40 m × 
 ## History
 
 Blind football/futsal started as a playground game in special schools for the visually impaired; IBSA split it into blind football (B1) and partially sighted football (B2/B3), and football 5-a-side became Paralympic at Athens 2004 (Wikipedia, n.d.).
-
 ## Sources
 
 - IBSA. (n.d.). *IBSA blind football — overview and rules*. Retrieved November 28, 2026, from https://ibsasport.org/sports/football/about/overview/

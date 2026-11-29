@@ -17,7 +17,6 @@ Invented in the 1880s in the US Midwest (attributed to a German immigrant in Mil
 ![1914 Pinochle cartoon](https://commons.wikimedia.org/wiki/Special:Redirect/file/Indoor_Sports_-_Pinochle_-_Bidding_400.jpg?width=420)
 
 *Figure: Tad Dorgan. (1914-06-06). 1914 Pinochle cartoon [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Indoor_Sports_-_Pinochle_-_Bidding_400.jpg*
-
 ## Sources
 - Pagat.com.. (n.d.). Pinochle. Retrieved November 26, 2026, from https://www.pagat.com/pinochle/pinochle.html
 - Tad Dorgan. (1914). Indoor Sports — Pinochle bidding (public domain cartoon).

@@ -13,7 +13,6 @@ Onyx is a 19x19 go-like alignment game invented in 2004 in Brussels: players pla
 ## History
 
 Invented in 2004 (Brussels) as a go-like connection game; it is played competitively online (Wikipedia, n.d.-a).
-
 ## Sources
 - Wikipedia.. (n.d.-a). Onyx (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Onyx_(game)
 - Wikipedia.. (n.d.-b). Onyx (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Onyx_(game)

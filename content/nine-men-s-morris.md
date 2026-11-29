@@ -17,7 +17,6 @@ One of the oldest known games: boards carved in the Temple of Kurna (Egypt, c. 1
 ![Mill game board carved in brick (Abbey Museum of the Dunes)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Nine_Men%27s_Morris_with_dice_in_Libro_de_los_juegos.jpg?width=420)
 
 *Figure: Alfonso X of Castile and Leon. (1283). Mill game board carved in brick (Abbey Museum of the Dunes) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Nine_Men's_Morris_with_dice_in_Libro_de_los_juegos.jpg*
-
 ## Sources
 - Alfonso X of Castile. (1283). Libro de los juegos — nine men's morris with dice (public domain).
 - Wikipedia.. (n.d.-a). Nine Men's Morris. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nine_men%27s_morris

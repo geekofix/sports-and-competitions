@@ -15,7 +15,6 @@ Dr. Hermann Brandt created tchoukball in 1970 in Geneva, combining elements of h
 ![Swiss tchoukball championship final, 2006](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tchoukball.jpg?width=480)
 
 *Figure: Swiss Tchoukball Federation (photo: Pierre Roduit). (2006, May 5). Tchoukball — Swiss championship final [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Tchoukball.jpg*
-
 ## Sources
 
 - Fédération Internationale de Tchoukball. (n.d.). *FITB — founded 1971 Geneva; official rules: court 26–29 × 15–17 m, 1 × 1 m frames at 55°, 3 m forbidden semicircle, 7-a-side, max 3 consecutive passes and 3 shots at the same frame, scoring on rebound, three 9-minute periods, beach 5-a-side, women play with a smaller ball; ETBF 2014; 2009 World Games Kaohsiung demonstration; 2023 World Championships Prague (Taiwan champions, Switzerland runners-up); 80+ countries*. Retrieved November 23, 2026, from https://www.tchoukball.org/

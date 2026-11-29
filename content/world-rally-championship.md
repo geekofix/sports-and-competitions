@@ -15,7 +15,6 @@ A WRC event runs over three days: a shakedown, then special stages with service 
 ## History
 
 The championship was inaugurated in 1973, with the Monte Carlo Rally as its opening round, and the official drivers' world title followed in 1979, won by Björn Waldegård of Sweden (Wikipedia, n.d.). The 1980s were revolutionised by Audi's quattro all-wheel-drive system, and the spectacular Group B era ended after the 1986 season, giving way to Group A; icons of the sport include Walter Röhrl, Ari Vatanen, Stig Blomqvist, Juha Kankkunen, Tommi Mäkinen, Colin McRae, Marcus Grönholm, and the two Sébastiens — Loeb, who won nine consecutive titles from 2004 to 2012, and Ogier, who matched that record in 2025 (Wikipedia, n.d.). On the women's side, Michèle Mouton of France remains the only woman to win world championship rounds, taking four victories between 1976 and 1982 and finishing runner-up in the 1982 drivers' title (Wikipedia, n.d.).
-
 ## Sources
 
 - Fédération Internationale de l'Automobile. (n.d.). *FIA — World Rally Championship regulations: Rally1 cars, 2025 non-hybrid 1.6-litre sustainable-fuel rules, Hankook sole tyre supplier 2025–2027, points systems and safety rules*. Retrieved November 23, 2026, from https://www.fia.com

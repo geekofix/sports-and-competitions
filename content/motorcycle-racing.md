@@ -15,7 +15,6 @@ Each discipline has its own FIM rulebook. Grand Prix classes race prototype mach
 ## History
 
 Motorcycle racing began in the late 19th century, the FIM was founded in 1904, and the first Tourist Trophy race on the Isle of Man was held in 1907, making the TT the oldest race on the international calendar (Wikipedia, n.d.-b). The Isle of Man TT produced its most celebrated icons in Mike Hailwood, with 14 TT wins between 1957 and 1967, and Joey Dunlop of Northern Ireland, with 26 wins between 1977 and 2000 (Wikipedia, n.d.-b). The Grand Prix world championship started in 1949, and the premier class became MotoGP in 2002 (Wikipedia, n.d.-c).
-
 ## Sources
 
 - FIM. (n.d.). *Fédération Internationale de Motocyclisme (founded 1904) — disciplines: Grand Prix road racing (MotoGP/Moto2/Moto3), WorldSBK/SSP/WCR, MXGP, enduro, road racing on public roads (TT)*. Retrieved November 22, 2026, from https://www.fim-moto.com/

@@ -15,7 +15,6 @@ Every HYROX race follows the same fixed sequence: 1 km run, then a station, repe
 ## History
 
 HYROX was created in 2017 in Hamburg, Germany, by Moritz Förste — Olympic gold medallist with the German field hockey team in 2008 and 2012 — and Christian Toetzke, who wanted a standardized, comparable fitness race for everyone; the first event in April 2018 attracted 650 athletes (Wikipedia, n.d.-a). The series expanded rapidly — 65 races and more than 175,000 finishers in 2023, including over 24,000 at the London event, and more than 5,000 affiliated gyms by the end of 2024 (Wikipedia, n.d.-a; HYROX, n.d.-b). The World Championships moved from Oberhausen (2018) via Las Vegas (2022), Manchester (2023), Nice (2024) and Chicago (2025) to Stockholm in 2026 (Wikipedia, n.d.-a). Founders Förste and Toetzke remain the sport's best-known figures (Wikipedia, n.d.-a).
-
 ## Sources
 
 - HYROX. (n.d.-a). *Race format — the eight 1 km runs and eight stations*. Retrieved November 22, 2026, from https://www.hyrox.com/

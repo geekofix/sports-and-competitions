@@ -17,7 +17,6 @@ Teams of four — two men and two women — play eight-end games on a regular-si
 ## History
 
 Wheelchair curling developed in Europe in the late 1990s, with the first recorded bonspiel held in Sursee, Switzerland, in 2001, and it reached North America around 2002 (Wikipedia, n.d.). The first World Wheelchair Curling Championship was staged in Sursee in 2002, where the host Swiss rink defeated Canada 7–6 in the final, and the International Paralympic Committee granted the sport full medal status in March 2002 (International Paralympic Committee, n.d.). It made its Paralympic debut at Turin 2006, where Canada won gold ahead of Great Britain and Sweden, and world championships have since been held in the years between the Winter Paralympics, with China emerging as the dominant force by winning Paralympic gold in 2018 and 2022 (Wikipedia, n.d.).
-
 ## Sources
 
 - International Paralympic Committee. (n.d.). *Wheelchair curling — Paralympic medal sport since Turin 2006; medal status granted March 2002; Milano Cortina 2026 adds mixed doubles*. Retrieved November 23, 2026, from https://www.paralympic.org/wheelchair-curling

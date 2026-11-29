@@ -15,7 +15,6 @@ Cup Series races are run over 36 points-paying events plus exhibition races, mos
 ## History
 
 Stock car racing traces its roots to Prohibition-era moonshine runners who modified their cars to outrun police and raced each other on dirt roads; after World War II, Bill France Sr. organized regional races into a national sanctioning body in 1948 (Wikipedia, n.d.-a). The first Daytona 500 was held in 1959 and won by Lee Petty; the modern era was defined by Richard Petty, "The King", and Dale Earnhardt, each with a record seven Cup titles, and later by Jeff Gordon's four (Wikipedia, n.d.-a). Danica Patrick became the most successful woman in Cup history with a win at Daytona in 2008 and a best championship finish of third in 2009, paving the way for today's generation of women drivers (Wikipedia, n.d.-a).
-
 ## Sources
 
 - NASCAR. (n.d.). *NASCAR — series, tracks, points and playoff system*. Retrieved November 22, 2026, from https://www.nascar.com/

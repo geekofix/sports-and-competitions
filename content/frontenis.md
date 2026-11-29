@@ -15,7 +15,6 @@ Frontenis is played on a 30 m frontón: 30 m long, 10 m wide, with a 10 m high f
 ## History
 
 Frontenis was created in Mexico around 1900 when tennis players — among them Buttlin, Sharp, Crowle, Pérez Verdia and Maldonado — began hitting a tennis ball against a wall with rackets at the pelota court built in Fernando Torreblanca's house; the name combined frontón (pelota court) and tenis (tennis) (Wikipedia, n.d.-a). The game spread from Mexico to neighboring countries and reached the Iberian Peninsula via the Canary Islands in the 1940s; in the 1960s the pressurized rubber "Olympic ball" was introduced in Mexico by Francisco Beltrán — founder of the "201" ball company with Dr. Jesús Ledezma — replacing stripped tennis balls and oilcloth balls, and Mexican players then taught the technique in Spain, from where it spread across Europe (Wikipedia, n.d.-a). Frontenis entered international competition in 1952, when the first World Championship was held in Donostia-San Sebastián, Spain (Wikipedia, n.d.-a). Among the legendary players is the Argentine Aarón Sehter (born 1934), winner of thirteen world gold medals — the most by any pelotari — including a frontenis silver medal at the 1968 Mexico City Olympics, where Basque pelota was a demonstration sport, and a UNESCO Fair Play prize in 1989 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Federación Internacional de Pelota Vasca. (n.d.-a). *Disciplines and courts — fronton 30 meters, paleta goma and frontenis*. Retrieved November 22, 2026, from https://www.fipv.net/en/

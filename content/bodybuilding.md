@@ -17,7 +17,6 @@ Modern bodybuilding was founded by Eugen Sandow (1867–1925), the Prussian-born
 ![Portrait of strongman Eugen Sandow, the father of modern bodybuilding](https://commons.wikimedia.org/wiki/Special:Redirect/file/Falk,_Benjamin_J._%281853-1925%29_-_Eugen_Sandow_%281867-1925%29.jpg?width=400)
 
 *Figure: Falk, B. J. (n.d.). Portrait of strongman Eugen Sandow (1867–1925) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Falk,_Benjamin_J._%281853-1925%29_-_Eugen_Sandow_%281867-1925%29.jpg*
-
 ## Sources
 
 - IFBB Professional League. (n.d.-a). *Competition rules — divisions, mandatory poses and judging*. Retrieved November 21, 2026, from https://www.ifbb.com/

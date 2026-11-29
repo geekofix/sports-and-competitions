@@ -15,7 +15,6 @@ Competition follows the rules of the respective sport federations, with age divi
 ## History
 
 Special Olympics was founded in 1968 by Eunice Kennedy Shriver, who held the first International Special Olympics Games at Soldier Field in Chicago with about 1,000 athletes from the US and Canada (Wikipedia, n.d.). World Winter Games began in 1977 and the Summer Games alternate with them every two years (Wikipedia, n.d.).
-
 ## Sources
 
 - Special Olympics. (n.d.). *Special Olympics — World Games and Unified Sports*. Retrieved November 28, 2026, from https://www.specialolympics.org/

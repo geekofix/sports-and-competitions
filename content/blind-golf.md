@@ -13,7 +13,6 @@ Play follows the Rules of Golf with adaptations: a blind player may have both an
 ## History
 
 Records of blind golf date to the 1920s in the USA; the blind golf classification existed by 1990 and was used at the Australian Open for the Blind and Visually Impaired, with classes B1–B4 at the time (Wikipedia, n.d.). The International Blind Golf Association organizes world championships, and blind golf was contested at the 2017 Invictus Games in Toronto (Wikipedia, n.d.).
-
 ## Sources
 
 - IBSA. (n.d.). *Blind golf — IBSA sport overview and classification*. Retrieved November 28, 2026, from https://ibsasport.org/

@@ -12,12 +12,11 @@ The one-foot high kick is a traditional Inuit jumping event: the athlete stands 
 
 ## Rules
 
-A gallows frame suspends the target at adjustable height; the athlete takes off on one foot, strikes the target with the other foot, and lands on the take-off foot with balance. Three attempts per height; the highest successful kick wins (AWG, n.d.).
+A gallows frame suspends the target at adjustable height; the athlete takes off on one foot, strikes the target with the other foot, and lands on the take-off foot with balance. Three attempts per height; the highest successful kick wins (Arctic Winter Games [AWG], n.d.).
 
 ## History
 
 The high kick signalled a successful whale hunt to the village and tested hunter agility; it has been an Arctic Winter Games event since 1974 (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

@@ -14,7 +14,7 @@ At the 55th ISSF World Shooting Championships in Doha, 1–14 November 2026, Yan
 
 Under the ISSF pistol rules, the 25 m pistol match is 60 shots: a precision stage of six series of five shots (150 seconds per series) followed by a rapid-fire stage of six series of five shots in four seconds per series, fired at five turning targets on the 25 m range; scoring is whole-ring (1–10 plus inner ten) on the electronic target, maximum 600 (ISSF, n.d.-c; Wikipedia, n.d.-a). The top eight from qualification advance to the final, where additional scoring shots and shoot-offs decide the medals under the current rulebook (ISSF, n.d.-c; ISSF, 2026).
 
-The pistol must be chambered in .22 LR, weigh no more than the regulated dimensions, have a minimum trigger pull of 1,360 g for the 25 m pistol event and conventional open sights; the shooter may load one cartridge at a time and must shoot standing, unsupported (ISSF, n.d.-c). Men and women compete in separate classifications at World Championships and the Olympics; the women's Olympic event is the 25 m pistol, while the men's Olympic speed event is the 25 m rapid fire pistol (link below), and junior (under 21) categories exist (ISSF, n.d.-c; Wikipedia, n.d.-a).
+The pistol must be chambered in .22 LR, weigh no more than the regulated dimensions, have a minimum trigger pull of 1,360 g for the 25 m pistol event and conventional open sights; the shooter may load one cartridge at a time and must shoot standing, unsupported (International Shooting Sport Federation [ISSF], n.d.-c). Men and women compete in separate classifications at World Championships and the Olympics; the women's Olympic event is the 25 m pistol, while the men's Olympic speed event is the 25 m rapid fire pistol (link below), and junior (under 21) categories exist (ISSF, n.d.-c; Wikipedia, n.d.-a).
 
 ## History
 
@@ -25,7 +25,6 @@ Ukraine's Olena Kostevych, pictured, is one of the icons of the discipline — O
 ![Olena Kostevych of Ukraine, 2004 Olympic 10 m air pistol champion and 2012 Olympic 25 m pistol silver medallist](https://commons.wikimedia.org/wiki/Special:Redirect/file/Olena_Kostevych_%28UKR%29_Tokyo2020.jpg?width=420)
 
 *Figure: sport.gov.ua. (2022, October 20). Olena Kostevych of Ukraine, 2004 Olympic 10 m air pistol champion and 2012 Olympic 25 m pistol silver medallist [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Olena_Kostevych_%28UKR%29_Tokyo2020.jpg*
-
 ## Sources
 
 - International Shooting Sport Federation. (n.d.-a). *ISSF competitions — 2026 calendar: World Cup (41st edition) Tangier, Granada, Almaty, Munich, Lonato, Hangzhou, Cairo 8–16 Oct, Rome Final 3–8 Dec; World Championship Doha 2026*. Retrieved November 25, 2026, from https://www.issf-sports.org/competitions

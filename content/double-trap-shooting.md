@@ -12,7 +12,7 @@ The 2026 ISSF season includes Shotgun World Cups in Tangier (25 March – 3 Apri
 
 ## Rules
 
-Under the ISSF shotgun rules, double trap qualification is 150 targets — three rounds of 50 targets (25 doubles per round) — shot in squads of six rotating through the five stations, with each shooter firing one shot at each of the two targets of every double (ISSF, n.d.-c; Wikipedia, n.d.-a). The top six advance to the semifinal (30 targets / 15 doubles), and the medal matches are shot on stations 2–4 for 15 targets; ties are broken by shoot-offs alternating regular and reverse doubles (ISSF, n.d.-c).
+Under the ISSF shotgun rules, double trap qualification is 150 targets — three rounds of 50 targets (25 doubles per round) — shot in squads of six rotating through the five stations, with each shooter firing one shot at each of the two targets of every double (ISSF, n.d.-c; Wikipedia, n.d.-a). The top six advance to the semifinal (30 targets / 15 doubles), and the medal matches are shot on stations 2–4 for 15 targets; ties are broken by shoot-offs alternating regular and reverse doubles (International Shooting Sport Federation [ISSF], n.d.-c).
 
 Equipment is a 12-gauge over-under shotgun meeting the ISSF shotgun equipment rules, with ISSF cartridge limits (lead shot size and payload); eye and ear protection are mandatory, and a VAR system supports the referees under the 2026 rulebook (ISSF, n.d.-c; ISSF, 2026). Men and women compete in separate classifications at World Championships and World Cups; the women's event was Olympic from Atlanta 1996 to Athens 2004 — America's Kim Rhode won the first Olympic women's double trap title in 1996 (Wikipedia, n.d.-a, n.d.-c).
 
@@ -25,7 +25,6 @@ America's Walton Eller, pictured in the 2008 Olympic final, won double trap gold
 ![Walton Eller of the United States in the double trap final at the Beijing 2008 Olympics, where he won gold](https://commons.wikimedia.org/wiki/Special:Redirect/file/Walton_Eller_at_2008_Summer_Olympics_double_trap_finals.JPG?width=560)
 
 *Figure: Tim Hipps, U.S. Army. (2008, August 12). Walton Eller of the United States in the double trap final at the Beijing 2008 Olympics, where he won gold [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Walton_Eller_at_2008_Summer_Olympics_double_trap_finals.JPG*
-
 ## Sources
 
 - International Shooting Sport Federation. (n.d.-a). *ISSF competitions — 2026 calendar: World Cup (41st edition) Tangier, Granada, Almaty, Munich, Lonato, Hangzhou, Cairo 8–16 Oct, Rome Final 3–8 Dec; World Championship Doha 2026*. Retrieved November 25, 2026, from https://www.issf-sports.org/competitions

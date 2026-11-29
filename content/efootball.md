@@ -19,7 +19,6 @@ Pro Evolution Soccer became eFootball with the 2022 free-to-play relaunch; Konam
 ![eFootball logo (colored version)](https://commons.wikimedia.org/wiki/Special:Redirect/file/EFootball_logo_-_alternative_colored_version.svg?width=420)
 
 *Figure: Kirilloparma. (2021-07-23). eFootball logo (colored version) [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:EFootball_logo_-_alternative_colored_version.svg*
-
 ## Sources
 
 - Konami. (n.d.) *eFootball — World Cup / Open formats, 2026 season*. Retrieved November 27, 2026, from https://www.konami.com/efootball/esports

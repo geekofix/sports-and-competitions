@@ -19,7 +19,6 @@ PUBG (PlayerUnknown's Battlegrounds) was created by Brendan Greene (2017, Blueho
 ![Cosplay of PlayerUnknown's Battlegrounds character](https://commons.wikimedia.org/wiki/Special:Redirect/file/Cosplay_of_PlayerUnknown's_Battlegrounds_at_Cosplay_Battleground_and_Toys_2021.jpg?width=640)
 
 *Figure: Chongkian. (2021-04-11 14:47:33). Cosplay of PlayerUnknown's Battlegrounds character [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Cosplay_of_PlayerUnknown's_Battlegrounds_at_Cosplay_Battleground_and_Toys_2021.jpg*
-
 ## Sources
 
 - Gamelevate. (n.d.) *EWC 2026 PUBG: Virtus.pro champions, 21-26 Jul 2026 Paris, 18 GF matches*. Retrieved November 27, 2026, from https://gamelevate.com/pubg-esports-world-cup-2026/

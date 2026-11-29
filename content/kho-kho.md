@@ -15,7 +15,6 @@ Under the IKKF/KKFI rules, the court is 29 × 16 m with a central lane about 23.
 ## History
 
 Kho kho's origins are traced to the ancient chariot game *rathera*, and the modern rules were standardized in 1914 (Wikipedia, n.d.-a). The game was demonstrated at the 1936 Berlin Olympics, and the Asian Kho Kho Championships were first held in Kolkata in 1996, with editions in Dhaka (2000), Indore (2016) and Assam (2023) — India won every edition (Wikipedia, n.d.-b). The Kho Kho Federation of India (KKFI) was founded in 1955 and held the first National Championship in Vijayawada in 1959; the 58th Senior National Championship took place in Kazipet in January 2026 (Kho Kho Federation of India, n.d.; Wikipedia, n.d.-b). The Ultimate Kho Kho franchise league debuted in 2022, and the inaugural Kho Kho World Cup in New Delhi in January 2025 made India the first men's and women's world champion, beating Nepal in both finals (Wikipedia, n.d.-b). India also hosted the first Commonwealth Kho Kho Championship in March 2026, and the next World Cup is scheduled for Birmingham, England, in 2027 (Wikipedia, n.d.-b). Icons of the modern women's game include Nasreen Shaikh, Arjuna Award winner 2023 and 2025 World Cup champion, and captain Priyanka Ingle (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Kho Kho Federation (IKKF). (n.d.). *Kho Kho International — official IKKF website, rules, Kho Kho World Cup 2025*. Retrieved November 22, 2026, from https://www.khokho.net/

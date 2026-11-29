@@ -15,7 +15,6 @@ Ten-pin blind bowling follows standard ten-pin rules with the guide rail and sig
 ## History
 
 Blind bowling developed alongside other adapted sports in the mid-20th century; the first international demonstration events were held in Finland and Singapore in 1997, leading to the first IBSA world championship in Helsinki in 2002 (IBSA, n.d.-b).
-
 ## Sources
 
 - IBSA. (n.d.-a). *Ninepin bowling — overview*. Retrieved November 28, 2026, from https://ibsasport.org/sports/ninepin-bowling/overview/

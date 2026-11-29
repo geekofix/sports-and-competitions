@@ -17,7 +17,6 @@ Under the World Rugby beach rugby laws, each team fields five players on a sand 
 ## History
 
 Beach rugby grew out of rugby sevens in the late 20th century as a faster, sand-based variant suited to summer festivals and beach sports events; the European Beach Rugby Association (EBRA) was formed to run a European series, and the inaugural European Beach Five Rugby Championships were held in Moscow in 2017, with the women's tournament alongside the men's from the early editions (European Beach Rugby Association, n.d.). On the world stage, the Rugby World Cup Sevens ran from 1993 to 2022 — the 2022 Cape Town edition was won by Fiji (men) and Australia (women) before the tournament was discontinued — and since 2024 the SVNS series has crowned the world champions of sevens, with South Africa winning the 2025 Cape Town final 21–19 over Argentina and the 2025–26 season concluding in Cape Town in December 2026 (World Rugby, n.d.-b). Estonian players such as Karl-Henry Korjus, photographed at the Eesti Rannaragbi Festival, represent the strong beach rugby scene in the Baltic states, and South American beach rugby was showcased at the 2019 South American Beach Games in Rosario (Rugby Europe, n.d.).
-
 ## Sources
 
 - European Beach Rugby Association. (n.d.). *EBRA Series 2026*. Retrieved November 21, 2026, from https://www.europeanbeachrugby.com/

@@ -23,7 +23,6 @@ A fall costs 0.5 plus execution deductions; the E-panel starts at 10.0 and deduc
 ## History
 
 The rings evolved from the swinging rings of 19th-century *Turnen* and have been an Olympic apparatus since 1896 (Wikipedia, n.d.-b). Koji Gushiken of Japan won the rings gold at Los Angeles 1984 with his powerful holds, Greece's Eleftherios Petrounias became Olympic rings champion at Rio 2016 after winning four straight European titles, and the USSR's Albert Azaryan and Nikolai Andrianov set the standard for strength in the 1970s–80s (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Code of Points 2025–2028 (MAG and WAG) — D-score + E-score, element tables, judging*. Retrieved November 25, 2026, from https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20MAG%20Code%20of%20Points%202025-2028.pdf

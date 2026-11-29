@@ -19,7 +19,6 @@ Oil wrestling has been practiced in Anatolia and Thrace for centuries, with orga
 ![Oil wrestling match in the gardens of the Sultan's Palace, Topkapı, ca. 1809](https://commons.wikimedia.org/wiki/Special:Redirect/file/Oil_wrestling_match_in_the_gardens_of_the_Sultan%27s_Palace.jpg?width=400)
 
 *Figure: Anonymous Greek artist. (ca. 1809). A game of oil wrestling (güreş) in the gardens of the Topkapı Palace [Watercolor/Photograph]. Wikimedia Commons (source: V&A Museum). Public domain. https://commons.wikimedia.org/wiki/File:Oil_wrestling_match_in_the_gardens_of_the_Sultan%27s_Palace.jpg*
-
 ## Sources
 
 - Kırkpınar Tournament. (n.d.). *History and rules of the Kırkpınar oil wrestling festival — since 1362, Golden Belt*. Retrieved November 22, 2026, from https://www.kirkpinar.com/

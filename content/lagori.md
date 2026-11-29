@@ -15,7 +15,6 @@ A team has 12 players, of whom 6 are on the court in each set; the game is playe
 ## History
 
 Lagori is among the oldest known ball games of India — the Bhagavata Purana describes Krishna playing a seven-stone game, and the game is traditionally associated with Maharashtra, where it has been played for centuries at festivals (Wikipedia, n.d.-a). It spread with Indian traders and migrants to Pakistan, Nepal, Sri Lanka and Southeast Asia, and in the 20th century to the Indian diaspora in the Caribbean, Africa and the Gulf (Wikipedia, n.d.-a). Modern organized competition began with the Amateur Lagori Federation of India, which launched the Indian Lagori Premier League in November 2017, and internationally with the first Lagori World Cup in 2015 and the second in 2017 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Amateur Lagori Federation of India. (n.d.). *Rules of lagori — 12-player teams, 7 stones, 3-minute sets, scoring; World Cup*. Retrieved November 22, 2026, from https://www.indialagori.in/

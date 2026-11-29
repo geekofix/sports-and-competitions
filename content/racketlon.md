@@ -13,7 +13,6 @@ Under the FIR Rules of Racketlon, a match consists of four sets played in the or
 ## History
 
 Racketlon grew out of "four-racket" experiments in Finland (mailapelit) and Sweden, where Peter Landberg's national tournament coined the word racketlon in 1989 and the format of four 21-point sets was settled by 1994 (Wikipedia, n.d.). The first international tournament was held in Gothenburg in 2001 as an unofficial world championship between Finland and Sweden, and the International Racketlon Federation was founded on 15 September 2002, later renamed FIR, running world championships for elite, seniors and junior classes plus doubles and national teams since 2003 (Wikipedia, n.d.). Among the icons of the sport are Denmark's Jesper Ratzer, unbeaten in well over a hundred elite singles matches through the 2010s, Britain's Luke Griffiths, a three-time world champion, and Austria's Christine Seehofer, the most decorated female player in the sport's history (Wikipedia, n.d.).
-
 ## Sources
 
 - DWS Events. (n.d.). *FIR Racketlon World Championships: Teams & Singles 2026 — Victoria, Rotterdam, 5–9 August 2026, ~500 players, 80+ teams, 1,500+ matches*. Retrieved November 23, 2026, from https://dwsevents.com/events/racketlonwc2026

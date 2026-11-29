@@ -25,7 +25,6 @@ Events were developed to test the knowledge and skill of professional arborists,
 ![An arborist high in a tree on a rope system — the skills tested in competitive tree climbing](https://commons.wikimedia.org/wiki/Special:Redirect/file/Arborist_climbing_on_the_tree.jpg?width=400)
 
 *Figure: Yuliya Krasylenko. (2020, June 9). An arborist climbing a tree on a rope system — professional tree climbing at work [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Arborist_climbing_on_the_tree.jpg*
-
 ## Sources
 
 - ISA. (n.d.). *Reaching New Heights: 50 Years of the ISA International Tree Climbing Championship — 50th anniversary in 2026*. Retrieved November 26, 2026, from https://www.isa-arbor.com/Newsroom/reaching-new-heights-50-years-of-the-isa-international-tree-climbing-championship

@@ -16,12 +16,11 @@ Jereed was the essential sporting and ceremonial game of the Turkic peoples of t
 
 ![Cirit game — traditional Turkish mounted sport played by two teams](https://commons.wikimedia.org/wiki/Special:Redirect/file/Geleneksel_T%C3%BCrk_Ata_Sporu%3B_Cirit_Oyunu.jpg?width=480)
 
-*Figure: Turpcan. (2018-02-04). Cirit game — traditional Turkish mounted sport played by two teams [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Geleneksel_Türk_Ata_Sporu;_Cirit_Oyunu.jpg*
+*Figure: Turpcan. (2018-02-04). Cirit game — traditional Turkish mounted sport played by two teams [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Geleneksel_T%C3%BCrk_Ata_Sporu;_Cirit_Oyunu.jpg*
 
 ![Mounted cirit players in a city park, 2011](https://commons.wikimedia.org/wiki/Special:Redirect/file/Allahuekber_milli_park%C4%B1_platolar%C4%B1nda_Atl%C4%B1_Cirit_sporu.jpg?width=420)
 
-*Figure: Karagozerkan. (2011-07-09). Mounted cirit players in a city park, 2011 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Allahuekber_milli_parkı_platolarında_Atlı_Cirit_sporu.jpg*
-
+*Figure: Karagozerkan. (2011-07-09). Mounted cirit players in a city park, 2011 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Allahuekber_milli_park%C4%B1_platolar%C4%B1nda_Atl%C4%B1_Cirit_sporu.jpg*
 ## Sources
 
 - All About Turkey. (n.d.). Turkish jereed (javelin). Retrieved November 26, 2026, from https://www.allaboutturkey.com/javelin.html
@@ -34,8 +33,8 @@ Jereed was the essential sporting and ceremonial game of the Turkic peoples of t
 ### Figure Index
 
 - anonymous Greek artist, ca. 1809. (c. 1809). *Two men playing cirid — throwing javelins from horseback, painting, c. 1809* [Painting]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Two_men_playing_cirid.jpg (Public domain)
-- Turpcan. (2018-02-04). *Cirit game — traditional Turkish mounted sport played by two teams* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Geleneksel_Türk_Ata_Sporu;_Cirit_Oyunu.jpg (CC BY-SA 4.0)
-- Karagozerkan. (2011-07-09). *Mounted cirit players in a city park, 2011* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Allahuekber_milli_parkı_platolarında_Atlı_Cirit_sporu.jpg (CC BY-SA 4.0)
+- Turpcan. (2018-02-04). *Cirit game — traditional Turkish mounted sport played by two teams* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Geleneksel_T%C3%BCrk_Ata_Sporu;_Cirit_Oyunu.jpg (CC BY-SA 4.0)
+- Karagozerkan. (2011-07-09). *Mounted cirit players in a city park, 2011* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Allahuekber_milli_park%C4%B1_platolar%C4%B1nda_Atl%C4%B1_Cirit_sporu.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

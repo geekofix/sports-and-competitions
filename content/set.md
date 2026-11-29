@@ -17,7 +17,6 @@ Designed by Marsha Falco (geneticist) in 1988, published by Set Enterprises 1991
 ![A custom projective-set deck](https://commons.wikimedia.org/wiki/Special:Redirect/file/Projective-set-deck.jpg?width=420)
 
 *Figure: Cstanford.math. (2015-03-13). A custom projective-set deck [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Projective-set-deck.jpg*
-
 ## Sources
 - Set Enterprises.. (n.d.). Rules. Retrieved November 26, 2026, from https://www.setgame.com
 - Wikipedia.. (n.d.-a). Set (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Set_(card_game)

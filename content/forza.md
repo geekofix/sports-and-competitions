@@ -19,7 +19,6 @@ Forza Motorsport's competitive scene began with community cups in the 2000s; the
 ![Forza Motorsport horizontal logo (2020)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Forza_Motorsport_horizontal_logo_%282020%29.svg?width=420)
 
 *Figure: Turn 10 StudiosPlayground GamesXbox Game Studios. (2023-05-26). Forza Motorsport horizontal logo (2020) [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Forza_Motorsport_horizontal_logo_(2020).svg*
-
 ## Sources
 
 - Turn 10 / Microsoft. (n.d.) *Forza Racing Championship — format, 2026 season on Forza Motorsport*. Retrieved November 27, 2026, from https://forzamotorsport.net/en-us/esports

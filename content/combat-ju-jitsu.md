@@ -15,7 +15,6 @@ Ju-jitsu's combat roots go back to the samurai battlefield arts (*jūjutsu*), an
 ![Jiu-jitsu drill for soldiers at Fort Myer, Virginia, July 1918](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jiu_jitsu_drill_for_soldiers_at_Fort_Myer,_Virginia_-_Capt._Allen_Smith_instructor_-_July_1918_-_111-SC-15193_-_NARA_-_55190496.jpg?width=560)
 
 *Figure: U.S. National Archives and Records Administration. (1918, July). Jiu jitsu drill for soldiers at Fort Myer, Virginia — Capt. Allen Smith instructor (111-SC-15193) [Photograph]. Public domain (U.S. military work). https://commons.wikimedia.org/wiki/File:Jiu_jitsu_drill_for_soldiers_at_Fort_Myer,_Virginia_-_Capt._Allen_Smith_instructor_-_July_1918_-_111-SC-15193_-_NARA_-_55190496.jpg*
-
 ## Sources
 
 - CJJI. (n.d.). *Combat Jiu-Jitsu International Federation — World Championship Prague 2026*. Retrieved November 22, 2026, from https://www.cjjif.org

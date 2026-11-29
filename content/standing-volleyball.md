@@ -15,7 +15,6 @@ Standing volleyball uses the FIVB Laws of the Game with para-volley adaptations:
 ## History
 
 Volleyball for athletes with disabilities began in the Netherlands in the 1950s as rehabilitation therapy, and standing volleyball — for amputees and others who can play standing — was demonstrated at the 1976 Toronto Games and became an official Paralympic medal sport at Arnhem 1980 alongside sitting volleyball (Wikipedia, n.d.). Sitting volleyball grew faster internationally and women's sitting volleyball joined the Paralympics at Athens 2004, while standing volleyball remained strong in Europe and at club level, with world cup tournaments such as the 2011 edition continuing the tradition (World ParaVolley, n.d.). The Dutch and German federations were pioneers of the standing game in the 1960s and 1970s (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Standing volleyball — origins in 1950s Dutch rehabilitation; Paralympic debut Arnhem 1980 with sitting volleyball; FIVB-based rules, 6v6, net 2.43 m men and 2.24 m women, rally point; VS1/VS2 classification; women's sitting volleyball added 2004; 2011 World Cup*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Standing_volleyball

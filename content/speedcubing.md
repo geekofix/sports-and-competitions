@@ -17,7 +17,6 @@ The WCA recognizes 17 official events, each fixing the puzzle and the solving ci
 ## History
 
 The puzzle behind the sport was invented on 19 May 1974 by Ernő Rubik, a Hungarian professor of architecture in Budapest, who built the first prototype to demonstrate spatial relationships to his students; after licensing to Ideal Toy Corporation it was launched internationally in 1980 and became a worldwide craze with more than 350 million units sold (Wikipedia, n.d.-a). The first world championship was held in Budapest in 1982 and won by Minh Thai of the United States with a 22.95-second solve. The modern competitive scene formalized when Ron van Bruchem and Tyson Mao founded the World Cube Association in 2004, which re-established world championships on a biennial cycle and standardized scrambles, timers and regulations; icons of the era now retired from record contention include Collin Burns, whose 5.25 in 2015 was the first official sub-6 solve, Mats Valk, who pushed the single record to 4.74 in 2016, and Australia's Feliks Zemdegs, twice world champion, whose 4.22 in 2018 stood as the record for years (Wikipedia, n.d.-a; Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Rubik's Cube — invented 19 May 1974 by Ernő Rubik in Budapest; international launch 1980; first world championship Budapest 1982 won by Minh Thai; icons Collin Burns, Mats Valk, Feliks Zemdegs*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Rubik%27s_Cube

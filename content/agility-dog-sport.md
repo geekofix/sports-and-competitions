@@ -15,7 +15,6 @@ The dog and handler must complete a course of 15 to 22 obstacles — hurdles (si
 ## History
 
 Dog agility began in 1978 at Crufts, the famous dog show in Birmingham, England, where Peter Meanwell staged a halftime demonstration combining horse-show jumping, obedience and a tunnel — the crowd loved it, and the sport was born. It spread quickly through the United Kingdom and then worldwide, with the FCI adopting standardized rules in the 1990s and the first FCI Agility World Championship held in 1992; the 2024 edition took place in Opglabbeek, Belgium (FCI, n.d.-a; United States Dog Agility Association, n.d.; Wikipedia, n.d.). The sport has since grown into one of the most popular dog sports globally, with hundreds of thousands of competitors at club level and a thriving international championship circuit.
-
 ## Sources
 
 - AWC 2026. (n.d.). *FCI Agility World Championship 2026, Turku*. Retrieved November 21, 2026, from https://www.awc2026.fi/

@@ -15,7 +15,6 @@ Choi Yong-sool (1904–1986) founded the art after returning to Korea, teaching 
 ![Hapkido practice (kobaekyong) in Korea](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hkd-kobaekyong.jpg?width=400)
 
 *Figure: Kbarends. (2006, May 4). Hapkido practice (kobaekyong) in Korea, 1960s [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Hkd-kobaekyong.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Choi Yong-sool*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Choi_Yong-sool

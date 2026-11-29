@@ -19,7 +19,6 @@ The UIAA was founded in 1932 in Chamonix, and organized alpinism has grown from 
 ![Edmund Hillary and Tenzing Norgay on 29 May 1953](https://commons.wikimedia.org/wiki/Special:Redirect/file/Edmund_Hillary_and_Tenzing_Norgay.jpg?width=480)
 
 *Figure: Norgay, J. T. (1953, May 29). Edmund Hillary and Tenzing Norgay — the two climbers after the first ascent of Mount Everest at 11:30 a.m. on 29 May 1953 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg*
-
 ## Sources
 
 - International Ski Mountaineering Federation. (n.d.). *Ski mountaineering — ISMF constituted 27 February 2008 Champéry, IOC-recognized 2016, Olympic debut Milano Cortina 2026 (IOC decision 20 July 2021); Stelvio/Bormio 2026 results: Cardona 2:34.03 men's sprint, Fatton 2:59.77 women's sprint, France mixed relay 26:57.44*. Retrieved November 22, 2026, from https://www.ismf-skimo.org/

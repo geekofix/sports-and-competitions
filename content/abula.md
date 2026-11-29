@@ -2,9 +2,9 @@
 
 Abula is a traditional Nigerian game similar to volleyball, except that the ball is struck with a wooden bat rather than the hands; it is played at Nigeria's National Sports Festival and in schools (Wikipedia, n.d.). Within the folk and festival games on this site, its closest relatives are [Langa](langa.html), [Ampe](ampe.html), [Asafo Atwele](asafo-atwele.html), [Gidigbo](gidigbo.html), [Kho Kho](kho-kho.html), [Kabaddi](kabaddi.html); the related pages are listed under Important Links.
 
-![Children playing a traditional Hausa bat-and-ball game in Nigeria](https://commons.wikimedia.org/wiki/Special:Redirect/file/A_group_of_children_playing_a_Hausa_game,_Ƴar_Kara-Kara.jpg?width=480)
+![Children playing a traditional Hausa bat-and-ball game in Nigeria](https://commons.wikimedia.org/wiki/Special:Redirect/file/A_group_of_children_playing_a_Hausa_game,_%C6%B3ar_Kara-Kara.jpg%3Fwidth=480)
 
-*Figure: Iyusuf615. (2022). Children playing a traditional Hausa bat-and-ball game in Nigeria [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:A_group_of_children_playing_a_Hausa_game,_Ƴar_Kara-Kara.jpg*
+*Figure: Iyusuf615. (2022). Children playing a traditional Hausa bat-and-ball game in Nigeria [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:A_group_of_children_playing_a_Hausa_game,_%C6%B3ar_Kara-Kara.jpg*
 
 ## Rules
 
@@ -13,14 +13,13 @@ Two teams hit a ball back and forth over an imaginary or marked net using a wood
 ## History
 
 Abula belongs to the family of Nigerian traditional games documented at the National Sports Festival; like langa and ten-ten it reflects pre-colonial play patterns and remains a schoolyard staple (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Traditional games of Nigeria*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Traditional_games_of_Nigeria
 
 ### Figure Index
 
-- Iyusuf615. (2022). *Children playing a traditional Hausa bat-and-ball game in Nigeria* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:A_group_of_children_playing_a_Hausa_game,_Ƴar_Kara-Kara.jpg (CC BY-SA 4.0)
+- Iyusuf615. (2022). *Children playing a traditional Hausa bat-and-ball game in Nigeria* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:A_group_of_children_playing_a_Hausa_game,_%C6%B3ar_Kara-Kara.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

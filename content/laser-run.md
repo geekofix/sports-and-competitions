@@ -15,7 +15,6 @@ In laser run the athlete starts at the start line, runs the first 600 m loop, th
 ## History
 
 Modern pentathlon has combined running and shooting since its inclusion in the Olympic programme at Stockholm 1912, an event designed by Pierre de Coubertin to simulate a soldier's dispatch; the Union Internationale de Pentathlon Moderne was founded in 1948 in Sandhurst, England, to govern the sport (Wikipedia, n.d.-b). For decades the shooting leg used .22 calibre pistols; UIPM moved the final combined event to eye-safe laser pistols in the 2010s and made laser run a stand-alone discipline in 2015, with the first UIPM Laser Run World Championships the same year (Union Internationale de Pentathlon Moderne, n.d.-a). Laser run has been the final event of the Olympic modern pentathlon since Tokyo 2020, was contested at the 2018 Youth Olympics in Buenos Aires — where and it will again decide medals at Los Angeles 2028 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Union Internationale de Pentathlon Moderne. (n.d.-a). *About the UIPM — founded 1948, laser run as stand-alone discipline since 2015*. Retrieved November 22, 2026, from https://www.uipmworld.org/

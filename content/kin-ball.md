@@ -15,7 +15,6 @@ Under the official IKBF rulebook, the court measures 20 × 20 m (lines included)
 ## History
 
 Kin-Ball was created in 1986 by Mario Demers, a physical education professor in Quebec, who sought a game in which several teams could play at once and every player would stay involved; the Omnikin company was founded in 1985 and the official regulations were published in August 1987 (Wikipedia, n.d.-a). The game spread through schools in Quebec and then across Canada and the United States, reaching Japan and Europe — Belgium, France, Switzerland, Spain, Germany, Denmark, the Czech Republic, Malaysia, China and Hong Kong — and the International Kin-Ball Federation (IKBF) was created in 2000 to coordinate the national federations, with its headquarters in Lévis, Quebec (International Kin-Ball Federation, n.d.-b; Wikipedia, n.d.-b). Regular World Championships have been held since the 1990s with separate men's and women's tournaments, dominated by teams from Quebec/Canada, Japan, France and Belgium (Wikipedia, n.d.-b). Today the IKBF counts 3.8 million participants, primarily in the countries listed above, with Kin-Ball UK the newest national federation, formed in 2018 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Kin-Ball Federation (IKBF). (n.d.-a). *Competition Rules — Official Kin-Ball Rulebook: court, ball, designation, fouls, scoring*. Retrieved November 22, 2026, from https://kin-ball.com/

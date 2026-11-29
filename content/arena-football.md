@@ -13,7 +13,6 @@ The field is about 50 yards (150 ft) long between the goal lines, roughly 85 ft 
 ## History
 
 Jim Foster conceived arena football in the 1980s and staged the first test games in 1986; the AFL launched in 1987 and crowned its champions in the ArenaBowl until its 2019 closure (the league relaunched in 2024). After the AFL's closure, the IFL — created in 2008 — became the oldest continuously active indoor league; its United Bowl was rebranded as the IFL National Championship in 2022, and since 2025 the final has been held at Tucson Arena, where the Arizona Rattlers won on August 16, 2026 (IFL, n.d.-b).
-
 ## Sources
 
 - Indoor Football League. (n.d.-a). *IFL rules of play*. Retrieved November 21, 2026, from https://theifllive.com/

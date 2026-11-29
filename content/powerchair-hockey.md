@@ -29,7 +29,6 @@ World Cups followed in Helsinki 2004, Lignano 2010, Munich 2014, Lignano 2018 an
 ![Players in power wheelchairs playing power hockey on an indoor court, 2007](https://commons.wikimedia.org/wiki/Special:Redirect/file/Power_hockey_using_wheelchairs.jpg?width=480)
 
 *Figure: Percita. (2007, November 24). A power hockey game in a gymnasium — players in motorized wheelchairs with sticks and a ball [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Power_hockey_using_wheelchairs.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Power hockey — history (1970s special schools, 1998 Utrecht World Games), positions, equipment rules (power wheelchairs, eyewear, seat belt), keeperball, World Cup results incl. 2026 Nastola (Switzerland champion, Jan Schläublin 56 goals)*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Power_hockey

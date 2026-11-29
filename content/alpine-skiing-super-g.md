@@ -21,7 +21,6 @@ Under FIS rules, each athlete gets one timed run in the super-G — plus officia
 ## History
 
 Super-G was added to the FIS World Ski Championships at Crans-Montana 1987 and to the Olympic program at Calgary 1988. It rewards the ability to carry speed through terrain while still making clean turns. Notable champions include Austria's Hermann Maier, the United States' Lindsey Vonn and Norway's Aleksander Aamodt Kilde among the men; on the women's side, Vonn's super-G world titles and Federica Brignone's Olympic gold at Milano-Cortina 2026 stand out (FIS, n.d.-a; Olympics.com, n.d.).
-
 ## Sources
 
 - International Ski and Snowboard Federation. (n.d.-a). *Alpine skiing — World Cup and results*. Retrieved November 21, 2026, from https://www.fis-ski.com/

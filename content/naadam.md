@@ -21,7 +21,6 @@ The three games are recorded in the 13th-century Secret History of the Mongols, 
 ![Mongolian wrestlers (bokh) facing off at Naadam, 2010](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mongolian_Naadam_Wrestlers_-_2010.jpg?width=420)
 
 *Figure: FischerFotos. (2010-07-09). Mongolian wrestlers (bokh) facing off at Naadam, 2010 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mongolian_Naadam_Wrestlers_-_2010.jpg*
-
 ## Sources
 
 - Atlas Mongolia Travel. (2026). Naadam Festival 2026: dates, where to watch, and an insider guide from Ulaanbaatar. Retrieved November 26, 2026, from https://atlasmongoliatravel.com/naadam-festival-2026-dates-insider-guide/

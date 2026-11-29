@@ -19,7 +19,6 @@ Trials evolved from motorcycle observed trials in Britain in the early 20th cent
 ![Trials qualification at the UCI Mountain Bike & Trials World Cup, Mont-Sainte-Anne](https://commons.wikimedia.org/wiki/Special:Redirect/file/2004_UCI_WC_-_Mont_Sainte_Anne_-_trials_qualification.jpg?width=560)
 
 *Figure: Sheard, N. (2010, September 3). Trials qualification at the UCI Mountain Bike & Trials World Cup, Mont-Sainte-Anne [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2004_UCI_WC_-_Mont_Sainte_Anne_-_trials_qualification.jpg*
-
 ## Sources
 
 - Union Cycliste Internationale. (n.d.-a). *2026 UCI Trials World Cup — Dole, Rzeszów, Claußnitz*. Retrieved November 21, 2026, from https://www.uci.org/discipline/trials/

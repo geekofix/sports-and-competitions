@@ -15,7 +15,6 @@ Under the FIM Technical Regulations, every Moto2 machine must use the spec Trium
 ## History
 
 The quarter-litre class was part of the Grand Prix motorcycle racing world championship from its first season in 1949, and its 250cc machines were replaced in 2010 by the prototype-based Moto2 class, whose rules the FIM published on 15 December 2008 (Wikipedia, n.d.-b). The inaugural 2010 Moto2 champion on the spec Honda was Stefan Bradl of Germany, and the switch to the Triumph 765 cc triple in 2019 gave the class its current identity (Wikipedia, n.d.-b). Icons of the predecessor 250cc era include Valentino Rossi, the 1999 250cc world champion, and Marco Simoncelli, the 2008 250cc champion who died in 2011 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIM. (n.d.-a). *Fédération Internationale de Motocyclisme — technical regulations; gender-neutral classes; CEV Repsol feeder series*. Retrieved November 22, 2026, from https://www.fim-moto.com/

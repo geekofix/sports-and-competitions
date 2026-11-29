@@ -16,8 +16,6 @@ Power Slap bouts are governed by the promotion's official rules as sanctioned by
 ## History
 
 Slap fighting circulated as viral internet content — Russian slap competitions — before Dana White, inspired by videos of the format, launched Power Slap with Lorenzo Fertitta and producer Craig Piligian in early 2023, in partnership with the UFC (Wikipedia, n.d.-a). The Nevada State Athletic Commission sanctioned the league, giving it the same regulatory oversight as boxing and MMA, with two referees, three judges and full medical staffing at every event (Nevada State Athletic Commission, n.d.). The format has drawn heavy criticism — boxer Ryan Garcia called it "a horrible idea", and fighters have raised brain-injury concerns — but it has continued as a televised league with regular events through 2026, including shows in Doha (Power Slap, n.d.; Wikipedia, n.d.-a). Women's slap fighting developed alongside the men's league in separate divisions under the same sanctioned rules (Power Slap, n.d.).
-
-
 ## Sources
 
 - Nevada State Athletic Commission. (n.d.). *Unarmed combat regulations — sanctioning of slap fighting competitions*. Retrieved November 22, 2026, from https://www.nvsac.com/

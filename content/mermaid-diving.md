@@ -19,7 +19,6 @@ The monofin was invented in the 1970s — Soviet/Russian finswimmers pioneered i
 ![Mermaid performing underwater at Weeki Wachee, 2015](https://commons.wikimedia.org/wiki/Special:Redirect/file/Weeki_Wachee_mermaid_2015.jpg?width=640)
 
 *Figure: Robin Wendell. (2015-01-27 08:22:41). Mermaid performing underwater at Weeki Wachee, 2015 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Weeki_Wachee_mermaid_2015.jpg*
-
 ## Sources
 
 - CMAS. (n.d.) *CMAS — finswimming disciplines and records*. Retrieved November 27, 2026, from https://www.cmas.org/

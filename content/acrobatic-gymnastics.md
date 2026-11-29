@@ -17,12 +17,11 @@ Routines are performed on a 12 × 12 m sprung floor and last no longer than 2 mi
 ## History
 
 Acrobatic gymnastics grew out of circus acrobatics and partner acrobatics in the Soviet Union and Eastern Europe in the mid-20th century, where pair and group pyramids were already performed at festivals and in circus. The IFSA was founded in 1973 and organized the first World Championships in 1975; the FIG took over the discipline in 1999 and has run the World Championships annually since (FIG, n.d.-a). Nations such as Ukraine, Russia, Great Britain, the United States and China have dominated the medal tables, and the Ukrainian women's pair — pictured above at the 2014 Worlds in Levallois-Perret, France — are among the most decorated pairs in the sport's history, while on the men's side Bulgarian and Russian pairs set the standard for decades (FIG, n.d.-b).
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Acrobatic gymnastics*. Retrieved November 21, 2026, from https://www.gymnastics.sport/site/discipline.php?disc=6
 - Fédération Internationale de Gymnastique. (n.d.-b). *Acrobatic gymnastics — competitions*. Retrieved November 21, 2026, from https://www.gymnastics.sport/
-- USA Gymnastics. (2026). *2026 Acrobatic Gymnastics World Championships results, Pesaro*. https://www.usagymnastics.org/
+- USA Gymnastics. (2026). *2026 Acrobatic Gymnastics World Championships results, Pesaro*. Retrieved November 29, 2026, from https://www.usagymnastics.org/
 - Wikipedia. (n.d.). *Acrobatic gymnastics*. Retrieved November 21, 2026, from https://en.wikipedia.org/wiki/Acrobatic_gymnastics
 
 ### Figure Index

@@ -31,7 +31,6 @@ Wingsuit flying — gliding in a fabric suit between ridges and cliffs — emerg
 *Figure: Friend of subject, copyright transferred. (2007, December 19). Steph Davis performing a BASE jump in a wingsuit at Monte Brento, Italy [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Steph_Davis_wingsuit_BASE_brento.jpg*
 
 On the women's side, female pioneers such as Ellen Brennan and later wingsuit racers have competed at the highest level of the World BASE Race, and women have held wingsuit distance and speed records (BASE Jump EWC, n.d.). The BASE Jump EWC at Benidorm, Spain, began in 2008 and has been held annually since, becoming the fixed-object world championship.
-
 ## Sources
 
 - BASE Jump EWC. (n.d.). *BASE Jump Extreme World Cup — Benidorm*. Retrieved November 21, 2026, from https://www.basejumpewc.com/

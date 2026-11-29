@@ -19,7 +19,6 @@ Rock crawling grew out of 1940s–50s California "Jeep trials" and the Sierra/Ti
 ![Rock crawler on the Hammers course, KOH 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/-KOH2019_%2840109052103%29.jpg?width=640)
 
 *Figure: blmcalifornia. (Taken on 6 February 2019, 02:12:58). Rock crawler on the Hammers course, KOH 2019 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/-KOH2019_%2840109052103%29.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Rock crawling*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Rock_crawling

@@ -19,7 +19,6 @@ A monobob race consists of four runs over two days (two runs per day) on the sam
 ## History
 
 Bobsleigh originated in the Swiss resort of St. Moritz in the late 19th century, where the first sled races were held on the Cresta Run from 1884, and the International Bobsleigh and Tobogganing Federation (FIBT, now IBSF) was founded in 1923; bobsleigh debuted at the first Winter Olympics in Chamonix 1924 (Wikipedia, n.d.-b). The single-athlete monobob was introduced as a new discipline at the 2016 Youth Olympic Games in Lillehammer — where both a women's and a men's event were staged — and the IOC added the women's monobob to the Olympic programme for Beijing 2022, making monobob the first new bobsleigh event at the Games in decades (Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Bobsleigh & Skeleton Federation. (n.d.-a). *Bobsleigh at Milano Cortina 2026 — women's monobob: Elana Meyers Taylor gold 3:57.93 (TR 59.08 run 3), Laura Nolte silver 3:57.97, Kaillie Humphries bronze 3:58.05; YOG debut Lillehammer 2016, Olympic debut Beijing 2022; World Cup monobob for men and women*. Retrieved November 22, 2026, from https://www.ibsf.org/

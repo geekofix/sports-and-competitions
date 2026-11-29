@@ -21,7 +21,6 @@ Under WAF rules, competitors face each other at a table about 91 cm high with an
 ## History
 
 Arm wrestling as a pub and fairground contest dates to the 19th century; modern competitive arm wrestling took shape in the United States in the 1950s and 1960s, notably in Petaluma, California. The WAF was founded in 1977 and held the first World Championships in 1979 in Wetaskiwin, Canada, hosted by John Miazdzyk. Icons of the sport include the USA's John Brzenk — "The Perfect Storm", long considered the greatest of all time — and Canada's Devon Larratt, his rival for two decades, plus Georgia's Levan Saginashvili in the super-heavyweight class; women's world championships have been held alongside the men's since the early years of the WAF (WAF, n.d.-a; WAF, n.d.-b).
-
 ## Sources
 
 - EvW Sports. (n.d.). *EvW (King's Move) — professional tour, 2026 events and results*. Retrieved November 21, 2026, from https://evwsports.com/

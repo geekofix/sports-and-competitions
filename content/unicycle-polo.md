@@ -15,7 +15,6 @@ Play follows the shape of polo adapted to the unicycle: teams of four riders (ev
 ## History
 
 Unicycle polo descends from the nineteenth-century mounted-polo fashion that also produced bicycle polo: polo on wheels has been played since the 1800s, and when unicycling club culture matured in the mid-twentieth century the mallet game followed onto the single wheel (Wikipedia, n.d.). Casual unicycle polo games were reported in clubs from the 1960s and 1970s — alongside the first unicycle hockey clubs in the United States, Germany and Japan — and the discipline became a regular event at the international unicycling convention cycle from the 1980s onward, played at every Unicon alongside track, freestyle and hockey (Wikipedia, n.d.). Today it remains a club-and-festival sport, played socially at unicycling gatherings in Germany, the United States, Britain, Japan and Australia, and it keeps polo's ancient rhythm — mallet, ball, goal — on a mount that demands total control (Wikipedia, n.d.).
-
 ## Sources
 
 - International Unicycling Federation. (n.d.). *Unicycle polo — convention event at Unicon world championships; polo-style mallets and ball on unicycles; teams of four to five; rider must be riding to play the ball; equipment rules for wheel size, mallet and ball; men's, women's and mixed competition*. Retrieved November 23, 2026, from https://unicycling.org/

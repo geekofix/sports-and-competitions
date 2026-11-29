@@ -15,7 +15,6 @@ Competitions follow the WDSF competition rules for standard and Latin programmes
 ## History
 
 Wheelchair dancing began in Sweden in 1968 as recreation and rehabilitation, with the first competition in 1975 and the first international competition in Sweden in 1977 (Wikipedia, n.d.-a). The first World Championship was held in Nagano, Japan, in 1998, and the sport was governed by World Para Dance Sport as an IPC subcommittee from 1998 to 2024 before governance transferred to World Abilitysport (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Wheelchair dancesport*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Wheelchair_dancesport

@@ -19,7 +19,6 @@ Deck tennis was played on ocean liners in the 1930s and 1940s — men aboard HMS
 ![Tennikoit player Abinesh in India](https://commons.wikimedia.org/wiki/Special:Redirect/file/Abinesh_tennikoit.jpg?width=640)
 
 *Figure: Abineshmurali. (2024-12-13). Tennikoit player Abinesh in India [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Abinesh_tennikoit.jpg*
-
 ## Sources
 
 - Britannica. (n.d.) *Deck tennis*. Retrieved November 27, 2026, from https://www.britannica.com/sports/deck-tennis

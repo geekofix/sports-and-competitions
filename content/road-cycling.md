@@ -15,7 +15,6 @@ The two fundamental formats are the mass-start road race, where all riders start
 ## History
 
 Road racing began with the velocipede era: the first recorded race was the 1868 Saint-Cloud–Paris ride and the 1,200-km Paris–Brest–Paris of 1891 set the template for long-distance events (Wikipedia, n.d.-a). The Tour de France was first held in 1903 and won by Maurice Garin, the Giro d'Italia followed in 1909 and the Vuelta a España in 1935; the UCI was founded in 1900 and has staged the Road World Championships since 1927 at the Nürburgring, awarding the rainbow jersey to the winners (Wikipedia, n.d.-a). Icons of the sport include Italy's Alfredo Binda (three world titles 1927–1933 and five Giro wins), Fausto Coppi and Gino Bartali of the 1940s–1950s, Belgium's Eddy Merckx (born 1945), five-time Tour winner and three-time world champion, France's Bernard Hinault, and on the women's side France's Jeannie Longo (born 1958), five consecutive world titles from 1985 to 1989 and Olympic champion at Atlanta 1996, plus the Netherlands' Marianne Vos, a five-time world champion (Wikipedia, n.d.-a).
-
 ## Sources
 
 - UCI. (n.d.). *Union Cycliste Internationale — founded 14 April 1900 Paris; regulations, WorldTour, WorldTeams/ProTeams/Continental, rainbow jersey World Championships, Biological Passport since 2008, categories women's/men's elite, U23, junior and mixed relay*. Retrieved November 23, 2026, from https://www.uci.org/

@@ -29,12 +29,11 @@ Camel racing has been part of Bedouin culture on the Arabian Peninsula for centu
 ![Camel race in front of the Dubai towers, 2006](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dubai_camel_race.jpg?width=560)
 
 *Figure: Plougmann, L. (2006, December 26). Dubai camel race — camel race in front of the Dubai towers [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Dubai_camel_race.jpg*
-
 ## Sources
 
 - Dubai Camel Racing Club. (n.d.). *DCRC — Al Marmoom Heritage Festival 2026, Al Marmoom Camel Racetrack*. Retrieved November 21, 2026, from https://dubaicrc.ae/
 - Human Rights Watch. (n.d.). *UAE — child jockeys in camel racing; 2002 ban and robot jockeys*. Retrieved November 21, 2026, from https://www.hrw.org/
-- The World (PRX). (2016). *Camel festivals: Wrestling, racing, jumping and a beauty contest*. https://theworld.org/stories/2016/07/30/camel-festivals-wrestling-racing-jumping-and-beauty-contest
+- The World (PRX). (2016). *Camel festivals: Wrestling, racing, jumping and a beauty contest*. Retrieved November 29, 2026, from https://theworld.org/stories/2016/07/30/camel-festivals-wrestling-racing-jumping-and-beauty-contest
 
 ### Figure Index
 

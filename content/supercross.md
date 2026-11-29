@@ -15,7 +15,6 @@ A supercross track is roughly 200–300 m of packed dirt inside a stadium, with 
 ## History
 
 Supercross began when promoter Marty Tripes staged the first indoor stadium motocross race at the Los Angeles Coliseum in 1972; the AMA sanctioned its own championship from 1974, and the sport exploded with televised coverage in the 1980s–2000s (Wikipedia, n.d.-a). Its icons are Jeremy McGrath, the seven-time AMA Supercross champion of the 1990s, Ricky Carmichael, James Stewart, Ryan Villopoto and Chad Reed, with Ken Roczen winning the 2016 title (Wikipedia, n.d.-a). The FIM's international WSX series ran from 2022 under SX Global before the 2026 cancellation (FIM, n.d.).
-
 ## Sources
 
 - AMA. (n.d.). *American Motorcyclist Association — AMA Supercross since 1974, ~17 rounds Jan–May, 450SX and 250SX East/West, 22-rider gate, heats + LCQ + main event, SMX playoffs (2026 overall: Jorge Prado 450, Levi Kitchen 250); 2025 450SX champion Cooper Webb (3rd title), 2024 Jett Lawrence; women's classes in Arenacross*. Retrieved November 23, 2026, from https://www.americanmotorcyclist.com/

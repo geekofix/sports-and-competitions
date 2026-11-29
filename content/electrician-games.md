@@ -16,8 +16,6 @@ Electrician games are conducted under the rules of the organizing body — the W
 ## History
 
 Skilled trades have been tested in public competitions since the guilds of the Middle Ages, when journeymen demonstrated masterpieces to earn the right to work (Wikipedia, n.d.-a). The modern world skills movement was founded in 1950 in Spain as the International Vocational Training Organisation (IVTO), later renamed WorldSkills International, and has included electrical installations among its skills since the early competitions (WorldSkills International, n.d.). National electrician games grew out of apprenticeship systems in the twentieth century: in the United States, electrical contractors' associations began organizing apprentice competitions that feed national championships, while European countries formalized their vocational contests alongside dual vocational training (Wikipedia, n.d.-a). Women have taken part in the electrical skills competitions since the trades opened to them, and women now compete at the highest level of the world championships (WorldSkills International, n.d.).
-
-
 ## Sources
 
 - Wikipedia. (n.d.). *Electrician*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Electrician

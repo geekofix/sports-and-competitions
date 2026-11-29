@@ -17,7 +17,6 @@ Piet Hein published Hex in Politiken (1942); John Nash at Princeton co-invented 
 ![An 11x11 Hex board diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hex11.PNG?width=420)
 
 *Figure: Dvortygirl. (2007-01-27). An 11x11 Hex board diagram [Diagram]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Hex11.PNG*
-
 ## Sources
 - Hex Wiki / International Hex Federation.. (n.d.). World Hex Championship. Retrieved November 26, 2026, from https://www.hexinfo.org
 - Wikipedia.. (n.d.-a). Hex (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hex_(board_game)

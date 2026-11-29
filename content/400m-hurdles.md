@@ -27,7 +27,6 @@ The 400 m hurdles has been an Olympic event for men since 1900 and for women sin
 ![Edwin Moses of the USA, two-time Olympic 400 m hurdles champion (1976, 1984), pictured in 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Edwin_Moses_2008.jpg?width=420)
 
 *Figure: Miah, A. (2008, December 18). Edwin Moses of the USA, two-time Olympic 400 m hurdles champion (1976, 1984), pictured in 2008 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Edwin_Moses_2008.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

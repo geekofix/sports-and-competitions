@@ -27,7 +27,6 @@ The hurdles trace back to the 120-yard high hurdles of 19th-century British and 
 ![Liu Xiang of China, 2004 Olympic 110 m hurdles champion and former world record holder, pictured in 2006](https://commons.wikimedia.org/wiki/Special:Redirect/file/LiuXiang.jpg?width=360)
 
 *Figure: LiuXiang_Fans. (2006, September 9). Liu Xiang of China, 2004 Olympic 110 m hurdles champion and former world record holder, pictured in 2006 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:LiuXiang.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

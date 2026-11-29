@@ -19,7 +19,6 @@ Clout shooting is first documented in England in the 14th century and was a favo
 ![Archers lined up with bows at a clout competition on a grass field](https://commons.wikimedia.org/wiki/Special:Redirect/file/HACloutScoring.jpg?width=640)
 
 *Figure: Quilarc. (2015-03-15). Archers lined up with bows at a clout competition on a grass field [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/HACloutScoring.jpg*
-
 ## Sources
 
 - Archery GB. (n.d.-a) *Archery GB*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Archery_GB

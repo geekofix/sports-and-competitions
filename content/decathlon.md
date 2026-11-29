@@ -15,7 +15,6 @@ Under the World Athletics competition rules, the men's decathlon runs over two d
 ## History
 
 The modern decathlon was created for the 1912 Stockholm Olympics by Pierre de Coubertin, inspired by the ancient Greek pentathlon of 708 BC, and the American Jim Thorpe won the first Olympic decathlon in 1912, receiving his gold medal from King Gustav V of Sweden (Wikipedia, n.d.-b). Since 1912 the decathlon has been part of every Olympic Games (Olympics.com, n.d.). Icons of the event include Bob Mathias, who won gold at just 17 in 1948 and again in 1952, Daley Thompson, Olympic champion in 1980 and 1984 and twice world champion, Roman Šebrle of Czechia, the first man over 9,000 points (9,026 in 2001), and Ashton Eaton, Olympic champion in 2012 and 2016 with the world record 9,045 (Wikipedia, n.d.-b). On the women's side, the heptathlon greats are Jackie Joyner-Kersee of the USA, whose world record of 7,291 from 1988 still stands and who won Olympic gold in 1988, and Sweden's Carolina Klüft, Olympic champion in Athens 2004 (Wikipedia, n.d.-c).
-
 ## Sources
 
 - Olympics.com. (n.d.). *Athletics — decathlon and heptathlon at the Olympic Games*. Retrieved November 22, 2026, from https://www.olympics.com/en/sports/athletics/

@@ -16,8 +16,6 @@ Under the AWG traditional-games rules, each of the five core events has its own 
 ## History
 
 The Arctic Winter Games were founded in 1970 in Yellowknife by Alaska governor Walter J. Hickel, Northwest Territories commissioner Stuart M. Hodgson and Yukon commissioner James Smith, with about 500 athletes at the inaugural edition (Wikipedia, n.d.). The Dene games themselves reach back centuries as contests of strength and skill rooted in survival activities such as ice fishing, hunting and drumming, and they were included in the AWG from the start as the cultural core of the festival (AWG, n.d.-a; Wikipedia, n.d.). The games have been held every two years since 1970, with the 2026 edition in Whitehorse marking the return to Canada after the planned 2026 Yamal-Nenets games were relocated (AWG, n.d.-a).
-
-
 ## Sources
 
 - Arctic Winter Games. (n.d.-a). *2026 Arctic Winter Games, Whitehorse — programme*. Retrieved November 22, 2026, from https://arcticwintergames.net/

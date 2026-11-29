@@ -15,7 +15,6 @@ The early Games followed the rules of the sports contested — archery, darts, s
 ## History
 
 1948 archery contest at Stoke Mandeville; 1952 first international edition (Netherlands); 1960 Rome “Parallel Olympics” with 400 athletes from 23 nations — retrospectively the first Paralympic Games (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Ludwig Guttmann*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Ludwig_Guttmann

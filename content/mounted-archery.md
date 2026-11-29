@@ -15,7 +15,6 @@ In the HBAE discipline, the Tower phase uses the 99 m Hungarian straight track, 
 ## History
 
 Horseback archery is one of the oldest skills of mounted warriors: the Huns and Mongols of the Eurasian steppes perfected the Parthian shot — firing backwards while retreating — and Korean horse-archer traditions of the hwarang era survived into the modern game (Wikipedia, n.d.). The modern competitive system was codified by the Hungarian master Lajos Kassai Jr., whose 233 m Kassai track and training method became the basis of today's sport; he died in 2012 (Wikipedia, n.d.). The IHAA was established in late 2013 to govern the sport internationally, and the first IHAA World Championships followed in Hungary in July 2018 (International Horseback Archery Alliance, n.d.-a).
-
 ## Sources
 
 - International Horseback Archery Alliance. (n.d.-a). *IHAA — world governing body established late 2013; HBAE discipline (Tower/Raid/Hunt); World Championships 2018 Hungary, 2023 Mongolia, 2025 Lewisburg TN (50+ riders, ~20 countries); European Championships 2017 France, 2019 Poland, 2022 France, 2024 Hungary; European GP series since 2014; junior champion Chloé Simons (FRA); organizer Elizabeth Tinnan*. Retrieved November 22, 2026, from https://ihaa.info/

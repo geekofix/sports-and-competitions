@@ -13,7 +13,6 @@ Standard chess setup and movement; the winner is the first player with no pieces
 ## History
 
 The giveaway game dates to the 19th century; 'losing chess' as a distinct variant is played online (Wikipedia, n.d.-a).
-
 ## Sources
 - Lichess.. (n.d.). Losing chess (giveaway) rules. Retrieved November 26, 2026, from https://lichess.org/variant/giveaway
 - Wikipedia.. (n.d.-a). Losing chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Losing_chess

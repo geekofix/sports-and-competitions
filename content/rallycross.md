@@ -6,9 +6,9 @@ The top class since 2022 is RX1e: all-electric supercars with two motors produci
 
 Sweden's Johan Kristoffersson is the most decorated driver in the sport's history: eight world titles (2017, 2018 and 2020–2025, six in a row, including a record 11 wins from 12 rounds in 2018), and in 2026 he swept Lousada to win the first European Rallycross title (Wikipedia, n.d.-c). Women compete in the championship alongside men in the same classes (FIA, n.d.).
 
-![A Hyundai i20 rallycross car in action at Lessay, France, during the 2024 season](https://commons.wikimedia.org/wiki/Special:Redirect/file/Juha_Rytkönen_%28Hyundai_i20_II_WRX%29_-_Lessay_2024.jpg?width=560)
+![A Hyundai i20 rallycross car in action at Lessay, France, during the 2024 season](https://commons.wikimedia.org/wiki/Special:Redirect/file/Juha_Rytk%C3%B6nen_%28Hyundai_i20_II_WRX%29_-_Lessay_2024.jpg%3Fwidth=560)
 
-*Figure: Kilyann Le Hen. (2024, April 27). A Hyundai i20 rallycross car in action at Lessay, France, 2024 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Juha_Rytkönen_(Hyundai_i20_II_WRX)_-_Lessay_2024.jpg*
+*Figure: Kilyann Le Hen. (2024, April 27). A Hyundai i20 rallycross car in action at Lessay, France, 2024 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Juha_Rytk%C3%B6nen_(Hyundai_i20_II_WRX)_-_Lessay_2024.jpg*
 
  Within the motorsport family on this site, its closest relatives are [Dakar Rally](dakar-rally.html), [Stock Car Racing](stock-car-racing.html), [NASCAR](nascar.html), [Demolition Derby](demolition-derby.html), [Formula One](formula-one.html); the related pages are listed under Important Links.
 
@@ -29,7 +29,6 @@ The FIA World Rallycross Championship launched in 2014 above the European series
 ![Rallycross action at Lydden Hill, England, during the 2016 FIA World Rallycross Championship round](https://commons.wikimedia.org/wiki/Special:Redirect/file/FIA_World_Rallycross_Championship,_Lydden_Hill,_2016_%2827329787001%29.jpg?width=560)
 
 *Figure: Thomas Harrison-Lord. (2016, May 29). Action from the 2016 FIA World Rallycross Championship round at Lydden Hill, England [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:FIA_World_Rallycross_Championship,_Lydden_Hill,_2016_(27329787001).jpg*
-
 ## Sources
 
 - CNMOTOS. (2026). *Why the World Rallycross Championship ended — 2026 as European championship, FIA Rallycross World Cup in Jakarta December 2026, relaunch planned 2028; Kristoffersson swept Lousada for first European RX title*. Retrieved November 26, 2026, from https://www.cnmotos.com/rallycross/2026-rallycross-world-rx-ended-feature/
@@ -41,7 +40,7 @@ The FIA World Rallycross Championship launched in 2014 above the European series
 
 ### Figure Index
 
-- Kilyann Le Hen. (2024, April 27). *A Hyundai i20 rallycross car in action at Lessay, France, 2024* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Juha_Rytkönen_(Hyundai_i20_II_WRX)_-_Lessay_2024.jpg (CC BY 4.0)
+- Kilyann Le Hen. (2024, April 27). *A Hyundai i20 rallycross car in action at Lessay, France, 2024* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Juha_Rytk%C3%B6nen_(Hyundai_i20_II_WRX)_-_Lessay_2024.jpg (CC BY 4.0)
 - Thomas Harrison-Lord. (2016, May 29). *Action from the 2016 FIA World Rallycross Championship round at Lydden Hill, England* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:FIA_World_Rallycross_Championship,_Lydden_Hill,_2016_(27329787001).jpg (CC0)
 
 ## Important Links

@@ -17,7 +17,6 @@ Hnefatafl is the best-documented Viking board game (boards from the Gokstad and 
 ![The 12th-century nefatafl board from Trondheim](https://commons.wikimedia.org/wiki/Special:Redirect/file/Nefatafl_fra_Trondheim_%2819896084560%29.jpg?width=420)
 
 *Figure: NTNU Vitenskapsmuseet. (2014-11-10). The 12th-century nefatafl board from Trondheim [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Nefatafl_fra_Trondheim_(19896084560).jpg*
-
 ## Sources
 - NTNU Vitenskapsmuseet.. (n.d.). Nefatafl board from Trondheim, 1100s. Retrieved November 26, 2026, from https://www.ntnu.no
 - Wikipedia.. (n.d.-a). Hnefatafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hnefatafl

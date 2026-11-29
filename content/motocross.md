@@ -15,7 +15,6 @@ Under the FIM Sporting Regulations, a motocross Grand Prix is run on an enclosed
 ## History
 
 Motocross grew out of the "scramble" races first held in Britain in the 1920s — the earliest known event took place at Camberley, Surrey in 1924 — and the sport spread across Europe, where the first European Championship for 500 cc machines was held in 1952 and became the FIM Motocross World Championship in 1957 (Wikipedia, n.d.-b). Belgian Joël Robert won six 250 cc world titles between 1964 and 1969, and compatriot Roger De Coster took five 500 cc crowns between 1971 and 1980 (Wikipedia, n.d.-a). In the United States, AMA Supercross began in 1974 and Americans Ricky Carmichael (15 AMA titles) and James Stewart became the defining stars of the 2000s (Wikipedia, n.d.-b).
-
 ## Sources
 
 - AMA. (n.d.). *2026 AMA Supercross — Ken Roczen (Suzuki) 450SX champion with 349 pts, decided at the Salt Lake City finale 9 May 2026; SuperMotocross 2026 overall: Jorge Prado (450), Levi Kitchen (250)*. Retrieved November 22, 2026, from https://www.supercrosslive.com/

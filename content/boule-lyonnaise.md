@@ -33,10 +33,9 @@ Internationally, the Fédération Internationale de Boules was founded in 1946 a
 ![Jeux de boules (lyonnaises) à Vincennes, 1932](https://commons.wikimedia.org/wiki/Special:Redirect/file/13-8-32,_jeux_de_boules_%28lyonnaises%29_%C3%A0_Vincennes_-_btv1b53260806b.jpg?width=560)
 
 *Figure: Agence Rol. (1932, August 13). 13-8-32, jeux de boules (lyonnaises) à Vincennes [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:13-8-32,_jeux_de_boules_%28lyonnaises%29_%C3%A0_Vincennes_-_btv1b53260806b.jpg*
-
 ## Sources
 
-- Agence Rol. (1932). *13-8-32, jeux de boules (lyonnaises) à Vincennes* [Photograph]. Bibliothèque nationale de France, Gallica. https://gallica.bnf.fr/ark:/12148/btv1b53260806b
+- Agence Rol. (1932). *13-8-32, jeux de boules (lyonnaises) à Vincennes* [Photograph]. Bibliothèque nationale de France, Gallica. Retrieved November 29, 2026, from https://gallica.bnf.fr/ark:/12148/btv1b53260806b
 - Fédération Internationale de Boules. (n.d.-a). *Fédération Internationale de Boules — home, championships and 2026 calendar*. Retrieved November 21, 2026, from http://www.fiboules.org/
 - Fédération Internationale de Boules. (n.d.-b). *Règlement technique international*. Retrieved November 21, 2026, from http://www.fiboules.org/project/resources/apps/rti2020-fra_1.pdf
 - Ministère de la Culture. (n.d.). *Le jeu de la boule lyonnaise* (Fiche d'inventaire du patrimoine culturel immatériel de la France). Retrieved November 21, 2026, from https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/Le-jeu-de-la-boule-lyonnaise

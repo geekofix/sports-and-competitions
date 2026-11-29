@@ -17,7 +17,6 @@ Petteia was played across ancient Greece (Athens, Sparta, Thessaly) from the 8th
 ![Ancient Greece board game among friends, National Archaeological Museum Athens](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ancient_Greece_Board_Game_Among_Friends_%2828459324966%29.jpg?width=420)
 
 *Figure: Gary Todd from Xinzheng, China. (2016-07-20). Ancient Greece board game among friends, National Archaeological Museum Athens [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Ancient_Greece_Board_Game_Among_Friends_(28459324966).jpg*
-
 ## Sources
 - Kotsanas Museum of Ancient Greek Technology.. (n.d.). Ancient Greek board games (ostomakhion, enneas). Retrieved November 26, 2026, from https://kotsanasmuseum.gr
 - Wikipedia.. (n.d.-a). Petteia. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Petteia

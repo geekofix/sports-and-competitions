@@ -23,7 +23,6 @@ Long-distance swimming in open water has been practiced for centuries: the first
 ![Maarten van der Weijden of the Netherlands, 2008 Olympic 10 km marathon swimming champion, pictured in 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Maarten_van_der_Weijden_%282008-08-25%29.jpg?width=420)
 
 *Figure: McSmit. (2008, August 25). Maarten van der Weijden of the Netherlands, 2008 Olympic 10 km marathon swimming champion, pictured in 2008 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Maarten_van_der_Weijden_%282008-08-25%29.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Marathon swimming (open water swimming) at the Olympic Games — 10 km since Beijing 2008*. Retrieved November 25, 2026, from https://www.olympics.com/en/olympic-games/olympic-sports?slug=swimming-marathon

@@ -27,7 +27,6 @@ Legendary pilots include Italy's Eugenio Monti (six Olympic medals, 1956–1968,
 ![Bobsleigh at the 1928 Winter Olympics in St. Moritz](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bobsleigh_at_the_1928_Winter_Olympics_%281%29.jpg?width=480)
 
 *Figure: Unknown author. (1928, February 11). Bobsleigh at the 1928 Winter Olympics (sunny corner) [Photograph]. Delpher, Koninklijke Bibliotheek. Public domain. https://commons.wikimedia.org/wiki/File:Bobsleigh_at_the_1928_Winter_Olympics_%281%29.jpg*
-
 ## Sources
 
 - International Bobsleigh and Skeleton Federation. (n.d.-a). *International Bobsleigh Rules — sleds, crews and events*. Retrieved November 21, 2026, from https://www.ibsf.org/

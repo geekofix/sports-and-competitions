@@ -19,7 +19,6 @@ Carom games descend from the 15th-century French outdoor game of jeu de mail and
 ![Kinrey Matsuyama and Willie Hoppe, 1927](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kinrey_Matsuyama,_Willie_Hoppe,_3-1-27_LCCN2016842731.jpg?width=560)
 
 *Figure: National Photo Company Collection, Library of Congress. (1927, March 1). Kinrey Matsuyama, Willie Hoppe [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Kinrey_Matsuyama,_Willie_Hoppe,_3-1-27_LCCN2016842731.jpg*
-
 ## Sources
 
 - CEB — Confédération Européenne de Billard. (2026). *World Championship 3-Cushion Ladies*. Retrieved November 22, 2026, from https://www.eurobillard.org/events/wc%203c%20ladies-487.html

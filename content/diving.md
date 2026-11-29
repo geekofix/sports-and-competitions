@@ -23,7 +23,6 @@ Diving as a judged sport grew out of gymnastics in nineteenth-century Sweden and
 ![Olympic gold medalist Greg Louganis](https://commons.wikimedia.org/wiki/Special:Redirect/file/Greglouganis.jpg?width=360)
 
 *Figure: Alan Light. (2009, December 29). Greglouganis [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Greglouganis.jpg*
-
 ## Sources
 
 - Olympics.com. (n.d.). *Diving at the Olympic Games*. Retrieved November 22, 2026, from https://www.olympics.com/en/sports/diving/

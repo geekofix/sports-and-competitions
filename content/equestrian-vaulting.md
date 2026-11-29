@@ -15,7 +15,6 @@ Vaulting is conducted under the FEI Vaulting Regulations: the horse canters on a
 ## History
 
 Acrobatics on horseback are ancient — depicted in Minoan and Greek art and practiced by Roman cavalry — but modern vaulting was revived as a sport in Germany in the 1950s and 1960s, with the first German national championships held in the early 1960s (Wikipedia, n.d.-a). The FEI recognized vaulting as a discipline and has run the FEI Vaulting World Championships since 1986; the discipline was part of the FEI World Equestrian Games program from 1990 to 2018 and remains a championship discipline today (FEI, n.d.-a). The French Cadre noir of Saumur — the national riding school founded in its present form in 1830 — has long showcased vaulting as part of its public presentations (Wikipedia, n.d.-a). Women have been central to the sport since its revival, with individual women's world titles awarded since the first championships, and the pas-de-deux — a mixed pair of one man and one woman — makes vaulting one of equestrian sport's most visibly mixed disciplines (FEI, n.d.-a).
-
 ## Sources
 
 - Fédération Equestre Internationale. (n.d.-a). *Vaulting rules and FEI Vaulting World Championships Aachen 2026 results*. Retrieved November 22, 2026, from https://www.fei.org/

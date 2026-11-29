@@ -29,7 +29,6 @@ Britain's David Weir won six London Marathon titles and multiple Paralympic gold
 ![Louise Sauvage of Australia in the 800 m T54 final at the Sydney 2000 Paralympics, where she won four track golds](https://commons.wikimedia.org/wiki/Special:Redirect/file/231000_-_Athletics_wheelchair_racing_800m_T54_final_Louise_Sauvage_silver_action_-_3b_-_2000_Sydney_race_photo.jpg?width=460)
 
 *Figure: Sport the Library. (2000, October 23). Louise Sauvage of Australia in the 800 m T54 final at the Sydney 2000 Paralympics, where she won four track golds [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:231000_-_Athletics_wheelchair_racing_800m_T54_final_Louise_Sauvage_silver_action_-_3b_-_2000_Sydney_race_photo.jpg*
-
 ## Sources
 
 - International Paralympic Committee. (2026, April 27). *Marcel Hug equals London Marathon record on historic Sunday — eighth men's wheelchair title, Catherine Debrunner her fourth in 1:38:29 in a duel with Tatyana McFadden*. Retrieved November 25, 2026, from https://www.paralympic.org/news/marcel-hug-equals-london-marathon-record-historic-sunday

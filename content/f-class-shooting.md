@@ -19,7 +19,6 @@ The Palma match — a team event at 800/900/1,000 yards named after the Palma Tr
 ![U.S. Marines in bilateral long-range rifle training](https://commons.wikimedia.org/wiki/Special:Redirect/file/Finish_Sailors,_U_S_Marines_execute_bilateral_long-range_rifle_training_%289378896%29.jpg?width=640)
 
 *Figure: U.S. Marine Corps photo by Cpl. Apollo Wilson. (Taken on 3 November 2025). U.S. Marines in bilateral long-range rifle training [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Finish_Sailors,_U_S_Marines_execute_bilateral_long-range_rifle_training_%289378896%29.jpg*
-
 ## Sources
 
 - ICFRA. (n.d.) *International Confederation of Fullbore Rifle Associations*. Retrieved November 27, 2026, from https://icfra.com/

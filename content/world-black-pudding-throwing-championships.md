@@ -17,7 +17,6 @@ Contestants pay an entry fee (historically £1–£3 for three throws, with extr
 ## History
 
 Local legend traces the contest to a 1455 battle at Stubbins, near Ramsbottom, during the Wars of the Roses, when the warring houses of Lancaster and York supposedly ran out of ammunition and resorted to throwing food at each other — Lancashire black pudding against Yorkshire puddings (Wikipedia, n.d.). The competition is said to have been revived by a pub landlord in 1839 and again in its modern form in 1984 by the Stubbins Community Trust as a charity fundraiser — born, as one organiser recalled, out of a conversation in the pub about what to do for charity: "let's throw black puddings at Yorkshire puddings" (Wikipedia, n.d.). Held outside the Royal Oak and later moved along Bridge Street when the pub closed, the event now forms the centrepiece of Ramsbottom's annual September festival weekend, with the golden grid arriving by steam train amid bagpipers and crowds, and it has been covered by national newspapers and television since the 2010s (Manchester Evening News, n.d.).
-
 ## Sources
 
 - Atlas Obscura. (n.d.). *Black Pudding Throwing Championship — Ramsbottom, Greater Manchester; £1 entry for three black puddings wrapped to stop them falling apart; target: twelve Yorkshire puddings on a 20-foot scaffold; 1455 War of the Roses legend at Stubbins; modern version dating to the 1980s*. Retrieved November 23, 2026, from https://www.atlasobscura.com/foods/world-black-pudding-throwing-championship

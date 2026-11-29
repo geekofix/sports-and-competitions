@@ -15,7 +15,6 @@ Under the 2026 UIAA Ice Climbing Competition Regulations, every athlete must wea
 ## History
 
 Competition ice climbing grew out of alpine ice and waterfall climbing in the 1970s and 1980s, when climbers first began timing themselves on steep frozen waterfalls in France, Italy and North America; the UIAA formalized the sport with the first Ice Climbing World Cup in 2000, won in men's lead by Canada's Will Gadd (Wikipedia, n.d.-a, n.d.-b). The speed discipline on standardized ice walls was added in the early 2000s and became a separate world title; the 2000s and 2010s were dominated by athletes such as Austria's Harald Berger and the Russian brothers Maxim and Alexey Tomilov in lead, South Korea's Park Hee-yong, and Nikolai Kuzovlev, who took multiple world titles (Wikipedia, n.d.-a). Women's competition has run alongside the men's since the early World Cups, with identical disciplines and walls (UIAA, n.d.-b; Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Climbing and Mountaineering Federation. (n.d.-a). *2026 UIAA Ice Climbing Competition Regulations (approved 9 October 2025)*. Retrieved November 22, 2026, from https://iceclimbing.sport/

@@ -15,7 +15,6 @@ The pioneer of controlled hang gliding was Otto Lilienthal (1848–1896), who fr
 ![Otto Lilienthal in flight at his flight hill near Berlin](https://commons.wikimedia.org/wiki/Special:Redirect/file/More_otho_flying.JPG?width=480)
 
 *Figure: Neuhauss, R. (1895, May 29). Otto Lilienthal's flight at the flight hill near Berlin [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:More_otho_flying.JPG*
-
 ## Sources
 
 - CIVL. (n.d.). *CIVL competitions — events, rankings and airscore results*. Retrieved November 22, 2026, from https://civlcomps.org/

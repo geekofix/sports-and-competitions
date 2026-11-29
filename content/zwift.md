@@ -19,7 +19,6 @@ Zwift launched in 2015 (founded by Jon Mayfield and Eric Min) and grew from a tr
 ![Zwift logo (alternate)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Zwift_Logo.png?width=640)
 
 *Figure: Unknown authorUnknown author. (2023-04-03). Zwift logo (alternate) [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Zwift_Logo.png*
-
 ## Sources
 
 - UCI. (n.d.) *UCI Cycling Esports World Championships — 2020-2023 on Zwift, 2024-2026 on MyWhoosh Abu Dhabi, final 5 Dec 2026; champions Osborne/McCarthy*. Retrieved November 27, 2026, from https://www.uci.org/competition-hub/2026-uci-cycling-esports-world-championships/3msO0yPyOm1Wc02sE09eDt

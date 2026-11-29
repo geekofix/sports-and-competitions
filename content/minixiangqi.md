@@ -13,7 +13,6 @@ Minixiangqi is the 7x7 compact variant of xiangqi (Chinese chess) for quick game
 ## History
 
 Minixiangqi emerged in the 20th century as a faster casual form of xiangqi; it is sold as travel sets and played in parks (Wikipedia, n.d.-a).
-
 ## Sources
 - Wikipedia.. (n.d.-a). Minixiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minixiangqi
 - Wikipedia.. (n.d.-b). Minixiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minixiangqi

@@ -13,7 +13,6 @@ In the United States, duck herding at trials is governed by the AKC Herding Regu
 ## History
 
 Moving ducks with dogs has been everyday farm work for centuries wherever poultry was kept, and competitive duck herding grew out of the sheepdog trials and agricultural shows of twentieth-century Britain and North America, where farmers first demonstrated their dogs' skill on ducks and geese (Wikipedia, n.d.-a). Indian Runner ducks became the standard stock because their upright stance and strong flocking instinct make them calm, intelligent and easy to guide as a single group (AHBA, n.d.). In Britain, duck herding became a popular country-pursuits team activity in which a professional shepherd supplies the dogs and the ducks and the participants take turns handling the dog with a crook (Wikipedia, n.d.-a). In the United States, the AKC's herding program — tests and trials with ducks, sheep and cattle — formalized the sport from the 1990s onward, and breed organizations such as the AHBA and the BCSA added national duck trials, with the BCSA National Specialty Herding Trial at Purina Farms becoming a showcase event (AKC, n.d.). Handlers and judges of both sexes have shaped the sport since its early trials, and women are prominent among today's top handlers and judges (AHBA, n.d.).
-
 ## Sources
 
 - American Herding Breed Association. (n.d.). *Herding trials, duck courses and trial guidelines*. Retrieved November 22, 2026, from https://www.ahba-herding.org/

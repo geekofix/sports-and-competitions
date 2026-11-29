@@ -25,7 +25,6 @@ On the women's side, the Czech Ester Ledecká — double Olympic champion in par
 ![Benjamin Karl of Austria racing the FIS World Cup parallel slalom at Jauerling in 2012](https://commons.wikimedia.org/wiki/Special:Redirect/file/Benjamin_Karl_FIS_World_Cup_Parallel_Slalom_Jauerling_2012a.jpg?width=480)
 
 *Figure: Christian Jansky. (2012, January 13). Benjamin Karl of Austria racing the FIS World Cup parallel slalom at Jauerling in 2012 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Benjamin_Karl_FIS_World_Cup_Parallel_Slalom_Jauerling_2012a.jpg*
-
 ## Sources
 
 - FIS. (n.d.-a). *Alpine skiing — discipline page: World Cup, World Championships, Olympic programme and rules*. Retrieved November 25, 2026, from https://www.fis-ski.com/discipline/alpine-skiing

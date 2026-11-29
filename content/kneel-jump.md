@@ -1,6 +1,6 @@
 ## Basic Information
 
-Kneel jump is an Arctic strength-jump event: from a kneeling position on a padded mat, the athlete springs forward and lands on both feet; the distance from the knees' starting line to the heels is measured (AWG, n.d.). It is one of the 11 Arctic Sports at the Arctic Winter Games, contested by men and women. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
+Kneel jump is an Arctic strength-jump event: from a kneeling position on a padded mat, the athlete springs forward and lands on both feet; the distance from the knees' starting line to the heels is measured (Arctic Winter Games [AWG], n.d.). It is one of the 11 Arctic Sports at the Arctic Winter Games, contested by men and women. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
 
 ![Kneel jump and other Arctic sports at the 2014 World Eskimo-Indian Olympics, Fairbanks](https://commons.wikimedia.org/wiki/Special:Redirect/file/2014_World_Eskimo-Indian_Olympics.jpg?width=480)
 
@@ -13,7 +13,6 @@ The athlete kneels with knees on the line, swings the arms and jumps forward wit
 ## History
 
 The kneel jump tests explosive leg power and has been an Arctic Winter Games event since 1974, rooted in Inuit hunting and travel movements over snow (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

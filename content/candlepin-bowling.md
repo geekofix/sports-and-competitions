@@ -27,7 +27,6 @@ Originally the pins were thin dowels — one-inch-thick pins resembling actual c
 ![A candlepin ball and the ten candlepins on a lane, with pin numbers visible](https://commons.wikimedia.org/wiki/Special:Redirect/file/20190525_Candlepin_ball_and_pins_on_lane.png?width=400)
 
 *Figure: RCraig09. (2019, May 25). A candlepin ball in front of a full rack of ten numbered candlepins on a lane [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:20190525_Candlepin_ball_and_pins_on_lane.png*
-
 ## Sources
 
 - International Candlepin Bowling Association. (n.d.-a). *ICBA — International Candlepin Bowling Association, governing body since 1986*. Retrieved November 26, 2026, from https://www.candlepin.org/

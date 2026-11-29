@@ -11,7 +11,6 @@ A standard SpoGomi competition fields teams of three (some rule sets allow three
 ## History
 
 SpoGomi was invented in 2008 by Kenichi Mamitsuka, founder of the Social Sports Initiative, with backing from the Nippon Foundation, which established the Nippon Foundation Spogomi Federation to run international competition (Wikipedia, n.d.). The movement grew from Japanese local cleanups into an international sport: the inaugural Spogomi World Cup took place in Tokyo in November 2023, where 21 teams from 21 countries competed and Great Britain's team collected the most, about 60 kg, to win the first title. The second World Cup, held in Tokyo from 27 to 31 October 2025 with 33 teams, was won by the Japanese team "Smile Story" with roughly 165 points, ahead of Germany's "The Grandline-Cleaners"; cumulative collection passed 193,120 kg by November 2024 with about 190,000 participants, and the next edition is scheduled for 2027 (World Spogomi Federation, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Spogomi — invented 2008 by Kenichi Mamitsuka, Social Sports Initiative and Nippon Foundation; World Cups Tokyo 2023 and 2025; rules of play*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Spogomi

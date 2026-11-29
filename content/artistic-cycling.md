@@ -21,7 +21,6 @@ The first unofficial world championships were organized in 1888 by impresario Ni
 ![Kaufmann's Cycling Beauties, the artistic cycling troupe of Nicholas Edward Kaufmann, c. 1890](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kaufmann%27s_Cycling_Beauties.jpg?width=400)
 
 *Figure: Unknown author. (c. 1890). Kaufmann's Cycling Beauties — artistic cycling team associated with founder Nicholas Edward Kaufmann [Photograph]. Wikimedia Commons. Public domain (PD-US). https://commons.wikimedia.org/wiki/File:Kaufmann%27s_Cycling_Beauties.jpg*
-
 ## Sources
 
 - Union Cycliste Internationale. (n.d.-a). *Artistic cycling — discipline rules*. Retrieved November 21, 2026, from https://uci.org/discipline/artistic-cycling/

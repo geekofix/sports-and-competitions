@@ -15,7 +15,6 @@ The 2026 DTM technical regulations are based on the FIA GT3 platform: cars are p
 ## History
 
 The Deutsche Tourenwagen-Meisterschaft was founded in 1984 with BMW and Mercedes-Benz, grew through the 1990s with the famous "German tin-top" duels, and ran as the International Touring Car Championship in 1995–96 before being reborn as the DTM in 2000 (Wikipedia, n.d.). Since the ADAC took over the organization, the series has moved to GT3 machinery in 2021 (DTM, n.d.-a). Icons of the series include Bernd Schneider with four titles, Mattias Ekström and Timo Scheider with two each, Marco Wittmann with two, and René Rast with three; on the women's side, drivers have competed regularly since the 1990s (Wikipedia, n.d.).
-
 ## Sources
 
 - ADAC. (n.d.). *ADAC Motorsport — DTM organization*. Retrieved November 22, 2026, from https://www.adac-motorsport.de/

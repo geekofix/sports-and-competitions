@@ -13,7 +13,6 @@ Each player or team slides four pucks per frame — eight in total — down the 
 ## History
 
 Table shuffleboard descends from the Tudor English games shovillabourde and shove ha'penny — Henry VIII was a keen player — which Dutch settlers brought to New York; deck shuffleboard was laid out ashore at the Lyndhurst Hotel in Daytona Beach in 1913 and the St. Petersburg Shuffleboard Club (1924) boasted 116 courts by 1939 (Wikipedia, n.d.-a). The indoor table version developed for bars and homes from the 19th century onward and is still sold as sjoelen in the Netherlands, where the Dutch sjoelen bond governs league play (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Shuffleboard — Tudor ancestors shovillabourde/shove ha'penny (Henry VIII), 1541 Unlawful Games Act ban; Dutch settlers to New York; deck shuffleboard ashore 1913 Lyndhurst Hotel Daytona Beach (Robert Ball); St. Petersburg Shuffleboard Club 1924, 116 courts by 1939*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Shuffleboard

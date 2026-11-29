@@ -15,7 +15,6 @@ Players are eliminated when a paintball breaks on them and leaves a solid mark (
 ## History
 
 After the 1981 debut, tournament paintball in the 1980s and 90s was played in the woods until the first fully inflatable field was unveiled by Brass Eagle in 1996, creating speedball (Wikipedia, n.d.-b). The NXL was founded in 2003 and became the dominant US tournament circuit, with the Paintball World Cup as its season finale (Wikipedia, n.d.-a).
-
 ## Sources
 
 - NXL. (n.d.). *NXL Divisional X-Ball Rules 2026*. Retrieved November 28, 2026, from https://nxlpaintball.com/

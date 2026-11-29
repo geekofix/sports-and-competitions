@@ -19,7 +19,6 @@ The series launched in 1997 (Age of Empires, designed by Bruce Shelley at Ensemb
 ![Age of Empires HD logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Age_of_Empires_HD_logo.png?width=560)
 
 *Figure: Unknown authorUnknown author. (2015-11-05). Age of Empires HD logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Age_of_Empires_HD_logo.png*
-
 ## Sources
 
 - Liquipedia. (n.d.) *Red Bull Wololo: Londinium 2026 — Royal Albert Hall, AoE II and IV events; ESOC Global Championship 2026*. Retrieved November 27, 2026, from https://liquipedia.net/ageofempires/Red_Bull_Wololo/Londinium

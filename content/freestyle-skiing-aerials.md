@@ -17,7 +17,6 @@ Under the FIS freestyle aerials competition rules, the course consists of a stee
 ## History
 
 Competitive aerials grew out of hot-dog skiing shows in the 1930s–60s and was formalized by FIS in the late 1970s; it debuted as an Olympic medal event at the 1994 Lillehammer Winter Olympics, won by Switzerland's Andreas Schönbächler on the men's side and Norway's Lina Cheryazova on the women's (Wikipedia, n.d.-a). The discipline's icons include Canada's Philippe LaRoche, who landed the first quad somersault in competition in the 1990s, the USA's Eric Bergoust (1998 Olympic champion) and Jonny Moseley, China's Han Xiaopeng (2006 Olympic champion) and the American Ashley Caldwell, while on the women's side Australia's Alisa Camplin and Lydia Ierodiaconou of Greece set the standard in the 2000s (Wikipedia, n.d.-a). Xu Mengtao's 2026 Olympic title continues China's dynasty in the event (Olympics, n.d.).
-
 ## Sources
 
 - FIS. (n.d.-a). *2025–26 FIS Freestyle Ski World Cup — aerials calendar, results and Crystal Globes*. Retrieved November 22, 2026, from https://www.fis.ski/discipline/freestyle-skiing

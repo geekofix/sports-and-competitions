@@ -15,7 +15,6 @@ The batter places the Nouss on the Bock, takes a measured run-up (*Anmessen*) to
 ## History
 
 The first referee of a hornussen game is recorded in 1625 in Lauperswil (canton of Lucerne), and the first documented match took place in 1655 in Trub (canton of Bern); the Bernese writer Jeremias Gotthelf brought the game wider literary attention in his 1842 novella *Die schwarze Spinne* (Wikipedia, n.d.-a). Organized play began in the early 20th century: the Eidgenössischer Hornusserverband was founded in 1902 in Burgdorf with 24 societies, and it has organized the national league championship (today in five *Ligen*) and the Eidgenössische Hornusserfeste ever since — the 40th fest in Höchstetten in August 2024 drew 226 teams on 32 Ries of about 350 m each (EHV, n.d.-b; Wikipedia, n.d.-a). An international hornussen association has existed since 2012, and hornussen was part of the demonstration program at the Eidgenössische Schwing- und Älplerfest until 2019 (EHV, n.d.-b).
-
 ## Sources
 
 - Eidgenössischer Hornusserverband. (n.d.-a). *Spielreglement Hornussen (valid from 1 March 2026) — field, scoring, safety*. Retrieved November 22, 2026, from https://ehv.ch/

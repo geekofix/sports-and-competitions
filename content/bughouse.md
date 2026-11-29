@@ -17,7 +17,6 @@ Originated in the early 20th century and popularized in the US; famous park play
 ![Bughouse Square debating event, 2015](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bughouse_Square_2015_59.jpg?width=420)
 
 *Figure: the Newberry Library. (2015-07-25). Bughouse Square debating event, 2015 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Bughouse_Square_2015_59.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Bughouse Square. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bughouse_Square
 - Wikipedia.. (n.d.-b). Bughouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bughouse

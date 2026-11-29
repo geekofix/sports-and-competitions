@@ -15,7 +15,6 @@ Competitors iron a single item of clothing — typically a shirt — with a work
 ## History
 
 Extreme ironing was invented in 1997 in Leicester, England, by Chris Mills, who — faced with a pile of ironing and a desire for adventure — combined the two on a cliff near Hartington in Derbyshire; the first competition followed in 1999, and the Extreme Ironing Bureau was set up to organize the sport (Wikipedia, n.d.-a). The first Extreme Ironing World Championship took place in 2002, and the sport spread internationally with events in Jamaica, South Africa, Nepal and elsewhere (Extreme Ironing Bureau, n.d.). Notable stunts include ironing at the summit of Mount Kilimanjaro, underwater off the coast of Turkey and while skydiving; the sport has been covered by mainstream media as a comic but genuine extreme sport, and the EI explicitly discourages dangerous or environmentally harmful ironing (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Extreme Ironing Bureau. (n.d.). *Extreme ironing world championships — rules, categories and history*. Retrieved November 22, 2026, from https://www.extremeironing.com/

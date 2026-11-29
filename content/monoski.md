@@ -19,7 +19,6 @@ The monoski was developed in the 1970s–80s (early designs in Europe and North 
 ![Monoski equipment detail at the Musée dauphinois](https://commons.wikimedia.org/wiki/Special:Redirect/file/Monoski2.jpg?width=640)
 
 *Figure: Hrabur. (05.07.2025). Monoski equipment detail at the Musée dauphinois [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Monoski2.jpg*
-
 ## Sources
 
 - IPC. (n.d.) *World Para Alpine Skiing — sitting classes LW10–LW12, monoski equipment, Milano Cortina 2026 program*. Retrieved November 27, 2026, from https://www.paralympic.org/para-alpine-skiing

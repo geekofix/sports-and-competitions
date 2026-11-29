@@ -19,7 +19,6 @@ Kazuki Takahashi created Yu-Gi-Oh! (manga 1996, TCG 1999); Konami's handheld Wor
 ![Yu-Gi-Oh! logo (alternate)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Yu-Gi-Oh!_%28Logo%29.jpg?width=640)
 
 *Figure: © Kazuki Takahashi© Studio Gallop© TV Tokyo. (2013-03-10). Yu-Gi-Oh! logo (alternate) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Yu-Gi-Oh!_(Logo).jpg*
-
 ## Sources
 
 - Konami. (n.d.) *Yu-Gi-Oh! Master Duel — digital World Championship, qualifiers, 2026 season*. Retrieved November 27, 2026, from https://www.konami.com/yugioh/masterduel/

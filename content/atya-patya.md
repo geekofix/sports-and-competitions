@@ -15,7 +15,6 @@ The playing area is a rectangle divided into two halves by a central trench, wit
 ## History
 
 Atya patya is mentioned in the Natyashastra, written before 300 AD, and was used as combat practice by soldiers of the Chola dynasty; kalaripayattu was practiced in tandem with it in Kerala. The Atya Patya Federation of India was formed in 1982 and is headquartered in Nagpur; the Ministry of Youth Affairs and Sports listed it among recognized national sports federations in 2013. The first South Asian championship took place in Bhutan in June 2013; national championships have been held since the 1990s (e.g., the 6th National Senior championship in New Delhi, July 1994).
-
 ## Sources
 
 - Journal of Sports. (2019). Traditional games in India: their origin and status. Retrieved November 26, 2026, from https://www.journalofsports.com/pdf/2019/vol4issue1/PartAA/4-1-309-523.pdf

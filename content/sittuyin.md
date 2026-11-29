@@ -17,7 +17,6 @@ Sittuyin descends from chaturaṅga via India/Burma; it is documented from the K
 ![Sittuyin pieces](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sittuyin-pieces.jpg?width=420)
 
 *Figure: Wikimerge. (2008-02-08). Sittuyin pieces [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Sittuyin-pieces.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Chaturaṅga. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chaturanga
 - Wikipedia.. (n.d.-b). Sittuyin. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sittuyin

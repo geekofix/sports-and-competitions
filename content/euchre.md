@@ -17,7 +17,6 @@ Euchre descends from the German game jücker/euchre it arrived in North America 
 ![Euchre scorekeeping with counters](https://commons.wikimedia.org/wiki/Special:Redirect/file/Euchre_scorekeeping.png?width=420)
 
 *Figure: Poster Nutbag. (2020-08-04). Euchre scorekeeping with counters [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Euchre_scorekeeping.png*
-
 ## Sources
 - Pagat.com.. (n.d.). Euchre rules. Retrieved November 26, 2026, from https://www.pagat.com/euchre/euchre.html
 - Wikipedia.. (n.d.-a). Euchre. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Euchre

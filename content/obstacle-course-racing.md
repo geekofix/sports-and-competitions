@@ -15,7 +15,6 @@ OCR events are timed races against the clock, usually with waves of starters rel
 ## History
 
 Modern obstacle course racing grew out of military endurance training and events such as the British Tough Guy race (1987); the commercial boom began around 2010 with Spartan Race (founded 2010 by Joe De Sena), Tough Mudder (2010) and the Warrior Dash (2011), which turned OCR into a global mass-participation phenomenon with millions of finishers per year (Wikipedia, n.d.). In parallel, competitive obstacle racing was organized internationally by World Obstacle (FISO), founded in Lausanne in 2018 and granted observer status by GAISF in 2021, which ran the OCR World Championships and the ninja-style events (World Obstacle, n.d.). In 2026 World Obstacle's structure dissolved into the UIPM, which had already added obstacle racing as the fifth discipline of the modern pentathlon for Los Angeles 2028, unifying elite obstacle competition under one federation (Union Internationale de Pentathlon Moderne, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - Spartan Race. (n.d.). *Race formats and rules — Sprint, Super, Beast, Ultra; elite heats and penalties*. Retrieved November 22, 2026, from https://www.spartan.com/

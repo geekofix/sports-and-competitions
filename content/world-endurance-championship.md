@@ -17,7 +17,6 @@ Championship rounds are timed races — 6, 8 or 10 hours, and the 24 Hours of Le
 ## History
 
 Endurance racing grew out of the interwar sports car boom centred on Le Mans from 1923, joined by classics such as the Mille Miglia, Sebring and Daytona, and the FIA formalised a World Sportscar Championship in 1953 that ran until 1992 (Wikipedia, n.d.). The WEC name was used by the FIA from 1981 to 1985; after a gap, the ACO rebuilt the ecosystem through the American and European Le Mans Series, uniting them in the Intercontinental Le Mans Cup of 2010–2011, which the 2012 WEC replaced with an eight-race season featuring LMP1, LMP2, LMGTE Pro and LMGTE Am classes (FIA, n.d.). Audi, Porsche and Toyota dominated the LMP1 hybrid era — Audi's 13 Le Mans wins between 2000 and 2014 included the first diesel victory in 2006 — before the manufacturers withdrew after 2017; the Hypercar regulations launched in 2021 (LMH) with LMDh added from 2022–23 drew Ferrari, Peugeot, BMW, Porsche, Cadillac, Lamborghini, Alpine, Aston Martin and others back, and LMGT3 replaced the GTE classes from 2024, dropping LMP2 from the full season (Wikipedia, n.d.). Le Mans remains the centrepiece, and its record holder is Denmark's Tom Kristensen, who won a record nine times between 1997 and 2013 (Wikipedia, n.d.).
-
 ## Sources
 
 - FIA. (n.d.). *World Endurance Championship — FIA-sanctioned world championship for endurance racing, organised with the ACO; sporting and technical regulations, Balance of Performance, driver categories*. Retrieved November 23, 2026, from https://www.fia.com/

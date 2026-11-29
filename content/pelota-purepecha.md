@@ -13,7 +13,6 @@ Two teams contest a rectangular earthen court, the cancha, traditionally about 8
 ## History
 
 The game is rooted in the Purépecha tradition, which holds that it commemorates the birth of the sun and the balance of the universe — the flaming ball symbolizes the sun's journey across the sky (Secretaría de Cultura, 2022). Figurines from the pre-Hispanic site of El Opeño suggest the game's origins over three millennia ago, and similar stick-and-ball games appear on the murals of the Palacio de Tepantitla at Teotihuacan; the game is thus a living relative of the great Mesoamerican ballgame, covered on this site as [Mesoamerican ballgame](mesoamerican-ballgame.html) (Wikipedia, n.d.-a). Under colonial-era communities the game survived, and the earliest descriptions tell of matches played between entire villages with no fixed limit on player numbers. Today the sport is practiced in communities across the four Purépecha regions of Michoacán, including villages around Lake Pátzcuaro such as Pátzcuaro, Uruapan, Paracho, Angahuan and Zacán, and modern leagues stage day and night matches, including games with the flaming ball dedicated to the god Kuricaveri at the Purépecha New Year on 1 February (Pueblos Originarios, n.d.). The Mexican government's CONADE documents the sport as part of the country's indigenous sporting heritage (Comisión Nacional de Deportes, n.d.).
-
 ## Sources
 
 - Comisión Nacional de Deportes (CONADE). (n.d.). *Pelota p'urhépucha* — Gobierno de México. Retrieved November 22, 2026, from https://indigenas2021.conade.gob.mx/pelota_purepecha.html

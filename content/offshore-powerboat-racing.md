@@ -19,7 +19,6 @@ Offshore racing grew out of 1960s US ocean racing (Miami–Nassau etc.); the UIM
 ![Cazzani offshore powerboat in the pits](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jimmy_Cazzani_Offshore_Powerboat_Racing_Serafino_Cazzani_7.jpg?width=640)
 
 *Figure: Champ4x. (2015-11-07). Cazzani offshore powerboat in the pits [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Jimmy_Cazzani_Offshore_Powerboat_Racing_Serafino_Cazzani_7.jpg*
-
 ## Sources
 
 - UIM. (n.d.) *Union Internationale Motonautique*. Retrieved November 27, 2026, from https://www.uim.sport/

@@ -19,7 +19,6 @@ Halo's esport began with MLG in the 2000s — Walshy, Ogre 2 and the Final Boss 
 ![Tsquared on the Esports Arena, 2020](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tsquared_on_Esports_Arena_in_2020.jpg?width=320)
 
 *Figure: Esports Arena. (2020-07-24). Tsquared on the Esports Arena, 2020 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Tsquared_on_Esports_Arena_in_2020.jpg*
-
 ## Sources
 
 - 343 Industries / Halo Waypoint. (n.d.) *Halo Championship Series — 2026 Seattle World Championship, $1M pool, Halo Fest*. Retrieved November 27, 2026, from https://www.halowaypoint.com/

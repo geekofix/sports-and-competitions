@@ -15,7 +15,6 @@ International competition and records are run under the FISLY ISRR: each class h
 ## History
 
 Wind-driven carriages date back centuries — a Chinese land-sailing carriage is depicted in a 1626 illustration, and in 1785 Henry Oxenden exhibited a sailing carriage in England — but modern land sailing as a sport began with beach racing in California and Europe in the early 1900s (Wikipedia, n.d.-b). The international governing body FISLY was founded in 1962 and standardized the class system; the one-design Blokart was developed in New Zealand in the 1990s and became the entry-level racing class worldwide (Wikipedia, n.d.-b). The speed era began in the 1990s at Ivanpah Dry Lake, culminating in Richard Jenkins's 202.9 km/h record in Greenbird on 26 March 2009 — faster than any previous land sailing record and verified under FISLY rules (Wikipedia, n.d.-b). Blokart also holds the 24-hour distance record of 589 km, set in 2022 at Loring Air Force Base, Maine (NALSA, n.d.-a).
-
 ## Sources
 
 - FISLY. (n.d.). *International Sand and Land Yacht Racing Rules — classes 1–8, records, minimum ages*. Retrieved November 22, 2026, from https://fisly.org/

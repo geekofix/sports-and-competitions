@@ -15,7 +15,6 @@ The setup is deliberately improvised but constant in its elements: ten bottles �
 ## History
 
 Turkey bowling was invented in 1988 by Derrick Johnson at Lucky's supermarket in Newport Beach, California, when a manager's sliding frozen turkey knocked over a two-liter soda bottle — Johnson saw the bowling potential, founded the tongue-in-cheek Poultry Bowlers Association and gave the game its vocabulary of fowl line, gobbler, Butterball and wishbone (Wikipedia, n.d.). The game spread through Thanksgiving-season local-news segments, supermarket promotions, office parties and charity events in the late 1980s and 1990s, and hockey intermission shows on ice kept it visible (Wikipedia, n.d.). WJW Fox 8 in Cleveland formalized the charity version as the annual Fox 8 Turkey Bowl in 1999, switching to canned goods and adding a celebrity invitational that Bernie Kosar won in 2023; the event marked its 25th anniversary in 2024 (Fox 8 Cleveland, n.d.). Animal-rights protests accompanied several high-profile events — a 2003 Manchester, England, event used plastic turkeys, and a live turkey at a 2007 New York event was rescued — and the game has never grown beyond its seasonal novelty status, living on in holiday promotions and town tournaments (Wikipedia, n.d.).
-
 ## Sources
 
 - Fox 8 Cleveland. (n.d.). *Fox 8 Turkey Bowl — annual Cleveland charity turkey bowling event since 1999, canned-goods variant, celebrity invitational won by Bernie Kosar in 2023, 25th anniversary 2024*. Retrieved November 23, 2026, from https://www.fox8.com/

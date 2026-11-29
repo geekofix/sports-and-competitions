@@ -15,7 +15,6 @@ In PreO (precision orienteering), the traditional format, competitors receive th
 ## History
 
 Orienteering itself originated in Sweden, where the term *orientering* was first used in 1886 at the Military Academy Karlberg and the first public competition was held in Norway in 1897; the International Orienteering Federation was founded in Sweden in 1961 after a 1959 conference of 12 nations (Wikipedia, n.d.-b). Trail orienteering was developed in Scandinavia — Sweden in particular — in the 1980s and early 1990s to give people with locomotor disabilities a meaningful competition, and the IOF recognized it as an official discipline in 1992 (International Orienteering Federation, n.d.). The first World Cup was held in 1999, replaced by the inaugural World Trail Orienteering Championships in 2004, which ran annually until 2019 and biennially from 2023 onward; European Championships have been held every year since 1994 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Orienteering Federation. (n.d.). *IOF — world federation (founded 1961, Sweden; 71+ member federations, IOC-recognized since 1977); trail orienteering as official discipline since 1992; PreO/TempO/relay/night/E-TrailO formats; Open and Paralympic classes; World Cup since 1999, World Trail Orienteering Championships since 2004 (biennial from 2023), European Championships since 1994; IOF Trail Orienteering Competition Rules 2025*. Retrieved November 23, 2026, from https://orienteering.sport/trailo/

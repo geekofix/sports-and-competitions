@@ -17,7 +17,6 @@ Scything was the core summer labour in the Basque highlands until the 1960s; com
 ![A scything technique demonstration](https://commons.wikimedia.org/wiki/Special:Redirect/file/20160520-RD-LSC-0803_%2826795735334%29.jpg?width=420)
 
 *Figure: U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist/USDA/Lance Cheung. (2016-05-20). A scything technique demonstration [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:20160520-RD-LSC-0803_(26795735334).jpg*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.-a). Mowing / scything competitions. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports

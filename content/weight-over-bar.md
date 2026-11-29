@@ -15,7 +15,6 @@ Each thrower gets three attempts at a given height, and the bar is raised in set
 ## History
 
 The event traces back roughly 600 years to ancient Scottish market and farm life, where a four-stone (56 lb) iron block with rings served as a counterweight in trade, and athletes hurled such blocks one-handed over a bar at Highland gatherings (Wikipedia, n.d.). The heavy events were formalised in the nineteenth century at Caledonian-club games alongside the caber toss, stone put and hammer throw, and the 56 lb weight over bar became a staple of games from Braemar and Crieff to the diaspora games in North America, Australia and New Zealand. The great icon of the modern era was Scotland's Bill Anderson (1937–2019), 16-time Scottish champion, who broke the world record four times up to 4.90 m (16 ft 1 in) in 1977; the event entered the World's Strongest Man programme in 1980 and has been dominated since by strongman specialists (Wikipedia, n.d.).
-
 ## Sources
 
 - NASGA. (n.d.). *North American Scottish Games Association — Highland games heavy events: weight over bar classes (56, 42, 28, 14 lb), three attempts per height, rising-bar elimination, trig line*. Retrieved November 23, 2026, from https://www.nasgaweb.com/

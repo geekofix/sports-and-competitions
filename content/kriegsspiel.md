@@ -17,7 +17,6 @@ Georg Leopold von Reisswitz published Kriegsspiel in 1824 in Leipzig; his son Ge
 ![Army officers playing Kriegsspiel, illustration 1872](https://commons.wikimedia.org/wiki/Special:Redirect/file/Joseph_Nash_Kriegsspiel.png?width=420)
 
 *Figure: Joseph Nash. (17 August ). Army officers playing Kriegsspiel, illustration 1872 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Joseph_Nash_Kriegsspiel.png*
-
 ## Sources
 - Kirschenbaum, M.. (n.d.). Kriegsspiel history (1824 Reisswitz). Retrieved November 26, 2026, from https://www.chessvariants.com/kriegspiel.html
 - Wikipedia.. (n.d.-a). Georg von Reisswitz. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Georg_Leopold_von_Reisswitz

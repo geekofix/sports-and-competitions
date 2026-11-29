@@ -25,7 +25,6 @@ Cable wakeboarding began in the late 1990s when wakeboarders started being towed
 ![Wakeboarder catching some air at Lake Mead](https://commons.wikimedia.org/wiki/Special:Redirect/file/Catching_some_air_%289568338675%29.jpg?width=480)
 
 *Figure: U.S. Department of the Interior (photo: Sharon Milicic). (2013, April 12). Catching some air, Lake Mead [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Catching_some_air_%289568338675%29.jpg*
-
 ## Sources
 
 - Cable Wakeboard World Council. (n.d.). *Cable wakeboard rule book, edition V12 (2026)*. Retrieved November 21, 2026, from https://www.cablewakeboard.net/

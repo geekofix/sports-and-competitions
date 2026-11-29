@@ -27,13 +27,12 @@ The historical gender rule is the defining classification difference of this dis
 Rapid fire pistol has been on the Olympic program since Athens 1896, though its format changed repeatedly before World War II and was stabilized in the post-war era. Its early heroes include Hungary's Károly Takács, who lost his right hand in a grenade accident in 1936, relearned shooting with his left hand and won back-to-back Olympic titles in 1948 and 1952 — one of the most remarkable comebacks in Olympic history (IOC, n.d.).
 
 Germany's Ralf Schumann is widely considered the greatest rapid fire shooter of all time, with three Olympic titles (1992, 1996, 2004) and a record haul of world championship and World Cup titles (ISSF, n.d.-a). Leuris Pupo of Cuba took the gold at London 2012, Christian Reitz of Germany won at Rio de Janeiro 2016 with 34 hits, equaling Pupo's final Olympic record, and Jean Quiquampoix of France followed at Tokyo 2020 before Li Yuehong of China won at Paris 2024 (ISSF, 2016; IOC, n.d.).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Shooting*. Olympics.com. Retrieved November 21, 2026, from https://olympics.com/en/sports/shooting/
 - International Shooting Sport Federation. (n.d.-a). *International Shooting Sport Federation*. Retrieved November 21, 2026, from https://www.issf-sports.org/
 - International Shooting Sport Federation. (n.d.-b). *World ranking*. Retrieved November 21, 2026, from https://www.issf-sports.org/competitions/worldranking
-- International Shooting Sport Federation. (2016). *Reitz nails men's 25m Rapid Fire Pistol title in Rio, it's another golden day for Germany*. https://www.issf-sports.org/news/2663
+- International Shooting Sport Federation. (2016). *Reitz nails men's 25m Rapid Fire Pistol title in Rio, it's another golden day for Germany*. Retrieved November 29, 2026, from https://www.issf-sports.org/news/2663
 - International Shooting Sport Federation. (2023). *ISSF rules: General technical and pistol rules (Edition 2022, first print January 2023)*. Retrieved November 21, 2026, from https://www.issf-sports.org/rules
 - USA Shooting. (n.d.). *USA Shooting — national governing body*. Retrieved November 21, 2026, from https://www.usashooting.org/
 

@@ -25,7 +25,6 @@ On the women's side, Liechtenstein's Hanni Wenzel won the Olympic combined gold 
 ![Jean-Claude Killy of France, winner of three gold medals including the combined at the Grenoble 1968 Winter Olympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jean-Claude_Killy_1968.jpg?width=480)
 
 *Figure: Associated Press. (1968, February 12). Jean-Claude Killy of France, winner of three gold medals including the combined at the Grenoble 1968 Winter Olympics [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Jean-Claude_Killy_1968.jpg*
-
 ## Sources
 
 - FIS. (n.d.-a). *Alpine skiing — discipline page: World Cup, World Championships, Olympic programme and rules*. Retrieved November 25, 2026, from https://www.fis-ski.com/discipline/alpine-skiing

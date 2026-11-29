@@ -19,7 +19,6 @@ Beach handball is played on a sand court 27 m × 12 m with a 3 m × 2 m goal and
 ## History
 
 Beach handball grew out of indoor handball in the 1990s, with the first informal tournaments in Italy and the rules codified for international play in the early 2000s; the IHF staged the first men's and women's World Championships in 2004 and has run them every two years since, adding the sport to the Youth Olympic Games programme at Buenos Aires 2018 and again at Paris 2024 (IHF, n.d.-a). Brazil and Germany dominated the early women's editions, and the 2026 Zagreb championships confirmed Argentina as the third women's nation to complete the triple crown of world title, continental title and World Games title. The men's side has been led by Germany, whose 2026 world title under Marten Franke completed the same treble after the 2025 European championship and the 2025 World Games in Chengdu (IOC, n.d.).
-
 ## Sources
 
 - International Handball Federation. (n.d.-a). *Beach Handball World Championships 2026, Zagreb*. Retrieved November 21, 2026, from https://www.ihf.info/competitions/beach-handball-world-championships

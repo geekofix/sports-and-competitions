@@ -19,7 +19,6 @@ David N. Mullany, a former semi-professional baseball pitcher, created the ball 
 ![Wiffle ball players from Rockland, MA at the FBL Championships](https://commons.wikimedia.org/wiki/Special:Redirect/file/FBL_Champs_-_Wiffle_ball_players_from_Rockland,_MA.jpg?width=480)
 
 *Figure: Fbl wbl. (2019-01-20). Wiffle ball players from Rockland, MA at the FBL Championships [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:FBL_Champs_-_Wiffle_ball_players_from_Rockland,_MA.jpg*
-
 ## Sources
 
 - Baseball Hall of Fame. (n.d.) *No Whiffs Here: The History of the Wiffle Ball*. Retrieved November 27, 2026, from https://baseballhall.org/discover/wiffle-ball

@@ -19,7 +19,6 @@ Palín was played by the Mapuche long before the colonial era — the first Span
 ![Palín or "chueca" Mapuche game, illustration from Claudio Gay's 1854 Atlas of Chile](https://commons.wikimedia.org/wiki/Special:Redirect/file/Palin_mapuche.jpg?width=500)
 
 *Figure: Lehmert, F. (1854). Palín o "chueca" Mapuche, Chile — from Claudio Gay's Atlas de la historia física y política de Chile [Illustration]. Memoria Chilena. Public domain. https://commons.wikimedia.org/wiki/File:Palin_mapuche.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.). *Palin (game)*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Palin_(game)

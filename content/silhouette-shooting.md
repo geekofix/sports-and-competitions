@@ -19,7 +19,6 @@ Silhouette shooting began in Mexico in the 1940s–50s, where shooters informall
 ![Metallic silhouette bow targets of the IHMSA](https://commons.wikimedia.org/wiki/Special:Redirect/file/IHMSA_silhouetten_bogenscheiben.jpg?width=640)
 
 *Figure: InterPixel.de. (2005). Metallic silhouette bow targets of the IHMSA [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/IHMSA_silhouetten_bogenscheiben.jpg*
-
 ## Sources
 
 - IHMSA. (n.d.) *Desert Sportsman’s Rifle & Pistol Club — IHMSA*. Retrieved November 27, 2026, from https://dsrpc.org/ihmsa/

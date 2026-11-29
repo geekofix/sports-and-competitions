@@ -4,7 +4,7 @@ Pelota Tarasca (Purépecha: uárhukua ch'anakua, "game of the burning ball") is 
 
 ![Pelota purépecha (Tarasca) players in Michoacán, 2024](https://commons.wikimedia.org/wiki/Special:Redirect/file/Juego_de_pelota_pur%C3%A9pecha.jpg?width=560)
 
-*Figure: EneasMx. (2024-03-14). Pelota purépecha (Tarasca) players in Michoacán, 2024 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Juego_de_pelota_purépecha.jpg*
+*Figure: EneasMx. (2024-03-14). Pelota purépecha (Tarasca) players in Michoacán, 2024 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Juego_de_pelota_pur%C3%A9pecha.jpg*
 
 ## Rules
 
@@ -17,7 +17,6 @@ The Purépecha (Tarascan) empire's warriors played the game; it may date back 3,
 ![Two uárhukua ch'anakua players ready to start, 2020](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dos_jugadores_listos.jpg?width=420)
 
 *Figure: Arturo Peña Romano Medina. (2020-02-01). Two uárhukua ch'anakua players ready to start, 2020 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Dos_jugadores_listos.jpg*
-
 ## Sources
 - Medium — Piercey, L. (n.d.). These Mexicans have balls: saving an indigenous sport (uárhukua ch'anakua, flaming ball). Retrieved November 26, 2026, from https://medium.com/@lucapiercey/these-mexicans-have-balls-how-to-save-an-indigenous-sport-bfdc1bc1740
 - TraditionalSports.org. (n.d.). Pelota tarasca / Purépecha pelota — 3,500-year-old game of Michoacán. Retrieved November 26, 2026, from https://www.traditionalsports.org/traditional-sports/north-america.html?start=30
@@ -25,7 +24,7 @@ The Purépecha (Tarascan) empire's warriors played the game; it may date back 3,
 
 ### Figure Index
 
-- EneasMx. (2024-03-14). *Pelota purépecha (Tarasca) players in Michoacán, 2024* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Juego_de_pelota_purépecha.jpg (CC BY 4.0)
+- EneasMx. (2024-03-14). *Pelota purépecha (Tarasca) players in Michoacán, 2024* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Juego_de_pelota_pur%C3%A9pecha.jpg (CC BY 4.0)
 - Arturo Peña Romano Medina. (2020-02-01). *Two uárhukua ch'anakua players ready to start, 2020* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Dos_jugadores_listos.jpg (CC BY-SA 4.0)
 
 ## Important Links

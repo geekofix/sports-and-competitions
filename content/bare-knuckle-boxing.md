@@ -25,7 +25,6 @@ Bare-knuckle boxing is the original form of the sport: the Marquess of Queensber
 *Figure: Famous Fights Past and Present. (1901). The international fight between Tom King, of England, and John C. Heenan, of America, 1863 [Illustration]. Wikimedia Commons. Public domain (PD-1923). https://commons.wikimedia.org/wiki/File:Championship_fight_with_Tom_King.png*
 
 Tom King, who held the English title 1851–1853, fought the American John C. Heenan in 1863 in a famous international championship fight. After the Queensberry era, bare-knuckle fighting survived underground and in traveling shows until the modern revival began in the 2010s with BKFC (2018) and others; the International Bare Knuckle Boxing Hall of Fame (IBHOF) preserves the history of the bare-knuckle era (IBHOF, n.d.). On the women's side, modern bare-knuckle boxing has had a women's division from the start, and Britain Hart has been the strawweight champion since 2022.
-
 ## Sources
 
 - Bare Knuckle Fighting Championship. (n.d.-a). *BKFC — events and champions*. Retrieved November 21, 2026, from https://www.bkfc.com/

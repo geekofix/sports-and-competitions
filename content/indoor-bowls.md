@@ -13,7 +13,6 @@ The rink is about 40 m long and under 5 m wide, laid in carpet or synthetic mate
 ## History
 
 Bowls has ancient roots — polished stone bowls have been found in Egyptian tombs dating to around 3000 BC — and the modern game of lawn bowls was codified in 19th-century England, with the first rules drawn up in the 1860s; indoor bowls developed in British bowls halls so the game could be played year-round, and the first World Indoor Bowls Championship was held in 1979 at Potters in Hopton-on-Sea (Wikipedia, n.d.-a). Among the sport's icons are England's Tony Allcock and David Bryant — Bryant won the world singles title eight times — and Scotland's Alex Marshall MBE, also an eight-time world champion nicknamed the "Emperor of Bowls" (Wikipedia, n.d.-a; World Bowls, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.). *World Indoor Bowls Championship*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/World_Indoor_Bowls_Championship

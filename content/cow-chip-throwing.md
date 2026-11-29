@@ -16,8 +16,6 @@ Contestants throw their chips from behind a foul line, standing still with both 
 ## History
 
 The Beaver contest began in 1969 and became the recognized world championship of cow chip throwing, drawing competitors and spectators to the small Oklahoma town every April as part of the wider Cimarron Territory Celebration, which also features a parade, chili cook-off and other festivities (Beaver County Chamber of Commerce, n.d.; The Oklahoman, 2022). Similar chip- or pat-throwing contests exist at other US fairs, but Beaver remains the best-known, covered regularly by regional newspapers and magazines, and its winners are treated as world champions (Modern Farmer, 2014). After a hiatus during the pandemic years, the contest returned to full scale and continues annually; the 2026 event on the third Saturday of April again crowned individual and team champions at the Beaver County Fairgrounds (The Oklahoman, 2022; Beaver County Chamber of Commerce, n.d.).
-
-
 ## Sources
 
 - Beaver County Chamber of Commerce. (n.d.). *Cimarron Territory Celebration and World Championship Cow Chip Throwing Contest*. Retrieved November 22, 2026, from https://www.beavercountychamberofcommerce.com/

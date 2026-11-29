@@ -16,8 +16,6 @@ Races are run anticlockwise over four laps, with up to four riders per race; pla
 ## History
 
 Cycle speedway grew out of informal track racing in the early twentieth century and was formalized after the Second World War; the NACSA was founded in 1950 to govern international matches, beginning with the famous England–Netherlands meeting at Earls Court on 26 October 1950 (CSX, n.d.; Wikipedia, n.d.). The British Cycle Speedway Council was formed in 1971 to run the domestic sport, which today operates under British Cycling (British Cycling, n.d.). Icons of the sport include Jim Varnish, the 1985 world champion, his son Brett Aitken, and Jess Varnish, who won the women's world title and became one of the best-known female riders in the discipline (Wikipedia, n.d.).
-
-
 ## Sources
 
 - British Cycling. (n.d.). *Cycle speedway*. Retrieved November 22, 2026, from https://www.britishcycling.org.uk/

@@ -17,7 +17,6 @@ The FIA Formula E Sporting Regulations govern the championship (FIA, n.d.-c). Ra
 ## History
 
 Formula E was conceived by Spanish businessman Alejandro Agag together with FIA president Jean Todt, and the inaugural season ran in 2014–15 with its first E-Prix in Beijing in September 2014; the first champion was Nelson Piquet Jr of Brazil (Wikipedia, n.d.-a; FIA, n.d.-a). Subsequent icons include Sébastien Buemi (2015–16), Lucas di Grassi (2016–17), Jean-Éric Vergne — the only two-time champion so far, with titles in 2017–18 and 2018–19 — Félix Rosenqvist (2018–19), António Félix da Costa (2019–20), Nyck de Vries (2020–21), Stoffel Vandoorne (2021–22), Jake Dennis (2022–23) and Oliver Rowland (2024–25), before Pascal Wehrlein's second title in 2025–26 (Formula E, n.d.-b; Wikipedia, n.d.-a). The series has raced in iconic city centers — New York, Paris, Monaco, Berlin, London and São Paulo — and has been a pioneer of sustainable motorsport with its all-electric Gen1, Gen2, Gen3 and upcoming Gen4 cars (Formula E, n.d.-a).
-
 ## Sources
 
 - F1 Academy. (n.d.). *F1 Academy — the all-female racing series*. Retrieved November 22, 2026, from https://www.f1academy.com/

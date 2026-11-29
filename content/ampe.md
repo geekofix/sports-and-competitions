@@ -17,7 +17,6 @@ Players alternate turns; each turn consists of clapping a rhythm and kicking one
 ## History
 
 Ampe is one of the most widespread West African children's games, known by different names across the region; it develops rhythm, memory and coordination (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Ampe*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ampe

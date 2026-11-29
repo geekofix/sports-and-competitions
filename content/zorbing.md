@@ -15,7 +15,6 @@ Zorbing has no international federation and is governed by the safety standards 
 ## History
 
 Human-sized rolling spheres have precursors from the 1970s — the Dangerous Sports Club built a giant 23 m sphere in the early 1980s, and steel "Atlaspheres" appeared on the TV show Gladiators in 1990 — but the modern zorb was invented and named in 1994 by New Zealanders Dwane van der Sluis and Andrew Akers in Auckland (Wikipedia, n.d.). They founded ZORB Limited in 1994 and opened the first commercial zorbing site outside Rotorua, New Zealand; the word "zorbing" entered English dictionaries in 2001 (Sydney Morning Herald, n.d.). The craze spread through franchises — by 2005 the ZORB homepage listed sites in 23 countries, a Tennessee site opened in 2007, and musician Peter Gabriel famously used a zorb on stage during his 2003 Growing Up tour (Wikipedia, n.d.). Andrew and his brother David Akers later ran a rival operation, OGO, and in 2019 bought the ZORB brand back, with the original Rotorua site still operating today (ZORB New Zealand, n.d.).
-
 ## Sources
 
 - Sydney Morning Herald. (n.d.). *How a giant inflatable ball took the world by Zorb — Andrew Akers and Dwane van der Sluis invented the zorb in 1994 in New Zealand; the Rotorua OGO/ZORB site; 45,000 riders a year at the peak*. Retrieved November 23, 2026, from https://www.smh.com.au/business/how-a-giant-inflatable-ball-took-the-world-by-zorb-20160104-glymyg.html

@@ -19,7 +19,6 @@ A lure course in the United States is typically 600–1,000 yards (550–910 m) 
 ## History
 
 Coursing with live hares has ancient roots — the first official coursing meeting was held at Swaffham, Norfolk, in 1776 under rules set by Lord Orford — and the Waterloo Cup at Great Altcar, Lancashire, ran from 1836 to 2005 as the blue-riband event until the Hunting Act 2004 banned live hare coursing in England and Wales (Wikipedia, n.d.-b). Coursing by proxy with an artificial lure was introduced at Hendon on 11 September 1876, and the mechanical lure on a rail — the "automatic rabbit" — debuted at Emeryville, California, in 1920 and reached Britain at Belle Vue, Manchester, on 24 July 1926, when American promoter Charles Munn and coursing judge Major Leslie Lyne Dixson staged the first modern greyhound race there (Wikipedia, n.d.-b). Lure coursing as an amateur field sport for sighthounds grew from the 1920s onward in the United States and Europe, and today it is organized by the ASFA and NOFCA in North America and by national coursing clubs affiliated with the AKC and kennel clubs across Europe, with no live quarry involved at any point (Wikipedia, n.d.-a).
-
 ## Sources
 
 - American Kennel Club. (n.d.). *Lure coursing — CAT, Fast CAT, 100-point scoring, 12-month minimum age, all-breed eligibility*. Retrieved November 22, 2026, from https://www.akc.org/sports/lure-coursing/

@@ -19,7 +19,6 @@ Riot launched LoR in open beta in January 2020 as the card-game companion to Lea
 ![Legends of Runeterra card (English dissection art)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Legends_of_Runeterra_card_disection_en.png?width=420)
 
 *Figure: White Demon. (2024-09-07). Legends of Runeterra card (English dissection art) [Illustration]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Legends_of_Runeterra_card_disection_en.png*
-
 ## Sources
 
 - Liquipedia. (n.d.) *Legends of Runeterra — competitive scene and tournaments*. Retrieved November 27, 2026, from https://liquipedia.net/runeterra

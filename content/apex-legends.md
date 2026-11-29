@@ -19,7 +19,6 @@ Apex Legends launched in February 2019 and won Best Multiplayer Game at The Game
 ![Apex Legends Global Series (ALGS) logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Apex_Legends_Global_Series_%28ALGS%29.png?width=640)
 
 *Figure: Respawn Entertainment. (2019-12-17). Apex Legends Global Series (ALGS) logo [Illustration]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Apex_Legends_Global_Series_(ALGS).png*
-
 ## Sources
 
 - Electronic Arts / Respawn. (n.d.) *ALGS — match-point format, regions, 2026 championship Sapporo*. Retrieved November 27, 2026, from https://www.ea.com/games/apex-legends/apex-legends/esports

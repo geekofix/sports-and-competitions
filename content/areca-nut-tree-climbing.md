@@ -15,7 +15,6 @@ In a typical race, several climbers start at the base of a palm — bare or grea
 ## History
 
 Climbing areca palms is part of the harvest tradition of South and Southeast Asia — the areca nut has been chewed with betel leaf (*taamboola*) since pre-Vedic times and is central to Hindu rites. Competitive climbing at festivals in Karnataka and Kerala dates back generations, Indonesia's *panjat pinang* is held every August 17, and modern arborist competition is organized by the ISA through the ITCC. A notable modern innovation is the "areca bike"/tree scooter invented by Karnataka farmer Ganapathi Bhat, which climbs a palm in about 30 seconds (ISA, n.d.; FAO, n.d.).
-
 ## Sources
 
 - Food and Agriculture Organization of the United Nations. (n.d.). *FAOSTAT — areca nut production*. Retrieved November 21, 2026, from https://www.fao.org/faostat/

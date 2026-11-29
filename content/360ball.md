@@ -18,13 +18,11 @@ Women and men play 360ball in mixed and single-sex teams alike, and women's nati
 ## History
 
 360ball was invented in South Africa by the brothers Mark and John Collins: an early version dates back to 1990, and the brothers recreated and refined the game in 2010 in Knysna on the Garden Route (Knysna-Plett Herald, 2017). In 2011 the sport won the ISPO Brand New award at the ISPO trade fair in Munich, billed as the first genuinely new ball sport in decades (ISPO, 2011). Since then Magnetic South has promoted 360ball internationally, with leagues forming in South Africa, Spain, France and Germany (Nautilus, n.d.).
-
-
 ## Sources
 
 - 360ball. (n.d.). *Official website — rules, equipment and courts*. Retrieved November 21, 2026, from https://www.360ball.com/
-- ISPO. (2011). *ISPO Brand New Award — 360ball*. https://www.ispo.com/
-- Knysna-Plett Herald. (2017). *A whole new ball game*. https://www.knysnaplettherald.com/Sport/Article/Other/a-whole-new-ball-game-20170710
+- ISPO. (2011). *ISPO Brand New Award — 360ball*. Retrieved November 29, 2026, from https://www.ispo.com/
+- Knysna-Plett Herald. (2017). *A whole new ball game*. Retrieved November 29, 2026, from https://www.knysnaplettherald.com/Sport/Article/Other/a-whole-new-ball-game-20170710
 - Nautilus. (n.d.). *Four ball games you've never heard of*. Retrieved November 21, 2026, from https://nautil.us/four-ball-games-youve-never-heard-of-236075
 - Wikipedia. (n.d.). *360ball*. Retrieved November 21, 2026, from https://en.wikipedia.org/wiki/360ball
 

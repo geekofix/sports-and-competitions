@@ -13,7 +13,6 @@ The court is one-quarter the size of a tennis court: the platform deck measures 
 ## History
 
 Cogswell and Blanchard built the first court in the fall of 1928 on the steep, rocky slope of the Cogswell property on Old Army Road in Scarsdale, where the terrain dictated an elevated platform (Platform Tennis Museum and Hall of Fame, n.d.). After experimenting with deck tennis, badminton and volleyball, they adopted paddle tennis equipment, added fences to keep balls from rolling down the hill, and — crucially — decided that balls bouncing off the fences were in play. The group of friends who shaped the rules, calling themselves the Old Army Athletes, settled the final court dimensions by 1932, and the first national championship was held at the Fox Meadow Tennis Club in 1935 (Britannica, n.d.). The American Platform Tennis Association, founded by Jack Ten Eyck in the 1930s, grew the sport across the commuter suburbs of New York; today the APTA runs national championships and leagues, and the sport is also played in colder regions of Canada and Europe (American Platform Tennis Association, n.d.). The Platform Tennis Museum and Hall of Fame in Milton, Massachusetts preserves the sport's history (Platform Tennis Museum and Hall of Fame, n.d.).
-
 ## Sources
 
 - American Platform Tennis Association. (n.d.). *What is platform tennis — rules and national championships*. Retrieved November 22, 2026, from https://www.platformtennis.org/

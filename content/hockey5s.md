@@ -11,7 +11,6 @@ Under the FIH Rules of Hockey5s (current edition effective 1 May 2024; the Rules
 ## History
 
 The FIH developed Hockey5s in the late 2010s as a fast, skilful and adaptable short format designed to grow hockey's global reach, and it was first played at the Youth Olympic Games in Nanjing 2014 and Buenos Aires 2018, replacing the 11-a-side tournament there (Wikipedia, n.d.-a). The first senior FIH Hockey5s competition followed in Lausanne in 2022, the first FIH Hockey5s World Cup was held in Muscat in January 2024 (men's and women's titles both for the Netherlands), and after Hockey5s was classed as a non-medal engagement sport at the 2026 Youth Olympics in Dakar, the FIH announced in September 2026 the first FIH Youth Hockey5s World Cup in Cairo in December 2026 (Wikipedia, n.d.-b; FIH, n.d.-b).
-
 ## Sources
 
 - International Hockey Federation. (n.d.-a). *Rules of Hockey5s (effective 1 May 2024) and Rules of Hockey 2027 (effective 1 November 2026)*. Retrieved November 22, 2026, from https://www.fih.hockey/about-fih/official-documents/rules-of-hockey

@@ -15,7 +15,6 @@ Each discipline is a timed run, and faults add penalty seconds to the clock (STI
 ## History
 
 Competitive wood chopping and sawing grew directly out of logging culture in North America, Scandinavia and the Alpine countries, where workers competed informally at county fairs and logging camps from the 19th century onward (Wikipedia, n.d.-a). The Lumberjack World Championship was founded in Hayward, Wisconsin, in 1960 and became the longest-running event of its kind (Wikipedia, n.d.-a). The STIHL TIMBERSPORTS Series was founded in 1985 by the German chainsaw manufacturer STIHL and professionalized the sport with standardized disciplines, safety standards and a world tour (STIHL TIMBERSPORTS, n.d.-b). New Zealand's Jason Wynyard dominated the 2000s and early 2010s with four consecutive world titles (2008–2011), and American Nate Hodges set world records in Stock Saw and Hot Saw en route to the 2025 US title; on the women's side, three-time US champion Martha King has been a leading figure, culminating in Andrea Hand's first women's world title in Budapest in June 2026 (STIHL TIMBERSPORTS, n.d.-c; Wikipedia, n.d.-b).
-
 ## Sources
 
 - STIHL TIMBERSPORTS. (n.d.-a). *STIHL TIMBERSPORTS Series — six disciplines, rules, safety standards*. Retrieved November 22, 2026, from https://www.stihl-timbersports.com/

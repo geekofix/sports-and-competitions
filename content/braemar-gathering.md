@@ -17,7 +17,6 @@ Gatherings at Braemar are traced to King Malcolm Canmore (Malcolm III) in the 11
 ![Braemar Highland Games in 1898 (John Mitchell)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Braemar_Highland_Games_-_John_Mitchell_-_ABDAG004878.jpg?width=420)
 
 *Figure: John Mitchell. (1898date QS:P571,+1898-00-00T00:00:00Z/9). Braemar Highland Games in 1898 (John Mitchell) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Braemar_Highland_Games_-_John_Mitchell_-_ABDAG004878.jpg*
-
 ## Sources
 - Braemar Gathering. (n.d.-a). About us — Braemar Royal Highland Society, Royal status 1866, BRHC 2002. Retrieved November 26, 2026, from https://www.braemargathering.org/about-us
 - Braemar Gathering. (n.d.-b). Early years — 1832 games results, Queen Victoria 1848. Retrieved November 26, 2026, from https://www.braemargathering.org/early-years

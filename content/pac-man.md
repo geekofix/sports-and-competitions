@@ -19,7 +19,6 @@ Created by Toru Iwatani at Namco and released in Japan in May 1980, Pac-Man beca
 ![Pac-Man arcade machine (Flickr)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pac_Man_machine_%2848073273896%29.jpg?width=640)
 
 *Figure: Matt Brown from London, England. (2019-06-05 18:35). Pac-Man arcade machine (Flickr) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Pac_Man_machine_(48073273896).jpg*
-
 ## Sources
 
 - Bandai Namco. (n.d.) *Pac-Man — arcade history, world championship series*. Retrieved November 27, 2026, from https://www.bandainamcoent.com/games/pac-man

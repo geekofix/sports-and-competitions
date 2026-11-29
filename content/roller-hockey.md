@@ -15,7 +15,6 @@ Rink hockey is played on a rectangular rink (standard about 40 × 20 m) with a h
 ## History
 
 The first recorded hard-ball roller hockey game was played in 1878 at the Denmark Rink in London, where skaters adapted polo on wheels and called it "roller polo"; the National Roller Polo League formed in Dayton, Ohio, in 1882 (Wikipedia, n.d.-b). The international federation was founded in 1924, the first World Championship followed in Stuttgart in 1936, and after World War II the event resumed in 1947 (Wikipedia, n.d.-a). Rink hockey was a demonstration sport at the 1992 Barcelona Olympics, won by Argentina (Wikipedia, n.d.-b). The 2007 World Championship in Montreux saw Argentina triumph again, and the 2022 World Cup was won by Argentina in both the men's and women's tournaments (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Rink Hockey World Championship — first 1936 Stuttgart, biennial odd years since 1989, women's World Cup since 1998, World Skate Games since 2017, Argentina 2022 men's and women's titles (six women's World Cups), 44 men's editions*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Rink_Hockey_World_Championship

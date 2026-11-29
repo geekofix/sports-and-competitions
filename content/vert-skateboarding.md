@@ -27,7 +27,6 @@ The next generation broke it: Tom Schaar landed the first 1080 on a mega ramp in
 ![Tony Hawk at the first skateboarding event in India, Mumbai, 2011 — after his seventh attempt at a 900](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tony_Hawk_-_Mumbai_-_2011_%286462377513_-_no_text%29.jpg?width=480)
 
 *Figure: K K. (2011, December 3). Tony Hawk at the first skateboarding event ever organized in India, Mumbai, 2011, after his seventh attempt at a 900 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Tony_Hawk_-_Mumbai_-_2011_(6462377513_-_no_text).jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Vert (skateboarding) — halfpipe dimensions, history (1970s pools, X Games since 1995), competition format*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Vert_(skateboarding)

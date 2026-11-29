@@ -21,7 +21,6 @@ Bokator's origins reach back to the Angkor period (9th–15th centuries), when b
 ![Bokator Cambodian Boxing 1930 — French record in front of Angkor Wat temple](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bokator_Cambodian_Boxing_1930.jpg?width=400)
 
 *Figure: Dethsovannculture. (2022, February 1). Bokator Cambodian Boxing 1930 record from France document in front of Angkor Wat temple [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Bokator_Cambodian_Boxing_1930.jpg*
-
 ## Sources
 
 - SEA Games Federation. (n.d.). *Bokator at the 32nd SEA Games Phnom Penh 2023 — competition format*. Retrieved November 21, 2026, from https://www.seagamesfederation.org/

@@ -15,7 +15,6 @@ Bridge descends from the English game of whist, which it replaced in the late 19
 ![La partie de bridge (The Bridge Game), a painting of a bridge party](https://commons.wikimedia.org/wiki/Special:Redirect/file/Vuillard_-_La_partie_de_bridge_%28The_Bridge_Game%29,_circa_1911.jpg?width=480)
 
 *Figure: Vuillard, É. (c. 1911). La partie de bridge (The Bridge Game) [Painting]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Vuillard_-_La_partie_de_bridge_(The_Bridge_Game),_circa_1911.jpg*
-
 ## Sources
 
 - European Bridge League. (n.d.). *European championships, laws and member federations*. Retrieved November 22, 2026, from https://www.ebfed.org/

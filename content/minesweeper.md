@@ -17,7 +17,6 @@ Written by Curt Johnson for Windows 2.0 (written in 1989, shipped with Windows i
 ![A DOS Minesweeper clone screen](https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Buzca_Minaz_-_DOS_Minesweeper_Clone_01.png?width=420)
 
 *Figure: Javier Perez Montes. (2023-02-16). A DOS Minesweeper clone screen [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:The_Buzca_Minaz_-_DOS_Minesweeper_Clone_01.png*
-
 ## Sources
 - Minesweeper.info.. (n.d.). World rankings. Retrieved November 26, 2026, from https://minesweeper.info
 - Wikipedia.. (n.d.-a). Minesweeper (video game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minesweeper_(video_game)

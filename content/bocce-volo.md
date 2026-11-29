@@ -15,7 +15,6 @@ Volo is played on an indoor court about 18–19 m long (lyonnaise alleys outdoor
 ## History
 
 Boule lyonnaise and volo developed in Lyon and northern Italy in the 19th century; lyonnaise became the dominant boules game in the Lyon region, with dedicated "boulodromes" and clubs, and volo is its indoor court version. The WPBF (founded in Monaco in 1985 as CMSB) has organized joint world championships of pétanque, raffa and volo since the 1980s, with the 2022 edition in Mersin gathering 52 teams from 37 countries; the 2026 Mediterranean Games in Taranto again staged all three disciplines together (WPBF, n.d.-a). Women's volo has a long club tradition in France and Italy, with women's national championships and a growing women's world championship presence (WPBF, n.d.-b).
-
 ## Sources
 
 - World Petanque and Bowls Federation. (n.d.-a). *Volo and lyonnaise at the XX Mediterranean Games Taranto 2026*. Retrieved November 21, 2026, from https://wpbf-fmbp.org/

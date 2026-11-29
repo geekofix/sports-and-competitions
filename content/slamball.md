@@ -16,8 +16,6 @@ Slamball is played 4-on-4 on a court roughly 96 by 64 feet, with four trampoline
 ## History
 
 Slamball was invented in 1999 by Mason Gordon, who, together with producer Mike Tollin, built the first court in a Los Angeles warehouse and tested the trampoline-and-board concept (Wikipedia, n.d.-a). The game debuted on television in 2002 on The National Network, where the LA Rumble won the inaugural championship, and moved to Spike TV in 2003, returning in 2008 on Versus, CBS and Cartoon Network with a tournament in China in 2012 (Wikipedia, n.d.-b). After a hiatus, the league was relaunched in August 2022 and played its 2023 season in Las Vegas on ESPN and ESPN+, with a second season in 2026 (Wikipedia, n.d.-b). Founder Mason Gordon and producer Mike Tollin remain the sport's defining figures, and the LA Rumble's 2002 title is its first championship banner (Wikipedia, n.d.-a).
-
-
 ## Sources
 
 - Slamball. (n.d.). *Slamball league — official rules, court dimensions, positions and 2026 season on ESPN*. Retrieved November 23, 2026, from https://slamball.com/

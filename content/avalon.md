@@ -4,7 +4,7 @@ The Resistance: Avalon (2012, Don Eskridge) is a social-deduction board game for
 
 ![A board-game fair tournament scene (Deskohraní 2009)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Deskohran%C3%AD_2009_0229.jpg?width=560)
 
-*Figure: Matěj Baťha. (2009-09-19). A board-game fair tournament scene (Deskohraní 2009) [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Deskohraní_2009_0229.jpg*
+*Figure: Matěj Baťha. (2009-09-19). A board-game fair tournament scene (Deskohraní 2009) [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Deskohran%C3%AD_2009_0229.jpg*
 
 ## Rules
 
@@ -17,7 +17,6 @@ Designed by Don Eskridge, published 2012 by Indie Boards & Cards/Hidden Agenda; 
 ![A strategy board game (Avalon Hill-style) box](https://commons.wikimedia.org/wiki/Special:Redirect/file/Business-game-management-AH.png?width=420)
 
 *Figure: Գայանե Պետրոսյաաան. (2023-09-17). A strategy board game (Avalon Hill-style) box [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Business-game-management-AH.png*
-
 ## Sources
 - Indie Boards & Cards.. (n.d.). Avalon rules. Retrieved November 26, 2026, from https://www.indieboardsandcards.com
 - Wikipedia.. (n.d.-a). The Resistance: Avalon. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance:_Avalon
@@ -25,7 +24,7 @@ Designed by Don Eskridge, published 2012 by Indie Boards & Cards/Hidden Agenda; 
 
 ### Figure Index
 
-- Matěj Baťha. (2009-09-19). *A board-game fair tournament scene (Deskohraní 2009)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Deskohraní_2009_0229.jpg (CC BY-SA 3.0)
+- Matěj Baťha. (2009-09-19). *A board-game fair tournament scene (Deskohraní 2009)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Deskohran%C3%AD_2009_0229.jpg (CC BY-SA 3.0)
 - Գայանե Պետրոսյաաան. (2023-09-17). *A strategy board game (Avalon Hill-style) box* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Business-game-management-AH.png (CC BY-SA 4.0)
 
 ## Important Links

@@ -21,7 +21,6 @@ A boccia match is played on a 12.5 m × 6 m court between two sides (individual,
 ## History
 
 Boccia originated in ancient Greece and Rome as a precision ball game and was revived as a sport for people with cerebral palsy in Scandinavia in the 1970s; it joined the Paralympic programme at Seoul 1988 as an open event and has been medal sport since Barcelona 1992 (World Boccia, n.d.-b). BISFed (the International Sports Federation for Persons with a Disability) governed it until World Boccia was founded on January 1, 2013. Britain's David Smith became the most decorated British boccia player with three Paralympic golds; women's boccia grew rapidly from the 2000s, and Paris 2024 marked the first Games with women's individual gold in multiple classes, including Kang Sun-hee (BC2) and Aurélien Aubert (BC4) for France (World Boccia, n.d.-b).
-
 ## Sources
 
 - World Boccia. (n.d.-a). *Official rules of the game — court, balls, ends and classifications BC1–BC4*. Retrieved November 21, 2026, from https://www.worldboccia.com/

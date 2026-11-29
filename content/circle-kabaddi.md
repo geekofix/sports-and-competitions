@@ -19,7 +19,6 @@ Circle-style kabaddi developed from the traditional rural kabaddi of the Punjab,
 ![Circle-style kabaddi match on an earthen circular pitch](https://commons.wikimedia.org/wiki/Special:Redirect/file/KAbaddi.jpg?width=420)
 
 *Figure: Happyim. (2016-02-21). Circle-style kabaddi match on an earthen circular pitch [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:KAbaddi.jpg*
-
 ## Sources
 
 - Akharpedia. (n.d.). Punjabi circle style kabaddi — mother sport of Punjab, rules, world cup and global diaspora. Retrieved November 26, 2026, from https://akharpedia.com/en/article/kabaddi-circle-style

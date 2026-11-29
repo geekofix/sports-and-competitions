@@ -15,7 +15,6 @@ The original rules of knattleikr are lost; the sagas record that teams had capta
 ## History
 
 Ball games of the knattleikr kind are recorded across the North Atlantic — Swedish *väderboll* and *isboll*, English medieval football, hockey — and the Icelandic sagas describe knattleikr from the 9th century onward as a spectacular, full-contact game on the ice (Wikipedia, n.d.-a). The best-known saga episode is in Grettis saga chapter 15, where Grettir Ásmundarson's ball-strike breaks Auðun's nose during a match on the ice of Lake Miðfjarðarvatn (Wikipedia, n.d.-a). After centuries of decline, the game was revived by Norse reenactors — the Hurstwic group among them — and by American college students: the first annual New England intercollegiate competition was held at Clark University in April 2007 between Clark and Brandeis (Hurstwic, n.d.; Wikipedia, n.d.-b). The 2022 film *The Northman* depicted a game of knattleikr, bringing the Viking ball game to a wide audience (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Hurstwic. (n.d.). *Knattleikr — the Viking ball game*. Retrieved November 22, 2026, from https://www.hurstwic.com/history/articles/daily_living/text/knattleikr.htm

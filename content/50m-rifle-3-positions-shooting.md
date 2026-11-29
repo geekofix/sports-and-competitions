@@ -25,7 +25,6 @@ Under the ISSF rules, shooters use a .22 Long Rifle (5.6 mm) rimfire rifle at 50
 ## History
 
 The event has been an Olympic staple since Rome 1960. Wu Xiaoxuan of China won the first Olympic gold medal ever for her country in this event at Los Angeles 1984 — one of the most celebrated achievements in Chinese sport. Other Olympic champions include Matt Emmons of the USA (Athens 2004), Sergei Martynov of Belarus (London 2012) and Niccolò Campriani of Italy (Rio 2016), while the women's event, added for Sydney 2000, has been won by athletes such as Du Li of China and Barbara Lechner of Germany (Olympics.com, n.d.). The ISSF World Championships, first held in 1897, have included rifle three positions for over a century, and the 2026 edition in Doha, Qatar, is the 55th (ISSF, n.d.-c).
-
 ## Sources
 
 - International Shooting Sport Federation. (n.d.-a). *International Shooting Sport Federation*. Retrieved November 21, 2026, from https://www.issf-sports.org/

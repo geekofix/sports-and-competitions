@@ -16,8 +16,7 @@ Stratego derives from 19th-century French battle games; published around 1900 in
 
 ![A Stratego game in progress (marshal and spy)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hran%C3%AD_hry_Mar%C5%A1%C3%A1l_a_%C5%A1pion.jpg?width=420)
 
-*Figure: JAn Dudík. (2024-03-23). A Stratego game in progress (marshal and spy) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hraní_hry_Maršál_a_špion.jpg*
-
+*Figure: JAn Dudík. (2024-03-23). A Stratego game in progress (marshal and spy) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hran%C3%AD_hry_Mar%C5%A1%C3%A1l_a_%C5%A1pion.jpg*
 ## Sources
 - Wikipedia.. (n.d.-a). Stratego. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Stratego
 - Wikipedia.. (n.d.-b). Stratego. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Stratego
@@ -26,7 +25,7 @@ Stratego derives from 19th-century French battle games; published around 1900 in
 ### Figure Index
 
 - Catlemur. (2024-06-28). *Various Stratego sets at the 2024 Patras Battles tournament* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Various_Stratego_Sets_Patras_Battles_2024.jpg (CC BY-SA 4.0)
-- JAn Dudík. (2024-03-23). *A Stratego game in progress (marshal and spy)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Hraní_hry_Maršál_a_špion.jpg (CC BY-SA 4.0)
+- JAn Dudík. (2024-03-23). *A Stratego game in progress (marshal and spy)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Hran%C3%AD_hry_Mar%C5%A1%C3%A1l_a_%C5%A1pion.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

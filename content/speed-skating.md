@@ -15,7 +15,6 @@ On a standard 400 m oval with two lanes, skaters race in pairs — one per lane 
 ## History
 
 Organised speed skating matured in the Netherlands in the nineteenth century, and the International Skating Union was founded on 15 July 1892 in Scheveningen; the first European and World Allround Championships for men followed in 1893, women's world championships began in 1936, and the sport debuted at the Chamonix 1924 Winter Olympics for men and at Squaw Valley 1960 for women (Wikipedia, n.d.-b). Retired icons of the sport include the Netherlands' Ard Schenk (three gold medals at Innsbruck 1972), America's Eric Heiden (a record five golds at Lake Placid 1980), Norway's Johann Olav Koss (three golds at Lillehammer 1994), Germany's Gunda Niemann-Stirnemann, America's Bonnie Blair (five Olympic golds between 1988 and 1994), East Germany's Karin Enke and America's Dan Jansen, who won the 1000 m at Lillehammer 1994 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - ISU. (n.d.-a). *International Skating Union — founded 1892 Scheveningen, World Championships, Olympic programme since Chamonix 1924, World Cup 2025–26 stops Salt Lake City, Calgary, Heerenveen, Hamar, Inzell*. Retrieved November 23, 2026, from https://www.isu.org/

@@ -15,7 +15,6 @@ In 5-man Xball, each team fields exactly five players; points are scored by reac
 ## History
 
 Five-a-side paintball became the standard tournament format during the speedball era of the late 1980s and with the inflatable-bunker fields introduced by Brass Eagle in 1996; the PSP ran 5-man divisions from the early 2000s to 2014, and the revived NXL made 5v5 Xball a core divisional format from 2015, alongside the 5v5 classic ICPL (Wikipedia, n.d.-b). Paintball itself was invented in 1981 by Charles Gaines, Bob Guice and Bill Cross of the Nelson Paint Company, with the first game played on 27 June 1981 on Long Island, New York (Wikipedia, n.d.-a).
-
 ## Sources
 
 - NXL. (n.d.-a). *5v5 Xball — field 150 × 120 ft, 12–15 minute games, buzzer scoring, 10.2 BPS cap, ICPL 5v5 classic variant on woods and hyperball fields*. Retrieved November 23, 2026, from https://www.nxlpaintball.com/

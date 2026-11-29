@@ -15,7 +15,6 @@ A strongman contest consists of five to eight events, typically including the at
 ## History
 
 Strongman's roots are the 19th-century strongmen of circus and fairground — Louis Cyr, Eugen Sandow and the Apollon — whose feats of strength became professional entertainment; the modern contest format was created in 1977 when the US broadcaster TWI/IMG staged the first World's Strongest Man at Universal Studios in California, won by Bruce Wilhelm (Wikipedia, n.d.-b). Icons of the sport include Bill Kazmaier (1980–1982), Geoff Capes, Iceland's Jón Páll Sigmarsson (four titles 1984, 1986, 1988, 1990; died 1993), Magnús Ver Magnússon (four titles), Mariusz Pudzianowski — a record five titles (2002, 2003, 2005, 2007, 2008) — Žydrūnas Savickas and Brian Shaw (four each), Eddie Hall (2017, famous for the 500 kg deadlift), Hafþór Júlíus Björnsson (2018), Martins Licis (2019), Oleksandr Novikov (2020) and the Stoltman brothers, with Tom Stoltman winning in 2021, 2022 and 2024 (Wikipedia, n.d.-b). The IFSA was founded in 1995 and ran a split world championship in the 2000s before the scenes consolidated again (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Giants Live. (n.d.). *World's Strongest Man — events (atlas stones, yoke, farmer's walk, log/circus dumbbell press, vehicle pull, deadlift), placing points, open/under-105/under-90 classes; World's Strongest Woman with scaled loads; 2026 final Myrtle Beach won by Mitchell Hooper*. Retrieved November 23, 2026, from https://www.giants-live.com/

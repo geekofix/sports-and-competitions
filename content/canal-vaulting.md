@@ -19,7 +19,6 @@ In competition, each jumper gets a set number of attempts (usually three) on a m
 ## History
 
 Frisian farmers used poles to cross the countless drainage ditches of the lowlands, and the practical custom evolved into a sport; the first official match is recorded in 1771, though the sport was not properly structured until 1957, and it took its modern competitive form in the 1950s and 1960s according to fierljeppen historian Wim Roskam. The Polsstokbond Holland was founded in the 20th century to organize the sport, which today is contested in six leagues and numerous clubs, with the NFM as the national showpiece (Wikipedia, n.d.). The sport spread with Frisian emigrants and is now practiced in the Netherlands (especially Friesland and Utrecht, home of record holders Jaco de Groot and Theo van Kooten), and at lower levels wherever visitors tried it — Americans first encountered it as "ditch vaulting" on *The Amazing Race* (Wikipedia, n.d.).
-
 ## Sources
 
 - Polsstokbond Holland. (n.d.). *Polsstokbond Holland — NK 2026 Vlist, kalender, uitslagen, klassement en records*. Retrieved November 22, 2026, from https://pbholland.com/

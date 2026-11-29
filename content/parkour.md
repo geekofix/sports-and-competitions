@@ -19,7 +19,6 @@ Parkour was developed in the early 1990s in Lisses, near Paris, by David Belle a
 ![David Belle, founder of parkour, at the New Yorker Festival](https://commons.wikimedia.org/wiki/Special:Redirect/file/David_Belle_NewYorker.jpg?width=400)
 
 *Figure: Castillo, E. (2007, October 7). David Belle answering questions from fans at The New Yorker Festival, Brick Mansion [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:David_Belle_NewYorker.jpg*
-
 ## Sources
 
 - International Gymnastics Federation. (n.d.). *Parkour — speedrun and freestyle, World Cup and World Championships since 2018*. Retrieved November 22, 2026, from https://www.gymnastics.sport/

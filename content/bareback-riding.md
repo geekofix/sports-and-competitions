@@ -13,7 +13,6 @@ Under PRCA rule R9.2.1 the rider must “mark out” the horse: the spurs must b
 ## History
 
 Bareback riding evolved from the working practice of riding broncs with one hand on a rigging; it became a standard rodeo event in the early 20th century under the Rodeo Cowboys Association (Wikipedia, n.d.).
-
 ## Sources
 
 - PRCA. (n.d.). *PRCA Rule Book 2026 — bareback riding rules*. Retrieved November 28, 2026, from https://www.prorodeo.org/

@@ -25,7 +25,6 @@ Under the FIS International Competition Rules, each athlete gets one timed run i
 ## History
 
 Downhill has been on the Olympic program since Chamonix 1924 and on the FIS Alpine World Ski Championships program since the first championships in 1931. The Stelvio course at Bormio — venue of the men's Olympic downhill at Milano-Cortina 2026 — hosted World Championships in 1985 and 2005. Legendary downhillers include Austria's Franz Klammer, Olympic champion at Innsbruck 1976, and Hermann Maier; on the women's side, the United States' Lindsey Vonn, with 82 World Cup victories, is the most successful downhiller of all time, and Mikaela Shiffrin has added Olympic and World Cup titles in the speed disciplines (FIS, n.d.-a; Olympics.com, n.d.).
-
 ## Sources
 
 - International Ski and Snowboard Federation. (n.d.-a). *Alpine skiing — World Cup and results*. Retrieved November 21, 2026, from https://www.fis-ski.com/

@@ -13,7 +13,6 @@ Manchu chess (Qing dynasty chess) is the variant of xiangqi played by the Manchu
 ## History
 
 Manchu chess was played in the Qing imperial court and banner garrisons from the 17th–19th centuries; it is documented in Qing-era manuals and distinct from standard xiangqi (Wikipedia, n.d.-a).
-
 ## Sources
 - Wikipedia.. (n.d.-a). Manchu chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Manchu_chess
 - Wikipedia.. (n.d.-b). Manchu_chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Manchu_chess

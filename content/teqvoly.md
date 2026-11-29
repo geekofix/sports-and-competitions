@@ -15,7 +15,6 @@ Teqvoly was invented in Hungary shortly after teqball (2014) as a volleyball-sty
 ![Teqvoly match at Hart bei Graz](https://commons.wikimedia.org/wiki/Special:Redirect/file/Spielsituation_1294.jpg?width=480)
 
 *Figure: Michibachler. (2020, January 19). Spielsituation 1294 — teqvoly match photographed in Hart bei Graz, January 2020 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Spielsituation_1294.jpg*
-
 ## Sources
 
 - FITEQ. (n.d.). *FITEQ — International Teqball Federation, founded 28 March 2017 Budapest; oversees teqball and teqvoly; 124+ member federations*. Retrieved November 23, 2026, from https://www.fiteq.org/

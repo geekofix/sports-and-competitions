@@ -25,7 +25,6 @@ A game lasts one period of 10 minutes or ends when a team reaches 21 points (ove
 3x3 basketball grew out of streetball and was formally launched by FIBA in 2010, with the first FIBA 3x3 World Cup in Athens in 2012 and annual editions since; the IOC added it to the Olympic programme on 9 June 2017, and it debuted at Tokyo 2020 (Wikipedia, n.d.-a).
 
 Beach basketball as such developed in coastal communities — the Philippines' beach courts are among the most photographed — and FIBA organises beach basketball world-level events within the 3x3 family, while independent bodies such as FIMBA run beach-specific circuits; the 2026 FIBA 3x3 World Cup in Warsaw marked the 10th edition and fed the LA28 qualification race (Wikipedia, n.d.-d; International Basketball Federation, n.d.-b; Olympics.com, 2026).
-
 ## Sources
 
 - International Basketball Federation. (n.d.-a). *FIBA 3x3 — Official 3x3 Basketball Rules, edition valid from 1 January 2026 (approved 4 December 2025), and rules overview*. Retrieved November 25, 2026, from https://fiba3x3.com/en/rules.html

@@ -15,7 +15,6 @@ APL-sanctioned league and tournament play (2026–27 rulebook) uses a table of a
 ## History
 
 Popdarts was invented in the United States by PD Games LLC as an indoor- and family-friendly alternative to pointed darts — the double-sided suction cups make it safe for players, pets and walls — and the brand's Rookie, Pro and Board editions spread through viral TikTok demonstrations; brothers Josh and Jason Carman, who developed the game, quit their jobs in finance to pursue it full time after a TikTok went viral with more than 20 million views (Popdarts, n.d.). The American Popdarts League was then established as the official governing body under license from PD Games LLC: its 2025 Mini Season was the first season, the first full season ran from 30 September 2025 to 29 September 2026, and the 2026–27 Full Season runs from 29 August 2026 to 31 July 2027 with rankings scored through the Scoreholio app (American Popdarts League, n.d.). The national championships aired on ESPN — the 2025 edition on 1 August 2025 with a $6,000 grand prize and the 2026 edition live on ESPN2 at ESPN Wide World of Sports in Orlando on 7 August 2026 with $25,000 on the line (American Popdarts League, n.d.). The game's growth is driven by bar, garage and game-room league culture, where short rounds and the Instant Win mechanic suit casual play (Popdarts, n.d.).
-
 ## Sources
 
 - American Popdarts League. (n.d.). *About, official rules & regulations 2026–27 season, leaderboards & rankings, events, national championship*. Retrieved November 27, 2026, from https://iplayapl.com/

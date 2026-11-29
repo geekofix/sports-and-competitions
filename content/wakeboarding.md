@@ -15,7 +15,6 @@ Competition splits into boat and cable wakeboarding; boat events are judged on a
 ## History
 
 The sport grew from mono water skiing in 1950s America and from surfboards towed behind boats (documented from the 1960s); in 1985 Tony Finn of San Diego began mass-producing the "Skurfer", a surf–water-ski hybrid, and the first Skurfer Skiboard World Championship was held in 1990 on the Wailua River in Hawaii, won by Eric Perez and televised on ESPN (Wikipedia, n.d.). In 1989–1990 Jimmy Redmon founded the World Wakeboard Association in Winter Park, Florida, and in 1991 Herb O'Brien's HO Sports introduced the Hyperlite, the first compression-molded neutral-buoyancy board, which made deep-water starts easy; the name "wakeboarding" replaced "skiboarding" in the early 1990s (Wikipedia, n.d.). The sport reached the X Games and exploded in the 1990s; cable wake parks boomed from the late 1990s onward, making the sport accessible far from the coast, and the IWWF — the IOC-recognized federation since 1946 — took wakeboard under its umbrella with world championships for boat and cable disciplines (International Waterski and Wakeboard Federation, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - International Waterski and Wakeboard Federation. (n.d.). *IWWF — founded in Geneva 1946, 91 affiliated member federations, IOC-recognized governing body for all towed water sports; disciplines include wakeboard and cable wakeboard; World Championships, World Cup, World Games; competition divisions by age and gender*. Retrieved November 23, 2026, from https://www.iwwfed.com/

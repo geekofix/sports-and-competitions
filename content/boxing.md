@@ -33,7 +33,6 @@ Among the icons of the sport are Joe Louis (1914–1981), whose 25 consecutive h
 ![Joe Louis photographed by Carl Van Vechten, 1941](https://commons.wikimedia.org/wiki/Special:Redirect/file/Joe_Louis_by_van_Vechten.jpg?width=420)
 
 *Figure: Van Vechten, C. (1941, September 15). Joe Louis [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Joe_Louis_by_van_Vechten.jpg*
-
 ## Sources
 
 - Encyclopaedia Britannica. (n.d.). *Boxing*. Retrieved November 21, 2026, from https://www.britannica.com/sports/boxing

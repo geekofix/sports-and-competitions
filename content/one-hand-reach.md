@@ -1,6 +1,6 @@
 ## Basic Information
 
-One-hand reach is an Arctic hanging strength event: the athlete hangs from a bar or frame with one fully extended arm and holds for as long as possible; longest time wins (AWG, n.d.). Contested at the Arctic Winter Games in men's and women's divisions. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
+One-hand reach is an Arctic hanging strength event: the athlete hangs from a bar or frame with one fully extended arm and holds for as long as possible; longest time wins (Arctic Winter Games [AWG], n.d.). Contested at the Arctic Winter Games in men's and women's divisions. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
 
 ![WEIO 2008, Fairbanks — Arctic sports and cultural events](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dance_at_2008_WEIO.jpg?width=480)
 
@@ -13,7 +13,6 @@ Gripping a bar or rope loop with one hand, the arm must stay fully extended; the
 ## History
 
 The one-hand reach tests grip and shoulder endurance, derived from climbing and hauling tasks; it has been an AWG Arctic sport since 1974 (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

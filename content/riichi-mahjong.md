@@ -15,7 +15,6 @@ Riichi mahjong uses 136 tiles: three suits (circles, bamboo, characters) numbere
 ## History
 
 Mahjong developed in 19th-century China during the Qing dynasty and reached Japan around 1924, where the riichi declaration and dora mechanics were popularized in the early 20th century; professional league play in Japan dates to the 1920s and the JPML organizes today's top professionals (Wikipedia, n.d.-a). The World Riichi Championship was founded in 2014 by the French brothers Quentin and Valérian Thomas through their company Tri Nitro Tiles: the first edition was held in Puteaux and won by Japan's Hiroshi Yamai, followed by Las Vegas 2017 (Masaharu Tomotake), Vienna 2022 (Keijun Nara) and Tokyo 2025 (Kotaro Uchikawa), with the 2028 edition announced for New York (Wikipedia, n.d.-b). In Europe, the EMA has run the European Riichi Championship since 2008, the inaugural event in Hannover, with the 2024 edition in Valencia, Spain, on 5–8 December 2024 won by China's Junjie Sun (Wikipedia, n.d.-b; EMA, n.d.).
-
 ## Sources
 
 - EMA. (n.d.). *European Mahjong Association — EMA Riichi Rulebook 2025 effective 1 January 2026; European Riichi Championship since 2008 Hannover; 2024 Valencia champion Junjie Sun and women's champions Grimberg and Veremenko*. Retrieved November 23, 2026, from https://mahjong-europe.org/

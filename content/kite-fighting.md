@@ -19,7 +19,6 @@ Kite fighting has centuries of history in South Asia — the Mughal-era traditio
 ![Kites at the Basant Panchami festival](https://commons.wikimedia.org/wiki/Special:Redirect/file/Basant_panchmi_kites_festival_l.jpg?width=560)
 
 *Figure: Kripa arts 555. (2026-01-08 15:27:44). Kites at the Basant Panchami festival [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Basant_panchmi_kites_festival_l.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.) *Kite fighting — patang bazi, Basant Lahore, manja line, Makar Sankranti, rules*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Kite_fighting

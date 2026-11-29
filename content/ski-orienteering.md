@@ -16,8 +16,6 @@ Ski orienteering follows the IOF Competition Rules for ski orienteering: competi
 ## History
 
 Ski orienteering grew out of Scandinavian military orienteering in the 1930s, with the first dedicated ski-orienteering competitions held in Sweden and Norway, and national championships became regular from the 1950s (Wikipedia, n.d.-a). The International Orienteering Federation, founded on 21 May 1961 in Copenhagen by ten national associations, brought the sport under one umbrella, and the first foot-orienteering World Championships followed in 1966 in Fiskars, Finland, where Norway's Åge Hadler won the men's title and Sweden's Ulla Lindkvist the first women's title (IOF, n.d.-a; Wikipedia, n.d.-a). Hadler went on to win five consecutive individual world titles from 1966 to 1974, and Lindkvist added the 1968 women's crown, making them the defining icons of the sport's first decade (Wikipedia, n.d.-a). The first World Ski Orienteering Championships were held in 1975, and since then the Nordic countries, Russia and Estonia have dominated the medal tables, a tradition that continued at Ramsau 2024 and at the 2026 championships (Wikipedia, n.d.-b).
-
-
 ## Sources
 
 - IOF. (n.d.-a). *Ski orienteering — competition rules, disciplines and the IOF founded 21 May 1961 in Copenhagen*. Retrieved November 23, 2026, from https://orienteering.sport/

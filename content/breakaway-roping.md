@@ -13,7 +13,6 @@ The calf gets a head start from the barrier; a clean catch around the neck with 
 ## History
 
 Breakaway roping evolved from calf roping as a faster, single-rider event and was formalized by the Women's Professional Rodeo Association (WPRA, founded 1948) before the PRCA adopted it in 2019 (Wikipedia, n.d.).
-
 ## Sources
 
 - PRCA. (n.d.). *PRCA Rule Book 2026 — breakaway roping rules*. Retrieved November 28, 2026, from https://www.prorodeo.org/

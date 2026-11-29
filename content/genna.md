@@ -13,7 +13,6 @@ Teams of about 10 per side play on a large unmarked field with two goal posts at
 ## History
 
 Genna is documented in Amhara manuscripts and 19th-century photographs as a Christmas-season sport; emperors Tewodros and Menelik II organised matches at court. The Hockey Museum in the UK documents genna as one of the oldest known hockey-like games (Hockey Museum, n.d.; allAfrica, 2017).
-
 ## Sources
 
 - allAfrica / The Ethiopian Herald. (2017). *Ethiopia: Gena — a cultural sport game*. Retrieved November 26, 2026, from https://allafrica.com/stories/201701090489.html

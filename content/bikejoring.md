@@ -19,7 +19,6 @@ Animal welfare is central to the rulebook: mandatory vet inspections, water stat
 ## History
 
 Bikejoring developed from sleddog and skijoring traditions as a snow-free training and racing variant, popularized in Europe and North America from the 1950s onward; it became a formal dryland discipline when the IFSS was founded in 1985 by the American International Sled Dog Racing Association and the European Sled Dog Racing Association, with headquarters in Brussels since 2013 (IFSS, n.d.-c). Dryland world championships have included bikejoring classes since the 1990s, and the 2023 IFSS Dryland World Championships in Olvega, Spain, drew record entries. The women's classes have grown steadily and are now standard at every major dryland championship, including the 2026 world event in Poland (IFSS, n.d.-b).
-
 ## Sources
 
 - International Federation of Sleddog Sports. (n.d.-a). *Dryland classes and rules (bikejoring, scooter, wheel rigs)*. Retrieved November 21, 2026, from https://sleddogsport.net/

@@ -19,7 +19,6 @@ Brawlhalla launched in 2017 (early access 2015) and surpassed 100 million player
 ![Brawlhalla logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Brawlhalla_Logo.png?width=320)
 
 *Figure: Blue Mammoth Games. (2017-10-17). Brawlhalla logo [Logo]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Brawlhalla_Logo.png*
-
 ## Sources
 
 - Blue Mammoth Games. (n.d.) *Brawlhalla — world championship at EVO, 100M players milestone*. Retrieved November 27, 2026, from https://www.brawlhalla.com/

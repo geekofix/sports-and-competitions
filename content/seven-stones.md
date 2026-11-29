@@ -17,7 +17,6 @@ The game is ancient — the Bhagavata Purana mentions Krishna playing it — and
 ![Children playing dabba kali (seven stones) in Kerala](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dabba_Kali2.jpg?width=420)
 
 *Figure: Aprabhala. (2011). Children playing dabba kali (seven stones) in Kerala [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Dabba_Kali2.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). Seven stones. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Seven_stones

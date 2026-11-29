@@ -25,7 +25,6 @@ Backhold wrestling is depicted on early medieval stone carvings, most famously o
 *Figure: Thousand Holds. (2021, May 23). Backhold wrestling on High Cross of Durrow (Co. Louth, Ireland) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Backhold_wrestling_on_High_Cross_of_Durrow.jpg*
 
 The modern competitive era began in the 20th century with the founding of the Scottish Wrestling Bond and, in 1985, the International Federation of Celtic Wrestling (FILC), which groups the backhold style with Cumberland, Cornish and Breton gouren wrestling. Famous Scottish backhold champions include the 19th-century strongman William Donald and modern Highland Games athletes who also competed in the professional wrestling world. On the women's side, the first women's backhold events at Scottish gatherings date to the late 20th century, and the FILC now lists women's competition among its aims (FILC, n.d.).
-
 ## Sources
 
 - International Federation of Celtic Wrestling. (n.d.). *FILC — rules and member federations*. Retrieved November 21, 2026, from https://www.filc-wrestling.com/

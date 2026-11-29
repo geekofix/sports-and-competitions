@@ -15,7 +15,6 @@ At the start of a game the 12 skittles stand upright in a tight formation 3.5 m 
 ## History
 
 Mölkky was created in 1996 by Lahden Paikka in Lahti, Finland, and sold nearly 200,000 sets in Finland alone within a few years (Wikipedia, n.d.). The Finnish Mölkky Championship was first held in 2001, and in 2004 FIMA (the Finnish International Mölkky Association, predecessor of the IMO) organized the first Mölkky World Championship together with the national championship (International Mölkky Organisation, n.d.-b). The International Mölkky Organisation was founded in 2016 in Le Rheu, France, as FIMA's successor, and the World Championship has since been held outside Finland for the first time (France 2016); more than 20 nations are now members (International Mölkky Organisation, n.d.-b; Wikipedia, n.d.). The game spread from Finland through Europe and to Australia, Japan and the United States, becoming a staple of summer gardens, parks and corporate events worldwide (Wikipedia, n.d.).
-
 ## Sources
 
 - International Mölkky Organisation. (n.d.-a). *Home — statutes, tournament rules and member associations*. Retrieved November 22, 2026, from https://www.international-molkky.org/

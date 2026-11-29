@@ -19,7 +19,6 @@ Competitive speed skiing began in the 1930s; after a fatal accident at an unsanc
 ![Skier at the start of a speed skiing course (Velocity Challenge world cup)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Velocity_Challenge_-_World_Cup_speed_skiing_-_the_start_%2815513430493%29.jpg?width=640)
 
 *Figure: Murray Foubister. (2011-03-04 12:16:25). Skier at the start of a speed skiing course (Velocity Challenge world cup) [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Velocity_Challenge_-_World_Cup_speed_skiing_-_the_start_(15513430493).jpg*
-
 ## Sources
 
 - FIS. (n.d.) *FIS speed skiing — S1–S7 classes, world cup, world records*. Retrieved November 27, 2026, from https://www.fis-ski.com/en/disciplines/speed-skiing

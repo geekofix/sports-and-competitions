@@ -19,7 +19,6 @@ Competitive depth freediving took off after Jacques Mayol and Enzo Maiorca broke
 ![CMAS World Cup podium at Camotes, Philippines](https://commons.wikimedia.org/wiki/Special:Redirect/file/Puchar_%C5%9Awiata_CMAS,_Wyspy_Camotes.jpg?width=640)
 
 *Figure: Benjamín Yávar. (2025-05-29). CMAS World Cup podium at Camotes, Philippines [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Puchar_%C5%9Awiata_CMAS,_Wyspy_Camotes.jpg*
-
 ## Sources
 
 - AIDA. (n.d.) *World records history — CWT / CWTB*. Retrieved November 27, 2026, from https://www.aidainternational.org/WorldRecords/History/ConstantWeightWithBifins

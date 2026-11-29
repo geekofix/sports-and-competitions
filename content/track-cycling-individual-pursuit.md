@@ -12,7 +12,7 @@ At the 2026 UCI Track Cycling World Championships in Shanghai, 14–18 October 2
 
 ## Rules
 
-Under UCI Regulations Part 3, the individual pursuit is 4 km for elite men and women (3 km for juniors), started from opposite gates; if a rider catches the opponent the race is over and the times decide, and electronic timing reads to 1/1000 s (UCI, n.d.-b). The team pursuit pits teams of four against the clock over 4 km with exchanges every half lap, the riders dropping off after each pull (UCI, n.d.-b; Wikipedia, n.d.-a).
+Under UCI Regulations Part 3, the individual pursuit is 4 km for elite men and women (3 km for juniors), started from opposite gates; if a rider catches the opponent the race is over and the times decide, and electronic timing reads to 1/1000 s (Union Cycliste Internationale [UCI], n.d.-b). The team pursuit pits teams of four against the clock over 4 km with exchanges every half lap, the riders dropping off after each pull (UCI, n.d.-b; Wikipedia, n.d.-a).
 
 Equipment follows the track rules — fixed-gear bike, no brakes, minimum 6.8 kg, aerodynamic bars and disc wheels permitted in the pursuit, mandatory helmet; men and women compete separately at the same distance, and the pursuit is also part of the omnium (UCI, n.d.-b; Wikipedia, n.d.-b).
 
@@ -25,7 +25,6 @@ On the women's side, Britain's Laura Kenny (née Trott) won five Olympic golds a
 ![Sir Bradley Wiggins' Olympic time-trial bike — he won Olympic pursuit gold in 2008 and set the hour record in 2015](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bradley_Wiggins%27_Olympic_Time_Trial_bike_-_geograph.org.uk_-_4802190.jpg?width=480)
 
 *Figure: Dave Thompson. (2016, January 23). Sir Bradley Wiggins' Olympic time-trial bike — he won Olympic pursuit gold in 2008 and set the hour record in 2015 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Bradley_Wiggins%27_Olympic_Time_Trial_bike_-_geograph.org.uk_-_4802190.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Track cycling results — Paris 2024 Olympic Games*. Retrieved November 25, 2026, from https://www.olympics.com/en/olympic-games/paris-2024/results/cycling-track

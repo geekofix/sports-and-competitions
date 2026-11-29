@@ -13,7 +13,6 @@ The FIFA Laws of the Game apply with communication adaptations: the referee's wh
 ## History
 
 Deaf football clubs and leagues developed in Europe in the early 20th century; the ICSD organizes the World Deaf Football Championships (men and women) alongside the Deaflympics football tournaments (ICSD, n.d.).
-
 ## Sources
 
 - ICSD. (n.d.). *Deaflympics — football*. Retrieved November 28, 2026, from https://www.deaflympics.com/

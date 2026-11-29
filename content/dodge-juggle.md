@@ -18,8 +18,6 @@ In the classic format, one thrower faces five jugglers, and each juggler gets a 
 ## History
 
 Dodge-juggle emerged from the juggling and skill-sports festival scene in the United States in the 2000s, combining the aiming challenge of dodgeball with the coordination challenge of juggling (Wikipedia, n.d.). It gained national exposure in 2006 when ESPN's The Ocho, the parody sports channel from the film Dodgeball, featured it among its invented sports with a televised-style rules explainer (ESPN, 2006). The sport is played regularly at SkillCon, the convention founded in 2014 by juggler and World Juggling Federation founder Jason Garfield (b. 1974), which hosts the Moxie Games alongside combat juggling, headis and other skill competitions — first in Las Vegas and, from December 2026, in Seattle (ESPN, 2019; Moxie Games, n.d.).
-
-
 ## Sources
 
 - ESPN. (2006). *The illustrated guide to The Ocho*. Retrieved November 22, 2026, from https://www.espn.com/espn/feature/story/_/id/24233734/the-illustrated-guide-to-the-ocho

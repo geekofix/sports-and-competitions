@@ -23,7 +23,6 @@ Competitive ballroom dancing began with the first unofficial world championship 
 ![Carroll Shaw and Marta Elder dancing the cha-cha-cha at the 1994 New Mexico Dance Fiesta](https://commons.wikimedia.org/wiki/Special:Redirect/file/Carroll_Shaw_%26_Marta_Elder,_1994_New_Mexico_Dance_Fiesta,_Cha_Cha.jpg?width=480)
 
 *Figure: Gridiron Steamroller. (2023, January 3). Carroll Shaw and Marta Elder dancing the cha-cha-cha at the 1994 New Mexico Dance Fiesta [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Carroll_Shaw_%26_Marta_Elder,_1994_New_Mexico_Dance_Fiesta,_Cha_Cha.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Breaking at the Olympic Games — debuted at Paris 2024*. Retrieved November 25, 2026, from https://www.olympics.com/en/sports/breaking/

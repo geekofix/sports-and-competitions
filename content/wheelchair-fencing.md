@@ -17,7 +17,6 @@ Both wheelchairs are clamped to two plates on a metal frame set on the 14 m pist
 ## History
 
 Wheelchair fencing grew out of the rehabilitation programme at Stoke Mandeville Hospital under Sir Ludwig Guttmann after the Second World War and appeared at the first Stoke Mandeville Games in 1948 (Wikipedia, n.d.). At the Rome 1960 Paralympics it was among the founding sports, offering men's sabre individual and team plus women's foil individual; Tokyo 1964 added the women's foil team and men's épée, and Seoul 1988 added women's épée, gradually building today's full programme (International Paralympic Committee, n.d.). Over the decades the medal table has been dominated by European nations — France, Italy, Hungary, Poland — and by China and Hong Kong in Asia; at the Athens 2004 Games Thailand's Saysunee Jana won épée category B gold, the first Paralympic gold ever won by a Thai female athlete (Wikipedia, n.d.).
-
 ## Sources
 
 - International Paralympic Committee. (n.d.). *Wheelchair fencing — at every Paralympic Games since Rome 1960; Rome 1960 men's sabre individual/team and women's foil individual; Tokyo 1964 women's foil team and men's épée; Seoul 1988 women's épée; Paris 2024: 16 events (8 men, 8 women), categories A and B; mixed team events planned for LA 2028*. Retrieved November 23, 2026, from https://www.paralympic.org/wheelchair-fencing

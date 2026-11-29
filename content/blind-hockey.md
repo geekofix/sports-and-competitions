@@ -19,7 +19,6 @@ Adaptive ice hockey for vision-impaired athletes developed in North America in t
 ![Children playing hockey (historical photograph)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Children_playing_hockey_%28I0002458%29.jpg?width=640)
 
 *Figure: Rowley Murphy. ((ca. 1908)). Children playing hockey (historical photograph) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Children_playing_hockey_(I0002458).jpg*
-
 ## Sources
 
 - U.S. Association of Blind Athletes. (n.d.) *Hockey — adaptive hockey program and IBIHF history*. Retrieved November 27, 2026, from https://www.usaba.org/clubs-sports/hockey/

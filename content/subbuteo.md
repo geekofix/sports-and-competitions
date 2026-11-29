@@ -17,7 +17,6 @@ Invented in England in the 1920s (London), boomed in the 1940s–50s with the Su
 ![Subbuteo equipment (2010)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Subbuteo_equipment.JPG?width=420)
 
 *Figure: Sportingn. (2010-09-04). Subbuteo equipment (2010) [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Subbuteo_equipment.JPG*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Subbuteo. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Subbuteo
 - Wikipedia.. (n.d.-b). Subbuteo. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Subbuteo

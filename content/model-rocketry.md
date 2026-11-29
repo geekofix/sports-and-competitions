@@ -19,7 +19,6 @@ Modern model rocketry began with G. Harry Stine’s founding of the NAR in 1957 
 ![Model rocket launch at a club field (Starwiz)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Model_rocket_launch_%28Starwiz%29.jpg?width=640)
 
 *Figure: Justin Lebar. (2006-07-09). Model rocket launch at a club field (Starwiz) [Photograph]. Wikimedia Commons. CC BY 2.5. https://commons.wikimedia.org/wiki/Model_rocket_launch_%28Starwiz%29.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *Aeromodelling and spacemodelling records (S classes)*. Retrieved November 27, 2026, from https://www.fai.org/page/ciam-records

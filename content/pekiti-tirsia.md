@@ -17,7 +17,6 @@ The Tortal family system dates to 1897 (centennial celebrated at Subic Bay, 25 O
 ![Pekiti-Tirsia system material, 2009](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pekititirsia.jpg?width=420)
 
 *Figure: Unknown author. (2009-10-15). Pekiti-Tirsia system material, 2009 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Pekititirsia.jpg*
-
 ## Sources
 - Wikipedia. (n.d.-a). Filipino martial arts. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Filipino_martial_arts
 - Wikipedia. (n.d.-b). Leo Gaje. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Leo_Gaje

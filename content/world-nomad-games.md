@@ -23,7 +23,6 @@ The Games were conceived by the Kyrgyz philanthropist and sports administrator A
 ![Athlete with his falcon at the World Nomad Games in Cholpon-Ata](https://commons.wikimedia.org/wiki/Special:Redirect/file/World_Nomad_Games_athlete_and_falcon_%2829917694421%29.jpg?width=420)
 
 *Figure: Save the Dream from Doha, Qatar. (2016-09-04). Athlete with his falcon at the World Nomad Games in Cholpon-Ata [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:World_Nomad_Games_athlete_and_falcon_(29917694421).jpg*
-
 ## Sources
 
 - The Diplomat. (2016). Daniiar Mukashev on the World Nomad Games. Retrieved November 26, 2026, from https://thediplomat.com/2016/05/daniiar-mukashev-on-the-world-nomad-games/

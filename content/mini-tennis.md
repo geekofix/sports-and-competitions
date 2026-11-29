@@ -15,7 +15,6 @@ Under the ITF Rules of Tennis 2026 (Appendices VII and VIII), mini tennis is org
 ## History
 
 The modern mini-tennis pathway began when the ITF launched its Play and Stay campaign in 2007 after research showed that children often quit tennis because the yellow ball and the full court were too difficult at the start (International Tennis Federation, n.d.-a). In the United States the USTA led the research into 10-and-under tennis and published its Tennis10s manual in 2010, making red-ball tennis for 8-and-unders the American standard (United States Tennis Association, n.d.). The ITF then codified the colored-ball pathway worldwide in the 2012 edition of the Rules of Tennis, and national associations — from the LTA in Britain to federations across Asia and the Americas — adopted the red, orange and green progression, so that today millions of girls and boys learn to serve, rally and score from their first lesson on a court sized to their bodies (Wikipedia, n.d.).
-
 ## Sources
 
 - International Tennis Federation. (n.d.-a). *ITF Tennis Play and Stay — the three-stage red, orange and green pathway for young players*. Retrieved November 22, 2026, from https://www.itftennis.com/en/growing-the-game/itf-tennis-play-and-stay/

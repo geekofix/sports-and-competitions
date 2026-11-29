@@ -17,7 +17,6 @@ Invented by Denis Blanchot in 2009 (published by Play Factory, Asmodée); sold 1
 ![The Dobble card game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dobble_jeu.jpg?width=420)
 
 *Figure: zizou man. (2010-10-22). The Dobble card game [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Dobble_jeu.jpg*
-
 ## Sources
 - Asmodée.. (n.d.). Dobble rules. Retrieved November 26, 2026, from https://www.asmodee.com
 - Wikipedia.. (n.d.-a). Dobble. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dobble

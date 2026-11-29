@@ -15,7 +15,6 @@ In the eating championship, each competitor sits at a table with bowls of porrid
 ## History
 
 The eating championship was founded in 1969 by Colin Milburn at a Highland gathering, with John Coyle's 23-bowl effort in ten minutes becoming the legendary benchmark — the result was even relayed to the Apollo 11 astronauts on the moon (BBC, n.d.). After decades of dormancy the eating contest was revived in Corby, Northamptonshire, with a children's heat added, while the separate porridge *making* world championship began at Carrbridge, Scotland, in 1994 and has been held annually since, awarding the coveted Golden Spurtle (Wikipedia, n.d.). The two events — eating versus making — are often confused, but both are now fixtures of the British competitive-eating calendar (Northamptonshire Telegraph, n.d.).
-
 ## Sources
 
 - BBC. (n.d.). *News — the 1969 World Porridge Eating Championship won by John Coyle with 23 bowls in ten minutes, and the Apollo 11 radio link-up*. Retrieved November 23, 2026, from https://www.bbc.co.uk/news

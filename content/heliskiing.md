@@ -16,10 +16,9 @@ Competitive freeride rules (FWT): each rider gets one run on the chosen face (tw
 
 Heliskiing began commercially in 1965 in the Bugaboos, British Columbia (Canada Mountain Holidays, CMH), and in the Alps from the 1970s; the first freeride competitions date to the late 1990s and evolved into today's Freeride World Tour, founded in 2008 as the Swatch Freeride World Tour and held across venues in North America, Europe, Japan and New Zealand, with separate men's and women's tours (Wikipedia, n.d.).
 
-![Heliskiing group at Švýcarsko (Czech Republic)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Heliski_Švédsko_2.jpg?width=640)
+![Heliskiing group at Švýcarsko (Czech Republic)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Heliski_%C5%A0v%C3%A9dsko_2.jpg%3Fwidth=640)
 
-*Figure: Josef Simunek. (2017-04-14). Heliskiing group at Švýcarsko (Czech Republic) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Heliski_Švédsko_2.jpg*
-
+*Figure: Josef Simunek. (2017-04-14). Heliskiing group at Švýcarsko (Czech Republic) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Heliski_%C5%A0v%C3%A9dsko_2.jpg*
 ## Sources
 
 - FWT. (n.d.) *FWT — judging criteria, qualifier/final format, men's and women's categories*. Retrieved November 27, 2026, from https://www.freerideworldtour.com/
@@ -28,7 +27,7 @@ Heliskiing began commercially in 1965 in the Bugaboos, British Columbia (Canada 
 ### Figure Index
 
 - The original uploader was Scarver at German Wikipedia. (21 August 2004 (original upload date)). *Heliskier dropping into powder terrain (heliboarding/heliskiing run)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Wikipedia_heliskiihng_heliboarding.jpg (CC BY-SA 3.0)
-- Josef Simunek. (2017-04-14). *Heliskiing group at Švýcarsko (Czech Republic)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Heliski_Švédsko_2.jpg (CC BY-SA 4.0)
+- Josef Simunek. (2017-04-14). *Heliskiing group at Švýcarsko (Czech Republic)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Heliski_%C5%A0v%C3%A9dsko_2.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

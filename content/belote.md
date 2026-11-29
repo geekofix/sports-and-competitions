@@ -17,7 +17,6 @@ Belote was invented in France in 1921 commonly dated to 1921, possibly derived f
 ![Another belote example layout](https://commons.wikimedia.org/wiki/Special:Redirect/file/Belote-exemple9bis-9.jpg?width=420)
 
 *Figure: fhtrufhd. (2007). Another belote example layout [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Belote-exemple9bis-9.jpg*
-
 ## Sources
 - Pagat.com.. (n.d.). Belote. Retrieved November 26, 2026, from https://www.pagat.com/belote/
 - Wikipedia.. (n.d.-a). Belote. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Belote

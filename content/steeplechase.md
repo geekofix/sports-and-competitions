@@ -27,7 +27,6 @@ The steeplechase grew out of cross-country running with walls, ditches and water
 ![The men's 3000 m steeplechase final at the 2013 World Championships in Moscow](https://commons.wikimedia.org/wiki/Special:Redirect/file/2013_World_Championships_in_Athletics_%28August,_15%29_-_Men%27s_3000_metres_steeplechase_final.JPG?width=480)
 
 *Figure: JukoFF. (2013, August 15). The men's 3000 m steeplechase final at the 2013 World Championships in Moscow [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:2013_World_Championships_in_Athletics_%28August,_15%29_-_Men%27s_3000_metres_steeplechase_final.JPG*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

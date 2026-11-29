@@ -15,7 +15,6 @@ The scratch race is a mass-start race over a fixed distance — 15 km for elite 
 ## History
 
 The scratch race descends from the main "chase" races of the six-day meetings of the 1920s and 1930s, where the field raced a set distance and the first home won; it became a permanent fixture of the UCI Track World Championships and was an Olympic event from 1964 to 2008 before joining the omnium from London 2012 (Wikipedia, n.d.). Among its icons is Switzerland's Franco Marvulli, the 2004 Olympic scratch champion who retired in 2016, and on the women's side Britain's Laura Kenny, Olympic omnium champion three times running, whose 2012 omnium began with a scratch-race victory (Wikipedia, n.d.). At the 2025 World Championships in Santiago, Chile, Moritz Augenstein of Germany won the men's scratch ahead of Yanne Dorenbos and Iuri Leitão (Union Cycliste Internationale, n.d.).
-
 ## Sources
 
 - Union Cycliste Internationale. (n.d.). *UCI — scratch race rules: mass start over a set distance, first across the line wins; elite distances 15 km men / 10 km women (World Championships), 10 km / 7.5 km in the omnium; recognized mishap stops and restarts the race once, second mishap = DNF; lap counter and bell at the finish line; UCI rankings*. Retrieved November 23, 2026, from https://www.uci.org/discipline/track/5bBV0EMQvb3ZiTcXbKFLJz

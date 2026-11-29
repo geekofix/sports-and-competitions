@@ -29,7 +29,6 @@ Axe throwing as a sport grew out of lumberjack competitions in North America in 
 The World Axe Throwing League was founded in 2017 by commissioner Mario Zelaya and quickly expanded from a handful of venues to an international league with a televised world championship; the first World Axe Throwing Championship was held in 2018. The International Axe Throwing Federation codified its own target and distance rules and sanctions national championships, particularly in the United States. The sport gained mainstream exposure through ESPN broadcasts starting in 2018 and through the popularity of axe-throwing bars, and knife throwing was added as a sister discipline under the WKTL banner (WATL, n.d.-a).
 
 On the women's side, competitive axe throwing has been gender-integrated from the start of the modern leagues; top women throwers now regularly reach the semifinals of world championships, and WATL introduced a dedicated women's prize structure in its early seasons (WATL, n.d.-b).
-
 ## Sources
 
 - International Axe Throwing Federation. (n.d.). *IATF rules and regulations*. Retrieved November 21, 2026, from https://axethrowing.org/

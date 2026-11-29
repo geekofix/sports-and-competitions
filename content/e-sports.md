@@ -15,7 +15,6 @@ Esports competitions are run under the rules of each game's publisher and the to
 ## History
 
 Competitive gaming began with high-score contests — a Space Invaders tournament in 1980 is often cited as the first — and the Twin Galaxies scoreboard tracked records worldwide (Wikipedia, n.d.-a). The 1990s brought online play and organized PC-bang culture in South Korea, where the Korea e-Sports Association (KeSPA) was founded in 2000 around StarCraft; the World Cyber Games ran from 2000 to 2013 (Wikipedia, n.d.-a). The streaming era began with Twitch in 2011, and publishers built professional circuits: Riot Games, founded in 2006, launched League of Legends in 2009 and its World Championship in 2011, won by Fnatic (Wikipedia, n.d.-a). The IOC first discussed esports at the 2017 Olympic Summit, ran the Olympic Virtual Series in 2021, held the inaugural Olympic Esports Week in Singapore in 2023, and in July 2024 voted to create the Olympic Esports Games; the planned 2027 Riyadh edition under the 12-year Saudi partnership was abandoned in October 2025 (Wikipedia, n.d.-b). Icons include Korea's Lee "Faker" Sang-hyeok (born 17 May 1996 in Seoul), whose five world titles make him the most decorated player in League of Legends history, and Japan's Daigo "The Beast" Umehara (born 1981), the legendary Street Fighter player (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Esports World Cup Foundation. (n.d.). *Esports World Cup — Riyadh, prize pool and titles*. Retrieved November 22, 2026, from https://www.esportsworldcup.com/

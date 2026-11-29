@@ -16,12 +16,10 @@ In the World Gurning Championship at Egremont, each contestant puts their head t
 ## History
 
 Egremont Crab Fair was chartered by Henry III in 1267 and is one of England's oldest fairs; the gurning contest was described as an "ancient tradition" in the Cumberland Paquet of 1852 and has been a fixture of the fair since at least the 1500s, while the first official World Gurning Championships took place in the 20th century (Wikipedia, n.d.-a; BBC News, 2026). The origin story says the contest began as mockery of a village idiot, to whom a horse collar was thrown over the head as a joke — and who was then rewarded with pints of ale for his ugly face, inspiring the competition (Wikipedia, n.d.-b). Among the icons of the championship are Tommy Mattinson, who won the men's title a record 19 times (most recently in 2024), Anne Woods, who won the women's title a record 28 times before her death in 2015 (her record ratified by Guinness in 2010), and Peter Jackman, a four-time champion from 1998 whose "Bela Lugosi" gurn became famous after he had his teeth removed in 2000 to improve it (Guinness World Records, n.d.; Wikipedia, n.d.-b).
-
-
 ## Sources
 
-- BBC News. (2026). *Actor Will Mellor beaten in Cumbria world gurning championships*. https://www.bbc.com/news/articles/crjw5p03qqpvo
-- Cumbria Crack. (2026). *World Gurning Championships 2026: Ged Eccles takes crown*. https://cumbriacrack.com/2026/09/20/world-gurning-championships-2026-ged-eccles-takes-crown/
+- BBC News. (2026). *Actor Will Mellor beaten in Cumbria world gurning championships*. Retrieved November 29, 2026, from https://www.bbc.com/news/articles/crjw5p03qqpvo
+- Cumbria Crack. (2026). *World Gurning Championships 2026: Ged Eccles takes crown*. Retrieved November 29, 2026, from https://cumbriacrack.com/2026/09/20/world-gurning-championships-2026-ged-eccles-takes-crown/
 - Egremont Crab Fair. (n.d.). *World Gurning Championships — Egremont Crab Fair*. Retrieved November 22, 2026, from https://www.egremontcrabfair.com/
 - Guinness World Records. (n.d.). *Gurning — records and history*. Retrieved November 22, 2026, from https://www.guinnessworldrecords.com/
 - Wikipedia. (n.d.-a). *Egremont Crab Fair*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Egremont_Crab_Fair

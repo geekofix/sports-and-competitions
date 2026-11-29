@@ -23,7 +23,6 @@ Breaststroke was contested at the St. Louis 1904 Olympics over 440 yards and has
 ![Kosuke Kitajima of Japan, double Olympic breaststroke double champion (Athens 2004, Beijing 2008), pictured in 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kitajima.jpg?width=420)
 
 *Figure: Jmex60. (2008, August 14). Kosuke Kitajima of Japan, double Olympic breaststroke double champion (Athens 2004, Beijing 2008), pictured in 2008 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Kitajima.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Olympics — swimming programme, events and results since Athens 1896*. Retrieved November 25, 2026, from https://www.olympics.com/en/sports/swimming/

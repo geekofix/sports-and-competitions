@@ -6,7 +6,7 @@ On the women's side of the feeder ladder, the all-female F1 Academy — run as a
 
 ![Rafael Câmara at the 2026 FIA Formula 2 Austrian round](https://commons.wikimedia.org/wiki/Special:Redirect/file/FIA_F2_Austria_2026_Nr._1_C%C3%A2mara_%281%29.jpg?width=560)
 
-*Figure: Lukas Raich. (2026, June 26). FIA F2 Austria 2026 Nr. 1 Câmara (1) — Rafael Câmara at the 2026 Austrian round [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:FIA_F2_Austria_2026_Nr._1_Câmara_(1).jpg*
+*Figure: Lukas Raich. (2026, June 26). FIA F2 Austria 2026 Nr. 1 Câmara (1) — Rafael Câmara at the 2026 Austrian round [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:FIA_F2_Austria_2026_Nr._1_C%C3%A2mara_(1).jpg*
 
  Within the motorsport family on this site, its closest relatives are [Formula One](formula-one.html), [Formula 3](formula-3.html), [Formula E](formula-e.html), [MotoGP](motogp.html), [Indycar Series](indycar-series.html); the related pages are listed under Important Links.
 
@@ -17,7 +17,6 @@ The FIA Formula 2 Sporting Regulations 2026 govern the championship (FIA, n.d.-c
 ## History
 
 The championship traces its lineage through the European Formula Two championship (1967–1984), the Formula 3000 era (1985–2004) and the GP2 Series (2005–2016), which was renamed the FIA Formula 2 Championship in 2017 (Wikipedia, n.d.-a). Champions of the GP2/F2 era who went on to star in Formula 1 include Nico Rosberg (2005), Lewis Hamilton (2006), Timo Glock (2007), Nico Hülkenberg (2009), Romain Grosjean (2011), Charles Leclerc (2017), George Russell (2018), Nyck de Vries (2019), Mick Schumacher (2020), Oscar Piastri (2021), Felipe Drugovich (2022), Théo Pourchaire (2023) and Gabriel Bortoleto (2024) (Wikipedia, n.d.-a). The series' most famous graduate is Lewis Hamilton, the 2006 GP2 champion, and 2026's title fight between Rafael Câmara and Nikola Tsolov continues that tradition of producing future F1 stars (FIA, n.d.-a; Wikipedia, n.d.-a).
-
 ## Sources
 
 - F1 Academy. (n.d.). *F1 Academy — the all-female racing series*. Retrieved November 22, 2026, from https://www.f1academy.com/
@@ -28,7 +27,7 @@ The championship traces its lineage through the European Formula Two championshi
 
 ### Figure Index
 
-- Lukas Raich. (2026, June 26). *FIA F2 Austria 2026 Nr. 1 Câmara (1)* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:FIA_F2_Austria_2026_Nr._1_Câmara_(1).jpg (CC BY-SA 4.0)
+- Lukas Raich. (2026, June 26). *FIA F2 Austria 2026 Nr. 1 Câmara (1)* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:FIA_F2_Austria_2026_Nr._1_C%C3%A2mara_(1).jpg (CC BY-SA 4.0)
 
 ## Important Links
 

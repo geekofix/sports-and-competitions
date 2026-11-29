@@ -12,7 +12,7 @@ At the 2026 Asian Rifle/Pistol Championships in New Delhi (2–14 February 2026)
 
 ## Rules
 
-Under the ISSF pistol rules the 50 m pistol course of fire is 60 shots within a maximum of two hours; the pistol must be .22 LR, loadable one round at a time, held and fired with one hand only (no support from the other hand or body), with conventional open sights — optical sights are not allowed — while trigger weight, grip shape, size and weight are otherwise largely unrestricted, which is why the event was called free pistol (ISSF, n.d.-c; Wikipedia, n.d.-a). Scoring is whole-ring on the 50 m target, maximum 600, and ties are broken by inner tens (ISSF, n.d.-c).
+Under the ISSF pistol rules the 50 m pistol course of fire is 60 shots within a maximum of two hours; the pistol must be .22 LR, loadable one round at a time, held and fired with one hand only (no support from the other hand or body), with conventional open sights — optical sights are not allowed — while trigger weight, grip shape, size and weight are otherwise largely unrestricted, which is why the event was called free pistol (ISSF, n.d.-c; Wikipedia, n.d.-a). Scoring is whole-ring on the 50 m target, maximum 600, and ties are broken by inner tens (International Shooting Sport Federation [ISSF], n.d.-c).
 
 Men and women compete in separate classifications at the ISSF World Championships and World Cups (shooting has been mixed at ISSF level since 1966), but the event was men-only at the Olympics from 1900 to Rio 2016 and was dropped from the Olympic programme in 2017 in favour of mixed-team events; women's Olympic precision pistol is the 10 m air pistol and 25 m pistol (link below) (ISSF, n.d.-c; Wikipedia, n.d.-a). Junior (under 21) categories also contest the event (ISSF, n.d.-a).
 
@@ -25,7 +25,6 @@ South Korea's Jin Jong-oh, pictured at London 2012, is the event's most successf
 ![Jin Jong-oh of South Korea, four-time Olympic pistol champion and 50 m pistol world record holder, at the London 2012 Olympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/KOCIS_London_Korea_Jinjongoh_Shooting_01_%287683323154%29.jpg?width=420)
 
 *Figure: Korea.net / Korean Culture and Information Service (KOCIS). (2012, July 28). Jin Jong-oh of South Korea, four-time Olympic pistol champion and 50 m pistol world record holder, at the London 2012 Olympics [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:KOCIS_London_Korea_Jinjongoh_Shooting_01_%287683323154%29.jpg*
-
 ## Sources
 
 - International Shooting Sport Federation. (n.d.-a). *ISSF competitions — 2026 calendar: World Cup (41st edition) Tangier, Granada, Almaty, Munich, Lonato, Hangzhou, Cairo 8–16 Oct, Rome Final 3–8 Dec; World Championship Doha 2026*. Retrieved November 25, 2026, from https://www.issf-sports.org/competitions

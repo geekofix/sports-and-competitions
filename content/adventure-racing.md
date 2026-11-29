@@ -21,7 +21,6 @@ Adventure racing traces its origin to the Raid Gauloises, first held in 1989, wh
 ![Winners of the 2006 Adventure Race World Championship at Hemavan-Tärnaby, Sweden](https://commons.wikimedia.org/wiki/Special:Redirect/file/2006_Adventure_Race_World_Champions.jpg?width=560)
 
 *Figure: Ianadamson. (2006, August 22). 2006 Adventure Race World Champions [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2006_Adventure_Race_World_Champions.jpg*
-
 ## Sources
 
 - Adventure Race World Series. (n.d.-a). *Previous world champions*. Retrieved November 21, 2026, from https://arworldseries.com/world-championship/previous-winners

@@ -15,7 +15,6 @@ Rinkball is played with five field players plus a goaltender on the ice at a tim
 ## History
 
 Rinkball began in Sweden in the 1960s, when bandy players used indoor ice hockey rinks in the summer half of the year for a ball-and-stick drill, and it crossed into Finland in the 1970s; the first Finnish champions were crowned in 1975 (Wikipedia, n.d.-b). The sport reached the Finnish public in the 1980s with the first Finland–Sweden international in 1984, and in 1990 the Finnish men's national team beat the newly crowned Swedish bandy champions Västerås SK Bandy 13–3, underlining that rinkball had become a distinct game (Wikipedia, n.d.-b). The International Rinkball Federation was founded in 1992, and the first men's world championship followed in 1998 in Omsk, Russia, whose team was coached by Leonid Shchukin (1945–2026), a coach who also helped establish rinkball and floorball in Russia (Wikipedia, n.d.-a). On the women's side, Hanna-Riikka Sallinen (born 12 June 1973) won the European Championship gold in 1989 as the first Finnish women's European champion (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Leonid Shchukin — Russian coach (12 July 1945 – 11 June 2026), head coach of Russia's first Rinkball World Championship team 1998 in Omsk; helped establish rinkball and floorball*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Leonid_Shchukin

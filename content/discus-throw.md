@@ -31,7 +31,6 @@ Throwing the discus goes back to the discus of the ancient Greek pentathlon, imm
 ![Gabriele Reinsch of East Germany, discus throw world record holder (76.80 m, Neubrandenburg 1988), pictured in conversation in 1988](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bundesarchiv_Bild_183-1988-0612-018,_Gabi_Reinsch,_Ilke_Wyludda_im_Gespr%C3%A4ch.jpg?width=340)
 
 *Figure: Thieme, W. (Bundesarchiv). (1988, June 12). Gabriele Reinsch of East Germany, discus throw world record holder (76.80 m, Neubrandenburg 1988), pictured in conversation in 1988 [Photograph]. Wikimedia Commons. CC BY-SA 3.0 de. https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0612-018,_Gabi_Reinsch,_Ilke_Wyludda_im_Gespr%C3%A4ch.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

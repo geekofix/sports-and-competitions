@@ -19,7 +19,6 @@ Flight archery almost certainly began on the open steppes of Central Asia, but i
 ![Archers shooting in the limitless flight event, 2021 Islamic Solidarity Games, Konya](https://commons.wikimedia.org/wiki/Special:Redirect/file/5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Women_Limitless_Flight_Shooting_20220816_1.jpg?width=640)
 
 *Figure: Astro medya Org. Ltd. ŞTİ. (2022-08-16 15:02). Archers shooting in the limitless flight event, 2021 Islamic Solidarity Games, Konya [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Women_Limitless_Flight_Shooting_20220816_1.jpg*
-
 ## Sources
 
 - Archery GB. (n.d.) *UK national archery records (flight, clout)*. Retrieved November 27, 2026, from https://archerygb.org/competitions/national-archery-records

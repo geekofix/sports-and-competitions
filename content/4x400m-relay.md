@@ -19,7 +19,6 @@ The men's 4x400 m has been an Olympic event since 1912 and the women's since 196
 ![Letsile Tebogo of Botswana and Cejhae Greene at the Paris 2024 Olympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Letsile_Tebogo_%26_Cejhae_Greene_JO_03.08.2024.jpg?width=480)
 
 *Figure: Aeltegop. (2024, August 3). Letsile Tebogo of Botswana and Cejhae Greene at the Paris 2024 Olympics [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Letsile_Tebogo_%26_Cejhae_Greene_JO_03.08.2024.jpg*
-
 ## Sources
 
 - Olympics. (n.d.-a). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

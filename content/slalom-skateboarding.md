@@ -11,7 +11,6 @@ Slalom courses are set with cones in a straight line at regular or irregular int
 ## History
 
 Slalom skateboarding emerged in the 1960s and 1970s when surfers and skateboarders in California and Florida began racing through cones on paved hills, adapting the ski-racing slalom format to boards (Wikipedia, n.d.-a). Early stars included Henry Hester, Bobby Piercy and John Hutson, who defined the tight-slalom style in the 1970s (Wikipedia, n.d.-a). The modern international era began in the 1990s with the ISSA and regular world championships; the 2001 world championships in Morro Bay, California, organised by Jack Smith, marked a milestone, and in the 2010s the American Joe McLaren collected the most men's world titles of the decade (Wikipedia, n.d.-a). Latvia has been the dominant nation since the 2010s, with Gustavs Gailītis, Jānis Kuzmins and Dominika Ozolina leading the world standings into 2026 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Slalom skateboarding — origins 1960s–70s, early stars Hester, Piercy, Hutson; 2001 Morro Bay worlds by Jack Smith; Joe McLaren in the 2010s*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Slalom_skateboarding

@@ -15,7 +15,6 @@ The S1GP machine is a 450 cc single-cylinder four-stroke (about 60 hp) on a moto
 ## History
 
 Gavin Trippe's Superbikers at Carlsbad (1979–1985) proved the mixed-surface concept on American television; the idea spread to Europe, where French and Italian riders developed the first dedicated supermoto bikes, culminating in the Gilera Nordwest in 1991 (Wikipedia, n.d.-a). The FIM launched the S1GP World Championship in 2002; early champions Thierry van den Bosch (2002, 2004, 2009), Eddy Seel (2003), Bernd Hiemer (2006, 2008), Adrien Chareyre (2007, 2011) and Mauno Hermunen (2013) built the sport, before Thomas Chareyre's eight titles made him its defining icon (Wikipedia, n.d.-b).
-
 ## Sources
 
 - FIM. (n.d.). *FIM S1GP Supermoto World Championship — since 2002 (first champion Thierry van den Bosch); single S1 class since 2010 (S2 2004–2009, no 2018 event); mono-tyre since 2006; Superpole + two mains ~15–20 min; 2025 champion Lukas Höllbacher (crowned January 2026, ahead of Steve Bonnal); 450 cc single-cylinder 4-stroke, 17-inch wheels, slick tires*. Retrieved November 23, 2026, from https://www.fim-moto.com/

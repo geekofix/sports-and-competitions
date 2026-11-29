@@ -19,7 +19,6 @@ Fortnite's competitive scene began with the August 2019 inaugural FNCS ($10M acr
 ![Fortnite logo (2018)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Fortnite_logo_2.svg?width=640)
 
 *Figure: Epic Games. (2017-12-09). Fortnite logo (2018) [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Fortnite_logo_2.svg*
-
 ## Sources
 
 - Epic Games. (n.d.) *FNCS 2026 — two Majors, Major 1 Summit Düsseldorf, Global Championship format*. Retrieved November 27, 2026, from https://www.fortnite.com/competitive

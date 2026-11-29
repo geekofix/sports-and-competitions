@@ -25,7 +25,6 @@ The sport reached Europe and the United States in the 20th century — the first
 ![The boomerang from Obłazowa Cave in Poland, ca. 30,000 BC — one of the oldest known boomerangs](https://commons.wikimedia.org/wiki/Special:Redirect/file/01985_Boomerang_from_the_Ob%C5%82azowa_Cave,_ca_30_000_BC,_Ob%C5%82azowa_Cave,_Poland.jpg?width=480)
 
 *Figure: Cafe Wiedza. (2021, June 6). The boomerang from Obłazowa Cave in Poland, ca. 30,000 BC — one of the oldest known boomerangs [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:01985_Boomerang_from_the_Ob%C5%82azowa_Cave,_ca_30_000_BC,_Ob%C5%82azowa_Cave,_Poland.jpg*
-
 ## Sources
 
 - International Federation of Boomerang Associations. (n.d.-a). *IFBA — International Federation of Boomerang Associations; promotes and develops the sport of boomerang throwing, establishes international rules and helps organise the biennial World Championships*. Retrieved November 25, 2026, from https://www.ifbaonline.com/

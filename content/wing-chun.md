@@ -17,7 +17,6 @@ Traditional Wing Chun has no unified ruleset or world championship of its own; t
 ## History
 
 The origins of Wing Chun are shrouded in legend attributing its creation to the Buddhist nun Ng Mui and her student Yim Wing Chun, after whom the art is named, in southern China's Guangdong region (Wikipedia, n.d.). The modern lineage traces to Ip Man (1893–1972), who taught in Foshan before moving to Hong Kong in 1949 and shaping the style's modern curriculum, forms and teacher lineage; his student Bruce Lee (1940–1973) drew on its principles to create Jeet Kune Do and brought the art to worldwide film audiences (International WingTsun Association, n.d.). After Ip Man's death in 1972, his sons Ip Chun and Ip Ching continued the family lineage, while Leung Ting (b. 1947), a student of Leung Sheung and of Ip Man, founded the International WingTsun Association in 1973 and internationalised the teaching of the art across more than 60 countries (Wikipedia, n.d.).
-
 ## Sources
 
 - International WingTsun Association. (n.d.). *WingTsun — Leung Ting (b. 1947) founded the IWTA on 24 July 1973 and has taught since 1967; forms Siu Nim Tau, Chum Kiu, Biu Jee; wooden dummy (mok yan jong); chi-sau; association present in more than 60 countries*. Retrieved November 23, 2026, from https://leungtingwingtsun.com/wingtsun/iwta/

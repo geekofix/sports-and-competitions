@@ -16,8 +16,7 @@ Played throughout the Roman Empire (boards and pieces found at Complutum, Spain,
 
 ![Museum Quintana — Roman soldiers game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Museum_Quintana_-_R%C3%A4uberspiel.jpg?width=420)
 
-*Figure: Wolfgang Sauber. (07.06.2009). Museum Quintana — Roman soldiers game [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Museum_Quintana_-_Räuberspiel.jpg*
-
+*Figure: Wolfgang Sauber. (07.06.2009). Museum Quintana — Roman soldiers game [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Museum_Quintana_-_R%C3%A4uberspiel.jpg*
 ## Sources
 - Wikipedia.. (n.d.-a). Latrunculi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Latrunculi
 - Wikipedia.. (n.d.-b). Latrunculi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Latrunculi
@@ -26,7 +25,7 @@ Played throughout the Roman Empire (boards and pieces found at Complutum, Spain,
 ### Figure Index
 
 - Thomas Quine. (2024-05-24). *The Roman board game of Ludus latrunculorum at the British Museum* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:The_Roman_board_game_of_Ludus_latrunculorum_(54969066027).jpg (CC BY 4.0)
-- Wolfgang Sauber. (07.06.2009). *Museum Quintana — Roman soldiers game* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Museum_Quintana_-_Räuberspiel.jpg (CC BY-SA 3.0)
+- Wolfgang Sauber. (07.06.2009). *Museum Quintana — Roman soldiers game* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Museum_Quintana_-_R%C3%A4uberspiel.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

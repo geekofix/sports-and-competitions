@@ -27,7 +27,6 @@ Men and women race under identical rules on the same track, at the same distance
 BMX racing originated in Southern California in 1971, when children began racing Schwinn Sting-Ray bicycles on dirt tracks inspired by the motocross film "On Any Sunday." The first organized race is credited to teenagers in Long Beach, and the first BMX track, in Indianapolis, followed in 1973; the National Bicycle League (NBL) was founded in 1977 and the American Bicycle Association (ABA) in 1978, which governed the sport until the UCI took over international BMX in the 1990s (UCI, n.d.-b).
 
 BMX racing debuted at the Olympics at Beijing 2008, won by Latvia's Māris Štrombergs (men) and France's Anne-Caroline Chausson (women) — Chausson had earlier won downhill mountain bike gold at Athens 1996, a unique double. Tokyo 2020 was won by the Netherlands' Niek Kimmann (men) and Britain's Charlotte Worthington (women); Paris 2024 brought Sakakibara and Daudet the titles (Olympics.com, n.d.). On the women's side, the sport has been shaped by champions such as Chausson, Australia's Sam Willoughby (2012 Olympic gold, returning after a 2010 crash), the Netherlands' Laura Smulders (2012 bronze, multiple world titles) and Sakakibara, who at 16 became the youngest Olympic BMX champion in history in Tokyo 2020 before winning gold in Paris 2024.
-
 ## Sources
 
 - Olympics.com. (n.d.). *BMX racing at the Olympic Games*. Retrieved November 21, 2026, from https://olympics.com/en/sports/bmx-racing/

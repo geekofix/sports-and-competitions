@@ -17,8 +17,6 @@ There is no codified rule set; local variants share a common pattern: a ball (us
 ## History
 
 Playing with fire has ancient roots in fire festivals across Europe and in the Mesoamerican burning-ball games, but fire-ball soccer as a street pastime became known in the late 20th century, when videos of young people kicking flaming balls on beaches and at parties spread through early internet video platforms (Wikipedia, n.d.). The Mexican Purépecha *pasáratakua* — a hockey-like game with a burning wooden ball played at night — was broadcast internationally in the 1980s and inspired imitations in which a football was set on fire (Wikipedia, n.d.). No governing body was ever founded; the "sport" exists only as a recreational stunt, and many fire departments and safety authorities explicitly warn against it because of severe burn injuries (Wikipedia, n.d.).
-
-
 ## Sources
 
 - Encyclopaedia Britannica. (n.d.). *Mesoamerican ballgame*. Retrieved November 22, 2026, from https://www.britannica.com/sports/Mesoamerican-ballgame

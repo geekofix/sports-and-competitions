@@ -16,8 +16,6 @@ Lapta is played outdoors on a field about the size of half a football pitch — 
 ## History
 
 Lapta is documented as early as the 14th century: mentions appear in medieval manuscripts, and balls and bats were found in 14th-century layers during excavations in Novgorod (Wikipedia, n.d.-b). Peter the Great encouraged his elite guard — the Preobrazhensky regiment — to play lapta for physical training, and writer Aleksandr Kuprin praised the game's demands of speed, accuracy and resourcefulness (Wikipedia, n.d.-b). During the Soviet period the game was promoted as a "Soviet-type sport": thousands of teams were registered in the 1950s, Russian championships were held from 1958, and lapta entered the Spartakiad programme in 1959; a USSR decree of 11 November 1986 promoted baseball, softball and lapta together (Wikipedia, n.d.-b). After a decline, annual Russian championships resumed in 1990, an interregional federation was founded in 1997 and the All-Russian Lapta Federation was established in 2003 (All-Russian Lapta Federation, n.d.-a).
-
-
 ## Sources
 
 - All-Russian Lapta Federation. (n.d.). *Rules and organization of Russian lapta — federation founded 2003, 46 regions, championships since 1990*. Retrieved November 22, 2026, from https://ruslapta.ru/

@@ -8,12 +8,11 @@ Waka ama is the Māori term for outrigger canoe racing in New Zealand (Aotearoa)
 
 ## Rules
 
-Sprint races run over 250 m (juniors), 500 m and 1,000 m in W1, W6 and W12 hulls; crews start aligned and change seats at marked zones in W6/W12. Distance racing (up to 30 km) is also sanctioned, with W6 and W12 the premier classes. Hulls are classed by the IVF technical regulations; paddles are single-bladed. Men's, women's and mixed crews compete in the same classes, and para va'a (VL classes) is integrated at IVF world events (IVF, n.d.; Waka Ama NZ, n.d.).
+Sprint races run over 250 m (juniors), 500 m and 1,000 m in W1, W6 and W12 hulls; crews start aligned and change seats at marked zones in W6/W12. Distance racing (up to 30 km) is also sanctioned, with W6 and W12 the premier classes. Hulls are classed by the IVF technical regulations; paddles are single-bladed. Men's, women's and mixed crews compete in the same classes, and para va'a (VL classes) is integrated at IVF world events (International Va'a Federation [IVF], n.d.; Waka Ama NZ, n.d.).
 
 ## History
 
 Waka ama blends Māori waka (canoe) tradition with modern sprint racing; competitive waka ama grew from the 1980s in New Zealand, and the IVF World Sprint Championships — first held in 1988 — are the highlight of the calendar. New Zealand clubs such as Horouta Waka Hoe have been world champions at club level (Waka Ama NZ, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - International Va'a Federation. (n.d.). *Va'a / waka ama — race rules and classes*. Retrieved November 26, 2026, from https://www.ivfiv.org/

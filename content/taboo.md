@@ -13,7 +13,6 @@ Cards with a target word and 5 forbidden words; sand timer (60 s); correct guess
 ## History
 
 Invented in 1989 (patented in 1989); published by Parker Brothers; sold worldwide; the game box photo (2019) documents it (Wikipedia, n.d.-a).
-
 ## Sources
 - Wikipedia.. (n.d.-a). Taboo (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Taboo_(game)
 - Wikipedia.. (n.d.-b). Taboo (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Taboo_(game)

@@ -31,7 +31,6 @@ Variants: beyond individual finals, the ISSF runs three-athlete team events deci
 10m air rifle entered the Olympic program at Los Angeles 1984, replacing earlier smallbore standing events in the Olympic schedule, and has since become the most universal entry point into Olympic shooting: its low equipment barrier compared with range-based smallbore events made it a first international event for shooters from Asia, Europe and the Americas alike (IOC, n.d.).
 
 Abhinav Bindra of India won India's first individual Olympic gold medal in this event at Beijing 2008 — a milestone with enormous significance for Indian sport. Other defining champions include Niccolò Campriani of Italy (gold at Rio 2016, silver at London 2012) and the multiple Chinese world and Olympic champions Zhu Qinan and Du Li, whose 2004 Athens title in this event began a dynasty of Chinese air-rifle excellence (IOC, n.d.).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Shooting*. Olympics.com. Retrieved November 21, 2026, from https://olympics.com/en/sports/shooting/

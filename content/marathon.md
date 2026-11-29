@@ -23,7 +23,6 @@ The marathon takes its name from the legend of Pheidippides, who ran from Marath
 ![Abebe Bikila of Ethiopia triumphing barefoot in the 1960 Rome Olympic marathon](https://commons.wikimedia.org/wiki/Special:Redirect/file/Abebe_Bikila_triumphant_1960.jpg?width=480)
 
 *Figure: Mondadori Portfolio (photo: Sergio del Grande). (1960, September 10). Abebe Bikila of Ethiopia triumphing barefoot in the 1960 Rome Olympic marathon [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Abebe_Bikila_triumphant_1960.jpg*
-
 ## Sources
 
 - Olympics. (n.d.-a). *Athletics: all track and field world records at a glance — marathon records*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

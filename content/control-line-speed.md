@@ -19,7 +19,6 @@ Control line aeromodelling began in the 1930s — the first model control-line c
 ![Finished control line model ready for flight on the pavement](https://commons.wikimedia.org/wiki/Special:Redirect/file/72nd_36-5.JPG?width=640)
 
 *Figure: Operator III. (1899-11-30). Finished control line model ready for flight on the pavement [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/72nd_36-5.JPG*
-
 ## Sources
 
 - AMA. (2025) *Control line speed at the 2025 Nats*. Retrieved November 27, 2026, from https://nats.modelaircraft.org/nats-news/july-8-2025-control-line-speed

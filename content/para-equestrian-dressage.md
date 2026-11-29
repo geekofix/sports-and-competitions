@@ -17,7 +17,6 @@ Riders are classified into grades — currently Ia, Ib, II, III and IV (with V p
 ## History
 
 Horse riding for people with disabilities has roots in therapeutic riding programs of the 1940s-1950s, notably in Britain and Scandinavia, and dressage was added to the Paralympic program at Atlanta 1996 as the only equestrian discipline (International Paralympic Committee, n.d.). The FEI took over para equestrian in 2006, making equestrian the first sport governed jointly for able-bodied and para athletes at world level (FEI, n.d.-a). Pioneering riders include Britain's Lee Pearson, who won ten Paralympic gold medals between 2000 and 2024 in grade II, and Australia's Rosalie Fahey, a multiple national champion who competed at the Paralympics (Wikipedia, n.d.). The FEI Para Dressage World Championships and the Paralympic Games now form the top of the sport (FEI, n.d.-b).
-
 ## Sources
 
 - FEI. (n.d.-a). *Para equestrian — FEI governance since 2006*. Retrieved November 22, 2026, from https://www.fei.org/

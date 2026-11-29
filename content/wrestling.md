@@ -15,7 +15,6 @@ A bout lasts two periods of three minutes with a 30-second break, and is won ins
 ## History
 
 Wrestling entered the ancient Olympic programme in 708 BC as part of the pentathlon, and the modern Olympic tournament began at Athens 1896 with Greco-Roman only — the sport was absent only in 1900 — with freestyle added at St. Louis 1904 (Olympedia, n.d.). In February 2013 the IOC voted to drop wrestling from the 2020 programme, but the decision was reversed on 8 September 2013 after UWW reformed its governance and added women's events, securing wrestling's place at Tokyo 2020 and Paris 2024 (Wikipedia, n.d.). Among the sport's icons are Aleksandr Karelin of Russia, who won Greco-Roman 130 kg gold in 1988, 1992 and 1996 plus silver in 2000 and was named FILA's Best Wrestler of the Century in 2002; Kaori Icho of Japan, the first woman to win four consecutive Olympic wrestling titles (2004–2016); Saori Yoshida, three-time champion (2004–2012); and Mijaín López of Cuba, with four Greco-Roman super-heavyweight golds from 2008 to 2020 (Wikipedia, n.d.).
-
 ## Sources
 
 - Olympedia. (n.d.). *Wrestling — Olympic history from 708 BC, modern era from Athens 1896, freestyle from 1904, women's freestyle from 2004; Paris 2024 results and weight classes*. Retrieved November 23, 2026, from https://www.olympedia.org/sports/WRE

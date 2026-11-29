@@ -15,11 +15,10 @@ The tamburello's ancestor was already played by the ancient Romans; in 1555 Anto
 ![Tamburello played outside the Ricetto in Portacomaro, Piedmont](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tamburello_at_Ricetto_Portacamaro_19-07-2025.jpg?width=480)
 
 *Figure: Jeanne Griffin. (2025, July 19). Tamburello at Ricetto Portacamaro 19-07-2025 — traditional Piemontese game of tamburello played outside the Ricetto, Portacomaro [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Tamburello_at_Ricetto_Portacamaro_19-07-2025.jpg*
-
 ## Sources
 
-- Federazione Italiana Palla Tamburello. (n.d.). *FIPT — founded 14 November 1926 in Florence (first president Pietro Pucci), CONI-recognized; annual Italian championship since 1896; men's and women's Serie A–D, youth, amateur and veteran categories; Coppa Italia and Supercoppa*. Retrieved November 23, 2026, from https://www.fipt.it/
 - Fédération Internationale de Balle au Tambourin. (n.d.). *FIBaT — founded 25 October 1987 in Sanremo by FIPT and FFJBT, HQ Rome; world championships 2012 Gignac (France men and women), 2016 Italy, 2022 France (men) and Italy (women); European club cups since 1996 (men), 2001 (women), 1993 (indoor)*. Retrieved November 23, 2026, from https://www.fibat.info/
+- Federazione Italiana Palla Tamburello. (n.d.). *FIPT — founded 14 November 1926 in Florence (first president Pietro Pucci), CONI-recognized; annual Italian championship since 1896; men's and women's Serie A–D, youth, amateur and veteran categories; Coppa Italia and Supercoppa*. Retrieved November 23, 2026, from https://www.fipt.it/
 - Wikipedia. (n.d.-a). *Tamburello — 16th-century northern Italy, modification of pallone col bracciale; Open court 82–91 m long, cordino, battuta/rimessa, 5 a side, round tamburello 28 cm (26 cm children, 430–520 g), oval tamburina service bat max 36 cm, trampolino, lawn-tennis scoring; Tambeach 24 × 12 m sand court, 2.15 m net; Tambutennis; Tambourelli*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Tamburello
 - Wikipedia. (n.d.-b). *Tamburello (sport) / FIPT — Roman origins; Scaino 1555; Italian championship 1896; rules 1920; professionals after 1930; France: tambourins 1861 Mèze, federation 1922/1939 Max Rouquette, Italian rules adopted 1955; Mediterranean Games; indoor (a 3): 34 × 16 m court, 8-player squads, 3 on court, 6.7 cm/40 g ball, first to 13 games*. Retrieved November 23, 2026, from https://it.wikipedia.org/wiki/Tamburello_(sport)
 

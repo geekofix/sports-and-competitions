@@ -23,7 +23,6 @@ Biathlon descends from Scandinavian military patrol skiing races of the 18th and
 ![Ole Einar Bjørndalen at the 2010 Winter Olympics men's 15 km mass start in Whistler](https://commons.wikimedia.org/wiki/Special:Redirect/file/2010_Winter_Olympic_Games_-_Men%27s_Biathlon_15_km_Mass_Start.jpg?width=560)
 
 *Figure: iwona_kellie. (2010, February 21). 2010 Winter Olympic Games, men's biathlon 15 km mass start, Ole Einar Bjørndalen, Whistler Olympic Park [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:2010_Winter_Olympic_Games_-_Men%27s_Biathlon_15_km_Mass_Start.jpg*
-
 ## Sources
 
 - International Biathlon Union. (n.d.-a). *Biathlon at the 2026 Winter Olympics — results, Milano Cortina*. Retrieved November 21, 2026, from https://www.biathlonworld.com/events/olympic-winter-games-2026

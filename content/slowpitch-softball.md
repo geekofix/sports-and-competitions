@@ -15,7 +15,6 @@ Under the WBSC Official Rules of Softball (2026–2029 edition, slow pitch secti
 ## History
 
 Slowpitch softball grew out of "kitten ball" and recreational softball played in the Pacific Northwest of the United States in the 1950s, when the lobbed pitch was adopted to let older and less athletic players enjoy the game safely (Wikipedia, n.d.-a). The Amateur Softball Association, founded in 1933 and today USA Softball, codified the sport's rules, and the USSSA was founded in 1968 to run slow pitch tournaments, becoming the largest amateur organisation in the country (USSSA, n.d.). Slow pitch spread through company leagues, church leagues and municipal parks and recreation programmes across North America from the 1960s onward, and internationally the WBSC took over governance of softball — including slow pitch world cups — after its 2013 formation from the International Softball Federation (WBSC, n.d.-b). The 2026–2029 WBSC rule cycle introduced updated slow pitch regulations released in March 2026 (WBSC, n.d.-a).
-
 ## Sources
 
 - USA Softball. (n.d.). *USA Softball official rulebook 2026 — slow pitch divisions, co-ed rules, pitching arc*. Retrieved November 23, 2026, from https://www.usasoftball.com/

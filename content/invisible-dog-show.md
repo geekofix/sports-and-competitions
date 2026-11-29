@@ -15,7 +15,6 @@ There is no official rulebook — the invisible dog show has no federation, beca
 ## History
 
 The invisible dog on a leash was invented in 1972 by S. David Walker, who produced the toy — an empty collar and leash — at 51 Bergen Street in Brooklyn, New York, where his Invisible Dog Art Center sold roughly two million of them (Wikipedia, n.d.-b). The toy became a cult gag gift of the 1970s and 1980s (Wikipedia, n.d.-a). The performance version was popularized on 4 October 2009, when Charlie Todd's Improv Everywhere organized a mission in Brooklyn in which more than 2,000 participants walked invisible dogs of every imagined breed through the city (Improv Everywhere, n.d.). In the 2010s the "hobby dogging" trend turned the gag into a structured pastime, with agility circuits and shows — notably the 65-year-old Barbara Gerlinger, whose invisible dog was featured in a ZDF television report — and since the early 2010s the format has circulated worldwide as viral video content (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Improv Everywhere. (n.d.). *The Invisible Dog — mission of 4 October 2009, Brooklyn, 2,000+ participants*. Retrieved November 22, 2026, from https://improveverywhere.com/

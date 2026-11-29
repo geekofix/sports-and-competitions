@@ -16,8 +16,7 @@ The first Roman mention is by Marcus Terentius Varro in book 10 of De Lingua Lat
 
 ![Stone latrunculus board and ceramic pieces excavated at Complutum (Alcalá de Henares, Spain), 2024](https://commons.wikimedia.org/wiki/Special:Redirect/file/Complutum_%28RPS_21-12-2024%29_tablero_y_fichas_del_Latr%C3%BAnculus_o_juego_de_los_soldados.png?width=420)
 
-*Figure: Raimundo Pastor. (2024-12-21). Stone latrunculus board and ceramic pieces excavated at Complutum (Alcalá de Henares, Spain), 2024 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Complutum_(RPS_21-12-2024)_tablero_y_fichas_del_Latrúnculus_o_juego_de_los_soldados.png*
-
+*Figure: Raimundo Pastor. (2024-12-21). Stone latrunculus board and ceramic pieces excavated at Complutum (Alcalá de Henares, Spain), 2024 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Complutum_(RPS_21-12-2024)_tablero_y_fichas_del_Latr%C3%BAnculus_o_juego_de_los_soldados.png*
 ## Sources
 
 - Bell, R. C. (1971). Board and table games from many civilizations. Oxford University Press. Retrieved November 26, 2026, from https://archive.org/
@@ -29,7 +28,7 @@ The first Roman mention is by Marcus Terentius Varro in book 10 of De Lingua Lat
 ### Figure Index
 
 - Thomas Quine. (2024-05-24). *Ludus latrunculorum board in the British Museum, London* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:The_Roman_board_game_of_Ludus_latrunculorum_(54969066027).jpg (CC BY 4.0)
-- Raimundo Pastor. (2024-12-21). *Stone latrunculus board and ceramic pieces excavated at Complutum (Alcalá de Henares, Spain), 2024* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Complutum_(RPS_21-12-2024)_tablero_y_fichas_del_Latrúnculus_o_juego_de_los_soldados.png (CC BY-SA 4.0)
+- Raimundo Pastor. (2024-12-21). *Stone latrunculus board and ceramic pieces excavated at Complutum (Alcalá de Henares, Spain), 2024* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Complutum_(RPS_21-12-2024)_tablero_y_fichas_del_Latr%C3%BAnculus_o_juego_de_los_soldados.png (CC BY-SA 4.0)
 
 ## Important Links
 

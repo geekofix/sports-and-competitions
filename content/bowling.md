@@ -27,7 +27,6 @@ Bowling descends from ancient pin games — polished stone balls and pins have b
 ![PBA broadcaster Pete Weber](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pete-Weber.png?width=480)
 
 *Figure: Professional Bowlers Association and ESPN. (2012, February 26). Pete Weber [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Pete-Weber.png*
-
 ## Sources
 
 - Professional Bowlers Association. (n.d.). *PBA Tour — 2026 season, majors and PBA50*. Retrieved November 21, 2026, from https://www.pba.com/

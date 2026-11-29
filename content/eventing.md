@@ -15,7 +15,6 @@ Eventing is played under the FEI Eventing Rules: the dressage phase is a judged 
 ## History
 
 Eventing descends from the all-round cavalry horse tests of the nineteenth century, in which officers' mounts were judged on dressage, endurance and jumping; the first three-day event was held in France in the 1890s, and eventing entered the Olympic program at Stockholm 1912 (Wikipedia, n.d.-a). The FEI, founded in 1921, has run the Eventing World Championships since the 1960s, and the discipline has been part of every Olympic Games since 1912, with team and individual medals (FEI, n.d.-b). Icons include Germany's Michael Jung (born 1982), the most successful eventer of the modern era with multiple Olympic and world titles, and Britain's William Fox-Pitt, individual world champion and Olympic silver medallist; on the women's side, Britain's Pippa Funnell (2003 world champion) and New Zealand's Blyth Tait shaped the sport, and women have competed at the Olympics since 1952 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Fédération Equestre Internationale. (n.d.-a). *2026 FEI World Championships Aachen — eventing team and individual results*. Retrieved November 22, 2026, from https://www.fei.org/

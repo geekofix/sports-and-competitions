@@ -15,7 +15,6 @@ Under the eighteen rules of the International Federation of Competitive Worm Cha
 ## History
 
 The competitive form of the sport began on Saturday 5 July 1980 at Willaston County Primary School, where deputy headmaster John Bailey wrote the rules and local farmer's son Tom Shufflebotham charmed a remarkable 511 worms out of the ground in half an hour, amazing a disbelieving world (Guinness World Records, n.d.). The championship has been held annually ever since and is covered by national and international press; the 2009 event saw Sophie Smith, aged ten, set the standing record of 567 worms (Nantwich News, n.d.). The vibration-only, humane tradition also inspired scientific earthworm sampling, and copycat events now run in Blackawton (Devon, from 1984), Falmouth (Cornwall, from 2021), Shelburne (Canada, 2012) and Sopchoppy (Florida, USA, the "Worm Gruntin' Festival" since 2000) (Wikipedia, n.d.).
-
 ## Sources
 
 - Guinness World Records. (n.d.). *Worm charming — record of 567 worms charmed by Sophie Smith at Willaston on 29 June 2009; Tom Shufflebotham's 511 worms in 1980*. Retrieved November 23, 2026, from https://www.guinnessworldrecords.com

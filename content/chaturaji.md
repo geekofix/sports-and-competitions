@@ -17,7 +17,6 @@ Chaturaji is depicted in al-Beruni's 1030 account and in the 1283 Libro de los j
 ![1030/1500 illustration of four-player chess from Murray's History of Chess](https://commons.wikimedia.org/wiki/Special:Redirect/file/Beruni%281030%29raghunandana%281500%29.png?width=420)
 
 *Figure: H.J.R. Murray (1913). (1913). 1030/1500 illustration of four-player chess from Murray's History of Chess [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Beruni(1030)raghunandana(1500).png*
-
 ## Sources
 - Alfonso X of Castile. (1283). Libro de los juegos — chaturaji with dice (public domain illustration).
 - Wikipedia.. (n.d.-a). Chaturaji. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chaturaji

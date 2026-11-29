@@ -4,7 +4,7 @@ Swimrun is a race that alternates open-water swimming and trail running, with te
 
 ![ÖTILLÖ swimrun athletes with swim fins](https://commons.wikimedia.org/wiki/Special:Redirect/file/%C3%96TILL%C3%96_swim_fins.jpg?width=480)
 
-*Figure: Otillorace. (2024, March 15). ÖTILLÖ swim fins — ÖTILLÖ athletes with swimming fins [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:ÖTILLÖ_swim_fins.jpg*
+*Figure: Otillorace. (2024, March 15). ÖTILLÖ swim fins — ÖTILLÖ athletes with swimming fins [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:%C3%96TILL%C3%96_swim_fins.jpg*
 
  Within the multisport and endurance race family on this site, its closest relatives are [Triathlon](triathlon.html), [Duathlon](duathlon.html), [Aquathlon](aquathlon.html), [Winter Triathlon](winter-triathlon.html), [Cross Triathlon](cross-triathlon.html); the related pages are listed under Important Links.
 
@@ -15,16 +15,15 @@ A swimrun course alternates fixed swim and run sections; teams of two (men's, wo
 ## History
 
 The ÖTILLÖ race began as a 2002 bet among four friends racing Utö→Sandhamn (~24–26 hours); Michael Lemmel and Mats Skott turned it into a commercial race in 2006, and Erika Rosenbaum coined the name "swimrun" in 2011 when the sport was still unnamed (Wikipedia, n.d.-a). The World Series launched in 2015/16 and the sport exploded internationally — by the 2020s more than 600 swimrun races were held worldwide with about 50,000 annual athletes; in 2023 the US Swimrun AG acquired ÖTILLÖ's American races (Ödyssey) (ÖTILLÖ Swimrun, n.d.).
-
 ## Sources
 
+- ÖTILLÖ Swimrun. (n.d.). *ÖTILLÖ Swimrun World Championship & World Series — since 2015/16; venues Utö, Engadin, Gothenburg, Cannes, Whistler, Casco Bay, Mackinac, Orcas, Austin; 600+ races, ~50,000 athletes; 2023 Swimrun AG acquired Ödyssey USA; name coined 2011 by Erika Rosenbaum*. Retrieved November 23, 2026, from https://www.otilloswimrun.com/
 - Wikipedia. (n.d.-a). *Ötillö — 2002 bet by Anders Malm, Janne Lindberg and the Andersson brothers, Utö→Sandhamn (~24–26 h, "original four"); commercialized 2006 by Michael Lemmel and Mats Skott; first Monday of September; Sandhamn→Utö*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/%C3%96till%C3%B6
 - Wikipedia. (n.d.-b). *Swimrun — teams of 2 (men's/women's/mixed) or solo; run in wetsuit, swim in shoes; mandatory whistle, GPS, first-aid kit; teammates ≤10 m apart; pull buoy/hand paddles optional; course record 7:00:59 (2022, Hugo Tormento FRA & Max Andersson SWE); distances Sprint ~15 km, Experience ~8 km, World Series ~40 km, WC 70–75 km; 24 islands, 24 run + 23 swim sections, 46 transitions*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Swimrun
-- ÖTILLÖ Swimrun. (n.d.). *ÖTILLÖ Swimrun World Championship & World Series — since 2015/16; venues Utö, Engadin, Gothenburg, Cannes, Whistler, Casco Bay, Mackinac, Orcas, Austin; 600+ races, ~50,000 athletes; 2023 Swimrun AG acquired Ödyssey USA; name coined 2011 by Erika Rosenbaum*. Retrieved November 23, 2026, from https://www.otilloswimrun.com/
 
 ### Figure Index
 
-- Otillorace. (2024, March 15). *ÖTILLÖ swim fins* [Photograph]. Wikimedia Commons. Retrieved November 23, 2026, from https://commons.wikimedia.org/wiki/File:ÖTILLÖ_swim_fins.jpg (CC BY-SA 4.0)
+- Otillorace. (2024, March 15). *ÖTILLÖ swim fins* [Photograph]. Wikimedia Commons. Retrieved November 23, 2026, from https://commons.wikimedia.org/wiki/File:%C3%96TILL%C3%96_swim_fins.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

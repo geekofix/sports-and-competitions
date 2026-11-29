@@ -16,8 +16,6 @@ Competitors receive an identical Excel workbook with a modeling task and a fixed
 ## History
 
 Spreadsheet modeling competitions grew out of university finance and accounting contests in the 2000s, and the Financial Modeling World Cup formalized them as an esport: the first Microsoft Excel World Championship was held in 2021 in Las Vegas, with subsequent editions drawing competitors from more than 100 countries and being streamed like traditional esports (Financial Modeling World Cup, n.d.). The FMWC also runs the Modelmania-style team events and collegiate qualifiers, and Excel esports has been covered by mainstream esports media as a non-violent, skill-based alternative within the Olympic-style esports discussion (Wikipedia, n.d.-a). Women have competed since the first editions and are regular semifinalists in the open bracket (Financial Modeling World Cup, n.d.).
-
-
 ## Sources
 
 - Financial Modeling World Cup. (n.d.). *Microsoft Excel World Championship 2026 — format, rules and results*. Retrieved November 22, 2026, from https://fmwc.com/

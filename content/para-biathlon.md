@@ -27,7 +27,6 @@ The dedicated Para Biathlon World Championships began in 2024 at Prince George, 
 ![Medalists of the women's visually impaired biathlon at Vancouver 2010, with their guides, who also receive medals](https://commons.wikimedia.org/wiki/Special:Redirect/file/Medalists_for_the_Women%27s_Visually_Impaired_Biathlon,_their_guides_also_get_medals%21.jpg?width=460)
 
 *Figure: smilygrl. (2010, March 17). Medalists of the women's visually impaired biathlon at Vancouver 2010, with their guides, who also receive medals [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Medalists_for_the_Women%27s_Visually_Impaired_Biathlon,_their_guides_also_get_medals%21.jpg*
-
 ## Sources
 
 - International Biathlon Union. (n.d.-a). *Calendar — Para Biathlon World Cup 2024/25 (Vuokatti, Val di Fiemme, Torsby finals) and Para Biathlon World Championships (Prince George 2024, Pokljuka 2025)*. Retrieved November 25, 2026, from https://www.biathlonworld.com/calendar

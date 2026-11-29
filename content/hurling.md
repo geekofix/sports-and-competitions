@@ -15,7 +15,6 @@ Hurling is played on a rectangular pitch 130–145 m long and 80–90 m wide, wi
 ## History
 
 Hurling is one of the oldest field sports in the world — the Irish epic *Táin Bó Cúailnge* and the hero Cú Chulainn describe hurling-like contests in Iron Age Ireland, and the game was codified in the 19th century (Wikipedia, n.d.-a). The Gaelic Athletic Association was founded on 1 November 1884 in Thurles, County Tipperary, by Michael Cusack (with Maurice Davin among the founders), to promote Irish games and athletics; the first All-Ireland Senior Hurling Championship was played in 1887 (Wikipedia, n.d.-b). Among the sport's icons are Henry Shefflin of Kilkenny, who won a record ten All-Ireland titles between 2000 and 2014, and Christy Ring of Cork, who won eight titles between 1943 and 1966 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Gaelic Athletic Association. (n.d.-a). *Official Rules of Hurling (Rule Book, April 2026 edition)*. Retrieved November 22, 2026, from https://www.gaa.ie/

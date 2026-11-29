@@ -17,7 +17,6 @@ H. J. R. Murray described dash-guti in his A History of Board-Games Other Than C
 ![Dash-guti game board with the initial piece setup](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dash-guti_%2Bpieces.svg?width=420)
 
 *Figure: Mliu92. (2025-01-31). Dash-guti game board with the initial piece setup [Diagram]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Dash-guti_+pieces.svg*
-
 ## Sources
 
 - Murray, H. J. R. (1952). A history of board-games other than chess. Clarendon Press. Retrieved November 26, 2026, from https://archive.org/details/historyofboardga0000murr

@@ -13,7 +13,6 @@ The Resistance (2009, Don Eskridge) is the original social-deduction game: 5–1
 ## History
 
 Designed by Don Eskridge and published in 2009; it created the modern social-deduction genre and has a world championship; Avalon (2012) is its Arthurian successor (Wikipedia, n.d.-a).
-
 ## Sources
 - Wikipedia.. (n.d.-a). The Resistance (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance_(board_game)
 - Wikipedia.. (n.d.-b). The Resistance (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance_(board_game)

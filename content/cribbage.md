@@ -17,7 +17,6 @@ Cribbage was invented in 17th-century England (legend credits the Earl of Cumber
 ![A 120-hole cribbage board](https://commons.wikimedia.org/wiki/Special:Redirect/file/120-hole_cribbage_board.jpg?width=420)
 
 *Figure: Aerion. (2006-07-18). A 120-hole cribbage board [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:120-hole_cribbage_board.jpg*
-
 ## Sources
 - Pagat.com.. (n.d.). Cribbage. Retrieved November 26, 2026, from https://www.pagat.com/cribbage/
 - Wikipedia.. (n.d.-a). Cribbage board. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Cribbage_board

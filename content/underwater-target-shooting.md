@@ -15,7 +15,6 @@ Competition takes place in a pool at least 25 × 10 m, 1.8–5 m deep, with wate
 ## History
 
 Underwater target shooting grew out of the spearfishing culture of the Mediterranean diving clubs: French spearfishers developed it in the early 1980s as a way to keep their marksmanship sharp during the winter months when open-water hunting was impossible (Wikipedia, n.d.). The Fédération Française d'Études et de Sports Sous-Marins (FFESSM) created a dedicated target-shooting commission in 1987 and held the first French national championship in 1990; the first European championship followed in 1998 and the first CMAS world championship in 1999 (Wikipedia, n.d.). Since then the discipline has been a regular fixture of CMAS world championships under its own commission inside the world underwater federation, and it remains today both a competitive sport and the standard safe-handling introduction to the speargun in diving clubs across France, Italy, Spain and beyond (CMAS, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - CMAS. (n.d.). *Target shooting — CMAS Target Shooting Commission rules and world championships; stationary targets only (no live animals); speargun classes (rubber-band, pneumatic, roller allowed; wooden guns prohibited; no torches, lasers or telescopic sights; tethered spear); separate men's and women's individual titles, 18+ internationally; world championships since 1999*. Retrieved November 23, 2026, from https://www.cmas.org/

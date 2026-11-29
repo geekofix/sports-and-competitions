@@ -17,7 +17,6 @@ Invented by Leslie Scott in the 1970s–83 in Africa (she played with wooden blo
 ![A Jenga game in progress](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jenga_%2831971964636%29.jpg?width=420)
 
 *Figure: Sheila Sund from Salem, United States. (2016-12-30). A Jenga game in progress [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Jenga_(31971964636).jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Jenga. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jenga
 - Wikipedia.. (n.d.-b). Jenga. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jenga

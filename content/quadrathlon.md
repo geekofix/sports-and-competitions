@@ -16,8 +16,6 @@ WQF standard distances range from sprint (750 m swim, 4 km kayak, 20 km bike, 5 
 ## History
 
 After failed attempts to launch a four-sport formula in the early 1980s, the Italian Sergio Ferrero staged the first quadrathlon in 1987 on Ibiza under the name "Diamond Man" — 5 km open-water swim, 20 km kayak, 100 km bike and 21.1 km run, won in just under seven hours by Australia's Philip Gabel — and founded the WQF in 1990; the European Quadrathlon Federation followed in 1997 under the Czech Václav Marek (Wikipedia, n.d.). The World Cup has run since 2001 as a multi-country series in which each athlete's best four races count, and Germany, Great Britain and the Czech Republic have produced many champions, including Stefan Teichert and Lisa Maria Hirschfelder of Germany (Wikipedia, n.d.).
-
-
 ## Sources
 
 - Wikipedia. (n.d.). *Quadrathlon — Sergio Ferrero first race 1987 Ibiza "Diamond Man" won by Philip Gabel; WQF founded 1990, EQF 1997 Václav Marek; World Cup since 2001, 2013 champions Stefan Teichert and Lisa Maria Hirschfelder; distances sprint to ultra; winter variants; kayak over 8 kg*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Quadrathlon

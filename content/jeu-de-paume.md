@@ -13,7 +13,6 @@ A real tennis court is about 30 × 12 m (100 × 40 ft) with high walls, a net ac
 ## History
 
 Jeu de paume originated in 12th-century French monasteries, where monks hit a ball with the palm of the hand; rackets came into use in the late 17th century, and enclosed courts with nets, galleries and the characteristic penthouse were built for royalty (Wikipedia, n.d.-b). Henry VIII played at his palace at Hampton Court, whose court, built around 1530, still exists, and James V of Scotland played at Falkland Palace in the 1530s (Wikipedia, n.d.-b). The game was an Olympic medal sport at the 1908 London Olympics, won by Jay Gould II of the USA, and was a demonstration sport again in 1924 and 1968 (Wikipedia, n.d.-b). The Real Tennis World Championship has been played annually since 1740 at rotating venues, making its trophy the oldest in continuous competition in world sport (Wikipedia, n.d.-b). Among the icons are Pierre Etchebaster, the great French champion who held the world title from 1928 to 1954, Robert Fahey, twelve-time world champion from 1994 to 2016, and on the women's side Claire Fahey, multiple world champion, and Judith Clarke of Australia, the first Australian woman to win the title (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Comité Français de Courte Paume. (n.d.). *Jeu de paume — rules, French courts, world championship*. Retrieved November 22, 2026, from https://www.courtepaume.fr/

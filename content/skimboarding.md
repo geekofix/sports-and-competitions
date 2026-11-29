@@ -15,7 +15,6 @@ Skimboarding competitions are run by the United Skim Tour (UST) and the world ch
 ## History
 
 Skimboarding was invented in 1976 at Laguna Beach, California, by Tex Haines and Peter Prietto, who had been making skimboards under the Victoria Skimboards label and gave the activity its name and its first contest — the World Skimboard Championship at Aliso Beach in the same year (Wikipedia, n.d.-a). The sport spread along the Southern California coast in the late 1970s and 1980s and gained international reach in the 1990s and 2000s with tours in the United States, Brazil, Portugal and elsewhere (Wikipedia, n.d.-b). The Victoria-sponsored "Vic" contest at Aliso Beach became the unofficial world championship and has been held every year since 1976, while the Zap World Championships at Dewey Beach, Delaware, grew into the formal world championship, reaching its 44th edition in 2026 (UST, n.d.). Founders Haines and Prietto remain the sport's defining figures (Wikipedia, n.d.-a).
-
 ## Sources
 
 - UST. (n.d.). *United Skim Tour 2026 — five stops, best four count; 44th Zap World Championships Dewey Beach 7–9 August 2026; The Vic Aliso Beach 22–23 August 2026*. Retrieved November 23, 2026, from https://unitedskimtour.com/

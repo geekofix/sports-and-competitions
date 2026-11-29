@@ -21,7 +21,6 @@ No one knows exactly when the wall game began at Eton; an 1821 letter mentions f
 ![Illustration of the Eton wall game from 1876](https://commons.wikimedia.org/wiki/Special:Redirect/file/Eton_Wall_Game_%281876%29.png?width=420)
 
 *Figure: Unknown author. (1876). Eton Wall Game [Illustration]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Eton_Wall_Game_(1876).png*
-
 ## Sources
 
 - Eton College. (n.d.). *A most Eton sport: the Wall Game — rules and fixtures*. Retrieved November 22, 2026, from https://www.etoncollege.com/news-and-diary/school-news/a-most-eton-sport-the-wall-game/

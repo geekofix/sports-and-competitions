@@ -15,7 +15,6 @@ Sumo's origins reach back to Shinto rituals of the 8th century, when Emperor Sh�
 ![Yokozuna Asashōryū during his ring-entering ceremony (detail)](https://commons.wikimedia.org/wiki/Special:Redirect/file/SumoAsashoryu_Detail.jpg?width=300)
 
 *Figure: Philbert Ono. (2005). SumoAsashoryu Detail — Asashōryū during his yokozuna dohyō-iri [Photograph]. Wikimedia Commons. GFDL / CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:SumoAsashoryu_Detail.jpg*
-
 ## Sources
 
 - International Sumo Federation. (n.d.). *International Sumo Federation — founded 10 December 1992 Tokyo; Sumo World Championships annually since 1992 (men) and 2001 (women); weight classes open/heavyweight/light-heavyweight/middleweight/lightweight; women allowed since 2001, singlet under mawashi, 3-minute bouts; IOC-recognized; World Games programme*. Retrieved November 23, 2026, from http://www.ifs-sumo.org/

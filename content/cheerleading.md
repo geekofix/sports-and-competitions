@@ -23,7 +23,6 @@ Organized cheerleading began in the United States in the 1880s–1890s: in 1884 
 ![A cheerleader leading spectators at a Miami-Wilmington football game in 1913 — the early sideline tradition of American cheerleading](https://commons.wikimedia.org/wiki/Special:Redirect/file/Cheerleader_and_spectators_at_Miami-Wilmington_football_game_1913_%283191317125%29.jpg?width=480)
 
 *Figure: Snyder, Frank R. (1913, September 30). A cheerleader leading spectators at a Miami-Wilmington football game in 1913 — the early sideline tradition of American cheerleading [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Cheerleader_and_spectators_at_Miami-Wilmington_football_game_1913_%283191317125%29.jpg*
-
 ## Sources
 
 - International Cheer Union. (n.d.-a). *2026 ICU Cheerleading World Cup — Athens, Greece, 20–22 November 2026*. Retrieved November 25, 2026, from https://cheerunion.org/content/uploads/2026/09/icu_cwc_26_rules-regs.pdf

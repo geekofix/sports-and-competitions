@@ -15,7 +15,6 @@ The playing surface is the underside of a thick natural ice sheet: a rink of abo
 ## History
 
 Underwater ice hockey was invented in 2005 by the Austrian freediver and extreme athlete Christian Redl (born 1976), who had set under-ice apnea world records in 2003 and wanted a spectacular team game for frozen Alpine lakes (Red Bull, n.d.; Wikipedia, n.d.). The world's first match was played on 5 March 2005 at the Weissensee in Carinthia, Austria — Europe's highest swimming lake at 930 m — between Austria (Redl and Jaromir Foukal) and Germany (Philipp von Heydebreck and Knut Stender), ending 8–8; in 2006 Austria beat Slovakia 9–8 at the same venue (Wikipedia, n.d.). The first world championship followed at the Weissensee in 2007 with eight nations — Finland won the title and Austria finished runner-up — and a second World Cup was held there in February 2013, won by Austria (Wikipedia, n.d.). The sport has remained on the demonstration and extreme-sports circuit at the Weissensee, never seeking mass participation; its fame rests as one of the most physically extreme conversions of a mainstream sport ever staged, played breath-hold at 2 °C under the ice (Wikipedia, n.d.; Red Bull, n.d.).
-
 ## Sources
 
 - Red Bull. (n.d.). *Christian Redl — Austrian freediver and extreme athlete, under-ice apnea world records 2003, inventor and organizer of underwater ice hockey events at the Weissensee*. Retrieved November 23, 2026, from https://www.redbull.com/

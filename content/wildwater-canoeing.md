@@ -17,7 +17,6 @@ In the classic race all paddlers start together and race point-to-point down the
 ## History
 
 Downriver racing emerged in the mid-twentieth century as European paddlers tested themselves point-to-point through rapids, building on pre-war river touring and the post-war slalom boom, and the ICF brought world championships into being with the first Wildwater World Championships held in 1959 at Treignac, France (Wikipedia, n.d.). The sprint discipline was added to the World Championships in 2002, and from 2011 sprint worlds have been held annually while classic worlds remain biennial (International Canoe Federation, n.d.). European nations — France, Czechia, Italy, Germany and Switzerland among them — have traditionally dominated the medal tables, and in the United States the Fibark Whitewater Festival on the Arkansas River in Colorado runs the oldest continuously held downriver race in the country (Fibark Whitewater Festival, n.d.).
-
 ## Sources
 
 - Fibark Whitewater Festival. (n.d.). *Fibark — the oldest continuously run downriver kayak race in the United States, held annually on the Arkansas River in Salida, Colorado*. Retrieved November 23, 2026, from https://fibark.com/

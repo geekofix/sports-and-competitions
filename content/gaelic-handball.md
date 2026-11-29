@@ -11,7 +11,6 @@ In 40 × 20 handball, the ball is served alternately into the service box and mu
 ## History
 
 Handball courts have existed in Ireland since the Middle Ages — the ball alley at Good Counsel College in New Ross, County Wexford, photographed in 1931, is still standing — and the game was played by all classes of society, with records of matches from the 18th century (Wikipedia, n.d.-a). The Irish Handball Council was founded in 1924 to govern the game and was rebranded as GAA Handball in 2009, moving into the National Handball Centre at Croke Park in December 2021 (Wikipedia, n.d.-a). Internationally, the game spread with the Irish diaspora to the United States, Canada and Australia, and the World Handball Association was founded in 2012 at the World Handball Championships at Citywest in Dublin, which drew more than 2,000 competitors from over 30 countries (Wikipedia, n.d.-a). Subsequent world championships were held in Calgary 2015 and Limerick 2024 (18–23 August), and the 2026 World Wallball Championships in New York City in September 2026 (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Gaelic Athletic Association. (n.d.). *GAA Handball — codes, rules and National Handball Centre, Croke Park*. Retrieved November 22, 2026, from https://www.gaa.ie/the-gaa/gaa-handball/

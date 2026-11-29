@@ -27,7 +27,6 @@ British baseball grew out of rounders, the traditional English bat-and-ball game
 ![Game of rounders on Christmas Day at Baroona, Glamorgan Vale, Queensland, 1913](https://commons.wikimedia.org/wiki/Special:Redirect/file/Game_of_rounders_on_Christmas_Day_at_Baroona,_Glamorgan_Vale,_1913.jpg?width=480)
 
 *Figure: Shale, J. F. (1913, December 25). Game of rounders on Christmas Day at Baroona, Glamorgan Vale [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Game_of_rounders_on_Christmas_Day_at_Baroona,_Glamorgan_Vale,_1913.jpg*
-
 ## Sources
 
 - British Baseball Federation. (n.d.). *British baseball — NBL, national championships and GB teams*. Retrieved November 21, 2026, from https://britishbaseball.org.uk/

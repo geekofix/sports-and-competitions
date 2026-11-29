@@ -31,12 +31,11 @@ The UK banger-racing world final is a British institution: the Unlimited Nationa
 ![Cars battling at the Unlimited National Banger World Final at Foxhall Stadium, Ipswich, 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg?width=560)
 
 *Figure: Mattbull1. (2019, October 5). Cars battling at night under the lights at the Unlimited National Banger World Final, Foxhall Stadium, Ipswich [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg*
-
 ## Sources
 
 - CountyFairsUSA. (n.d.). *Demolition derby rules explained — heats, consolation and feature events at county fairs*. Retrieved November 26, 2026, from https://countyfairsusa.net/demolition-derby-rules-explained/
 - Illinois State Fair. (n.d.). *Demolition Derby — Multi-Purpose Arena, Saturday 22 August 2026 (Powerwheels 5 pm, Demo Derby 6 pm)*. Retrieved November 26, 2026, from https://statefair.illinois.gov/entertainment/grandstand/event.demolition-derby.html
-- Mattbull1. (2019). *Unlimited National Banger World Final — Foxhall Stadium, Ipswich* [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg
+- Mattbull1. (2019). *Unlimited National Banger World Final — Foxhall Stadium, Ipswich* [Photograph]. Wikimedia Commons. CC BY-SA 4.0. Retrieved November 29, 2026, from https://commons.wikimedia.org/wiki/File:Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg
 - Shaner Promotions. (n.d.). *Demolition derby rules — classes open to men and women 16 and over; notarized permit for 16–17*. Retrieved November 26, 2026, from https://shanerpromotions.com/demolition-derby-rules/
 - Wikipedia. (n.d.-a). *Demolition derby*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Demolition_derby
 

@@ -15,8 +15,6 @@ Hardball singles is played on a court 32 ft (9.75 m) long and 18½ ft (5.6 m) wi
 ## History
 
 Records of squash in Canada go back to the 1880s, where the softer British balls proved unsuitable for cold winter halls, so a harder rubber ball and narrower court were developed; by 1924 the 18½-ft width was standardized and from 1929 the USSRA sold official court plans, bringing the game under controlled growth (Wikipedia, n.d.-a). Hardball was the only form of the game in North America until the 1980s, and by 1996 some 80% of squash ball sales in the United States were international-format balls as players converted to 21-ft courts (Wikipedia, n.d.-a; World Squash Federation, n.d.-a). The two greatest hardball players are widely considered to be Sharif Khan (b. 1945, Pakistan-born, Toronto-based; son of Hashim Khan) — who won the North American Open a record 12 times in 13 years from 1969 to 1981 and the US Professional Championship nine times in ten years from 1970 to 1979, and became the first non-US citizen inducted into the U.S. Squash Hall of Fame in 2004 — and Mark Talbott of the United States, who dominated from the mid-1980s to the mid-1990s; members of the Khan family including Hashim, Jahangir, Jansher, Azam and Mo Khan also played top-level hardball (Wikipedia, n.d.-a, n.d.-b).
-
-
 ## Sources
 
 - Squash Doubles Association. (n.d.). *World Hardball Doubles Championships and SDA Pro Tour*. Retrieved November 22, 2026, from https://www.sdaprotour.com/

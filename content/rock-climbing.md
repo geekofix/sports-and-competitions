@@ -15,7 +15,6 @@ In lead climbing, the climber is roped, clips quickdraws on bolted anchors and h
 ## History
 
 Modern rock climbing began with the first ascent of the Matterhorn in 1865 by Edward Whymper's team, and developed through the Dolomites in the 1880s and the golden age of Yosemite Valley in the 1950s and 1960s under Royal Robbins (Wikipedia, n.d.-a). Milestones include Wolfgang Güllich's first 9a grade with Action Directe in 1991 and Adam Ondra's first ascent of the first 9c route, Silence, in Flatanger, Norway, in 2017 (Wikipedia, n.d.-a). Among the icons are Lynn Hill (born 1961), who in 1993 became the first person to free-climb The Nose on El Capitan, and Catherine Destivelle (born 1960), a pioneer of women's high-grade climbing (Wikipedia, n.d.-a). Competition climbing emerged in the 1980s, the UIAA — the International Climbing and Mountaineering Federation founded in 1932 — organized the first World Cup in 1991, the International Council for Competition Climbing was created in 1997, and the independent IFSC took over in 2007 before the Olympic debut at Tokyo 2020 (UIAA, n.d.; Wikipedia, n.d.-b).
-
 ## Sources
 
 - IFSC. (n.d.). *World Climbing (IFSC renamed December 2025) — lead/boulder/speed rules, six-minute lead clock, four-minute boulder problems, 15-m speed wall, world championships since 1991, Olympic debut Tokyo 2020, 2025 Worlds Seoul, 2026 World Climbing Series, world rankings, equal prize money, junior categories*. Retrieved November 23, 2026, from https://www.ifsc-climbing.org/

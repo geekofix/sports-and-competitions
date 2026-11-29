@@ -27,10 +27,9 @@ In 1910 the NSTA adopted the standard 17 × 32.5 ft court, many built in the New
 ![Plum Orchard mansion on Cumberland Island, Georgia — home of one of the oldest surviving squash tennis courts](https://commons.wikimedia.org/wiki/Special:Redirect/file/Plum_Orchard_Estate.jpg?width=560)
 
 *Figure: Will.i.am. (2024, May 18). Plum Orchard estate on Cumberland Island, Georgia, home of a historic squash tennis court built 1903/04 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Plum_Orchard_Estate.jpg*
-
 ## Sources
 
-- National Squash Tennis Association. (1912). *Official handbook, National Squash Tennis Association, 1911–12*. Public domain. https://commons.wikimedia.org/wiki/File:Officialhandbook01nati.pdf
+- National Squash Tennis Association. (1912). *Official handbook, National Squash Tennis Association, 1911–12*. Public domain. Retrieved November 29, 2026, from https://commons.wikimedia.org/wiki/File:Officialhandbook01nati.pdf
 - Wikipedia. (n.d.-a). *Squash tennis — court types (17×32.5 ft standard 1910; 18.5×32 ft North American; 21×32 ft international), lines (tin, service line 6 ft, out line 16 ft, back wall 4.5 ft, floor service line 10 ft), equipment (junior racquets, tennis ball), Plum Orchard 1903/04 restored 2008, NSTA rules guide 1968*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Squash_tennis
 
 ### Figure Index

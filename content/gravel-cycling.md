@@ -17,7 +17,6 @@ Gravel racing is governed by the UCI Cycling Regulations and the dedicated UCI G
 ## History
 
 Gravel riding grew out of the American Midwest "gravel grinder" scene of the early 2000s, most famously the Dirty Kanza 200, founded in 2006 in Emporia, Kansas, which was acquired in 2016 and renamed Unbound Gravel and grew to thousands of riders; the COVID-era boom in drop-bar off-pavement riding pushed manufacturers to develop dedicated gravel bikes, and the UCI created the discipline in 2021, the Gravel World Series and the first UCI Gravel World Championships in 2022 in Veneto, Italy, won by Gianni Vermeersch of Belgium and Pauline Ferrand-Prévot of France (Wikipedia, n.d.-a, n.d.-b). The subsequent world champions were Matej Mohorič and Katarzyna Niewiadoma (2023), Mathieu van der Poel and Marianne Vos (2024), Florian Vermeersch and Lorena Wiebes (2025), and Magnus Bak Klaris and Marianne Vos (2026) (UCI, n.d.-b). Among the icons of the young discipline are Ferrand-Prévot — also a world champion in mountain biking and cyclo-cross — and van der Poel, who won the 2024 rainbow jersey (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Unbound Gravel. (n.d.). *About Unbound Gravel — the race's history since 2006*. Retrieved November 22, 2026, from https://unboundgravel.com/

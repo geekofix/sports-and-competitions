@@ -15,7 +15,6 @@ In tricklining, performed on a 5 cm wide webbing 10–25 m long and a few metres
 ## History
 
 Slacklining originated in the early 1980s in the Yosemite Valley climbing scene in California, where climbers such as those around the Camp 4 area began walking the chains and webbing between granite boulders for fun and balance training; the first dedicated webbing lines were rigged there in the mid-1980s (Wikipedia, n.d.-b). The highlining pioneer Dean Potter, who walked famous lines such as the 900 m gap between the Cathedral Spires in Yosemite before his death in 2015, turned the activity into a recognised discipline, and the sport spread to Europe in the 2000s (Wikipedia, n.d.-b). The International Slackline Association was founded in August 2015 in Bern, Switzerland, by the Swiss, Austrian, German and US slackline associations, formalising competitions, safety standards and rankings (ISA, n.d.-a). Record-setters such as Alexander Schulz (610 m longline, 2014) and Samuel Volery (477 m highline, 2015) pushed the physical limits of the sport in the 2010s (Wikipedia, n.d.-a).
-
 ## Sources
 
 - ISA. (n.d.-a). *ISA founded August 2015 in Bern; world rankings via SportCom; Highline World Championships 2026 Flims/Laax; UIAA/ICAR/SAIR/Swiss Olympic recognition*. Retrieved November 23, 2026, from https://www.slackline.com/

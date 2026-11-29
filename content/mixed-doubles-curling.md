@@ -13,7 +13,6 @@ Mixed doubles follows the WCF Rules of Curling: each team delivers six stones pe
 ## History
 
 Mixed doubles was devised in 2001 by Warren Hansen of Curling Canada as a fast, television-friendly two-player format for the Continental Cup, and the World Curling Federation formally added it to its competition rules in 2008 (Wikipedia, n.d.-b). The format reached the Olympic stage at the PyeongChang 2018 Winter Games, where the inaugural mixed doubles final was won by Canada (Wikipedia, n.d.-b). Since then the World Mixed Doubles Curling Championship has been held annually alongside the men's and women's world championships, and mixed doubles has been a permanent Olympic medal event since 2018 — culminating at Milano Cortina 2026 in Cortina d'Ampezzo, where the sibling pair from Sweden took their nation's first gold in the discipline (Wikipedia, n.d.-a; Olympics.com, n.d.).
-
 ## Sources
 
 - Olympics.com. (n.d.). *Winter Olympics 2026: Sweden beat Team USA to win mixed doubles curling gold at Milano Cortina 2026 — Wranå siblings 6–5; Thiesse/Dropkin silver; Constantini/Mosaner bronze*. Retrieved November 22, 2026, from https://www.olympics.com/en/milano-cortina-2026/news/winter-olympics-2026-sweden-beat-team-usa-to-win-mixed-doubles-curling-gold-at-milano-cortina-2026

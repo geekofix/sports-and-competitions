@@ -12,12 +12,11 @@ Hand games are fast Dene dexterity and guessing games played at the Arctic Winte
 
 ## Rules
 
-The object is hidden in one of two fists; after a rapid shuffle the guesser points to the hand. Points are scored for correct guesses and for successful deception; matches are best-of series. Variants include 'hand games with a song' where chanting accompanies the shuffle (AWG, n.d.).
+The object is hidden in one of two fists; after a rapid shuffle the guesser points to the hand. Points are scored for correct guesses and for successful deception; matches are best-of series. Variants include 'hand games with a song' where chanting accompanies the shuffle (Arctic Winter Games [AWG], n.d.).
 
 ## History
 
 Hand games are among the oldest Dene games, played around campfires for entertainment and gambling, and became a formal Dene Games discipline at the Arctic Winter Games in 1990 (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

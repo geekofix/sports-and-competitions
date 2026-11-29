@@ -19,7 +19,6 @@ Cricket has been played informally on beaches for as long as the game has existe
 ![Beach cricket players on the sand in Australia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Beach_cricket_in_Australia_23.jpg?width=640)
 
 *Figure: BronHil. (2012-10-23 09:26:32). Beach cricket players on the sand in Australia [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Beach_cricket_in_Australia_23.jpg*
-
 ## Sources
 
 - CrickWick. (n.d.) *What is Beach Cricket and how is it played?*. Retrieved November 27, 2026, from https://crickwick.com/what-is-beach-cricket-and-how-is-it-played/

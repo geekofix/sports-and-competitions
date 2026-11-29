@@ -27,7 +27,6 @@ Formats and classifications: individual battles for b-boys and b-girls, crew bat
 ## History
 
 Breaking was born in the South Bronx, New York, in the early 1970s, when DJ Kool Herc's block parties — with the "break" of funk records that dancers used as their cue — gave rise to a new dance style pioneered by crews and figures such as Afrika Bambaataa and the Zulu Kings; the four elements of hip-hop culture — DJing, MCing, breaking and graffiti — were codified in the following years (Encyclopaedia Britannica, n.d.). From New York the dance spread worldwide through films such as "Flashdance" (1983) and "Wild Style" (1983) and through international competitions from the 1990s onward, including the Battle of the Year, founded in 1990 in Montpellier, France. Breaking entered the Youth Olympic Games at Buenos Aires 2018 and made its full Olympic debut at Paris 2024 at the Place de la Concorde — a milestone for a street culture that grew into an Olympic sport (IOC, n.d.) (Encyclopaedia Britannica, n.d.).
-
 ## Sources
 
 - Encyclopaedia Britannica. (n.d.). *Break dancing*. Retrieved November 21, 2026, from https://www.britannica.com/art/break-dancing

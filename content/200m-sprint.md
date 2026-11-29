@@ -23,7 +23,6 @@ The 200 m has been an Olympic event since 1900 for men and since 1948 for women 
 ![Florence Griffith-Joyner being greeted by President Reagan in the Oval Office after the 1988 Seoul Olympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/President_Ronald_Reagan_Greeting_Florence_Griffith_Joyner_of_The_United_States_Olympic_Team_in_The_Oval_Office_-_DPLA_-_80c2b6323f406616bcad1ab77b7a176e.jpg?width=560)
 
 *Figure: White House Photographic Office. (1988, October 24). Florence Griffith-Joyner being greeted by President Reagan in the Oval Office after the 1988 Seoul Olympics [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Greeting_Florence_Griffith_Joyner_of_The_United_States_Olympic_Team_in_The_Oval_Office_-_DPLA_-_80c2b6323f406616bcad1ab77b7a176e.jpg*
-
 ## Sources
 
 - Olympics. (n.d.-a). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

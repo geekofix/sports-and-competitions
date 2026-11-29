@@ -17,7 +17,6 @@ Stone lifting derives from quarry and farm work — moving boundary stones and m
 ![Harriti — a Basque women's stone-lifting team, 2017](https://commons.wikimedia.org/wiki/Special:Redirect/file/Harriti._Emakume_kirolari_taldea.jpg?width=420)
 
 *Figure: Tokikom. (2017-03-03). Harriti — a Basque women's stone-lifting team, 2017 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Harriti._Emakume_kirolari_taldea.jpg*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.-a). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports

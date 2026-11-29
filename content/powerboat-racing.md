@@ -15,7 +15,6 @@ UIM classes group boats by hull type, engine size and crew: circuit classes — 
 ## History
 
 Powerboat racing began in the early 20th century as engine speed became a spectacle: the Harmsworth Trophy international challenge races started in 1903, and offshore racing developed through the 1920s and 1950s on both sides of the Atlantic (Wikipedia, n.d.-b). The OZ and ON classes of the 1960s–1980s were consolidated under UIM sanction into the Formula 1 Powerboat World Championship, which has run since 1981 (not in 1987–1989 or 2020) and was promoted by H2O Racing from the mid-1980s; the 1990 reinstatement mandated driver harnesses after designer Chris Hodges pioneered them (Wikipedia, n.d.-a). Offshore classics such as the Miami–Nassau race and the Cowes–Torquay–Cowes remain pillars alongside the circuit series (Wikipedia, n.d.-b).
-
 ## Sources
 
 - UIM. (n.d.). *Union Internationale Motonautique — world championships in circuit, offshore, aquabike and endurance classes; classes, licences and safety rules*. Retrieved November 23, 2026, from https://www.uim.tv/

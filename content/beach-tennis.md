@@ -17,7 +17,6 @@ Beach tennis is always played in doubles on a sand court 16 m × 8 m divided by 
 ## History
 
 Beach tennis originated in Italy in the early 1970s, with the first informal games on the beaches of Lido degli Estensi near Ravenna; the first official rules were drawn up in Torredembarra, Spain, in 1976, and the first championship was held in Italy in 1978 (International Federation of Beach Tennis [IFBT], n.d.). The IFBT was founded in 1995 and organised the early world championships, while the ITF recognised beach tennis in 2008 and later integrated it into its structure as World Tennis (ITF, n.d.-a). The sport spread first through Brazil and Spain and then worldwide — Brazil now counts more than 50,000 registered players — and the 2026 season brought record prize money at the ITF World Championships in Matosinhos and a World Tour of more than 490 events in 35 countries. Women's beach tennis has grown alongside the men's game since the 1980s, with women's and mixed doubles now standard at every major championship.
-
 ## Sources
 
 - International Federation of Beach Tennis. (n.d.). *IFBT — history and world championships*. Retrieved November 21, 2026, from https://www.ifbt.org/

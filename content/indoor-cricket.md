@@ -27,7 +27,6 @@ Most netted competitions use the skins system, in which each four-over batting p
 Indoor cricket grew out of winter practice in the United Kingdom in the 1920s–30s and became organised in 1970 with the first league in North Shropshire; the first national tournament in 1976 attracted more than 400 clubs and Lord's hosted major events, while the netted eight-a-side form developed in Western Australia in the late 1970s and spread to South Africa (Wikipedia, n.d.-b; World Indoor Cricket Federation, n.d.-c).
 
 The World Indoor Cricket Federation codified the international netted rules — 16 overs, four-over pairs, the five-run dismissal penalty and the zone bonus system — and international competitions are now staged under its rulebook, alongside Cricket Australia's official indoor rules (World Indoor Cricket Federation, n.d.-b; World Indoor Cricket Federation, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Cricket*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Cricket

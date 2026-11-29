@@ -15,7 +15,6 @@ Matches follow lucha libre conventions: two or three falls or a pinfall decides 
 ## History
 
 Cholita wrestling emerged in El Alto around 2001 and grew from local shows into an international media phenomenon, featured in documentaries and news reports worldwide since the 2010s (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Cholita wrestling*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Cholita_wrestling

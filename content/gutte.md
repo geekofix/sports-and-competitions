@@ -13,7 +13,6 @@ Five small stones (gutte), pebbles or knucklebones are used. The classic sequenc
 ## History
 
 Stone juggling is one of the oldest children's games of the subcontinent and is found from the Punjab to Tamil Nadu and in Nepal and Bangladesh; it is part of the same family of stone games as seven stones and chindro. Girls have traditionally been the most practiced players. The game needs no equipment beyond five pebbles and is still a staple of rural schoolyards and village festivals across South Asia.
-
 ## Sources
 
 - Wikipedia. (n.d.-a). Juggling. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Juggling

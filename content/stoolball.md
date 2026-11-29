@@ -15,7 +15,6 @@ A stoolball team has 11 players; the pitch is a circle of about 16 yards (14.6 m
 ## History
 
 Stoolball is first attested in a 1450 court record from Sussex and was described in the 18th century as a game of milkmaids using a "bittle-battle" (a small bat) against a stool; the modern codified game was revived in 1916 by Major Grantham at Balneath Manor, Chailey, Sussex, for convalescent soldiers of the First World War, and the National Stoolball Association was formed to govern the revived game (Wikipedia, n.d.). Because the ball is hit through the air and caught or fielded freely, historians see stoolball as a plausible link between the older bat-and-ball games and both cricket and baseball (stoolball.org.uk, n.d.).
-
 ## Sources
 
 - National Stoolball Association. (n.d.). *Rules of stoolball — 11-player teams, 16-yard pitch, stool wickets 4 ft 8 in, underarm bowling from 10 yards, runs between wickets; men's, women's and mixed leagues*. Retrieved November 23, 2026, from https://www.stoolball.org.uk/

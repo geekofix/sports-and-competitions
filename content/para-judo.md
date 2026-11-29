@@ -27,14 +27,13 @@ The IBSA Judo World Championships are the top non-Paralympic event — Astana 20
 ![Awarding ceremony of the blind judo men's +90 kg at the 2015 European Games in Baku](https://commons.wikimedia.org/wiki/Special:Redirect/file/Awarding_ceremony_of_the_blind_judo_men_%2B90_kg_of_the_2015_European_Games.jpg?width=460)
 
 *Figure: Interfase. (2015, June 26). Awarding ceremony of the blind judo men's +90 kg at the 2015 European Games in Baku [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Awarding_ceremony_of_the_blind_judo_men_%2B90_kg_of_the_2015_European_Games.jpg*
-
 ## Sources
 
 - IBSA (International Blind Sports Federation). (n.d.-a). *Events — IBSA Judo World Championships (Astana 2025; Tbilisi, Georgia, 25–27 September 2026) and European Championships*. Retrieved November 25, 2026, from https://ibsasport.org/events/
 - IBSA (International Blind Sports Federation). (n.d.-b). *IBSA — International Blind Sports Federation, founded 1981; world federation for blind and visually impaired sport, governs Para judo*. Retrieved November 25, 2026, from https://ibsasport.org/
 - IBSA (International Blind Sports Federation). (n.d.-c). *IBSA Judo — IJF rules with IBSA modifications (kumikata start, no mat-exit penalties), classes J1/J2, world ranking*. Retrieved November 25, 2026, from https://ibsasport.org/sports/judo/
-- International Paralympic Committee. (2026, September 30). *Historic gold for Moldova at IBSA Judo World Championships — Ion Basoc wins men's +95 kg J1 in Tbilisi; China's Yijie Shi, Chunfang Tian and Yi Liu take women's golds; Brenda Freitas defends -70 kg J1*. Retrieved November 25, 2026, from https://www.paralympic.org/news/historic-gold-moldova-ibsa-judo-world-championships-2026
 - International Paralympic Committee. (n.d.). *Para judo — Paralympic athletes, photos & events (classes J1/J2)*. Retrieved November 25, 2026, from https://www.paralympic.org/judo
+- International Paralympic Committee. (2026, September 30). *Historic gold for Moldova at IBSA Judo World Championships — Ion Basoc wins men's +95 kg J1 in Tbilisi; China's Yijie Shi, Chunfang Tian and Yi Liu take women's golds; Brenda Freitas defends -70 kg J1*. Retrieved November 25, 2026, from https://www.paralympic.org/news/historic-gold-moldova-ibsa-judo-world-championships-2026
 - Olympics. (n.d.). *Judo results — Paris 2024 Paralympic Games (Champ de Mars Arena, 16 events, 146 athletes from 43 countries)*. Retrieved November 25, 2026, from https://www.olympics.com/en/paris-2024/paralympic-games/results/judo
 - Wikipedia. (n.d.-a). *Judo at the 2024 Summer Paralympics*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Judo_at_the_2024_Summer_Paralympics
 - Wikipedia. (n.d.-b). *Para judo*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Para_judo

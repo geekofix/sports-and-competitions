@@ -15,7 +15,6 @@ The FIM Enduro World Championship is run under the FIM Enduro Technical Regulati
 ## History
 
 Enduro grew out of early twentieth-century reliability trials, in which motorcyclists rode long distances over poor roads to prove their machines — events such as the International Six Days Trial (ISDT), first held in 1913 and the forerunner of today's International Six Days Enduro (ISDE) (Wikipedia, n.d.-a). The FIM Enduro World Championship has run since the 1980s as the successor to the European Championship, and classes have shifted over the decades between 125 cc two-strokes and today's 450 cc four-strokes (FIM, n.d.-b). Icons of the sport include Spain's six-time world trials champion Carles Mas (1934–2020) — his works Montesa is pictured in the Commons collection — Britain's five-time world enduro champion David Knight and Australia's Stefan Merriman, while the women's class has grown into a full world championship with its own title (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIM. (n.d.-a). *2026 FIM Enduro World Championship — calendar, classes and champions*. Retrieved November 22, 2026, from https://www.fim-moto.com/

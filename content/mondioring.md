@@ -15,7 +15,6 @@ In toss and fetch, the team has 60 seconds to make as many catches as possible; 
 ## History
 
 Disc dog began on 5 August 1974, when Alex Stein and his dog Ashley Whippet ran onto the field between games of a Los Angeles Dodgers baseball game, leapt up to nine feet to catch a fast-moving disc and delighted the crowd (Wikipedia, n.d.-a). Inspired by that performance, Irv Lander organized the first disc dog world championship in 1975 — the Ashley Whippet Invitational — which Stein and Ashley won in 1975, 1976 and 1977 (Wikipedia, n.d.-a). The sport then grew through organizations such as the AWI, the USDDN, UFO and Quadruped, and in 2000 Skyhoundz was founded together with the disc manufacturer Hyperflite to run the world championship (Wikipedia, n.d.-a). A famous icon of the sport was Wallace the pit bull, the 2006 Cynosport champion celebrated in Jim Gorant's book on the team (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Skyhoundz. (n.d.). *Skyhoundz World Canine Disc Championship — 25th edition 13–20 September 2026, Chattanooga/East Ridge, Tennessee; event rulebooks*. Retrieved November 22, 2026, from https://skyhoundz.com/

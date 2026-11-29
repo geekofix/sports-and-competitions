@@ -15,7 +15,6 @@ Baseball5 is played on a square field 21 m on each side with four bases set 13 m
 ## History
 
 Baseball5 was developed by the WBSC and first played publicly in the streets of Havana, Cuba, in 2017 as a compact, urban derivative of baseball and softball that needs no specialist equipment; the inaugural Baseball5 World Cup followed in Havana in 2018, and Cuba quickly established itself as the dominant nation of the young sport, winning consecutive senior and youth titles through 2025 (WBSC, n.d.-a). The format was designed from the outset as a mixed-gender game — the two-per-gender rule is written into the laws — so women and men have competed on equal terms since the first tournaments, including the 2025 Youth World Cup and the Youth Olympic Games debut at Dakar 2026 (IOC, n.d.).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Dakar 2026 Youth Olympic Games — Baseball5*. Retrieved November 21, 2026, from https://www.olympics.com/en/olympic-games/dakar-2026

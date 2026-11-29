@@ -16,8 +16,6 @@ Under the ICF Canoe Ocean Racing rules, races are point-to-point downwind course
 ## History
 
 Surfski racing developed in South Africa in the 1950s–1960s — the "surf ski" was created by lifeguards and paddlers such as Oscar Chalupsky-era competitors, and the first Cape Town to Milnerton races date to the late 1940s/1950s; the famous Cape Argus Cycle Tour's aquatic cousin, the Cape Point Challenge and the Durban-to-Metro Water race built the racing culture. The ICF took the discipline under its wing with the first ICF Canoe Ocean Racing World Championships in 2013 (Viana do Castelo, Portugal); editions followed in 2015 (Tahiti), 2017, 2019, 2021 (Sagres, Portugal), 2022 (Viana do Castelo), 2023 (Perth, Australia), 2024 (Durban and Funchal, Madeira) and 2026 (La Vila Joiosa, Spain), with 2027 in Tahiti and 2028 in France (ICF, n.d.; Surfski.tv, n.d.). Legends of the sport include South Africans Oscar Chalupsky, Hank McGregor, Michele Eray (2013 world champion) and Kenny Rice, and Australians Cory Hill and Jemma Smith, who have dominated the 2020s (Wikipedia, n.d.). Ocean racing was added to the program of the 2028 Los Angeles Olympics? — no: it is not on the LA28 Olympic program; it remains an ICF world-championship discipline and was demonstrated at the Olympic program review (ICF, n.d.).
-
-
 ## Sources
 
 - Costa Blanca Digital. (2026). *Canoe Ocean Racing World Championship 2026 — Villajoyosa, 8–11 October*. Retrieved November 22, 2026, from https://costablanca.digital/canoe-ocean-racing-world-championship-villajoyosa-2026/

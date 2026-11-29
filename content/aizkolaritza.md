@@ -17,7 +17,6 @@ Basque farmers and charcoal burners chopped wood daily for centuries, and contes
 ![The aizkolari Luxia of Deba on a trunk-cutting bet, 1949](https://commons.wikimedia.org/wiki/Special:Redirect/file/LuxioApustua.jpg?width=420)
 
 *Figure: Indalecio Ojanguren. (1949-07-25). The aizkolari Luxia of Deba on a trunk-cutting bet, 1949 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:LuxioApustua.jpg*
-
 ## Sources
 - Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
 - Wikipedia.. (n.d.-a). Aizkolaritza. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Aizkolaritza

@@ -19,7 +19,6 @@ Five-stand was developed in the United States in the 1960s–70s to compress the
 ![Clay pigeon launcher and broken targets at a five-stand station](https://commons.wikimedia.org/wiki/Special:Redirect/file/Clay_Pigeon_Launcher.jpg?width=640)
 
 *Figure: Noah Wulf. (Taken on 10 August 2019, 08:51:43). Clay pigeon launcher and broken targets at a five-stand station [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Clay_Pigeon_Launcher.jpg*
-
 ## Sources
 
 - NSSA. (n.d.) *NSSA — rules, records and world championships*. Retrieved November 27, 2026, from https://mynssa.nssa-nsca.org/

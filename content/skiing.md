@@ -15,7 +15,6 @@ All FIS disciplines are run under the FIS International Competition Rules (ICR),
 ## History
 
 Skiing is one of the oldest means of transport, with rock carvings in Rødsand, Norway, depicting skiers from around 5000 BC, and Sondre Norheim of Telemark pioneered the modern Telemark technique and the first ski jumping in the 1860s (Wikipedia, n.d.-a). The first ski club was founded in 1849 in Trysil, Norway, and the Holmenkollen festival began in 1892; skiing debuted at the first Winter Olympic Games in Chamonix 1924, the same year the FIS was founded on 18 February 1924 by 14 nations (Wikipedia, n.d.-a). The FIS Alpine World Championships began in 1931 in Mürren, organised by Sir Arnold Lunn, who had invented the slalom in 1922, and the World Cup followed in 1966 (FIS, n.d.-a). Icons of the sport include Norway's Sondre Norheim, France's Jean-Claude Killy, three-time Olympic champion at Grenoble 1968; Austria's Gustav Thöni; the Swede Ingemar Stenmark, with 86 World Cup victories; Italy's Alberto Tomba, three Olympic golds in 1988–1994; Austria's Hermann Maier and the American Lindsey Vonn, with 82 World Cup wins — all retired from the elite circuit (Wikipedia, n.d.-a).
-
 ## Sources
 
 - FIS. (n.d.-a). *FIS Alpine World Cup 2025–26 (60th season) and World Championships; Milano Cortina 2026 alpine skiing at Bormio and Cortina*. Retrieved November 23, 2026, from https://www.fis-ski.com/

@@ -27,7 +27,6 @@ Swimming for athletes with disabilities has been part of the Paralympics since R
 ![Trischa Zorn of the United States, the most decorated US Paralympian with 55 medals, at the London 2012 Paralympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Trischa_Zorn_3.JPG?width=400)
 
 *Figure: Laura Hale. (2012, September 1). Trischa Zorn of the United States, the most decorated US Paralympian with 55 medals, at the London 2012 Paralympics [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Trischa_Zorn_3.JPG*
-
 ## Sources
 
 - Olympics. (n.d.). *Swimming results — Paris 2024 Paralympic Games (Paris La Défense Arena; 141 events: 71 men's, 64 women's, 6 mixed relays)*. Retrieved November 25, 2026, from https://www.olympics.com/en/paris-2024/paralympic-games/results/swimming

@@ -25,7 +25,6 @@ Bouts are held on a flat, open arena or field, one-on-one, with weight and gende
 Mounted wrestling was a training exercise of the steppe warriors of the Kazakh Khanate and other Turkic peoples, teaching the balance, grip and strength needed in real cavalry combat; it survived as a festival game through the Soviet period and was revived as a competitive sport in the 1990s (E-history.kz, n.d.-b; E-history.kz, n.d.-c; Wikipedia, n.d.-b).
 
 Since the first World Nomad Games in 2014 at Issyk-Kul, audaryspak/oodarysh has been a regular medal discipline, with Kazakhstan and Kyrgyzstan the dominant nations; the Kyrgyz name for the game is oodarysh, and the two are played under the same essential rules (Wikipedia, n.d.-c; E-history.kz, n.d.-c).
-
 ## Sources
 
 - E-history.kz. (n.d.-a). *Baiga and audaryspak at Kazakh national holidays and at the World Nomad Games — horseback wrestling in which two riders try to pull each other out of the saddle*. Retrieved November 25, 2026, from https://e-history.kz/en/news/show/28688

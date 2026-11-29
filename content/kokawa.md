@@ -13,7 +13,6 @@ A bout ends when a wrestler falls, touches the ground with hand, knee or back, o
 ## History
 
 Hausa wrestling traditions are centuries old and were part of warrior training and harvest festivals; kokawa was regularised to the West African standard from the 1950s as lutte traditionnelle organised internationally, with the Francophonie Games as its showcase (Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Lutte traditionnelle*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Lutte_Traditionnelle

@@ -19,7 +19,6 @@ Codemasters' WRC game esport began with community cups in the 2010s; the officia
 ![eWRC logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/EWRC_logo.png?width=560)
 
 *Figure: Tomáš Wanka. (when the website established). eWRC logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:EWRC_logo.png*
-
 ## Sources
 
 - Codemasters / EA. (n.d.) *EA SPORTS WRC — eWRC championship, FIA partnership, 2026 season*. Retrieved November 27, 2026, from https://www.ea.com/games/wrc

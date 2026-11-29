@@ -13,7 +13,6 @@ Under the FIPJP rules, a jeu provençal terrain is 15–20 m long and at least 4
 ## History
 
 Boules games have been played in Provence since the Middle Ages, and the running-approach form — la longue — was the dominant competitive variant in the 19th and early 20th centuries, documented in postcards from Annot (1909), Cannes and Avignon (Wikipedia, n.d.-b). Pétanque was invented in 1910 in La Ciotat by Ernest Pitiot, who, unable to run up because of his rheumatism, played from a standing circle with the feet together — the direct ancestor of modern pétanque — and the FIPJP, founded in the 1940s, later governed both games (Wikipedia, n.d.-b). Jeu provençal remains the competitive discipline in the south of France, especially in Provence and in pétanque's international strongholds Madagascar, Thailand and Cambodia, and the FIPJP world championships include the la longue discipline alongside pétanque (Fédération Internationale de Pétanque et Jeu Provençal, n.d.). Icons of the game are the great boulistes of the early-20th-century concours, immortalized on the postcards of the era, and the modern world champions of the la longue discipline (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Fédération Internationale de Pétanque et Jeu Provençal. (n.d.). *FIPJP — official rules (in force since 1 January 2021, unchanged for 2026), world championships*. Retrieved November 22, 2026, from https://www.fipjp.org/

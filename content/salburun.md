@@ -21,7 +21,6 @@ Eagle hunting (berkutchilik) is a millennia-old tradition of the Kazakh and Kyrg
 ![Kyrgyz eagle huntsman on horseback with his golden eagle](https://commons.wikimedia.org/wiki/Special:Redirect/file/KyrgyzEagleHuntsman.jpg?width=420)
 
 *Figure: SiGarb. (2002-07). Kyrgyz eagle huntsman on horseback with his golden eagle [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:KyrgyzEagleHuntsman.jpg*
-
 ## Sources
 
 - Saiga Tours. (n.d.). World Nomad Games: 5 sports you've never heard of. Retrieved November 26, 2026, from https://www.saigatours.com/article/world-nomad-games-5-sports-youve-never-heard-of

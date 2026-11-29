@@ -31,16 +31,15 @@ The World Skateboarding Championships run since 2019 under World Skate; Tokyo ho
 ![Rodney Mullen speaking at PopTech, Camden, Maine, 2013 — inventor of modern street skateboarding tricks](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rodney_Mullen_PopTech_2013_04.jpg?width=480)
 
 *Figure: PopTech. (2013, October 23). Rodney Mullen at PopTech, Camden, Maine, 23 October 2013 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Rodney_Mullen_PopTech_2013_04.jpg*
-
 ## Sources
 
 - Olympedia. (n.d.). *Skateboarding at the 2024 Summer Olympics — street: two 45-s runs + five tricks, best run + best two tricks, each 0–100, max 300; Paris 2024 champions Horigome (m) and Yoshizawa (w)*. Retrieved November 26, 2026, from https://www.olympedia.org/editions/63/sports/SKB
 - Olympics.com. (n.d.-a). *Skateboarding — Olympic history and rules; street and park disciplines since Tokyo 2020; three 45-s runs format in park*. Retrieved November 26, 2026, from https://www.olympics.com/en/sports/skateboarding/
 - Olympics.com. (n.d.-b). *How the scoring for skateboarding street works — two 45-s runs + five tricks, best run + best two tricks, 0–100 each, max 300; Tokyo 2020 champions Nishiya (13) and Horigome*. Retrieved November 26, 2026, from https://www.olympics.com/en/news/how-the-scoring-for-skateboarding-street-will-work-at-paris-2024
 - SLS. (n.d.). *Street League Skateboarding — tour events incl. Cleveland, 9 August 2025*. Retrieved November 26, 2026, from https://streetleague.com/
-- World Skate. (n.d.). *2026 World Skateboarding Championships, Asunción, Paraguay, 2–18 October 2026 — street and park world titles; LA 2028 qualifier*. Retrieved November 26, 2026, from https://www.skateboarding.worldskate.org/
 - Wikipedia. (n.d.-a). *Skateboarding at the Summer Olympics — street and park since Tokyo 2020*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Skateboarding_at_the_Summer_Olympics
 - Wikipedia. (n.d.-b). *Rodney Mullen — invented the flatground ollie and foundational street tricks*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Rodney_Mullen
+- World Skate. (n.d.). *2026 World Skateboarding Championships, Asunción, Paraguay, 2–18 October 2026 — street and park world titles; LA 2028 qualifier*. Retrieved November 26, 2026, from https://www.skateboarding.worldskate.org/
 
 ### Figure Index
 

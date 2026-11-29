@@ -15,7 +15,6 @@ Because tricking has no governing federation, there is no single standardized ru
 ## History
 
 The taste for flashy, spectacular kicks in martial arts dates to the mid-1960s, when international taekwondo competition encouraged spinning and flying kicks (Wikipedia, n.d.). The direct precursor was Xtreme Martial Arts (XMA), created by the Chinese-American stuntman Michael Chaturantabut in the late 1990s and shown at martial arts tournaments in the 1990s and early 2000s (Wikipedia, n.d.). The sport of tricking itself is an internet phenomenon that emerged in the early 2000s: online hubs such as bilang.com, Trickbusters and Yellwboy.com connected martial artists worldwide — the term "tricking" derives from "martial arts tricks" — and by late 2003 a global online community was well established, with YouTube then driving a massive rise in popularity (Wikipedia, n.d.). Teams and crews formed around the West Coast, with San Jose as the epicenter: Loopkicks was founded there by Chris DeVera in 2003 and Zero Gravity by Tony Chu, alongside crews such as Team FS and the Hurricane Tricksterz (Wikipedia, n.d.). American martial artist and later Quest Crew founding member Steve Terada was among the early figures who helped popularize tricking from the late 1990s onward (Wikipedia, n.d.).
-
 ## Sources
 
 - Loopkicks. (n.d.). *Tricking camps and battles — Loopkicks tricking team founded 2003 in San Jose, California by Chris DeVera; annual tricking camp, Loopkicks Battle events, teams and gatherings*. Retrieved November 23, 2026, from https://www.loopkicks.com/

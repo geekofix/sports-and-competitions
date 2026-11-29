@@ -15,7 +15,6 @@ The dog wears an approved pulling harness clipped to a line attached to the load
 ## History
 
 Weight pulling grew out of the working heritage of freighting dogs in the Arctic and on North American farms, where teams hauled mail, supplies and firewood by sledge and cart. Organised weight-pull contests were held alongside sled-dog races from the mid-twentieth century, and in 1984 enthusiasts in the United States founded the International Weight Pull Association to standardise rules, sanction contests and keep official records (Wikipedia, n.d.). The sport has since spread internationally — for example to the Tanana Valley State Fair in Fairbanks, Alaska, where freight-dog weight pulls are a fixture — with clubs in several countries running events on snow, dirt and rail under IWPA-style rules (International Weight Pull Association, n.d.).
-
 ## Sources
 
 - International Weight Pull Association. (n.d.). *IWPA — rules, weight classes and records: 16 ft course, 60-second limit, percentage-of-body-weight scoring, no-touch and no-bait rules; founded 1984 in the USA*. Retrieved November 23, 2026, from https://www.iwpa.net/

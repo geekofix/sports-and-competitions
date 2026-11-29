@@ -29,7 +29,6 @@ The pole vault has been an Olympic event since 1896, when William Hoyt of the US
 ![Sergey Bubka of the USSR, pictured at the 2007 World Championships in Osaka](https://commons.wikimedia.org/wiki/Special:Redirect/file/Osaka07_D5A_Sergey_Bubka.jpg?width=420)
 
 *Figure: Pecher, E. (Arcimboldo). (2007, August 29). Sergey Bubka of the USSR, pictured at the 2007 World Championships in Osaka [Photograph]. Wikimedia Commons. CC BY 2.5. https://commons.wikimedia.org/wiki/File:Osaka07_D5A_Sergey_Bubka.jpg*
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

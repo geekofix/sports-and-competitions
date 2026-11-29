@@ -17,7 +17,6 @@ A Grand Prix weekend consists of two qualifying group races on Saturday (points 
 ## History
 
 Sidecarcross began in the UK in the 1930s, when motocross riders added a passenger platform to their machines; a European championship ran from 1971 and the FIM made it a world championship in 1980 (FIM, n.d.; Wikipedia, n.d.). The most successful driver in history is the Dutchman Daniël Willemsen with ten world titles, and the most successful team is the Latvian pair Kristers Sergis and Artis Rasmanis with five; other multiple champions include the Belgians Adriaenssen/van den Bogaart (2013) and Hendrickx/van den Bogaart (2016), and the 2025 title went to Koen Hermans with Ben van den Bogaart; in 2014 the Belgian woman driver Sabrina van Calster scored championship points at the Swiss Grand Prix, and Britain's Stuart Brown holds the national record with 14 British titles (Wikipedia, n.d.).
-
 ## Sources
 
 - FIM. (n.d.). *FIM Sidecar Motocross World Championship — world championship since 1980 (European championship from 1971); Grand Prix format of two qualifying group races plus two main races; points 25-22-20-…-1 for the top 20 plus top five in qualifiers; season-ending Sidecarcross of Nations; 2026 season (46th): 12 Grand Prix April–September, SQXoN Gueugnon, France, 26–27 September 2026 won by Team France*. Retrieved November 23, 2026, from https://www.fim-moto.com/

@@ -23,7 +23,6 @@ Modern artistic gymnastics was codified in 19th-century Europe — Friedrich Lud
 ![Nadia Comăneci of Romania, three-time Olympic champion and the first gymnast to score a perfect 10.0 at the Olympics (Montreal 1976)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Nadia_Comaneci_tripla_campioana_olimpica.jpg?width=420)
 
 *Figure: I.P. „Filaret”. (1970). Nadia Comăneci of Romania, three-time Olympic champion and the first gymnast to score a perfect 10.0 at the Olympics (Montreal 1976) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Nadia_Comaneci_tripla_campioana_olimpica.jpg*
-
 ## Sources
 
 - Fédération Internationale de Gymnastique. (n.d.-a). *Code of Points 2025–2028 (MAG and WAG) — D-score + E-score, element tables, judging*. Retrieved November 25, 2026, from https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20MAG%20Code%20of%20Points%202025-2028.pdf

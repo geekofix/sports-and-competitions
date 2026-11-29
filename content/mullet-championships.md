@@ -15,7 +15,6 @@ Contestants submit photos of their mullet and campaign for votes online; each di
 ## History
 
 The mullet hairstyle peaked in popularity in the 1970s and 1980s and has been known by names such as hockey hair, Tennessee top hat and Texas tailgate; the term was apparently coined, and certainly popularized, by the Beastie Boys in their 1994 song "Mullet Head" (Wikipedia, n.d.). It saw a major revival during the COVID-19 pandemic lockdowns of 2020, when salons were closed — i-D called 2020 "the year of the mullet" — and in August 2023 Tami Manis of Knoxville, Tennessee, set a Guinness World Record with a 172.72 cm (68 in) mullet grown over 33 years (Wikipedia, n.d.). The annual USA Mullet Championships began in 2020 in Michigan and went viral the same year, turning the haircut into an organized online competition with national media coverage (Inside Edition, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - Inside Edition. (n.d.). *Show off your rockin' mullet at the USA Mullet Championships*. Retrieved November 22, 2026, from https://www.insideedition.com/show-off-your-rockin-mullet-at-the-usa-mullet-championships-76072

@@ -17,7 +17,6 @@ Competitive indoor skydiving follows the FAI competition regulations and the WIS
 ## History
 
 The vertical wind tunnel was invented for military parachute training: the first full-scale vertical wind tunnel was built in 1964 at Wright-Patterson Air Force Base in Ohio, USA, and in 1979 the French engineer Jean St-Germain built the first Aerodium in Saint-Simon-de-Bagot, Quebec, Canada, opening it to the public (Wikipedia, n.d.-b). The first commercial recreational tunnel, SkyVenture in Orlando, Florida, opened in 1999 and turned bodyflying into a leisure attraction worldwide (Wikipedia, n.d.-b). Competitive bodyflying organized itself quickly: the World Indoor Skydiving Championships (WISC) held the first World Cup at iFLY Austin, Texas, in November 2014 and the first World Championships in Prague in 2015, and the FAI took the sport under its wing in the following years (Wikipedia, n.d.-b). Among the icons of the sport are Lise Hernandez Girouard of Canada, who in the 1980s became the first flyer to perform choreographed routines to music, Amy Watson of the USA, who set the world record of 44 rotations in 60 seconds in 2017, and Kyra Poh of Singapore, the dominant solo freestyle flyer of the late 2010s with her gold medal at The Wind Games 2017 in Empuriabrava, Spain (The Wind Games, n.d.; Wikipedia, n.d.-b).
-
 ## Sources
 
 - Fédération Aéronautique Internationale. (n.d.). *Indoor skydiving (bodyflying) — FAI World Cup, World Championships and competition regulations*. Retrieved November 22, 2026, from https://www.fai.org/

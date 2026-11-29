@@ -19,7 +19,6 @@ The IOC first debated esports at the 2017 Olympic Summit in Lausanne, where lead
 ![The Olympic flag designed by Pierre de Coubertin](https://commons.wikimedia.org/wiki/Special:Redirect/file/Olympic_flag.svg?width=560)
 
 *Figure: Original author: Pierre de Coubertin (1863-1937). (2022-02-21 02:44:17). The Olympic flag designed by Pierre de Coubertin [Diagram]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Olympic_flag.svg*
-
 ## Sources
 
 - Forbes. (2025) *The Olympics is embracing esports: new Olympic Esports Games debuting in 2027*. Retrieved November 27, 2026, from https://www.forbes.com/sites/blythelawrence/2025/04/01/how-the-olympics-is-embracing-esports/

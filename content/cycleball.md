@@ -15,7 +15,6 @@ Under the UCI indoor cycling regulations, cycleball is played on a court 14 × 1
 ## History
 
 Nicholas Edward Kaufmann staged the first cycleball match on 14 September 1883 and toured the United States demonstrating the game; German immigrants brought it to Germany in 1901, where the Lüders brothers popularized it (Wikipedia, n.d.). The UCI has run world championships since 1930, when Leipzig hosted the first edition — Germany fielded two-a-side teams while France played six-a-side on grass (UCI, n.d.-b). The most dominant players in history are the Czech Pospíšil brothers, who won 20 world titles between 1965 and 1988, and modern icons include Austria's Patrick Schnetzer, who has won eight world titles since 2011 (Wikipedia, n.d.).
-
 ## Sources
 
 - Union Cycliste Internationale. (n.d.-a). *Cycle-ball and artistic cycling regulations (indoor cycling)*. Retrieved November 22, 2026, from https://www.uci.org/discipline/indoor-cycling/

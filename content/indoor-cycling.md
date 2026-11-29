@@ -19,7 +19,6 @@ Both disciplines trace back to the Swiss-American trick rider Nicholas Edward Ka
 ![Cycle ball match at the UCI Indoor Cycling World Championships 2006 in Louny](https://commons.wikimedia.org/wiki/Special:Redirect/file/UCI_Indoor_Cycling_World_Championships_2006_LvT_22.jpg?width=640)
 
 *Figure: Lord van Tasm. (2006-11-25 13:50:15). Cycle ball match at the UCI Indoor Cycling World Championships 2006 in Louny [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:UCI_Indoor_Cycling_World_Championships_2006_LvT_22.jpg*
-
 ## Sources
 
 - UCI. (n.d.) *UCI Indoor Cycling World Championships — artistic cycling and cycle ball rules*. Retrieved November 27, 2026, from https://www.uci.org/discipline/indoor-cycling

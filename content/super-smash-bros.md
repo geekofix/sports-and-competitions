@@ -27,7 +27,6 @@ MkLeo (Leonardo Perez) dominated the 2019–2021 era and is widely considered th
 ![Super Smash Bros. Melee players at EVO 2014 (Cosmonaught, Tafokints, Prog, Toph, Scar, Dr Z, Juggleguy, PewPewU, SFAT)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Melee_It_On_Me_-_Super_Smash_Bros._Melee_players_at_Evo_2014.jpg?width=640)
 
 *Figure: vsmak350. (2014, July 12). Super Smash Bros. Melee players at Evo 2014 — Cosmonaught, Tafokints, Prog, Toph, Scar, Dr Z, Juggleguy, PewPewU and SFAT [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Melee_It_On_Me_-_Super_Smash_Bros._Melee_players_at_Evo_2014.jpg*
-
 ## Sources
 
 - Liquipedia. (n.d.). *Major tournaments: Ultimate — Supernova 2026 (Baltimore, 6–9 Aug 2026, 1,581 entrants, won by Sparg0); 2025 edition won by Miya; UltRank/LumiRank rankings*. Retrieved November 26, 2026, from https://liquipedia.net/smash/Major_Tournaments/Ultimate

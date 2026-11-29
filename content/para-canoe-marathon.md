@@ -19,7 +19,6 @@ Paracanoe appeared as an exhibition ('paddleability') at the 2009 Canoe Sprint W
 ![Paracanoe kayak at the 2024 Summer Paralympics in Paris](https://commons.wikimedia.org/wiki/Special:Redirect/file/Paracanoe_at_the_2024_Summer_Paralympics_-_September_6_76.jpg?width=640)
 
 *Figure: Gail Leenstra. (2024-09-06 20:06:50). Paracanoe kayak at the 2024 Summer Paralympics in Paris [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Paracanoe_at_the_2024_Summer_Paralympics_-_September_6_76.jpg*
-
 ## Sources
 
 - ICF. (n.d.) *ICF paracanoe — KL/VL classes, marathon 18.4 km rules, World Games 2029 program*. Retrieved November 27, 2026, from https://www.canoeicf.com/disciplines/paracanoe

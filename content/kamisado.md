@@ -17,7 +17,6 @@ Kamisado was designed in the 2000s (France) and has a world championship; the su
 ![A Kamisado sumo tower piece](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kamisado-sumo-piece.jpg?width=420)
 
 *Figure: Tremlin. (2010-12-31). A Kamisado sumo tower piece [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Kamisado-sumo-piece.jpg*
-
 ## Sources
 - Wikipedia.. (n.d.-a). Kamisado. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kamisado
 - Wikipedia.. (n.d.-b). Kamisado. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kamisado

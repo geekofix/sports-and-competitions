@@ -31,7 +31,6 @@ The most iconic player is George Herman "Babe" Ruth of the New York Yankees, who
 ![Babe Ruth batting in Dugdale Park, Seattle, October 19, 1924](https://commons.wikimedia.org/wiki/Special:Redirect/file/Babe_Ruth_batting_in_Dugdale_Park,_Seattle,_October_19,_1924_%28MOHAI_318%29.jpg?width=480)
 
 *Figure: Museum of History and Industry (MOHAI), Seattle Post-Intelligencer. (1924, October 19). Babe Ruth batting in Dugdale Park, Seattle [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Babe_Ruth_batting_in_Dugdale_Park,_Seattle,_October_19,_1924_%28MOHAI_318%29.jpg*
-
 ## Sources
 
 - Major League Baseball. (n.d.-a). *Official Baseball Rules*. Retrieved November 21, 2026, from https://www.mlb.com/official-rules

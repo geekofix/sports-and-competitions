@@ -29,11 +29,10 @@ Among the icons is Australia's Libby Kosmala, pictured at London 2012, while Ira
 ![Libby Kosmala of Australia shooting a rifle at the London 2012 Paralympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/010912_-_Libby_Kosmala_-_3b_-_2012_Summer_Paralympics.jpg?width=460)
 
 *Figure: Sport the Library. (2012, September 1). Libby Kosmala of Australia shooting a rifle at the London 2012 Paralympics [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:010912_-_Libby_Kosmala_-_3b_-_2012_Summer_Paralympics.jpg*
-
 ## Sources
 
-- International Paralympic Committee. (2026, September 13). *Jinho Park smashes world record as Korea strike double gold at 2026 World Shooting Para Championships — 354.7, new R7 50 m rifle 3 positions SH1 world record in Changwon*. Retrieved November 25, 2026, from https://www.paralympic.org/news/shooting-changwon-2026-world-championships-day-four-review
 - International Paralympic Committee. (2024, September). *Check out all Paris 2024 medallists in shooting Para sport (Châteauroux) — P1 Jeongdu Jo (KOR), R3 Veronika Vadovicová (SVK), R4 Franček Gorazd Tiršek (SLO), R9 Dragan Ristić (SRB)*. Retrieved November 25, 2026, from https://www.paralympic.org/news/paris-2024-all-shooting-para-sport-medallists
+- International Paralympic Committee. (2026, September 13). *Jinho Park smashes world record as Korea strike double gold at 2026 World Shooting Para Championships — 354.7, new R7 50 m rifle 3 positions SH1 world record in Changwon*. Retrieved November 25, 2026, from https://www.paralympic.org/news/shooting-changwon-2026-world-championships-day-four-review
 - International Shooting Sport Federation. (n.d.). *ISSF Official Statutes, Rules and Regulations — the rules applied at WSPS competitions (with WSPS-specific adaptations)*. Retrieved November 25, 2026, from https://www.issf-sports.org/rules
 - Olympics. (n.d.). *Shooting results — Paris 2024 Paralympic Games (Châteauroux Shooting Centre)*. Retrieved November 25, 2026, from https://www.olympics.com/en/paris-2024/paralympic-games/results/shooting
 - Rediff.com. (2026, September 16). *India dominates Para Shooting World Championships with gold and silver — women's R2 team gold (Millie Shah, Mona Agarwal, Avani Lekhara); Agarwal silver and Lekhara bronze in R2*. Retrieved November 25, 2026, from https://www.rediff.com/sports/report/millie-mona-avani-win-gold-at-para-shooting-world-championships/20260916.htm

@@ -15,7 +15,6 @@ Each team has seven players in fixed positions with restricted court areas: Goal
 ## History
 
 Netball was devised in 1895 by Clara Gregory Baer, a physical education instructor at Sophie Newcomb College of Tulane University in New Orleans, while she was waiting for basketball baskets to arrive; it became the second team sport played by women in the United States after basketball and rivaled [volleyball](volleyball.html) in popularity through the 1920s, possibly influencing volleyball's development (Wikipedia, n.d.-a). The game spread to England, where rules were standardized, and to the Commonwealth through British influence; the Swedish pioneer Martina Bergman-Österberg introduced it to Sweden in the 1920s and helped found the international movement (Wikipedia, n.d.-b). The International Federation of Netball Associations was founded in 1960, and the Netball World Cup has been held every four years since 1967; Australia won the 2023 edition in Cape Town (Wikipedia, n.d.-b). The federation was renamed World Netball in 2020, and netball made its Commonwealth Games debut in 1998 and is bidding for Olympic inclusion (World Netball, n.d.; Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Netball*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Netball

@@ -19,7 +19,6 @@ Organized Canadian football grew out of rugby football in the 1860s–1880s, cod
 ![1964 Grey Cup champions](https://commons.wikimedia.org/wiki/Special:Redirect/file/1964_Grey_Cup_Champions.jpg?width=560)
 
 *Figure: Dob310bohola. (2021, January 19). 1964 Grey Cup champions [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:1964_Grey_Cup_Champions.jpg*
-
 ## Sources
 
 - Calgary Herald. (2026). *One last run to the 55-yard line: Grey Cup closes a Canadian football era*. Retrieved November 22, 2026, from https://calgaryherald.com/sports/football/cfl/one-last-run-55-yard-line-grey-cup-closes-cfl-era

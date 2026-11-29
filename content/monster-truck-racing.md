@@ -19,7 +19,6 @@ Racing is a heads-up, single-elimination contest: two trucks run side by side ov
 ## History
 
 The first monster truck was Bob Chandler's Bigfoot, a 1974 Ford F-250 pickup fitted with oversized tires, which Chandler used to crush cars for promotion; the term "monster truck" was coined by event promoter Bob George in the early 1980s in Pontiac, Michigan (Wikipedia, n.d.-a). The first side-by-side race between two monster trucks took place in August 1983 at the Pontiac Silverdome, and monster truck shows were broadcast on television by TNT Motorsports from 1988 (Wikipedia, n.d.-a). The Monster Jam name was first used on 17 October 1992 at the Pontiac Silverdome, and Feld Entertainment acquired the property in 2008, turning it into the world's largest touring motorsports show family with the annual World Finals (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Monster Jam. (n.d.-a). *Monster Jam — truck specifications, racing/freestyle/skills/high jump disciplines, freestyle scoring, women drivers*. Retrieved November 22, 2026, from https://monsterjam.com/

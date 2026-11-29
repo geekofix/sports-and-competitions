@@ -19,7 +19,6 @@ Under the FIM Europe Motoball Rules (Appendix 075), a team fields five players â
 ## History
 
 Motoball began as an officially organized sport in France in the mid-1920s to mid-1930s, when motorcyclists began playing football on bikes on ordinary pitches, and it spread through Europe, remaining strongest in France and Germany (Wikipedia, n.d.). The Motoball European Championship for national teams has been held annually under FIM Europe, which publishes the official Motoball Rules, and the sport was included in the inaugural Goodwill Games in Moscow in 1986 (Wikipedia, n.d.). Archival photographs from 1950s Haarlem show Dutch club matches, when the game was already a well-established spectator sport in the Netherlands (Wikipedia, n.d.).
-
 ## Sources
 
 - FIM Europe. (n.d.). *Motoball Rules 2026 (Appendix 075) â€” five players per team (four riders, one goalkeeper), 100 m pitch, ~40 cm ball, four 20-minute periods, goalkeeper semicircle, penalties*. Retrieved November 22, 2026, from https://www.fim-europe.com/wp-content/uploads/2026/02/Appendix-07-Motoball-complete-Rules-2026.pdf

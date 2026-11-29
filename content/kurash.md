@@ -15,7 +15,6 @@ A kurash bout is fought standing only: ground wrestling, strikes, joint locks an
 ## History
 
 Kurash descends from the folk wrestling styles of the Turkic peoples of Central Asia (kuresh), which were practiced across the steppe for centuries and formalized as a sport in Uzbekistan in the 20th century (Wikipedia, n.d.-a). The International Kurash Association was founded on 6 September 1998 in Tashkent to govern the sport internationally, and kurash was included in the Asian Games programme from 2018 (Jakarta), with Uzbekistan's athletes — among them Olympic-level wrestlers such as Yakhyo Imamov and Ruslan Buriev, and on the women's side Kumush Yuldashova — becoming the reference point of the sport (International Kurash Association, n.d.-a; Wikipedia, n.d.-b). The IKA's 2026 calendar lists more than 50 events worldwide, two World Championships and continued inclusion at the 2026 Asian Games in Aichi-Nagoya and the World Nomad Games (International Kurash Association, n.d.-a).
-
 ## Sources
 
 - International Kurash Association. (n.d.-a). *About the IKA — founded 1998 Tashkent, 80+ member countries, 2026 calendar*. Retrieved November 22, 2026, from https://kush-ika.org/

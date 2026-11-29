@@ -29,11 +29,10 @@ Two women stand out in the history: Toots Barger of Baltimore, ranked the NDBC's
 ![Two women duckpin bowlers standing by the pins, Washington DC, 1936](https://commons.wikimedia.org/wiki/Special:Redirect/file/19360224_Duckpin_bowlers_by_pins_-_LoC_-_Harris_&_Ewing,_photographer.jpg?width=560)
 
 *Figure: Harris & Ewing. (1936, February 24). Two women duckpin bowlers by the pins, Library of Congress, Washington, DC [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:19360224_Duckpin_bowlers_by_pins_-_LoC_-_Harris_&_Ewing,_photographer.jpg*
-
 ## Sources
 
 - Britannica. (n.d.). *Duckpins — bowling variant: 9.4-inch pins, 3 lb 12 oz hole-less ball, three balls per frame*. Retrieved November 26, 2026, from https://www.britannica.com/sports/duckpins
-- Harris & Ewing. (1936). *Duckpin bowlers by pins* [Photograph]. Library of Congress. Public domain. https://commons.wikimedia.org/wiki/File:19360224_Duckpin_bowlers_by_pins_-_LoC_-_Harris_%26_Ewing,_photographer.jpg
+- Harris & Ewing. (1936). *Duckpin bowlers by pins* [Photograph]. Library of Congress. Public domain. Retrieved November 29, 2026, from https://commons.wikimedia.org/wiki/File:19360224_Duckpin_bowlers_by_pins_-_LoC_-_Harris_%26_Ewing,_photographer.jpg
 - National Duckpin Bowling Congress. (n.d.). *NDBC — National Duckpin Bowling Congress, established September 8, 1927; national tournament, rankings and National Trophy for top male and female bowlers*. Retrieved November 26, 2026, from https://www.ndbc.org/
 - Wikipedia. (n.d.-a). *Duckpin bowling*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Duckpin_bowling
 - Wikipedia. (n.d.-b). *Maxine Allen*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Maxine_Allen

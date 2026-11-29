@@ -19,7 +19,6 @@ In park and street contests, skaters perform runs or best-trick rounds on a cour
 ## History
 
 Aggressive inline skating began when Rollerblade, Inc. was founded in 1980 by Minnesota hockey players Scott and Brennan Olson, who adapted inline skates for off-season training; in 1988 the Lightning TRS became the first skate designed specifically for aggressive skating. The first contest series, NISS (National Inline Skating Series), was launched in 1994 by Rick Stark and Mark Billik with ESPN coverage, the Aggressive Skaters Association (ASA) was founded in 1995, and the X Games included aggressive inline from 1995 until 2005. The World Rolling Series (WRS) was founded in 2009 by Brian Shima, Jon Julio and Kato Mateu, and Winterclash — the largest indoor street-style contest — has been held in Eindhoven since 2005, organized by Johannes Jacobi. Today the discipline lives on under World Skate as roller freestyle (World Skate, n.d.-a; Wikipedia, n.d.).
-
 ## Sources
 
 - Wikipedia. (n.d.). *Aggressive inline skating*. Retrieved November 21, 2026, from https://en.wikipedia.org/wiki/Aggressive_inline_skating

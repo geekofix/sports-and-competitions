@@ -23,7 +23,6 @@ Equipment: players use hockey sticks, a helmet with face cage (mandatory for goa
 Ball hockey emerged in the 1930s–1960s in Canada, the United States and Northern Europe as a fair-weather alternative to ice hockey, played in streets, gymnasiums and on roller rinks; the "hokejbal" tradition in Czechoslovakia dates to the 1920s–1930s. The ISBHF was founded in 1993 in Prague, and the first Ball Hockey World Championship was held in 1996 in Bratislava, Slovakia — won by Sweden in the men's event (ISBHF, n.d.-a).
 
 Since then the world championship has been held every two years, alternating with the ISBHF World Cup in off years; hosts have included Finland, Czechia, Switzerland, Canada and the USA. The 2026 edition in Ostrava was the 16th men's and women's championship. On the women's side, the USA and Czechia have been the dominant nations, with the USA winning the 2026 women's title in Ostrava (ISBHF, n.d.-a). The IIHF recognized ball hockey as an affiliated discipline, and the sport is part of multi-sport events such as the World Urban Games demonstrations.
-
 ## Sources
 
 - International Ice Hockey Federation. (n.d.). *IIHF — ball hockey / street hockey*. Retrieved November 21, 2026, from https://www.iihf.com/

@@ -15,7 +15,6 @@ The indiaca ball consists of a leather or synthetic head carrying four unbroken 
 ## History
 
 Indiaca was created in 1972 in Brazil by Karlhans Ehlert, a German physical education teacher working there, who formalized the traditional *peteca* — a hand game played since colonial times with a feathered shuttlecock — into a competitive net sport (Wikipedia, n.d.-a). The International Indiaca Association (IIA) was founded to govern the game and publish the Official Indiaca Rules, and the Indiaca World Championships have been held regularly since the late 1990s, with the 7th edition in Tartu, Estonia, in August 2025 (IIA, n.d.-b; Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Indiaca Association. (n.d.-a). *Official Indiaca Rules (OIR)*. Retrieved November 22, 2026, from https://www.indiaca-iia.com/

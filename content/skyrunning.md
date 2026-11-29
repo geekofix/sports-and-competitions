@@ -15,7 +15,6 @@ Under ISF regulations, races are point-to-point or circuit events on marked moun
 ## History
 
 Skyrunning as a named discipline dates to 1992, when a series of extreme high-altitude mountain races in the Italian Alps — organised under the banner coined by the Italian mountaineer Marino Giambattista — gave birth to the term "skyrunning" (Wikipedia, n.d.-a). The first Skyrunning World Championship followed in 1998, the Skyrunner World Series was launched in 2004, and the International Skyrunning Federation (ISF) was founded in 2008 to govern the sport, with the World Championships held biennially since (ISF, n.d.-a). Iconic races of the early era — the Tromsø SkyRace in Norway, Zegama-Aizkorri in the Spanish Basque Country and the Pikes Peak Marathon in Colorado — built the sport's following, and Giambattista remains its founding figure (Wikipedia, n.d.-a). The ninth edition of the world championships on La Gomera in September 2026 confirmed Spain, Italy and Japan as the leading nations in the country ranking (ISF, n.d.-b).
-
 ## Sources
 
 - ISF. (n.d.-a). *Skyrunning — VERTICAL, SKY and SKYULTRA categories, race regulations, mandatory kit, ISF founded 2008*. Retrieved November 23, 2026, from https://www.skyrunning.com/

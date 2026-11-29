@@ -15,7 +15,6 @@ Pool events are timed races in lanes: the swimmer dives to retrieve a submerged 
 ## History
 
 The lifesaving movement began in the late 19th century as volunteer lifesaving societies formed on busy beaches and rivers — the first lifesaving organization is usually dated to the Royal National Lifeboat Institution era in Britain and the American lifesaving services of the 1890s — and competitive lifesaving emerged from the skills contests of those clubs (Wikipedia, n.d.-a). The ILS was founded in Paris on 27 March 1910 to coordinate international lifesaving, and the first international competitions followed in the 1920s–1930s (International Life Saving Federation, n.d.-b). Among the movement's icons is George Freeth, the Hawaiian-American "father of modern lifesaving," who demonstrated rescue techniques on the US mainland from 1907, and Duke Kahanamoku, the Hawaiian Olympic swimming champion who popularized lifesaving demonstrations worldwide in the 1910s–1920s (Wikipedia, n.d.-b). Lifesaving entered the World Games program in 2001 at Akita, Japan, and women have been world champions and record holders since the early international meets — Karla Gilbert of Australia won the women's surf race at the 2001 World Games (Wikipedia, n.d.-a).
-
 ## Sources
 
 - International Life Saving Federation. (n.d.-a). *Lifesaving Sport — pool and surf disciplines, events and rules*. Retrieved November 22, 2026, from https://www.ilsf.org/

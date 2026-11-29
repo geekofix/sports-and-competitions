@@ -16,8 +16,6 @@ The official rules of khapsagai wrestling are published by the World Nomad Games
 ## History
 
 Khapsagay grew out of the wrestling traditions of the Sakha people, practiced for centuries at the summer *ysyakh* festivals, where strong wrestlers demonstrated their skill before the community (Wikipedia, n.d.-a). The first structured rules were drawn up in 1927, and the sport was organized federatively in the 20th century, culminating in the founding of the Khapsagai Wrestling Federation of the Republic of Sakha (Yakutia) in 2010 (Wikipedia, n.d.-a). Internationally, khapsagay entered the programme of the World Nomad Games in 2014 and has been contested at every edition since (World Nomad Games, n.d.-b). The Games themselves were created by the philanthropist and sports official Askhat Akibaev and launched at the highest state level by the President of Kyrgyzstan Almazbek Atambayev in 2014; editions were held in Cholpon-Ata in 2014, 2016 and 2018, in Iznik, Türkiye, in 2022, in Astana, Kazakhstan, in 2024, and in Bishkek and Cholpon-Ata, Kyrgyzstan, from 31 August to 6 September 2026, with the next edition scheduled for Kazan in 2028 (Wikipedia, n.d.-b). In 2021 the World Nomad Games were inscribed by UNESCO on the Register of Best Safeguarding Practices of the 2003 Convention for the Safeguarding of Intangible Cultural Heritage (Wikipedia, n.d.-b).
-
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Khapsagay*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Khapsagay

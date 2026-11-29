@@ -10,7 +10,7 @@ The sport is governed by the Fell Runners Association (FRA, founded 1970) in Eng
 
 ## Rules
 
-The Ben Nevis Race, run since 1937 (first timed ascent in 1895 by Fort William barber William Swan) from Fort William to the summit (1,345 m) and back, is the most iconic event: up to 600 runners start on the first Saturday of September (Ben Nevis Race, n.d.). Records: men 1:25:34 (Kenny Stuart, 1984), women 1:43:01 (Victoria Wilkinson, 2018) (Wikipedia, n.d.). Equipment is minimal — trail shoes, waterproofs compulsory in some races; FRA rules require kit checks at major races (FRA, n.d.). Men and women race separately in most events with equal prize structures.
+The Ben Nevis Race, run since 1937 (first timed ascent in 1895 by Fort William barber William Swan) from Fort William to the summit (1,345 m) and back, is the most iconic event: up to 600 runners start on the first Saturday of September (Ben Nevis Race, n.d.). Records: men 1:25:34 (Kenny Stuart, 1984), women 1:43:01 (Victoria Wilkinson, 2018) (Wikipedia, n.d.). Equipment is minimal — trail shoes, waterproofs compulsory in some races; FRA rules require kit checks at major races (Fell Runners Association [FRA], n.d.). Men and women race separately in most events with equal prize structures.
 
 ## History
 
@@ -19,7 +19,6 @@ Fell running has roots in the shepherds’ and miners’ hill races of the Lake 
 ![Runner at the 2015 Dale Head Fell Race](https://commons.wikimedia.org/wiki/Special:Redirect/file/2015_Dale_Head_Fell_Race_Carl_Bell.jpg?width=640)
 
 *Figure: Paul dobson from ENGLAND. (2015-09-20 14:43). Runner at the 2015 Dale Head Fell Race [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/2015_Dale_Head_Fell_Race_Carl_Bell.jpg*
-
 ## Sources
 
 - Ben Nevis Race. (n.d.) *Current record holders*. Retrieved November 27, 2026, from https://bennevisrace.co.uk/?page_id=2

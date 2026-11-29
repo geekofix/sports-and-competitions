@@ -17,7 +17,6 @@ Wrestling was practiced in the Armenian Highlands since antiquity; King Tiridate
 ![1963 Soviet stamp depicting Armenian kokh wrestling](https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Soviet_Union_1963_CPA_2912_stamp_%28Regional_Sports._Armenian_wrestling_%27Kokh%27%29.jpg?width=420)
 
 *Figure: Post of the Soviet Union (Рис.: В. В. Пименов (1920—2008)).. (1963-08-08). 1963 Soviet stamp depicting Armenian kokh wrestling [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1963_CPA_2912_stamp_(Regional_Sports._Armenian_wrestling_'Kokh').jpg*
-
 ## Sources
 - Wikipedia. (n.d.-a). Kokh. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kokh
 - Wikipedia. (n.d.-b). Wrestling Federation of Armenia. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Wrestling_Federation_of_Armenia

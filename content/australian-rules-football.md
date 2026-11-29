@@ -27,7 +27,6 @@ Australian rules football developed in Melbourne in the 1850s, with several comp
 The Victorian Football League (VFL) was founded in 1897 and became the elite competition; it was renamed the Australian Football League in 1990 after expanding beyond Victoria, with clubs from Western Australia (West Coast Eagles, 1987), South Australia (Adelaide, 1991) and Queensland (Brisbane Lions and Gold Coast) joining. The women's competition began with exhibition matches in the 1990s and the first national AFLW season was played in 2017 with eight clubs, expanding to 18 clubs by 2023 (AFL, n.d.-b).
 
 Legendary players include Haydn Bunton Sr. ("the Baron"), three-time Brownlow Medallist; Ron Barassi Sr.; Dick Reynolds, record four premierships as captain; and more recently Gary Ablett Jr., four-time All-Australian. On the women's side, the first AFLW number-one draft pick Daisy Pearce became one of the game's most influential players and administrators. The Grand Final has been played at the MCG since 1902 (with wartime exceptions), and the Norm Smith Medal honors the best player on the ground (AFL Tables, n.d.).
-
 ## Sources
 
 - AFL. (n.d.-a). *Australian Football League — official site, laws of the game and 2026 season*. Retrieved November 21, 2026, from https://www.afl.com.au/

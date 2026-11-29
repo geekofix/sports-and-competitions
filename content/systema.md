@@ -4,7 +4,7 @@ Systema is a Russian martial art and movement system built on four principles �
 
 ![Vadim Starov, founder and chief instructor of Systema Spetsnaz](https://commons.wikimedia.org/wiki/Special:Redirect/file/Vadim_Starov_%E2%80%93_Founder_and_Chief-Instructor_of_Systema_Spetsnaz_%E2%80%93_Russian_Martial_Arts.jpg?width=480)
 
-*Figure: Vadim Starov. (2005, May 14). Vadim Starov – Founder and Chief-Instructor of Systema Spetsnaz – Russian Martial Arts [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Vadim_Starov_–_Founder_and_Chief-Instructor_of_Systema_Spetsnaz_–_Russian_Martial_Arts.jpg*
+*Figure: Vadim Starov. (2005, May 14). Vadim Starov – Founder and Chief-Instructor of Systema Spetsnaz – Russian Martial Arts [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Vadim_Starov_%E2%80%93_Founder_and_Chief-Instructor_of_Systema_Spetsnaz_%E2%80%93_Russian_Martial_Arts.jpg*
 
  Within the combat sports and martial arts family on this site, its closest relatives are [Judo](judo.html), [Karate](karate.html), [Wrestling](wrestling.html), [Boxing](boxing.html), [Bare Knuckle Boxing](bare-knuckle-boxing.html); the related pages are listed under Important Links.
 
@@ -15,7 +15,6 @@ Systema is not a scored combat sport: there are no weight classes, no belts and 
 ## History
 
 Systema's roots are the hand-to-hand combat of the Russian army and Cossack traditions; the modern system was shaped by Colonel Mikhail Ryabko, who taught Soviet special forces (Spetsnaz) and died in April 2023 (Wikipedia, n.d.). His student Vladimir Vasiliev moved to Canada in 1993, founded Systema Headquarters in Toronto and authored the bestselling *Let Every Breath* with Robert Meredith, exporting the art worldwide; a parallel lineage runs through Aleksei Kadochnikov (Russian Martial Art, n.d.). Today the organization counts 600+ certified instructors and 250+ schools in 40+ countries (Russian Martial Art, n.d.).
-
 ## Sources
 
 - Russian Martial Art. (n.d.). *Systema Headquarters (russianmartialart.com) — Vladimir Vasiliev emigrated to Canada 1993, founded Systema HQ Toronto 1993; Mikhail Ryabko (Soviet special ops, d. April 2023) codified the modern system; four principles: breathing, relaxation, posture, movement; no kata/belts/competitive sparring; 600+ certified instructors, 250+ schools, 40+ countries; Kadochnikov lineage; book "Let Every Breath" (Vasiliev & Meredith); women train under the same curriculum*. Retrieved November 23, 2026, from https://russianmartialart.com/
@@ -23,7 +22,7 @@ Systema's roots are the hand-to-hand combat of the Russian army and Cossack trad
 
 ### Figure Index
 
-- Vadim Starov. (2005, May 14). *Vadim Starov – Founder and Chief-Instructor of Systema Spetsnaz – Russian Martial Arts* [Photograph]. Wikimedia Commons. Retrieved November 23, 2026, from https://commons.wikimedia.org/wiki/File:Vadim_Starov_–_Founder_and_Chief-Instructor_of_Systema_Spetsnaz_–_Russian_Martial_Arts.jpg (CC BY-SA 4.0)
+- Vadim Starov. (2005, May 14). *Vadim Starov – Founder and Chief-Instructor of Systema Spetsnaz – Russian Martial Arts* [Photograph]. Wikimedia Commons. Retrieved November 23, 2026, from https://commons.wikimedia.org/wiki/File:Vadim_Starov_%E2%80%93_Founder_and_Chief-Instructor_of_Systema_Spetsnaz_%E2%80%93_Russian_Martial_Arts.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

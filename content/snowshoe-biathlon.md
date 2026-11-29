@@ -11,7 +11,6 @@ A snowshoe biathlon race alternates snowshoe running legs with shooting bouts �
 ## History
 
 The discipline merges two traditions: biathlon, which evolved from Scandinavian military patrol races and became an Olympic sport at Squaw Valley 1960, and snowshoeing, whose modern racing form was organised by the United States Snowshoe Sports Association founded in 1977 in Corinth, New York (Wikipedia, n.d.-a; Wikipedia, n.d.-c). Finnish and Norwegian hunters historically raced with rifles on skis and snowshoes — the "moose biathlon" tradition — and snowshoe biathlon spread through winter multisport and military programmes in the late twentieth century (Wikipedia, n.d.-c). Within the quadrathlon, winter editions replace the running leg with snowshoe racing and the swimming leg with cross-country skiing under the World Quadrathlon Federation, founded by Sergio Ferrero in 1990 (Wikipedia, n.d.-b).
-
 ## Sources
 
 - IBU. (n.d.). *Biathlon shooting rules — .22 rimfire rifle, 50 m range, prone and standing bouts, five targets, 150 m penalty loop*. Retrieved November 23, 2026, from https://www.biathlonworld.com/

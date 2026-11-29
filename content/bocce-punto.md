@@ -15,7 +15,6 @@ Punto is played on a court up to about 27.5 m × 4 m internationally (pétanque-
 ## History
 
 Punto descends from ancient boules games and was codified with pétanque in Provence in 1910; the Italian bocce tradition of throwing (as opposed to rolling) spread through emigrant communities worldwide. The CBI, founded in Chiasso in 1983, and the WPBF, founded in Monaco in 1985, organized the first world championships in the 1980s; the 2022 joint world championship in Mersin gathered 52 teams from 37 countries. Women's punto has grown steadily, with women's world cups and European club championships now regular fixtures (WPBF, n.d.-a; CBI, n.d.-b).
-
 ## Sources
 
 - Confederazione Boccistica Internazionale. (n.d.). *World Seniors Bocce Championship 2026 — punto events, Garibaldi*. Retrieved November 21, 2026, from https://cbi-prv.org/

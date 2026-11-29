@@ -13,7 +13,6 @@ Two teams alternate batting and fielding. The batter strikes the ball with the k
 ## History
 
 Stick-and-ball games have been played in Bengal and Assam for centuries under many names (kathi khela, kati khel among the Santali, and cognates in Odisha); they form the folk background of modern cricket in the region, just as gilli danda did in the Punjab. Folk-game surveys of North Bengal document kati khel among the traditional games of the region, and heritage organizations promote it in schools today.
-
 ## Sources
 
 - Wikipedia. (n.d.-a). Bengali traditional games. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bengali_traditional_games

@@ -15,7 +15,6 @@ Each team fields six players — typically a quarterback, a running back or wing
 ## History
 
 Six-man football grew out of small Texas towns in the 1930s, when schools with too few students to field eleven players improvised a six-a-side version; the format was codified over the following decades and Texas high schools today play it under the University Interscholastic League, with more than 2,000 schools participating (Wikipedia, n.d.). The first official six-man state championship game was held in 2019, won by Jonesboro-Hodgekins, and the sport has since produced its own celebrities — the Milford Bulldogs of Milford, Texas, photographed taking the field against the Avalon Eagles in 2007, are among the best-known small-school programs (Wikipedia, n.d.). Outside Texas, six-man or six-a-side football survives in a few other states, in youth leagues and in occasional charity all-star games (NFHS, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - NFHS. (n.d.). *NFHS — National Federation of State High School Associations; rules framework for high-school football variants incl. six-man football (Texas UIL: 80 × 40 yd field, six players, 15-minute quarters, drop-kick extra point); girls' and boys' competitions under the same rules*. Retrieved November 23, 2026, from https://nfhs.org/

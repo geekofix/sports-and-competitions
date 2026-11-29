@@ -17,7 +17,6 @@ Cuju originated in the state of Qi during the Warring States period and became p
 ![Painting of Cuju by Huang Shen, eighteenth century](https://commons.wikimedia.org/wiki/Special:Redirect/file/Painting_of_Cuju_by_Huang_Shen.jpg?width=360)
 
 *Figure: Huang Shen. (c. 1750). Painting of Cuju [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Painting_of_Cuju_by_Huang_Shen.jpg*
-
 ## Sources
 
 - Britannica. (n.d.). *Football (soccer) — history*. Retrieved November 22, 2026, from https://www.britannica.com/sports/football-soccer

@@ -19,7 +19,6 @@ Dead or Alive launched in 1996 (Team Ninja, Tecmo); the series became known for 
 ![Dead or Alive 6 logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Logo_Dead_or_Alive_6.png?width=320)
 
 *Figure: Team Ninja. (12 June 2018 (original upload date)). Dead or Alive 6 logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Logo_Dead_or_Alive_6.png*
-
 ## Sources
 
 - Team Ninja / Koei Tecmo. (n.d.) *Dead or Alive 6 — competitive scene*. Retrieved November 27, 2026, from https://www.koeitecmo.com/doa6/

@@ -15,7 +15,6 @@ Competition has two forms: shiai (free sparring) and engi (forms performed by pa
 ## History
 
 The naginata was used by samurai and ashigaru infantry in Japan from the medieval period onward, with classical schools (koryu) such as Tendo-ryu and Jikishinkage-ryu preserving the art (Wikipedia, n.d.). After the Meiji Restoration and the sword ban, and again after World War II when martial arts were restricted by the occupation authorities, the modern sportive form Atarashii Naginata was codified with standardized bogu and rules; the All Japan Naginata Federation was founded in 1955 to nurture youth (All Japan Naginata Federation, n.d.). The International Naginata Federation was founded in 1989 and held its first World Championships in 1995, bringing together practitioners from Japan, Europe, North America and beyond; today the INF counts member federations across several continents, including the European Naginata Federation (International Naginata Federation, n.d.-a; European Naginata Federation, n.d.).
-
 ## Sources
 
 - All Japan Naginata Federation. (n.d.). *International information — history of Atarashii Naginata and the AJNF, founded 1955*. Retrieved November 22, 2026, from https://naginata.jp/english.html

@@ -15,7 +15,6 @@ Under the ISA rulebook, SUP racing boards are divided into classes by length —
 ## History
 
 Paddleboarding has roots in Polynesian and Peruvian watercraft culture, but modern stand-up paddleboarding as a sport and fitness activity was popularized in Hawaii in the early 2000s by surfers such as Laird Hamilton and Dave Kalama, who used paddles to train and to catch waves earlier; racing and the ISA championship structure grew out of that Hawaiian scene in the 2010s, with the first ISA World SUP Championship held in 2012 and the APP World Tour professional circuit launching in the same decade (Wikipedia, n.d.). Hawaii remains the spiritual home of the sport, and Hawaiian watermen and women are still icons of SUP culture (International Surfing Association, n.d.).
-
 ## Sources
 
 - International Surfing Association. (n.d.). *ISA World SUP and Paddleboard Championship — rulebook with board classes and paddle rules; 2025 championship Surf City El Salvador 10–15 November, 169 athletes, 27 national teams; para SUP*. Retrieved November 23, 2026, from https://isasurf.org/

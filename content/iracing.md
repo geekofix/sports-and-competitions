@@ -19,7 +19,6 @@ iRacing launched in 2008 by Dave Kaemmer and colleagues and became the reference
 ![iRacing custom livery (ARCA legacy)](https://commons.wikimedia.org/wiki/Special:Redirect/file/IRacing_custom_livery_arca%28legacy%29.jpg?width=420)
 
 *Figure: Cyberwolf. (2025-05-09). iRacing custom livery (ARCA legacy) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:IRacing_custom_livery_arca(legacy).jpg*
-
 ## Sources
 
 - iRacing.com Motorsport Simulations. (n.d.) *iRacing — official series, world championship, esports Indy 500, sporting code*. Retrieved November 27, 2026, from https://www.iracing.com/

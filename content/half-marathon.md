@@ -19,7 +19,6 @@ The first recognized half marathon world records date to the 1960s — Ron Hill 
 ![Yomif Kejelcha of Ethiopia, half marathon world record holder 2026](https://commons.wikimedia.org/wiki/Special:Redirect/file/Yomif_Kejelcha_2023_%28cropped%29.jpg?width=320)
 
 *Figure: Bossuyt, F. (2023, August 27). Yomif Kejelcha of Ethiopia, half marathon world record holder 2026 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Yomif_Kejelcha_2023_%28cropped%29.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Half marathon*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Half_marathon

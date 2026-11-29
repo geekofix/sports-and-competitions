@@ -17,7 +17,6 @@ The hammer consists of a spherical steel head on a steel shaft with a grip; for 
 ## History
 
 The hammer throw descends from Highland warriors testing their strength with heavy hammer-like tools and from medieval throwing contests; organised hammer throwing at the Highland games is documented from the early 19th century, with the Braemar Gathering — under royal patronage since Queen Victoria's visit in 1832 — and the Cowal Highland Gathering among the oldest and largest venues (Wikipedia, n.d.). Modern standardised rules for the heavy events were laid down in the 20th century by the SHGA in Scotland and NASGA in North America, which also publish the recognised championship records (SHGA, n.d.; NASGA, n.d.). The heavy events travel with the games circuit — caber toss, stone put, sheaf toss, weight throw and the hammer — and the men's 22 lb hammer remains the signature event of the big Scottish gatherings (Wikipedia, n.d.).
-
 ## Sources
 
 - NASGA. (n.d.). *North American Scottish Games Association — hammer throw rules: 22 lb and 16 lb hammers for men, lighter women's hammer, maximum 50 in total length for the 22 lb hammer, trig, three attempts, two-minute limit, toe spikes, measurement to the first mark of the ball head*. Retrieved November 23, 2026, from https://nasgaweb.com/

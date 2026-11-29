@@ -15,7 +15,6 @@ In XCO, riders race a mass-start circuit of several laps and the first across th
 ## History
 
 Mountain biking began in the late 1970s in Marin County, California, where Gary Fisher, Joe Breeze and Charlie Cunningham built the first dedicated mountain bikes and raced down the fire roads of Mount Tamalpais — the Repack race of 1976 is regarded as the first mountain bike race (Wikipedia, n.d.-a). NORBA was founded in the United States in 1983, and the UCI held the first Mountain Bike World Championships in Durango, Colorado in 1990 (Wikipedia, n.d.-a). The icons of the sport include Switzerland's Nino Schurter, with ten XCO world titles from 2009 to 2022 and Olympic gold at Rio 2016; France's Julien Absalon, with five rainbow jerseys and Olympic gold at Athens 2004 and Beijing 2008; Pauline Ferrand-Prévot, five-time XCO world champion; Loïc Bruni, five DHI titles from 2015 to 2022; Rachel Atherton, six DHI world titles from 2008 to 2016; Sweden's Jenny Rissveds, the Rio 2016 Olympic women's champion; and Kate Courtney of the United States, the 2018 XCO world champion (Wikipedia, n.d.-a).
-
 ## Sources
 
 - UCI. (n.d.-a). *Mountain biking — disciplines XCO, XCC, XCM/XCR, E-MTB, DHI, four-cross, trials; World Cup and World Championships; separate elite men's and women's categories*. Retrieved November 22, 2026, from https://www.uci.org/

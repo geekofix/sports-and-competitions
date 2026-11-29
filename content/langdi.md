@@ -19,7 +19,6 @@ Langdi was originally played during the Pandiyan dynasty under the name nondiyaa
 ![Children playing hopscotch in Kashmir, c. 1900–1910 — the hopscotch element of langdi (Library of Congress)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Children_are_children_the_wide_world_round--little_folks_playing_Hop_Scotch_in_Cashmere%2C_India_c.1900.jpg?width=420)
 
 *Figure: Underwood & Underwood. (c. 1900–1910). Children playing hopscotch in Kashmir, c. 1900–1910 — the hopscotch element of langdi (Library of Congress) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Children_are_children_the_wide_world_round--little_folks_playing_Hop_Scotch_in_Cashmere,_India_c.1900.jpg*
-
 ## Sources
 
 - Bharatiya Khel (IKS India). (n.d.). Langdi. Retrieved November 26, 2026, from https://bharatiyakhel.iksindia.org/langdi/

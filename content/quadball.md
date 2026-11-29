@@ -15,7 +15,6 @@ Under IQA rules, play is on a rectangular pitch with three hoops of different he
 ## History
 
 Quadball began in October 2005 at Middlebury College in Vermont, where freshmen Xander Manshel and Alex Benepe adapted J.K. Rowling's fictional game into a working outdoor sport blending lacrosse, dodgeball and rugby; the first intercollegiate match was Middlebury vs Vassar in 2007 (Wikipedia, n.d.-b). The Intercollegiate Quidditch Association was founded in 2009, became the International Quidditch Association in 2010, and the first national-team World Cup ran in 2012; in July 2022 the sport and both bodies were renamed quadball — partly to avoid Warner Bros. trademark disputes and to distance the community from the author's public statements (Wikipedia, n.d.-b).
-
 ## Sources
 
 - International Quadball Association. (n.d.). *About the IQA — rulebook, mixed-gender rule max four of one gender per seven, World Cup, 2027 London Barn Elms 23–25 July 2027*. Retrieved November 23, 2026, from https://www.iqasport.com/

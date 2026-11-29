@@ -13,13 +13,12 @@ AFL 9s is played with nine players per side plus interchanges on a reduced-size 
 ## History
 
 The roots of AFL 9s lie in "Rec Footy", a recreational nine-a-side touch format codified in 2003, which the AFL branded as AFL 9s in 2011 and relaunched as AFL Nines in 2016 (AFL, n.d.-a). Since then the program has grown steadily: by 2024 more than 6,600 teams were registered nationwide with around 35% women and girls, and in 2025 Victoria's Nines participation grew by a further 27%, contributing to the record 625,000 total participants across all AFL programs (AFL, n.d.-b; AFL, n.d.-c). The format has become one of the AFL's main participation pathways, alongside school programs and Auskick (AFL, n.d.-a).
-
 ## Sources
 
 - Australian Football League. (n.d.-a). *Fun, fitness, tackle-free footy: get involved in AFL Nines*. Retrieved November 21, 2026, from https://www.afl.com.au/news/1212444/fun-fitness-tackle-free-footy-get-involved-in-afl-nines
 - Australian Football League. (n.d.-b). *Record participation in Aussie rules programs in 2025*. Retrieved November 21, 2026, from https://www.afl.com.au/news/1459318
 - Australian Football League. (n.d.-c). *Women's and girls' participation in football grows 45% since 2022*. Retrieved November 21, 2026, from https://www.afl.com.au/news/1503656
-- Australian Football League. (2023). *AFL Nines handbook*. https://play.afl/sites/default/files/2023-10/AFL-Nines-Handbook.pdf
+- Australian Football League. (2023). *AFL Nines handbook*. Retrieved November 29, 2026, from https://play.afl/sites/default/files/2023-10/AFL-Nines-Handbook.pdf
 - Wikipedia. (n.d.). *AFL 9s*. Retrieved November 21, 2026, from https://en.wikipedia.org/wiki/AFL_9s
 
 ### Figure Index

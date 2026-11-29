@@ -1,6 +1,6 @@
 ## Basic Information
 
-The airplane is a prone hold strength event: the athlete holds a plank position (body straight, supported on forearms and toes) for as long as possible; the longest time wins (AWG, n.d.; WEIO, n.d.). Contested at the Arctic Winter Games and WEIO in men's and women's categories. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
+The airplane is a prone hold strength event: the athlete holds a plank position (body straight, supported on forearms and toes) for as long as possible; the longest time wins (AWG, n.d.; World Eskimo Indian Olympics [WEIO], n.d.). Contested at the Arctic Winter Games and WEIO in men's and women's categories. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
 
 ![Strength events at the 2014 World Eskimo-Indian Olympics, Fairbanks](https://commons.wikimedia.org/wiki/Special:Redirect/file/2014_World_Eskimo-Indian_Olympics_-_14682343321.jpg?width=480)
 
@@ -8,12 +8,11 @@ The airplane is a prone hold strength event: the athlete holds a plank position 
 
 ## Rules
 
-From a prone position, the athlete rises to a forearm plank with the body straight; the hold is timed until the hips sag, a knee touches, or the athlete drops. Best of three or single hold depending on the Games' package (AWG, n.d.).
+From a prone position, the athlete rises to a forearm plank with the body straight; the hold is timed until the hips sag, a knee touches, or the athlete drops. Best of three or single hold depending on the Games' package (Arctic Winter Games [AWG], n.d.).
 
 ## History
 
 The airplane tests core strength and has been an Arctic sport at AWG and WEIO for decades, named for the outstretched-arms pose (Wikipedia, n.d.).
-
 ## Sources
 
 - Arctic Winter Games. (n.d.). *Arctic Sports and Dene Games — technical packages*. Retrieved November 26, 2026, from https://arcticwintergames.net/Hosting-and-Sport-Technical-Info/Sport-Technical-Packages/Arctic-Sports

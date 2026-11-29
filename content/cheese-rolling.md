@@ -19,7 +19,6 @@ There is no world federation for cheese rolling — the event is run by the Coop
 ## History
 
 The earliest known written attestation of the Cooper's Hill Cheese-Rolling and Wake dates to 1836, when the Gloucester town crier recorded the event, though the tradition was already noted in 1826 and may be older still — some trace it to a pagan spring fertility rite in which a burning wheel of cheese was rolled down the hill to bless the fields (Wikipedia, n.d.). The "Wake" part of the name refers to the wake celebration that followed the race. For most of its history the event was a purely local affair, but from the 1970s onward international winners appeared, and by 2013 The Guardian called it a world-famous event with winners from Australia, Belgium, Canada, Egypt, Germany, Japan, New Zealand and the United States (Wikipedia, n.d.). The modern era of record-keeping began with Chris Anderson of Brockworth, who won 23 races between 2002 and 2022 and was named a Guinness World Record holder before the 2026 races, and on the women's side with Dionne Carter of New Zealand, the 2004–2006 ladies' champion pictured above (BBC News, 2026; Guinness World Records, n.d.). In 2013 a foam replica replaced the real cheese for safety reasons; a real wheel of Double Gloucester was restored the following year and has been used since, including the 2026 edition (Wikipedia, n.d.).
-
 ## Sources
 
 - BBC News. (2026). *Cheese rolling 2026: German YouTuber Tom Kopke among Cooper's Hill winners*. Retrieved November 22, 2026, from https://www.bbc.com/news/articles/c98rrde2d9no

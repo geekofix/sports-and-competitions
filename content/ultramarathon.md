@@ -19,7 +19,6 @@ The modern ultramarathon movement grew from the 1970s-80s road ultras in the USA
 ![Kilian Jornet of Spain, legendary mountain and ultra runner](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kilian.jpg?width=320)
 
 *Figure: Thomas, P. (2008, August 8). Kilian Jornet of Spain, legendary mountain and ultra runner [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Kilian.jpg*
-
 ## Sources
 
 - International Association of Ultrarunners. (n.d.-a). *IAU — 24-hour, 100 km and trail world championships and records*. Retrieved November 25, 2026, from https://www.iau-ultramarathon.org/

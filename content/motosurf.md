@@ -19,7 +19,6 @@ MotoSurf was developed in the early 2010s by the Czech company JMF (Jet Surf Fac
 ![MotoSurf board displayed at Interboot 2023, Friedrichshafen](https://commons.wikimedia.org/wiki/Special:Redirect/file/Interboot_2023,_Friedrichshafen_%28P1130067%29.jpg?width=640)
 
 *Figure: MB-one. (2023-09-23 11:33:20). MotoSurf board displayed at Interboot 2023, Friedrichshafen [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Interboot_2023,_Friedrichshafen_%28P1130067%29.jpg*
-
 ## Sources
 
 - IMSF. (n.d.) *International MotoSurf Federation*. Retrieved November 27, 2026, from https://www.motosurf.com/

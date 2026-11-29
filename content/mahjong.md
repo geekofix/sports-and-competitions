@@ -15,7 +15,6 @@ A standard set has 136–144 tiles: three suits of 1–9 (characters, bamboo, do
 ## History
 
 Mahjong developed in China in the mid-to-late 19th century from earlier card games such as madiao, and it spread worldwide in the early 20th century, with regional variants emerging in Japan (riichi), America (American mahjong with jokers) and Europe (Wikipedia, n.d.-a). The first World Mahjong Championship under MCR rules was held in Tokyo in 2002, won by Japan's Masato Chiba, and the EMA was established at the first Open European Mahjong Championship in Nijmegen in June 2005, promoted by Dutch player Martin Rep (Wikipedia, n.d.-c). The World Riichi Championship began in 2014 in Puteaux, near Paris, founded by Quentin and Valérian Thomas (Wikipedia, n.d.-b). On the women's side, Ildikó Hargitai's 2011 OEMC victory in Venice made her the first female European champion, and the European riichi titles have since been won by several women, including Maude Grimberg, Désirée Heemskerk and Anastasiia Veremenko (Wikipedia, n.d.-c).
-
 ## Sources
 
 - European Mahjong Association. (n.d.). *EMA — founded June 2005 Nijmegen by Martin Rep; OEMC and European Riichi Championship, rankings*. Retrieved November 22, 2026, from http://mahjong-europe.org/

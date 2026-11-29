@@ -4,7 +4,7 @@ Cross-country mountain biking (XCO) is the Olympic mountain-bike racing discipli
 
 ![Cross-country Olympic (XCO) mountain bike race](https://commons.wikimedia.org/wiki/Special:Redirect/file/Cross-country_Ol%C3%ADmpic_%28XCO%29.jpg?width=480)
 
-*Figure: Marcvergees. (2020, February 23). Cross-country Olímpic (XCO) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Cross-country_Olímpic_(XCO).jpg*
+*Figure: Marcvergees. (2020, February 23). Cross-country Olímpic (XCO) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Cross-country_Ol%C3%ADmpic_(XCO).jpg*
 
  This is part of the mountain-bike disciplines — [Mountain Biking](mountain-biking.html), [Downhill MTB](downhill-mountain-biking.html), [Four-Cross MTB](four-cross-mountain-biking.html), [MTB Marathon](mountain-bike-marathon.html), [MTB Trials](mountain-bike-trials.html), [Enduro MTB](enduro-mountain-biking.html) — within the cycling family (parent [Cycling](cycling.html)); the full list is under Important Links.
 
@@ -15,7 +15,6 @@ XCO races are governed by the UCI Mountain Bike Regulations: the circuit is typi
 ## History
 
 Mountain-bike racing grew out of the late-1970s California klunker scene, when riders raced modified cruiser bikes down Mount Tamalpais; the first organized races and the first mountain-bike world championships followed in the 1980s, and cross-country racing became an Olympic sport at Atlanta 1996, won by Bart Brentjens of the Netherlands and Paola Pezzo of Italy (Wikipedia, n.d.). The 2000s and 2010s were defined by icons such as France's Julien Absalon (b. 1980), Olympic champion 2008 and five-time world champion, and Switzerland's Nino Schurter (b. 1986), ten-time world champion, who dominated the men's circuit; on the women's side, Norway's Gunn-Rita Dahle Flesjå (b. 1973), Olympic champion 2004 and twelve-time world champion, and France's Pauline Ferrand-Prévot (b. 1992), Olympic champion 2024 and multiple world champion, set the standard (Wikipedia, n.d.). The rainbow jersey picture changed at the Tokyo 2020 Olympics, where Switzerland's Jolanda Neff and Tom Pidcock won gold, and the 2026 Val di Sole worlds confirmed the new generation with Pidcock's second title and Sina Frei's first (UCI, n.d.-a; Wikipedia, n.d.). The discipline has also embraced the short-track XCC format at the World Championships since 2024, won in 2026 by Adrien Boichis, adding a spectator-friendly sprint spectacle to the classic XCO (UCI, n.d.-a).
-
 ## Sources
 
 - Union Cycliste Internationale. (n.d.-a). *2026 UCI Mountain Bike World Championships, Val di Sole — results and rankings*. Retrieved November 22, 2026, from https://www.uci.org/
@@ -24,7 +23,7 @@ Mountain-bike racing grew out of the late-1970s California klunker scene, when r
 
 ### Figure Index
 
-- Marcvergees. (2020, February 23). *Cross-country Olímpic (XCO)* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Cross-country_Olímpic_(XCO).jpg (CC BY-SA 4.0)
+- Marcvergees. (2020, February 23). *Cross-country Olímpic (XCO)* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Cross-country_Ol%C3%ADmpic_(XCO).jpg (CC BY-SA 4.0)
 
 ## Important Links
 

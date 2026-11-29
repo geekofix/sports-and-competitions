@@ -18,8 +18,6 @@ Players form a circle and strike the rattan ball with any part of the body excep
 ## History
 
 Circle games with a woven rattan ball are documented in Siam from at least the Ayutthaya period and appear in accounts of Thai traditional games recorded from the Sukhothai era onward; the game was a staple of village and temple festivals, and it evolved in the 20th century into the net game sepak takraw — the 1960 Kuala Lumpur conference fixed the modern name combining Malay sepak ("kick") and Thai takraw ("ball") (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Today sipa remains a living tradition, taught in schools and shown at cultural events, and it is promoted by the Tourism Authority of Thailand as part of Thai heritage (Tourism Authority of Thailand, n.d.).
-
-
 ## Sources
 
 - Tourism Authority of Thailand. (n.d.). *Traditional Thai games — sipa, the circle kicking game with a woven rattan ball, played with feet, knees, chest and head; promoted as Thai intangible cultural heritage*. Retrieved November 23, 2026, from https://www.tourismthailand.org/

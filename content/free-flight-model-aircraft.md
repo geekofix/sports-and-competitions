@@ -19,7 +19,6 @@ Free flight modelling dates to the 1870s–1900s, when Alphonse Pénaud’s rubb
 ![F1B Wakefield rubber model being wound for launch](https://commons.wikimedia.org/wiki/Special:Redirect/file/Aeromodel_F1B_Lunch.jpg?width=560)
 
 *Figure: Ismail SARIOGLU. (2004). F1B Wakefield rubber model being wound for launch [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Aeromodel_F1B_Lunch.jpg*
-
 ## Sources
 
 - FAI. (n.d.) *Aeromodelling records — F1 classes*. Retrieved November 27, 2026, from https://www.fai.org/page/ciam-records

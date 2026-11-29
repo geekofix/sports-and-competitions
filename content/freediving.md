@@ -6,7 +6,7 @@ At the end of 2026 the leading women are Zsófia Törőcsik (HUN) — 2026 FIM w
 
 ![Zsófia Törőcsik with her gold medal at the 2025 World Games in Chengdu](https://commons.wikimedia.org/wiki/Special:Redirect/file/Zs%C3%B3fia_T%C3%B6r%C5%91csik_at_the_2025_World_Games.jpg?width=400)
 
-*Figure: Roger1211. (2025, August 11). Zsófia Törőcsik at the 2025 World Games — Hungarian freediver with her gold medal at the 2025 World Games in Chengdu [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Zsófia_Törőcsik_at_the_2025_World_Games.jpg*
+*Figure: Roger1211. (2025, August 11). Zsófia Törőcsik at the 2025 World Games — Hungarian freediver with her gold medal at the 2025 World Games in Chengdu [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Zs%C3%B3fia_T%C3%B6r%C5%91csik_at_the_2025_World_Games.jpg*
 
  Freediving is the breath-hold foundation of the underwater aquatics — [Finswimming](finswimming.html), [Open Water Swimming](open-water-swimming.html), [Underwater Hockey](underwater-hockey.html), [Underwater Rugby](underwater-rugby.html), [Underwater Orienteering](underwater-orienteering.html), [Underwater Cycling](underwater-cycling.html) — listed under Important Links.
 
@@ -16,7 +16,7 @@ AIDA competition rules govern safety and judging: in depth disciplines the athle
 
 ![Nicolas Fougerousse surfacing after his 220 m dive at the AIDA 2015 world championship](https://commons.wikimedia.org/wiki/Special:Redirect/file/Nicolas_Fougerousse,_%C3%A0_la_sortie_des_220_m%C3%A8tres_r%C3%A9alis%C3%A9s_au_Championnat_du_monde_AIDA_2015.jpg?width=560)
 
-*Figure: EnefiaWiki. (2015, June 26). Nicolas Fougerousse, à la sortie des 220 mètres réalisés au Championnat du monde AIDA 2015 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Nicolas_Fougerousse,_à_la_sortie_des_220_mètres_réalisés_au_Championnat_du_monde_AIDA_2015.jpg*
+*Figure: EnefiaWiki. (2015, June 26). Nicolas Fougerousse, à la sortie des 220 mètres réalisés au Championnat du monde AIDA 2015 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Nicolas_Fougerousse,_%C3%A0_la_sortie_des_220_m%C3%A8tres_r%C3%A9alis%C3%A9s_au_Championnat_du_monde_AIDA_2015.jpg*
 
 ## History
 
@@ -25,7 +25,6 @@ Freediving's modern competitive era began in the 1950s–60s, when Italian naval
 ![AIDA co-founders Roland Specker and Claude Chapuis with Natalia Molchanova at the 2012 AIDA World Championship](https://commons.wikimedia.org/wiki/Special:Redirect/file/AIDA_Co_founders_with_Natalia_Molchanova.jpg?width=560)
 
 *Figure: Roland & Claude. (2012, September 16). AIDA Co founders with Natalia Molchanova — Roland Specker, Natalia Molchanova and Claude Chapuis at the AIDA World Championship 2012 in Villefranche-sur-Mer [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:AIDA_Co_founders_with_Natalia_Molchanova.jpg*
-
 ## Sources
 
 - AIDA International. (n.d.-a). *About AIDA — founded 1992 by Roland Specker, Claude Chapuis and Natalia Molchanova*. Retrieved November 22, 2026, from https://www.aidainternational.org/
@@ -36,8 +35,8 @@ Freediving's modern competitive era began in the 1950s–60s, when Italian naval
 
 ### Figure Index
 
-- Roger1211. (2025, August 11). *Zsófia Törőcsik at the 2025 World Games* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Zsófia_Törőcsik_at_the_2025_World_Games.jpg (CC BY-SA 4.0)
-- EnefiaWiki. (2015, June 26). *Nicolas Fougerousse, à la sortie des 220 mètres réalisés au Championnat du monde AIDA 2015* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Nicolas_Fougerousse,_à_la_sortie_des_220_mètres_réalisés_au_Championnat_du_monde_AIDA_2015.jpg (CC BY-SA 4.0)
+- Roger1211. (2025, August 11). *Zsófia Törőcsik at the 2025 World Games* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Zs%C3%B3fia_T%C3%B6r%C5%91csik_at_the_2025_World_Games.jpg (CC BY-SA 4.0)
+- EnefiaWiki. (2015, June 26). *Nicolas Fougerousse, à la sortie des 220 mètres réalisés au Championnat du monde AIDA 2015* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Nicolas_Fougerousse,_%C3%A0_la_sortie_des_220_m%C3%A8tres_r%C3%A9alis%C3%A9s_au_Championnat_du_monde_AIDA_2015.jpg (CC BY-SA 4.0)
 - Roland & Claude. (2012, September 16). *AIDA Co founders with Natalia Molchanova* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:AIDA_Co_founders_with_Natalia_Molchanova.jpg (CC0)
 
 ## Important Links

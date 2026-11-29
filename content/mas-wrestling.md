@@ -15,7 +15,6 @@ The bout takes place on a board about 80 cm long set on the ground with a suppor
 ## History
 
 Mas-wrestling is a traditional Yakut sport with roots in the Ysyakh summer festival, where it was long practiced as a test of strength at gatherings; it was codified into a competitive sport in the mid-20th century with weight classes, a board and the mas stick, and it became one of the republic's signature ethnosports alongside khapsagai and Yakut jumping (Wikipedia, n.d.-a). The International Mas-Wrestling Federation was established to govern the sport internationally, holding its congress in Moscow in November 2015 and organizing the World Championship series — the VIII edition in Kazan in November 2026 marks the sport's continued globalization, with federations now active in Europe, North America and Asia (International Mas-Wrestling Federation, n.d.). Women's divisions were added to the world championships, making mas-wrestling one of the rare traditional strength sports with full international women's competition (International Mas-Wrestling Federation, n.d.).
-
 ## Sources
 
 - International Mas-Wrestling Federation. (n.d.). *IMWF — rules of mas-wrestling, world championships; VIII World Championship among men and women, Kazan, 26–30 November 2026*. Retrieved November 22, 2026, from https://www.mas-wrestling.com/en/

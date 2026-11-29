@@ -19,7 +19,6 @@ Daisuke Ishiwatari created Guilty Gear in 1998; the series became known for its 
 ![Guilty Gear logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Guilty_gear_logo.jpg?width=480)
 
 *Figure: Arc System Works. (2019-11-18). Guilty Gear logo [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Guilty_gear_logo.jpg*
-
 ## Sources
 
 - Arc System Works. (n.d.) *Guilty Gear Strive — World Tour, Dual Rulers expansion 2025*. Retrieved November 27, 2026, from https://www.guiltygear.com/

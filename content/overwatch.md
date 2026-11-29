@@ -19,7 +19,6 @@ Overwatch launched in 2016 and its esport peaked with the Overwatch League (2018
 ![Overwatch World Cup 2017 stage match](https://commons.wikimedia.org/wiki/Special:Redirect/file/2017_OWWC_2.jpg?width=640)
 
 *Figure: tofuprod. (2017-11-04 11:26:20). Overwatch World Cup 2017 stage match [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:2017_OWWC_2.jpg*
-
 ## Sources
 
 - Blizzard Entertainment. (n.d.) *Overwatch Champions Series — 2026 format, regions, World Finals Guangzhou*. Retrieved November 27, 2026, from https://overwatch.blizzard.com/esports/

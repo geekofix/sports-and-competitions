@@ -19,7 +19,6 @@ Downhill races are timed runs on a closed course of 1–4 km with a mandatory st
 ## History
 
 Longboarding grew out of 1960s California surf culture: surfers mounted roller-skate wheels under wooden planks ("sidewalk surfing"), and the invention of urethane wheels in the early 1970s — pioneered by Cadillac Wheels — transformed grip and made downhill riding and sliding possible (Wikipedia, n.d.-b). The first organized downhill races were held on paved roads in the United States in the mid-1970s, and the sport spread to Europe, South America and Australia; Maryhill Festival of Speed in Washington State, first held in 2006, became the iconic closed-road venue (Wikipedia, n.d.-b). The IGSA formalized the world tour in the 2000s. Among the icons is Mischo Erban of Canada, who set the standing downhill record of 130.08 km/h (80.83 mph) on a Colorado road on 30 September 2010, verified by Guinness at 80.74 mph on 18 June 2012 at Les Éboulements, and who won the IGSA world title in 2009 and 2011; Sweden's Erik Lundberg broke Erban's mark on 31 May 2016 (Wikipedia, n.d.-c). On the women's side, Brianne Davies won the IGSA women's downhill titles from 2008 to 2010, paving the way for today's fastest women such as Emily Pross and Cassandra Duchesne (Wikipedia, n.d.-b).
-
 ## Sources
 
 - Guinness World Records. (n.d.). *Skateboarding speed records — downhill, street luge, electric categories*. Retrieved November 22, 2026, from https://www.guinnessworldrecords.com/

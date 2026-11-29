@@ -15,7 +15,6 @@ There is no classification in blind chess — all players compete together thank
 ## History
 
 The International Braille Chess Association (IBCA), founded in 1958 and affiliated with FIDE, organized blind chess for decades; IBSA took over the sport in 2015 and held world championships in 2016 (Călimănești) and 2018 (Porto Carras) (IBSA, n.d.).
-
 ## Sources
 
 - FIDE. (n.d.). *FIDE Handbook — E.02 Rules for play with blind and visually handicapped players*. Retrieved November 28, 2026, from https://handbook.fide.com/chapter/E02

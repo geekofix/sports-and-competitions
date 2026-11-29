@@ -15,7 +15,6 @@ Hwang Kee (1914–2002) studied the "Tang method" under Chinese masters in Manch
 ![Tang Soo Do martial artist with bamboo staff](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tang_Soo_Do_martial_artist.jpg?width=480)
 
 *Figure: Bigmacthealmanac. (2016, February 6). Tang Soo Do martial artist — Tang Soo Do practitioner with bamboo staff [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Tang_Soo_Do_martial_artist.jpg*
-
 ## Sources
 
 - Wikipedia. (n.d.). *Tang Soo Do — Moo Duk Kwan founded by Hwang Kee 9 November 1945 Seoul; renamed Soo Bahk Do 30 June 1960; Hwang Hyun-chul (b. 1947); Jae C. Shin (1936–2012) founded WTSDA 13–14 November 1982 Philadelphia; Chuck Norris black belt under Shin; Giecho Hyung 1947, Pyong Ahn 1982; US Tang Soo Do Association 1968*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Tang_Soo_Do

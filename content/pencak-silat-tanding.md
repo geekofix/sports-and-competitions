@@ -15,7 +15,6 @@ Tanding competition follows the International Pencak Silat Competition Rules and
 ## History
 
 Tanding developed from the combative side of Indonesian silat as the art was standardized under the Indonesian Pencak Silat Association (IPSI, founded 1948) and internationally under PERSILAT from 1980, when the first international rulebook was drafted jointly by the founding federations of Indonesia, Malaysia, Singapore and Brunei (International Pencak Silat Federation, n.d.). The discipline entered the Southeast Asian Games when pencak silat debuted at the 1987 SEA Games in Jakarta — the 2011 finals at the Padepokan arena in Jakarta, pictured above, show the classic tanding contest — and it joined the Asian Games in 2018 when Jakarta and Palembang hosted the event, with Indonesia topping the medal table (Wikipedia, n.d.). Sweep-based takedowns remain the hallmark of the sport, and Indonesia, Vietnam, Thailand, Malaysia and Singapore have been the leading nations at recent SEA Games and world championships (National Olympic Committee of Indonesia, 2025).
-
 ## Sources
 
 - International Pencak Silat Federation (IPSF-PERSILAT). (n.d.). *Rules and regulations*. Retrieved November 22, 2026, from https://worldpencaksilat.org/rules-regulations/

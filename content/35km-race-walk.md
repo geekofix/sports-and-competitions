@@ -23,7 +23,6 @@ The 35 km race walk was never an Olympic event — the Olympic road walks were t
 ## History
 
 The 35 km distance was introduced at the 2022 World Race Walking Team Championships in Muscat and added to the World Championships programme in Oregon 2022, replacing the 50 km, which had been an Olympic men's event from 1932 to 2020 and was dropped from the Olympic programme after Tokyo 2021 in favour of the marathon mixed relay (Wikipedia, n.d.; World Athletics, n.d.-a). Kimberly García of Peru completed the 20 km/35 km double at the first edition in 2022, and Spain's María Pérez won both distances at the 2023 World Championships in Budapest and again — as the last champion in perpetuity — at Tokyo 2025 (World Athletics, n.d.-f).
-
 ## Sources
 
 - Olympics. (n.d.). *Athletics: all track and field world records at a glance*. Retrieved November 25, 2026, from https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance

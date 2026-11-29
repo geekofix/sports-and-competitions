@@ -15,7 +15,6 @@ Machines compete in classes by type — air cannon, trebuchet, catapult, centrif
 ## History
 
 Punkin chunkin began informally among Delaware farmers in the mid-1980s; the World Championship Punkin Chunkin Association staged it annually from 1985 in Bridgeville, Delaware, televised nationally, until legal and logistical problems made editions sporadic after 2013 (Wikipedia, n.d.). The longest verified shot is 5,545.43 feet (1,690.25 m), fired by the air cannon "Big 10 Inch" on 9 September 2010 in Moab, Utah — the altitude helping — and certified by Guinness World Records in 2011; the WCPCA championship record is 4,694.68 ft (1,430.94 m) by the American Chunker in November 2013 (Guinness World Records, 2011). In Europe a championship has been held annually since 2004 in Bikschote, Belgium (World Championship Punkin Chunkin Association, n.d.).
-
 ## Sources
 
 - Guinness World Records. (2011). *Record award: Big 10 Inch pumpkin launch, 5,545.43 ft, Moab Utah, 9 September 2010*. Retrieved November 23, 2026, from https://www.guinnessworldrecords.com/

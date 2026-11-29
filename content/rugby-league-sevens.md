@@ -9,7 +9,6 @@ Sevens follows the IRL International Laws of the Game with exceptions: matches h
 ## History
 
 The sevens format itself was invented by Ned Haig in Melrose, Scotland, in 1883 — over a decade before the 1895 schism that created rugby league — but the first rugby league sevens tournament was only played in Australia in 1961 (Wikipedia, n.d.). A landmark match was the 1933 Australia–England game at Roundhay Park, Leeds, which drew a record 80,000 for rugby league sevens, attended by royalty (Wikipedia, n.d.). The Sydney World Sevens, staged annually before the NRL season from 1988, was suspended in 2005 as NRL clubs withheld star players, but play resumed at other levels, and the Orara Valley Axemen Sevens at Coffs Harbour, hosted by actor Russell Crowe, became another major festival (Wikipedia, n.d.).
-
 ## Sources
 
 - International Rugby League. (n.d.). *International Laws of the Game — sevens modifications: smaller scrums, drop-kick conversions, tap restarts*. Retrieved November 23, 2026, from https://www.internationalrugbyleague.com/uploads/docs/International_Rugby_League_Laws_of_the_Game.pdf

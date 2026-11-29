@@ -25,7 +25,6 @@ There is no castling, but the king may make one knight-like jump per game (sut k
 The game's ancestry runs from chaturanga in 6th-century India through shatranj in Persia to Southeast Asia; Persian and Arab traders are believed to have brought it to Ayutthaya in the 14th century, and it was also transmitted via Buddhist contacts, which is why Cambodia's ouk chatrang shares the same counting rules (Wikipedia, n.d.-d; Wikipedia, n.d.-b; Wikipedia, n.d.-e).
 
 Thailand's best-documented icon is Suchart Chaivichit (b. 1956), a five-time national makruk champion (1983, 1987, 1988, 1990, 1991) who also won individual medals for Thailand at the Chess Olympiads of 1982, 1988 and 1996 as a FIDE Master (Wikipedia, n.d.-f).
-
 ## Sources
 
 - Bangkok Post. (2025, December 13). *Taekwondo and teqball outshine the field — Thailand edged Vietnam 3–2 in the makruk mixed team standard final at the 2025 SEA Games*. Retrieved November 25, 2026, from https://www.bangkokpost.com/sports/3155968/taekwondo-and-teqball-outshine-the-field

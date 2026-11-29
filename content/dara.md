@@ -17,7 +17,6 @@ Sowing games of the oware family have been played across West Africa for centuri
 ![Carved wooden wari game board from Sierra Leone, early 20th century (British Museum)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wari_game_board-Sierra_Leone_%28British_Museum%29.jpg?width=420)
 
 *Figure: Ji-Elle. (2023-01-11). Carved wooden wari game board from Sierra Leone, early 20th century (British Museum) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Wari_game_board-Sierra_Leone_(British_Museum).jpg*
-
 ## Sources
 
 - Freemancala. (n.d.). Oware/wari rules — sowing, capture, grand slam, feeding. Retrieved November 26, 2026, from https://freemancala.com/rules/oware

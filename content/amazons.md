@@ -13,7 +13,6 @@ The Game of the Amazons is a chess-queens-and-arrow game invented in 1988 by Wal
 ## History
 
 Invented by Walter Zamkauskas in 1988 in Buenos Aires; it became a classic abstract game and a computer-game benchmark (the Amazons world championship at the Computer Olympiad) (Wikipedia, n.d.-a).
-
 ## Sources
 - Wikipedia.. (n.d.-a). Game of the Amazons. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Game_of_the_Amazons
 - Wikipedia.. (n.d.-b). Game of the Amazons. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Game_of_the_Amazons

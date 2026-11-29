@@ -17,7 +17,6 @@ Sprint cars run on short ovals of a third to half a mile (paved or dirt) with st
 ## History
 
 Sprint car racing grew out of the board-track and dirt-track racing of the 1910s–1930s; the United States Auto Club was founded in 1956 by Tony Hulman, owner of the Indianapolis Motor Speedway, after the American Automobile Association withdrew from sanctioning in 1955 following the Le Mans disaster (Wikipedia, n.d.-a). The World of Outlaws was founded in 1978 by Ted Johnson and created the winged 410 formula that dominates today. Icons of the sport, all now retired or deceased, include A.J. Foyt, Mario Andretti, Johnny Rutherford and Parnelli Jones of the 1960s, the Unser family — Al Unser Sr. and Al Unser Jr. — and Shirley Muldowney, the first woman to start the Indianapolis 500 in 1977 (Wikipedia, n.d.-b). The Triple Crown of sprint car racing — the Knoxville Nationals, the Kings Royal and the World 100 — has been swept only twice in history, in 1995 and 2003.
-
 ## Sources
 
 - USAC. (n.d.). *United States Auto Club — founded 1956 by Tony Hulman; National Sprint Car Championship regulations, 410/360/305/midget classes, points and safety rules*. Retrieved November 23, 2026, from https://www.usacracing.com/

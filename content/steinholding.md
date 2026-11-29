@@ -15,7 +15,6 @@ In the classic steinholding event each competitor gets up to three attempts; the
 ## History
 
 Stones of strength have been lifted in Scotland and the Alps for centuries — the "Manhood Stone" (Clach Cuid Fir, over 100 lb) had to be lifted onto a wall or to a set height at Highland games — and the timed hold variant developed in Bavaria, where holding a full *Maß* beer stein at arm's length became a folk test of strength at village festivals (Wikipedia, n.d.-b). The modern competitive form is embedded in the Highland games movement revived in the 19th century and in the strongman contests popularized in the 20th century; one of the most famous strength icons of the era, the Canadian strongman Louis Cyr (1863–1912), who could lift a 4,337 lb stone and was called the strongest man in the world, exemplifies the stones-of-strength tradition from which steinholding grew (Wikipedia, n.d.-a).
-
 ## Sources
 
 - Wikipedia. (n.d.-a). *Highland games — heavy athletics events including steinholding-style holds; SHAG and NASGA; men's and women's divisions, youth classes; Louis Cyr, strongest man of his era (1863–1912)*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Highland_games

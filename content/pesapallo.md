@@ -15,7 +15,6 @@ The batting team scores runs (juoksut) by hitting the ball and advancing along t
 ## History
 
 Pesäpallo, a combination of traditional Finnish ball-batting games and North American baseball, was developed by Lauri "Tahko" Pihkala in the 1920s after his travels in the United States; he coined the name from *pesä*, "nest", for the bases (Wikipedia, n.d.-a). The first match was played on 14 November 1920 at Kaisaniemi Park in Helsinki, and pesäpallo was a demonstration sport at the 1952 Summer Olympics in Helsinki (Wikipedia, n.d.-a). The main leagues began to be called Superpesis in 1990, and Veikkaus introduced pesäpallo betting in 1993 — which led to the biggest crisis in the sport's history, the 1998 match-fixing scandal, after which betting was suspended for years and the eight involved teams were relegated (Wikipedia, n.d.-b). Public interest recovered by 2009, and today Superpesis matches are broadcast nationally and streamed online; the record attendance of 7,640 was set by Hyvinkään Tahko vs Sotkamon Jymy in 1992 (Superpesis, n.d.). The Pesäpallo World Cup brings together national teams from Finland, Germany, Sweden, Switzerland, Australia and Canada (Suomen Pesäpalloliitto, n.d.).
-
 ## Sources
 
 - Suomen Pesäpalloliitto. (n.d.). *Pesäpallo — rules and the sport in English*. Retrieved November 22, 2026, from https://www.pesis.fi/

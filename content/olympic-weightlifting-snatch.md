@@ -15,7 +15,6 @@ In the snatch the lifter grips the barbell wide, pulls it from the platform in o
 ## History
 
 The snatch has been contested since the first modern Olympic Games in Athens 1896, when the one-hand and two-hand snatch events were held, and it became a permanent part of the Olympic program from 1920 onward (International Olympic Committee, n.d.). In the early decades lifters such as the American Charles Vinci — Olympic champion 1948 and 1952 — and later the Bulgarian Naim Süleymanov, the "Pocket Hercules", set the standard; Süleymanov lifted three times his bodyweight in the snatch at the 1988 Seoul Olympics (Wikipedia, n.d.-a). Women first contested the snatch at the Sydney 2000 Olympics (International Olympic Committee, n.d.). The lift remains the opening event of every major weightlifting competition, and at Los Angeles 2028 the Olympic program will use twelve new bodyweight categories with equal numbers for men and women (International Weightlifting Federation, n.d.-b).
-
 ## Sources
 
 - International Olympic Committee. (n.d.). *Weightlifting at the Olympic Games — snatch since Athens 1896, women since Sydney 2000*. Retrieved November 22, 2026, from https://www.olympics.com/en/olympic-games/olympic-sports?slug=weightlifting

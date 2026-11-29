@@ -15,7 +15,6 @@ In a speedrun competition governed by the FIG parkour rules, the athlete must co
 ## History
 
 Speedrun as a competitive format was defined when the FIG formalized parkour in 2017, splitting competitive parkour into the two disciplines speedrun and freestyle, with founding traceurs David Belle and Charles Perrière working with the federation toward Olympic recognition (Wikipedia, n.d.-a). The first FIG Parkour World Cup events were held in 2018 at the FISE World Action Sports Festival in Montpellier, France, and the FIG Parkour World Championships have been staged since 2018 with speedrun among the medal events (International Gymnastics Federation, n.d.). Parkour's first appearance at a major multi-sport event came at the World Games 2022 in Birmingham, USA, where both speedrun and freestyle were contested, and parkour is scheduled to debut at the Olympic Games Los Angeles 2028 with speedrun as the discipline (Wikipedia, n.d.-a). The community organization Parkour UK has documented the sport's early history, from the Lisses group of the 1990s to the first competitions (Parkour UK, n.d.).
-
 ## Sources
 
 - International Gymnastics Federation. (n.d.). *Parkour — speedrun discipline, World Cup and World Championships rules*. Retrieved November 22, 2026, from https://www.gymnastics.sport/site/pages/disciplines/pk.php
