@@ -1,31 +1,19 @@
 ## Basic Information
 
-Chu shogi (middle shogi) is the 12x12 medieval Japanese chess variant from the Heian period with 46 piece types, including the powerful dragon king and dragon horse; it is the direct ancestor of modern shogi (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Dai Shogi](dai-shogi.html), [Tenjiku Shogi](tenjiku-shogi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
-
-![A chu shogi board photo in a Kyoto shop street](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chushogi_photo.jpg?width=560)
-
-*Figure: Kyoku at Japanese Wikipedia. (2004-10-15). A chu shogi board photo in a Kyoto shop street [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Chushogi_photo.jpg*
+Chu shogi (middle shogi) is the 12x12 medieval Japanese chess variant from the Heian period with 46 piece types, including the powerful dragon king and dragon horse; it is the direct ancestor of modern shogi (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Dai Shogi](dai-shogi.html), [Tenjiku Shogi](tenjiku-shogi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ## Rules
 
-12x12 board; 46 piece types with promotions; drops allowed as in shogi; checkmate wins. Played at the imperial court from the 10th–12th centuries (Wikipedia, n.d.-a).
+12x12 board; 46 piece types with promotions; unlike modern shogi, captured pieces are not dropped back into play; checkmate wins. Played at the imperial court from the 10th–12th centuries (Chess Variant Pages, n.d.; Wikipedia, n.d.-a).
 
 ## History
 
-Chu shogi flourished in the Heian period (10th–12th c.) at the Japanese court; it was superseded by dai shogi and then modern shogi in the 16th century. Modern enthusiasts play reconstructions; historic boards are preserved (e.g. the Shutter shogi board photo in Kyoto) (Wikipedia, n.d.-a).
-
-![Shutter shogi board photograph](https://commons.wikimedia.org/wiki/Special:Redirect/file/Shutter-Shogi-board.jpg?width=420)
-
-*Figure: B.Wisp. (2021-10-30). Shutter shogi board photograph [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Shutter-Shogi-board.jpg*
+Chu shogi flourished in the Heian period (10th–12th c.) at the Japanese court; it was superseded by dai shogi and then modern shogi in the 16th century. Modern enthusiasts play reconstructions, and the Japanese Chu Shogi Association keeps the traditional rules alive (Chess Variant Pages, n.d.; Wikipedia, n.d.-a).
 ## Sources
-- Wikipedia. (n.d.-a). Ch%C5%AB_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ch%C5%AB_sh%C5%8Dgi
-- Wikipedia. (n.d.-b). Chu shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ch%C5%AB_sh%C5%8Dgi
-- Wikipedia. (n.d.-c). Shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Shogi
 
-### Figure Index
-
-- Kyoku at Japanese Wikipedia. (2004-10-15). *A chu shogi board photo in a Kyoto shop street* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Chushogi_photo.jpg (CC BY-SA 3.0)
-- B.Wisp. (2021-10-30). *Shutter shogi board photograph* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Shutter-Shogi-board.jpg (CC BY-SA 4.0)
+- Chess Variant Pages. (n.d.). *Chu shogi* [Game rules]. Retrieved November 29, 2026, from https://www.chessvariants.com/report/chu-shogi
+- Wikipedia. (n.d.-a). *Ch%C5%AB_sh%C5%8Dgi*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ch%C5%AB_sh%C5%8Dgi
+- Wikipedia. (n.d.-b). *Shogi*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Shogi
 
 ## Important Links
 

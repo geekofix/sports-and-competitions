@@ -2,13 +2,9 @@
 
 Free solo climbing is rock climbing (or buildering) with no rope, harness or protection of any kind — only climbing shoes and chalk — so a fall is fatal from most heights (Wikipedia, n.d.-d). It is not a judged competition: there is no federation that sanctions free solos, and the IFSC governs the roped competition disciplines — sport climbing, bouldering, lead, speed and ice climbing — to which free soloing is adjacent (Wikipedia, n.d.-d; Wikipedia, n.d.-f).
 
-The landmark ascent was Alex Honnold's free solo of El Capitan's Freerider route (5.13a / 7c+, 880 m) in Yosemite on 3 June 2017, completed in 3 hours 56 minutes and documented in the Oscar-winning film Free Solo (Wikipedia, n.d.-a; Wikipedia, n.d.-c). Still active today, Honnold extended the discipline to architecture on 25 January 2026, when he free soloed the 508 m Taipei 101 tower in 1 hour 31 minutes, graded around 5.11 — the tallest buildering free solo ever (Wikipedia, n.d.-a).
+The landmark ascent was Alex Honnold's free solo of El Capitan's Freerider route (5.13a / 7c+, 880 m) in Yosemite on 3 June 2017, completed in 3 hours 56 minutes and documented in the Oscar-winning film Free Solo (Britannica, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-c). Still active today, Honnold extended the discipline to architecture on 25 January 2026, when he free soloed the 508 m Taipei 101 tower in 1 hour 31 minutes and 43 seconds — the tallest urban free solo ever, live-streamed by Netflix as Skyscraper Live (BBC, 2026; Olympics.com, 2026; Wikipedia, n.d.-a).
 
 The women's side of the sport is documented by Catherine Destivelle of France, the leading female climber of the late 1980s, who was the first woman to climb the Bonatti Pillar and made iconic free solos such as El Matador and the 1987 Bandiagara cliffs in Mali filmed for the documentary Seo (Wikipedia, n.d.-b).
-
-![Climbers on a large boulder at Joshua Tree with no visible ropes or gear, free soloing](https://commons.wikimedia.org/wiki/Special:Redirect/file/Free_Soloing_at_Joshua_Tree_-_Flickr_-_brewbooks.jpg?width=480)
-
-*Figure: brewbooks. (2011, March 22). Free soloing on a boulder at Joshua Tree National Park — no ropes or protection visible [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Free_Soloing_at_Joshua_Tree_-_Flickr_-_brewbooks.jpg*
 
  Within the climbing and mountaineering family on this site, its closest relatives are [Sport Climbing](sport-climbing.html), [Rock Climbing](rock-climbing.html), [Bouldering](bouldering.html), [Lead Climbing](lead-climbing.html), [Speed Climbing](speed-climbing.html); the related pages are listed under Important Links.
 
@@ -29,12 +25,11 @@ On the women's side, Catherine Destivelle made the era's most famous female free
 ![Alex Honnold free soloing a granite wall on El Capitan, Yosemite, 3 June 2017 (film still)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Alex_Honnold_El_Capitan_Free_Solo_1.jpg?width=560)
 
 *Figure: Fox Sports. (2017, June 3). Alex Honnold free soloing the granite face of El Capitan, Yosemite, 3 June 2017 (still from the documentary Free Solo) [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Alex_Honnold_El_Capitan_Free_Solo_1.jpg*
-
-![Catherine Destivelle at the 2017 Bilbao Mendi Film Festival](https://commons.wikimedia.org/wiki/Special:Redirect/file/BILBAO_MENDI_FILM_FESTIVAL_2017_CATHERINE_DESTIVELLE_%280_36%29.png?width=400)
-
-*Figure: Mendi Film. (2017, December 13). French climber Catherine Destivelle at the Bilbao Mendi Film Festival 2017 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:BILBAO_MENDI_FILM_FESTIVAL_2017_CATHERINE_DESTIVELLE_(0_36).png*
 ## Sources
 
+- BBC. (2026, January 25). *Alex Honnold completes live Netflix free solo climb of Taipei 101 without safety gear*. Retrieved November 29, 2026, from https://www.bbc.com/news/articles/c4gl0njzxjdo
+- Britannica. (n.d.). *Alex Honnold — biography: El Capitan free solo 2017 and Free Solo Oscar*. Retrieved November 29, 2026, from https://www.britannica.com/biography/Alex-Honnold
+- Olympics.com. (2026, January 25). *Alex Honnold conquers Taipei 101 free solo climb — as it happened* (508 m in 1:31:43). Retrieved November 29, 2026, from https://www.olympics.com/en/news/alex-honnold-taipei-101-free-solo-climb-live-updates
 - Wikipedia. (n.d.-a). *Alex Honnold — El Capitan free solo 3 June 2017; Taipei 101 free solo 25 January 2026*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Alex_Honnold
 - Wikipedia. (n.d.-b). *Catherine Destivelle — first woman on the Bonatti Pillar; free solos of El Matador and Bandiagara (1987)*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Catherine_Destivelle
 - Wikipedia. (n.d.-c). *Free Solo (2018 film) — Academy Award for Best Documentary Feature*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Free_Solo
@@ -44,9 +39,7 @@ On the women's side, Catherine Destivelle made the era's most famous female free
 
 ### Figure Index
 
-- brewbooks. (2011, March 22). *Free soloing on a boulder at Joshua Tree National Park — no ropes or protection visible* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Free_Soloing_at_Joshua_Tree_-_Flickr_-_brewbooks.jpg (CC BY-SA 2.0)
 - Fox Sports. (2017, June 3). *Alex Honnold free soloing the granite face of El Capitan, Yosemite, 3 June 2017 (still from the documentary Free Solo)* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Alex_Honnold_El_Capitan_Free_Solo_1.jpg (CC BY 3.0)
-- Mendi Film. (2017, December 13). *French climber Catherine Destivelle at the Bilbao Mendi Film Festival 2017* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:BILBAO_MENDI_FILM_FESTIVAL_2017_CATHERINE_DESTIVELLE_(0_36).png (CC BY 4.0)
 
 ## Important Links
 

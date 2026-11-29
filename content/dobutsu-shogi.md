@@ -1,6 +1,6 @@
 ## Basic Information
 
-Dobutsu shogi ('animal shogi') is the 3x4 children's game invented by professional shogi player Madoka Kitao in 2008; players move animal pieces (lion, giraffe, chick, hen, elephant) and win by capturing the enemy lion or moving their own lion to the far rank (Wikipedia, n.d.-b). It is the standard entry game to shogi worldwide. Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Minishogi](minishogi.html); the related pages are listed under Important Links (Kitao, M, 2008).
+Dobutsu shogi ('animal shogi') is the 3x4 children's game invented by professional shogi player Madoka Kitao in 2008; players move animal pieces (lion, giraffe, chick, hen, elephant) and win by capturing the enemy lion or moving their own lion to the far rank (Wikipedia, n.d.). It is the standard entry game to shogi worldwide. Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Minishogi](minishogi.html); the related pages are listed under Important Links (Chess Variant Pages, n.d.).
 
 ![Dobutsu shogi set](https://commons.wikimedia.org/wiki/Special:Redirect/file/D%C5%8Dbutsu_Sh%C5%8Dgi_Set-01.jpg?width=560)
 
@@ -8,19 +8,20 @@ Dobutsu shogi ('animal shogi') is the 3x4 children's game invented by profession
 
 ## Rules
 
-3x4 board; the chick promotes to hen; you win by capturing the opponent's lion or by moving your lion to the last rank ('try rule' in some rule sets). No drops, no checks (Kitao, M, 2008).
+3x4 board; the chick promotes to hen; captured pieces go to your hand and may be dropped back into play (a captured hen returns as a chick); you win by capturing the opponent's lion or by moving your own lion to the last rank (the 'try' rule), and a move that leaves your own lion capturable is illegal — check is enforced (Chess Variant Pages, n.d.; Lishogi, n.d.).
 
 ## History
 
-Madoka Kitao designed dobutsu shogi in 2008 to teach children shogi; it is now used in schools across Japan and internationally, with tournaments (e.g. the Dobutsu Shogi World Championship for children) (Wikipedia, n.d.-a).
+Madoka Kitao designed dobutsu shogi in 2008 to teach children shogi, with pieces designed by fellow professional Maiko Fujita; it is now used in schools across Japan and internationally, marketed abroad as Let's Catch the Lion!, with tournaments such as the Dobutsu Shogi World Championship for children (Chess Variant Pages, n.d.; Wikipedia, n.d.).
 
 ![Dobutsu shogi board (public domain)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Doubutsu-shogi.jpg?width=420)
 
 *Figure: Rui314 ( talk ). (2010-01-19). Dobutsu shogi board (public domain) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Doubutsu-shogi.jpg*
 ## Sources
-- Kitao, M. (2008). Dobutsu shogi (designer). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Madoka_Kitao
-- Wikipedia. (n.d.-a). D%C5%8Dbutsu_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi
-- Wikipedia. (n.d.-b). Dobutsu shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi
+
+- Chess Variant Pages. (n.d.). *Dobutsu shogi* [Game rules]. Retrieved November 29, 2026, from https://www.chessvariants.com/rules/dobutsushogi
+- Lishogi. (n.d.). *Dobutsu — animal shogi variant*. Retrieved November 29, 2026, from https://lishogi.org/variant/dobutsu
+- Wikipedia. (n.d.). *D%C5%8Dbutsu_sh%C5%8Dgi*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Connect Four is the two-player connection game invented by Howard Wexler in 1974 and sold by Milton Bradley: players drop colored discs into a 7x6 vertical grid; first to connect four in a row (horizontal, vertical, diagonal) wins (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Tic Tac Toe](tic-tac-toe.html), [Hex](hex.html), [Gomoku](gomoku.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Connect Four is the two-player connection game invented by Howard Wexler in 1973 and first sold by Milton Bradley in February 1974: players drop colored discs into a 7x6 vertical grid; first to connect four in a row (horizontal, vertical, diagonal) wins (Wexler, n.d.; Wikipedia, n.d.). Within the mind, board and card games on this site, its closest relatives are [Tic Tac Toe](tic-tac-toe.html), [Hex](hex.html), [Gomoku](gomoku.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![The classic Connect Four board](https://commons.wikimedia.org/wiki/Special:Redirect/file/Connect_Four.jpg?width=560)
 
@@ -8,18 +8,19 @@ Connect Four is the two-player connection game invented by Howard Wexler in 1974
 
 ## Rules
 
-7 columns x 6 rows vertical grid; gravity drop; four in a row of your color wins; if the grid fills without a line it's a draw. World championships (human and robot) exist (Wikipedia, n.d.-a).
+7 columns x 6 rows vertical grid; gravity drop; four in a row of your color wins; if the grid fills without a line it's a draw. World championships (human and robot) exist (Wikipedia, n.d.).
 
 ## History
 
-Patented by Howard Wexler in 1974; Milton Bradley (Hasbro) published it; the 2008 Connect Four photo documents the classic board (Wikipedia, n.d.-a).
+Wexler invented the game in 1973, and Milton Bradley (later part of Hasbro) brought it to market in 1974; the 2008 Connect Four photo documents the classic board (Wexler, n.d.; Wikipedia, n.d.).
 
 ![A Connect 4 game in progress](https://commons.wikimedia.org/wiki/Special:Redirect/file/Connect_4_game.jpg?width=420)
 
 *Figure: Bubba73. (2025-07-02). A Connect 4 game in progress [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Connect_4_game.jpg*
 ## Sources
-- Wikipedia. (n.d.-a). Connect Four. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect_Four
-- Wikipedia. (n.d.-b). Connect Four. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect_Four
+
+- Wexler, H. (n.d.). *Connect 4 — original game (Milton Bradley)*. Howard Wexler Toys. Retrieved November 29, 2026, from https://www.howardwexlertoys.com/invention/connect-4/original-game-milton-bradley/
+- Wikipedia. (n.d.). *Connect Four*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect_Four
 
 ### Figure Index
 
