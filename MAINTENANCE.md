@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (CONTRIBUTING.md image paragraph corrected to the binding practice: Commons-only hotlinked images with license whitelist PD/CC0/CC BY/CC BY-SA, caption + Figure Index, visual verification; points to AUDIT.md; AUDIT.md added 2026-11-28; 1351 entries unchanged, build idempotent).
+Last updated: 2026-11-29 (AUDIT.md section 3 added: audit plan & log — layer 1 automated full sweep of all 1351 pages incl. Commons license verification of 1908 image files, layer 2 LLM audits in risk tiers with batches of 10–15 pages; new owner rule recorded in AUDIT.md + CONTRIBUTING.md: unclear license/obligations → remove the image; 1351 entries unchanged, build idempotent).
 
 ## Project intent — where suggestions come from
 

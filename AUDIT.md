@@ -103,6 +103,7 @@ The project embeds only images from Wikimedia Commons via the hotlink format des
 - The image was visually verified to show the correct sport/person — flag any image that looks off-topic ("wrong image is worse than none").
 - Flag images showing identifiable people if a possible personality-rights restriction is visible on the Commons file page (e.g., a restriction template). Do not assume; say "needs manual check".
 - Flag images that are not Commons-hotlinked, have no file-page link, or missing author/license.
+- **Owner rule (2026-11-29): if a license or its obligations (attribution, share-alike, modification note, personality rights) cannot be verified clearly on the Commons file page, REMOVE the image from the page.** A missing image is always better than an unclearly licensed one.
 
 # PLAGIARISM AND ORIGINALITY CHECK
 Use only what you can see in the text (plus tool-based checks if available):
@@ -152,3 +153,57 @@ When multiple pages are reviewed, finish with a summary table of all pages and r
 | No animal-harm / betting-novelty content (ethics policy) | |
 | Internal links point to existing slugs | |
 | No unmarked third-party quotes; rulebook text summarized, not reproduced | |
+
+---
+
+## 3. Audit plan & log (running the audit over all 1351 pages)
+
+Two layers. Run **layer 1 first** (it fixes the mechanical/legal basics), then
+**layer 2** tier by tier in batches of **10–15 pages per LLM run** (owner
+decision 2026-11-29). After every fix batch: double build (expect 1351
+entries), commit, push, verify the Pages build
+(`gh api repos/geekofix/sports-and-competitions/pages/builds/latest`), and log
+the batch in the table at the bottom.
+
+### Layer 1 — automated full sweep (all 1351 pages, scripted, no LLM)
+
+1. Structure: exactly the 5 H2 sections in order; only `### Figure Index` as
+   H3; no TODO/FIXME, no CJK, no literal `\uXXXX`; English (US).
+2. Links: every internal `<slug>.html` link must exist in `data/sports.csv`.
+3. Images: URL must be a clean Commons `Special:Redirect/file/…?width=300-640`
+   hotlink; image count == caption count == Figure Index count; non-empty alt
+   text; caption contains author, license and `File:` URL.
+4. Licenses: verify every unique Commons file (1908 in
+   `data/image_sizes.csv`) via the Commons API (`prop=imageinfo`,
+   `iiprop=extmetadata`) against the whitelist **PD / CC0 / CC BY / CC BY-SA**;
+   cache results in `data/image_licenses.csv` (resumable, 429 backoff); flag
+   restriction templates (personality rights) as "needs manual check".
+   Apply the owner rule: unclear license/obligations → remove the image.
+5. Sources: APA-7 order, n.d.-suffix rules, `Retrieved …, from …` on every
+   entry, in-text citations ↔ list 1:1; flag pages whose only source is
+   Wikipedia (89 as of 2026-11-29 — Wikipedia is an entry point only).
+6. Quotes: no direct quote over 300 characters or more than ~2 sentences
+   (as of 2026-11-29 the longest quote in the repo is 94 chars — keep it that way).
+7. Ethics scan: no animal-harm sports (README policy).
+
+### Layer 2 — LLM audit with the prompt in section 1, batches of 10–15 pages
+
+Tiers by risk, alphabetical within a tier:
+
+- **Tier 1 (≈80 pages) — newest/most-edited:** the pages added or
+  rewritten by the recent content commits. Regenerate the list with:
+  `git diff --name-only --diff-filter=A 842a382^ 842a382 -- content/; git diff --name-only dce5324^ dce5324 -- content/; echo content/popdarts.md`
+  (59 new group-32–37 pages from 842a382 + 19 repaired Related-line pages and
+  para-table-tennis from dce5324 + popdarts = 79 slugs as of 2026-11-29).
+- **Tier 2 — quote & source-quality pages:** the 559 pages containing
+  direct quotes (quote compliance) plus the 89 Wikipedia-only pages.
+- **Tier 3 — random sample ≈ 5 % (≈68 pages, fixed seed, reproducible):**
+  plagiarism/originality baseline (style-shift detection needs the LLM).
+- **Tier 4 — all remaining pages in alphabet chunks of ~50:** only if tiers
+  1–3 reveal systemic issues; otherwise spot-check one page per letter.
+
+### Log
+
+| Batch | Tier | Pages (slugs) | Date | Findings H/M/L | Fix commit | Pages build | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| — | — | no batches yet — plan created 2026-11-29 | | | | | |
