@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (layer 2 tier 1 batch 2: 15 pages audited, report .vibe/AUDIT_LAYER2_TIER1_BATCH2.md; fixes: repo-wide cite dedupe (46 files), fespic/european-para/blind-tennis/donkey-racing cite repairs, IBTA source URLs corrected to internationalblindtennis.org, Watson 2026 full APA, blind-tennis non-topical ball image removed, boccia caption corrected to actual image content; QS 0 High / 69 Medium / 223 Low; 1351 entries, 1958 images, build idempotent).
+Last updated: 2026-11-29 (layer 2 tier 1 batch 2 fixes: deaf-football Deaflympics-football wording verified-safe (WDFC since 2008), boccia Paralympic entry since 1984 aligned + HK 3-gold Paris 2024 verified, cholita-wrestling ABC News 2019 source added, fespic-games APC our-history source added; cp-football image kept per owner decision; 1351 entries, build idempotent).
 
 ## Project intent — where suggestions come from
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Deaf football is association football for deaf and hard-of-hearing players, governed by the ICSD within the Deaflympics programme; at the World Deaf Football Championships and Deaflympics, referees signal with flags and raised arms instead of whistles, and players use sign language on the pitch (ICSD, n.d.; Wikipedia, n.d.). Football has been on the Deaflympics programme since the 1960s (Wikipedia, n.d.).
+Deaf football is association football for deaf and hard-of-hearing players, governed by the ICSD within the Deaflympics programme; at the World Deaf Football Championships and Deaflympics, referees signal with flags and raised arms instead of whistles, and players use sign language on the pitch (ICSD, n.d.; Wikipedia, n.d.). Football has been contested at the Deaflympics for decades, and the quadrennial World Deaf Football Championships have been held since 2008 (Wikipedia, n.d.).
 
 
 
