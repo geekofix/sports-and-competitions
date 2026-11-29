@@ -1,6 +1,6 @@
 ## Basic Information
 
-Maram pitti (picchi banti in Telugu — “mad ball”) is the Indian version of dodgeball: a player holding the ball hits opponents with it from a fixed spot while they run to dodge, and the last player standing wins. It is played by children and adults — men's and women's groups — in lanes, courtyards and streets across India, and a Pakistani cognate is maram kutti. Within the folk, festival and novelty games on this site, its closest relatives are [Pithoo](pithoo.html), [Seven Stones](seven-stones.html), [Kancha](kancha.html); the related pages are listed under Important Links.
+Maram pitti (picchi banti in Telugu — “mad ball”) is the Indian version of dodgeball: a player holding the ball hits opponents with it from a fixed spot while they run to dodge, and the last player standing wins (Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c). It is played by children and adults — men's and women's groups — in lanes, courtyards and streets across India, and a Pakistani cognate is maram kutti. Within the folk, festival and novelty games on this site, its closest relatives are [Pithoo](pithoo.html), [Seven Stones](seven-stones.html), [Kancha](kancha.html); the related pages are listed under Important Links.
 
 ![Players in a dodgeball game — the family maram pitti belongs to](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dodgeball_%28cropped%29.jpg?width=560)
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Chu shogi (middle shogi) is the 12x12 medieval Japanese chess variant from the Heian period with 46 piece types, including the powerful dragon king and dragon horse; it is the direct ancestor of modern shogi. Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Dai Shogi](dai-shogi.html), [Tenjiku Shogi](tenjiku-shogi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Chu shogi (middle shogi) is the 12x12 medieval Japanese chess variant from the Heian period with 46 piece types, including the powerful dragon king and dragon horse; it is the direct ancestor of modern shogi (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Dai Shogi](dai-shogi.html), [Tenjiku Shogi](tenjiku-shogi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A chu shogi board photo in a Kyoto shop street](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chushogi_photo.jpg?width=560)
 
@@ -18,9 +18,9 @@ Chu shogi flourished in the Heian period (10th–12th c.) at the Japanese court;
 
 *Figure: B.Wisp. (2021-10-30). Shutter shogi board photograph [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Shutter-Shogi-board.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Ch%C5%AB_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ch%C5%AB_sh%C5%8Dgi
-- Wikipedia.. (n.d.-b). Chu shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ch%C5%AB_sh%C5%8Dgi
-- Wikipedia.. (n.d.-c). Shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Shogi
+- Wikipedia. (n.d.-a). Ch%C5%AB_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ch%C5%AB_sh%C5%8Dgi
+- Wikipedia. (n.d.-b). Chu shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ch%C5%AB_sh%C5%8Dgi
+- Wikipedia. (n.d.-c). Shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Shogi
 
 ### Figure Index
 

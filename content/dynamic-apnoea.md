@@ -4,7 +4,7 @@ Dynamic apnoea (DYN) is the pool distance discipline of freediving: the athlete 
 
 ![Freediving competition — swimmer covering distance underwater (Mandy's record swim)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Freediving_Competition_Mandy%27s_Record_Swim_%283615916369%29.jpg?width=640)
 
-*Figure: jayhem from Antibes, France. (2009-05-31 07:18). Freediving competition — swimmer covering distance underwater (Mandy's record swim) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Freediving_Competition_Mandy%27s_Record_Swim_%283615916369%29.jpg*
+*Figure: jayhem from Antibes, France. (2009-05-31 07:18). Freediving competition — swimmer covering distance underwater (Mandy's record swim) [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Freediving_Competition_Mandy%27s_Record_Swim_%283615916369%29.jpg*
 
 AIDA and CMAS ratify separate world records; the men’s DYN monofin record stands at 326.5 m, swum by Poland’s Mateusz Malina under CMAS rules in Athens in May 2025 — more than six lengths of an Olympic pool (DeeperBlue, 2026). At the 2025 AIDA world championships Malina swept all three dynamic disciplines (DNF, DYNB, DYN), the first man since Natalia Molchanova to win triple gold at a pool world championship (Molchanovs, 2025).
 
@@ -18,7 +18,7 @@ Dynamic apnoea grew with competitive freediving from the 1990s onward; the 200 m
 
 ![Freediver with monofin at the start of a competition dive, London 2009](https://commons.wikimedia.org/wiki/Special:Redirect/file/Freediver-monofin-start-london-competition-2009.jpg?width=480)
 
-*Figure: Jean-Marc Kuffer. (Taken on 31 May 2009). Freediver with monofin at the start of a competition dive, London 2009 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Freediver-monofin-start-london-competition-2009.jpg*
+*Figure: Jean-Marc Kuffer. (Taken on 31 May 2009). Freediver with monofin at the start of a competition dive, London 2009 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Freediver-monofin-start-london-competition-2009.jpg*
 ## Sources
 
 - AIDA. (n.d.) *AIDA world records — dynamic apnea*. Retrieved November 27, 2026, from https://www.aidainternational.org/
@@ -28,8 +28,8 @@ Dynamic apnoea grew with competitive freediving from the 1990s onward; the 200 m
 
 ### Figure Index
 
-- jayhem from Antibes, France. (2009-05-31 07:18). *Freediving competition — swimmer covering distance underwater (Mandy's record swim)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Freediving_Competition_Mandy%27s_Record_Swim_%283615916369%29.jpg (CC BY 2.0)
-- Jean-Marc Kuffer. (Taken on 31 May 2009). *Freediver with monofin at the start of a competition dive, London 2009* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Freediver-monofin-start-london-competition-2009.jpg (CC BY 3.0)
+- jayhem from Antibes, France. (2009-05-31 07:18). *Freediving competition — swimmer covering distance underwater (Mandy's record swim)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Freediving_Competition_Mandy%27s_Record_Swim_%283615916369%29.jpg (CC BY 2.0)
+- Jean-Marc Kuffer. (Taken on 31 May 2009). *Freediver with monofin at the start of a competition dive, London 2009* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Freediver-monofin-start-london-competition-2009.jpg (CC BY 3.0)
 
 ## Important Links
 

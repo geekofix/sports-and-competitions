@@ -1,6 +1,6 @@
 ## Basic Information
 
-Mehen ('snake') is the ancient Egyptian coil game of the Old Kingdom (c. 2750–2250 BC): played on a coiled-serpent board with lion-headed pieces; players move pieces around the coils according to throws, aiming to reach the snake's head. Within the mind, board and card games on this site, its closest relatives are [Senet](senet.html), [Latrunculi](latrunculi.html), [Alquerque](alquerque.html); the related pages are listed under Important Links (Oriental Institute Museum, n.d.).
+Mehen ('snake') is the ancient Egyptian coil game of the Old Kingdom (c (Wikipedia, n.d.-b). 2750–2250 BC): played on a coiled-serpent board with lion-headed pieces; players move pieces around the coils according to throws, aiming to reach the snake's head. Within the mind, board and card games on this site, its closest relatives are [Senet](senet.html), [Latrunculi](latrunculi.html), [Alquerque](alquerque.html); the related pages are listed under Important Links (Oriental Institute Museum, n.d.).
 
 ![The alabaster Mehen snake game, Oriental Institute, c. 2750–2250 BC](https://commons.wikimedia.org/wiki/Special:Redirect/file/Snake_%28mehen%29_game%2C_Egypt%2C_Old_Kingdom%2C_Dynasties_3-6%2C_c._2750-2250_BC%2C_alabaster%2C_pigment_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07928.JPG?width=560)
 
@@ -18,9 +18,9 @@ Mehen boards and pieces survive from the Old Kingdom (Dynasties 3–6, c. 2750�
 
 *Figure: Mazapan3210. (2023-02-22). A Mehen board from the 2nd dynasty, Egypt [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jeu_de_Mehen.jpg*
 ## Sources
-- Oriental Institute Museum.. (n.d.). Mehen snake game, Egypt, Old Kingdom (Daderot, CC0).
-- Wikipedia.. (n.d.-a). Mehen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mehen
-- Wikipedia.. (n.d.-b). Mehen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mehen
+- Oriental Institute Museum. (n.d.). Mehen snake game, Egypt, Old Kingdom (Daderot, CC0).
+- Wikipedia. (n.d.-a). Mehen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mehen
+- Wikipedia. (n.d.-b). Mehen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mehen
 
 ### Figure Index
 

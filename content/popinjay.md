@@ -4,13 +4,13 @@ Popinjay (Dutch: *papegaai schieten*, "shooting the parrot") is a traditional ar
 
 ![Prizes after a popinjay shoot at Goes, c. 1430 (historical print)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jacoba_van_Beieren_ontvangt_prijzen_na_het_schieten_op_de_papegaai_te_Goes,_ca._1430,_RP-P-OB-78.313.jpg?width=640)
 
-*Figure: Rijksmuseum. (1846). Prizes after a popinjay shoot at Goes, c. 1430 (historical print) [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/Jacoba_van_Beieren_ontvangt_prijzen_na_het_schieten_op_de_papegaai_te_Goes,_ca._1430,_RP-P-OB-78.313.jpg*
+*Figure: Rijksmuseum. (1846). Prizes after a popinjay shoot at Goes, c. 1430 (historical print) [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Jacoba_van_Beieren_ontvangt_prijzen_na_het_schieten_op_de_papegaai_te_Goes,_ca._1430,_RP-P-OB-78.313.jpg*
 
 The bird is a carved wooden figure, historically about the size of a parrot, fixed on a pole that can be more than 25–30 m high; guilds shoot from a marked line at the base, one arrow at a time in turns, and the shoot continues until the bird falls (Wikipedia, n.d.). In modern competitions targets of standardized size are used and scoring may be by rounds rather than the pure knock-down format (Wikipedia, n.d.). The photo above shows the guild tradition: archers of a Belgian schutterij on the meadow where popinjay is shot at village festivals.
 
 ## Rules
 
-Rules are set by the local guild federations: shooting distance and target height are fixed before the shoot, each member shoots in a drawn order, and misses are simply the next archer’s turn (Wikipedia, n.d.). Safety rules require the shooting line and fall zone to be cordoned off and only the archer on the line when shooting (Wikipedia, n.d.). Men and women compete together in most guild shoots, with separate ladies’ kings in some guilds; youth categories exist in larger federations (Wikipedia, n.d.). There is no single world federation — the sport is governed nationally, e.g. by the Belgian archery federations, while World Archery covers archery generally.
+Rules are set by the local guild federations: shooting distance and target height are fixed before the shoot, each member shoots in a drawn order, and misses are simply the next archer’s turn (Wikipedia, n.d.). Safety rules require the shooting line and fall zone to be cordoned off and only the archer on the line when shooting (Wikipedia, n.d.). Men and women compete together in most guild shoots, with separate ladies’ kings in some guilds; youth categories exist in larger federations (Wikipedia, n.d.). There is no single world federation — the sport is governed nationally, e.g. by the Belgian archery federations, while World Archery covers archery generally (World Archery, n.d.).
 
 ## History
 
@@ -18,7 +18,7 @@ Popinjay shooting dates back to the medieval schutterijen of the Low Countries �
 
 ![Members of a Belgian archery guild (schutterij) on the shooting meadow](https://commons.wikimedia.org/wiki/Special:Redirect/file/Boogschutters_op_weide.jpg?width=640)
 
-*Figure: Fien Dhaene. (2026-03-20). Members of a Belgian archery guild (schutterij) on the shooting meadow [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Boogschutters_op_weide.jpg*
+*Figure: Fien Dhaene. (2026-03-20). Members of a Belgian archery guild (schutterij) on the shooting meadow [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Boogschutters_op_weide.jpg*
 ## Sources
 
 - Rijksmuseum. (n.d.) *Jacoba van Beieren ontvangt prijzen na het schieten op de papegaai te Goes, ca. 1430*. Retrieved November 27, 2026, from https://www.rijksmuseum.nl/en/collection/RP-P-OB-78.313
@@ -27,8 +27,8 @@ Popinjay shooting dates back to the medieval schutterijen of the Low Countries �
 
 ### Figure Index
 
-- Rijksmuseum. (1846). *Prizes after a popinjay shoot at Goes, c. 1430 (historical print)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Jacoba_van_Beieren_ontvangt_prijzen_na_het_schieten_op_de_papegaai_te_Goes,_ca._1430,_RP-P-OB-78.313.jpg (CC0)
-- Fien Dhaene. (2026-03-20). *Members of a Belgian archery guild (schutterij) on the shooting meadow* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Boogschutters_op_weide.jpg (CC BY-SA 4.0)
+- Rijksmuseum. (1846). *Prizes after a popinjay shoot at Goes, c. 1430 (historical print)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Jacoba_van_Beieren_ontvangt_prijzen_na_het_schieten_op_de_papegaai_te_Goes,_ca._1430,_RP-P-OB-78.313.jpg (CC0)
+- Fien Dhaene. (2026-03-20). *Members of a Belgian archery guild (schutterij) on the shooting meadow* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Boogschutters_op_weide.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Pente is a connection-and-capture game invented in 1977 by Tom Braunlich and sold by Parker Brothers: players place stones on a 19x19 go board aiming for five in a row OR capturing five pairs of opponent stones. It has a world championship and a professional league history (1980s). Within the mind, board and card games on this site, its closest relatives are [Gomoku](gomoku.html), [Connect6](connect6.html), [Go](go.html); the related pages are listed under Important Links (Pente.com, n.d.).
+Pente is a connection-and-capture game invented in 1977 by Tom Braunlich and sold by Parker Brothers: players place stones on a 19x19 go board aiming for five in a row OR capturing five pairs of opponent stones (Wikipedia, n.d.-a; Wikipedia, n.d.-b). It has a world championship and a professional league history (1980s). Within the mind, board and card games on this site, its closest relatives are [Gomoku](gomoku.html), [Connect6](connect6.html), [Go](go.html); the related pages are listed under Important Links (Pente.com, n.d.).
 
 ![Pente basic shapes diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pente_Basic_Shapes_Ortho.jpg?width=560)
 
@@ -18,9 +18,9 @@ Invented by Tom Braunlich in 1977 in Minnesota; the Pente World Championship ran
 
 *Figure: T0afer. (2021-02-11). The hat pattern used in Pente [Diagram]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:The_Hat_Pente.jpg*
 ## Sources
-- Pente.com.. (n.d.). Pente rules and history. Retrieved November 26, 2026, from https://www.pente.com
-- Wikipedia.. (n.d.-a). Pente (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Pente_(game)
-- Wikipedia.. (n.d.-b). Pente. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Pente_(game)
+- Pente.com. (n.d.). Pente rules and history. Retrieved November 26, 2026, from https://www.pente.com
+- Wikipedia. (n.d.-a). Pente (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Pente_(game)
+- Wikipedia. (n.d.-b). Pente. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Pente_(game)
 
 ### Figure Index
 

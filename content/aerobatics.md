@@ -1,6 +1,6 @@
 ## Basic Information
 
-Competition aerobatics is an air sport in which pilots fly judged aerobatic sequences in a 1,000 m × 1,000 m aerobatic box; international competition is sanctioned by CIVA (Commission Internationale de Voltige Aérienne) of the Fédération Aéronautique Internationale (FAI) under the FAI Sporting Code Section 6 (FAI, n.d.; Wikipedia, n.d.-a). Powered categories run from Primary and Sportsman through Intermediate and Advanced to Unlimited, with glider categories Sportsman to Unlimited (IAC, n.d.).
+Competition aerobatics is an air sport in which pilots fly judged aerobatic sequences in a 1,000 m × 1,000 m aerobatic box; international competition is sanctioned by CIVA (Commission Internationale de Voltige Aérienne) of the Fédération Aéronautique Internationale (FAI) under the FAI Sporting Code Section 6 (FAI, n (Wikipedia, n.d.).d.; Wikipedia, n.d.-a). Powered categories run from Primary and Sportsman through Intermediate and Advanced to Unlimited, with glider categories Sportsman to Unlimited (IAC, n.d.).
 
 Sequences are built from the Aresti catalog of figures, each with a difficulty coefficient (K factor); judges score each figure 0–10 and the total is multiplied by the K factor; programmes are Known (set), Unknown (secret) and Free Known at world championships (Wikipedia, n.d.-a).
 

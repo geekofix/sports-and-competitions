@@ -1,6 +1,6 @@
 ## Basic Information
 
-Subbuteo ('flick football') is the English table game of the 1920s–50s: players flick disc-shaped counters (players) across a cloth pitch on a hinged board, trying to score goals; it had clubs and championships in the mid-20th century. Within the table and arcade games on this site, its closest relatives are [Table Football](table-football.html), [Table Football](table-football.html), [Air Hockey](air-hockey.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Subbuteo ('flick football') is the English table game of the 1920s–50s: players flick disc-shaped counters (players) across a cloth pitch on a hinged board, trying to score goals; it had clubs and championships in the mid-20th century (Wikipedia, n.d.-b). Within the table and arcade games on this site, its closest relatives are [Table Football](table-football.html), [Table Football](table-football.html), [Air Hockey](air-hockey.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![Subbuteo players (2008)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Subbuteo_playersP1010292.JPG?width=560)
 
@@ -18,8 +18,8 @@ Invented in England in the 1920s (London), boomed in the 1940s–50s with the Su
 
 *Figure: Sportingn. (2010-09-04). Subbuteo equipment (2010) [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Subbuteo_equipment.JPG*
 ## Sources
-- Wikipedia.. (n.d.-a). Subbuteo. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Subbuteo
-- Wikipedia.. (n.d.-b). Subbuteo. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Subbuteo
+- Wikipedia. (n.d.-a). Subbuteo. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Subbuteo
+- Wikipedia. (n.d.-b). Subbuteo. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Subbuteo
 
 ### Figure Index
 

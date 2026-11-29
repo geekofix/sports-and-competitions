@@ -1,6 +1,6 @@
 ## Basic Information
 
-Kakuro ('cross sums') is the numeric crossword invented by Dell in 1950: fill a grid so that each row/column run sums to the clue, using digits 1–9 without repetition. Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Crossword](crossword.html), [Nonogram](nonogram.html); the related pages are listed under Important Links (Nikoli, n.d.).
+Kakuro ('cross sums') is the numeric crossword invented by Dell in 1950: fill a grid so that each row/column run sums to the clue, using digits 1–9 without repetition (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Crossword](crossword.html), [Nonogram](nonogram.html); the related pages are listed under Important Links (Nikoli, n.d.).
 
 ![A kakuro puzzle grid](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kakuro2.jpg?width=560)
 
@@ -18,9 +18,9 @@ Invented by Dell Magazines (1950, New York); popularized in Japan by Nikoli (whi
 
 *Figure: ZanderZ. (2011-06-30). An easy cross-sum (kakuro) puzzle [Diagram]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Crosssum.png*
 ## Sources
-- Nikoli.. (n.d.). Kakuro puzzles. Retrieved November 26, 2026, from https://www.nikoli.co.jp
-- Wikipedia.. (n.d.-a). Kakuro. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kakuro
-- Wikipedia.. (n.d.-b). Kakuro. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kakuro
+- Nikoli. (n.d.). Kakuro puzzles. Retrieved November 26, 2026, from https://www.nikoli.co.jp
+- Wikipedia. (n.d.-a). Kakuro. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kakuro
+- Wikipedia. (n.d.-b). Kakuro. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kakuro
 
 ### Figure Index
 

@@ -4,7 +4,7 @@ Mermaid diving is the competitive and performance form of swimming with a monofi
 
 ![All-rubber monofin used in mermaid diving and finswimming](https://commons.wikimedia.org/wiki/Special:Redirect/file/All-Rubber_Monofin.jpg?width=640)
 
-*Figure: Helmardine. (2019-02-06). All-rubber monofin used in mermaid diving and finswimming [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/All-Rubber_Monofin.jpg*
+*Figure: Helmardine. (2019-02-06). All-rubber monofin used in mermaid diving and finswimming [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:All-Rubber_Monofin.jpg*
 
 Competitive mermaid diving (sometimes "mermaid finswimming") is judged on speed over set distances (25–100 m with monofin) and on choreography in artistic categories; CMAS and national finswimming federations include monofin events, and there are dedicated mermaid competitions with solo/duo categories (CMAS, n.d.). The monofin itself (photo above) is made of rubber or fiberglass with a full foot pocket (Wikipedia, n.d.-a).
 
@@ -18,7 +18,7 @@ The monofin was invented in the 1970s — Soviet/Russian finswimmers pioneered i
 
 ![Mermaid performing underwater at Weeki Wachee, 2015](https://commons.wikimedia.org/wiki/Special:Redirect/file/Weeki_Wachee_mermaid_2015.jpg?width=640)
 
-*Figure: Robin Wendell. (2015-01-27 08:22:41). Mermaid performing underwater at Weeki Wachee, 2015 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Weeki_Wachee_mermaid_2015.jpg*
+*Figure: Robin Wendell. (2015-01-27 08:22:41). Mermaid performing underwater at Weeki Wachee, 2015 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Weeki_Wachee_mermaid_2015.jpg*
 ## Sources
 
 - CMAS. (n.d.) *CMAS — finswimming disciplines and records*. Retrieved November 27, 2026, from https://www.cmas.org/
@@ -27,8 +27,8 @@ The monofin was invented in the 1970s — Soviet/Russian finswimmers pioneered i
 
 ### Figure Index
 
-- Helmardine. (2019-02-06). *All-rubber monofin used in mermaid diving and finswimming* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/All-Rubber_Monofin.jpg (CC BY-SA 4.0)
-- Robin Wendell. (2015-01-27 08:22:41). *Mermaid performing underwater at Weeki Wachee, 2015* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Weeki_Wachee_mermaid_2015.jpg (CC BY 2.0)
+- Helmardine. (2019-02-06). *All-rubber monofin used in mermaid diving and finswimming* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:All-Rubber_Monofin.jpg (CC BY-SA 4.0)
+- Robin Wendell. (2015-01-27 08:22:41). *Mermaid performing underwater at Weeki Wachee, 2015* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Weeki_Wachee_mermaid_2015.jpg (CC BY 2.0)
 
 ## Important Links
 

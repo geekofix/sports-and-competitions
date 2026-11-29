@@ -1,6 +1,6 @@
 ## Basic Information
 
-Harri jasotzaile (stone lifter) is the Basque stone-lifting contest: the harrijasotzaile hoists a heavy, often irregular stone (harria) — from the 100 kg 'harri txikia' up to the 212 kg 'harri handia' and custom quarry stones — from the ground to the shoulder repeatedly within a time limit; the most clean lifts wins. It is the flagship herri kirolak event at festivals across Gipuzkoa, Bizkaia, Nafarroa and Araba. Women's stone lifting (harriti) has grown strongly since the 2010s. Within the Basque rural sports on this site, its closest relatives are [Aizkolaritza](aizkolaritza.html), [Giza Probak](giza-probak.html), [Ingude Altxatzea](ingude-altxatzea.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
+Harri jasotzaile (stone lifter) is the Basque stone-lifting contest: the harrijasotzaile hoists a heavy, often irregular stone (harria) — from the 100 kg 'harri txikia' up to the 212 kg 'harri handia' and custom quarry stones — from the ground to the shoulder repeatedly within a time limit; the most clean lifts wins (Wikipedia, n.d.-b). It is the flagship herri kirolak event at festivals across Gipuzkoa, Bizkaia, Nafarroa and Araba. Women's stone lifting (harriti) has grown strongly since the 2010s. Within the Basque rural sports on this site, its closest relatives are [Aizkolaritza](aizkolaritza.html), [Giza Probak](giza-probak.html), [Ingude Altxatzea](ingude-altxatzea.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
 
 ![Idoia Etxeberria demonstrating the stone-lifting technique, Basque herri kirolak 2016](https://commons.wikimedia.org/wiki/Special:Redirect/file/Idoia_Etxeberria_Ikutza_-_herri_kirolak_-_07.jpg?width=560)
 
@@ -18,9 +18,9 @@ Stone lifting derives from quarry and farm work — moving boundary stones and m
 
 *Figure: Tokikom. (2017-03-03). Harriti — a Basque women's stone-lifting team, 2017 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Harriti._Emakume_kirolari_taldea.jpg*
 ## Sources
-- Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
-- Wikipedia.. (n.d.-a). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
-- Wikipedia.. (n.d.-b). Harri jasotzaile. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Harri_jasotzaile
+- Euskal Herri Kirolak Elkartea. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
+- Wikipedia. (n.d.-a). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Wikipedia. (n.d.-b). Harri jasotzaile. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Harri_jasotzaile
 
 ### Figure Index
 

@@ -4,7 +4,7 @@ Steel Challenge is a pure speed-shooting sport: competitors race the clock throu
 
 ![Steel Challenge stage "Outer Limits" at the 2013 Georgia state match](https://commons.wikimedia.org/wiki/Special:Redirect/file/Steel_Challenge_GSM2013_Outer_Limits.jpg?width=640)
 
-*Figure: Krd. (2013-05-25). Steel Challenge stage "Outer Limits" at the 2013 Georgia state match [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Steel_Challenge_GSM2013_Outer_Limits.jpg*
+*Figure: Krd. (2013-05-25). Steel Challenge stage "Outer Limits" at the 2013 Georgia state match [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Steel_Challenge_GSM2013_Outer_Limits.jpg*
 
 The eight official stages — SC-101 "Five to Go" through SC-108 "Outer Limits" — are identical at every sanctioned match worldwide, which is what makes world records comparable; each stage is shot in five strings (Outer Limits in four), and the stage time is the sum of the best four strings (best three on Outer Limits) (Wikipedia, n.d.; SCSA, n.d.). The annual World Speed Shooting Championship (WSSC), held at the CMP Talladega Marksmanship Park in Alabama since 2018, crowns the world champion; the 2025 edition drew 247 competitors shooting 665 guns, with Maximus White setting a division world record of 84.17 seconds and Olivia Robertson a Lady world record of 131.10 (SSUSA, 2025).
 
@@ -18,7 +18,7 @@ The competition was founded in 1981 by Mike Dalton and Mike Fichman; John Shaw w
 
 ![Competitors at the 2017 Georgia Steel Challenge State Championship](https://commons.wikimedia.org/wiki/Special:Redirect/file/2017_Georgia_Steel_Challenge_State_Championship.jpg?width=560)
 
-*Figure: Mark Lanfier. (2017-06-09). Competitors at the 2017 Georgia Steel Challenge State Championship [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/2017_Georgia_Steel_Challenge_State_Championship.jpg*
+*Figure: Mark Lanfier. (2017-06-09). Competitors at the 2017 Georgia Steel Challenge State Championship [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2017_Georgia_Steel_Challenge_State_Championship.jpg*
 ## Sources
 
 - SCSA. (n.d.-a) *Steel Challenge stages*. Retrieved November 27, 2026, from https://steelchallengestages.com/stages/
@@ -28,8 +28,8 @@ The competition was founded in 1981 by Mike Dalton and Mike Fichman; John Shaw w
 
 ### Figure Index
 
-- Krd. (2013-05-25). *Steel Challenge stage "Outer Limits" at the 2013 Georgia state match* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Steel_Challenge_GSM2013_Outer_Limits.jpg (CC BY-SA 3.0)
-- Mark Lanfier. (2017-06-09). *Competitors at the 2017 Georgia Steel Challenge State Championship* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/2017_Georgia_Steel_Challenge_State_Championship.jpg (CC BY-SA 4.0)
+- Krd. (2013-05-25). *Steel Challenge stage "Outer Limits" at the 2013 Georgia state match* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Steel_Challenge_GSM2013_Outer_Limits.jpg (CC BY-SA 3.0)
+- Mark Lanfier. (2017-06-09). *Competitors at the 2017 Georgia Steel Challenge State Championship* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2017_Georgia_Steel_Challenge_State_Championship.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

@@ -21,8 +21,8 @@ Shogi descended from the Chinese game xiangqi, which reached Japan via Korea bet
 
 - JSA. (n.d.). *Japan Shogi Association — rules of shogi, promotion and drops, eight major titles, women's professional system, rankings*. Retrieved November 23, 2026, from https://www.shogi.or.jp/
 - Wikipedia. (n.d.-a). *Shogi — 9×9 board, 20 pieces, drops, promotion zone, uchifuzume, sennichite, jishōgi, history from xiangqi*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Shogi
-- Wikipedia. (n.d.-b). *Tomoka Nishiyama; Professional shogi player — first female regular professional admitted 26 October 2026 after fifth Hakurei title, Kana Fukuma Joō holder, women's titles since 1974*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Tomoka_Nishiyama
-- Wikipedia. (n.d.-c). *Sōta Fujii — born 2002, youngest professional 14y2m 2016, 29 consecutive wins, youngest Meijin 20y10m, first eight-crown holder 2023*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/S%C5%8Dta_Fujii
+- Wikipedia. (n.d.-b). *Sōta Fujii — born 2002, youngest professional 14y2m 2016, 29 consecutive wins, youngest Meijin 20y10m, first eight-crown holder 2023*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/S%C5%8Dta_Fujii
+- Wikipedia. (n.d.-c). *Tomoka Nishiyama; Professional shogi player — first female regular professional admitted 26 October 2026 after fifth Hakurei title, Kana Fukuma Joō holder, women's titles since 1974*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Tomoka_Nishiyama
 - Wikipedia. (n.d.-d). *Yoshiharu Habu — seven simultaneous titles 1996, record 81 titles, People's Honour Award 2018; Yoshio Kimura — first Meijin 1937, first JSA president*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Yoshiharu_Habu
 
 ### Figure Index

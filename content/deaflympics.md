@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Deaflympics are the quadrennial Summer and Winter Games for deaf and hard-of-hearing athletes, organized by the International Committee of Sports for the Deaf (ICSD) and sanctioned by the IOC; the first Games were held in Paris in 1924, making them the oldest international multi-sport event for athletes with a disability (Wikipedia, n.d.-a; ICSD, n.d.). The 25th Summer Deaflympics (Tokyo 2025, 15–26 November 2025) marked the centenary, with about 3,000 athletes from roughly 80 nations competing in 223 events across 21 sports, from athletics and swimming to football, basketball and wrestling (ICSD, n.d.; Olympics.com, 2025).
+The Deaflympics are the quadrennial Summer and Winter Games for deaf and hard-of-hearing athletes, organized by the International Committee of Sports for the Deaf (ICSD) and sanctioned by the IOC; the first Games were held in Paris in 1924, making them the oldest international multi-sport event for athletes with a disability (Wikipedia, n (Wikipedia, n.d.).d.-a; ICSD, n.d.). The 25th Summer Deaflympics (Tokyo 2025, 15–26 November 2025) marked the centenary, with about 3,000 athletes from roughly 80 nations competing in 223 events across 21 sports, from athletics and swimming to football, basketball and wrestling (ICSD, n.d.; Olympics.com, 2025).
 
 
 

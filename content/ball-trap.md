@@ -4,9 +4,9 @@ Ball trap — also known as automatic ball trap (ABT) — is a clay discipline i
 
 ![Ball-trap laser training device at a clay range](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ball-trap_laser_bl.jpg?width=480)
 
-*Figure: F.Lamiot. (2007-01-07 00:00:19). Ball-trap laser training device at a clay range [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Ball-trap_laser_bl.jpg*
+*Figure: F.Lamiot. (2007-01-07 00:00:19). Ball-trap laser training device at a clay range [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Ball-trap_laser_bl.jpg*
 
-ABT uses the Laporte-style trap mechanism: the target is thrown on the shooter’s call with random angles, so unlike Olympic trap (where five traps fire known angles) every target is a surprise (Wikipedia, n.d.). Internationally, ABT is contested under ISSF/FITASC rules at world-level events, and the ISSF includes it in its rulebook as "automatic ball trap" (Wikipedia, n.d.).
+ABT uses the Laporte-style trap mechanism: the target is thrown on the shooter’s call with random angles, so unlike Olympic trap (where five traps fire known angles) every target is a surprise (Wikipedia, n.d.). Internationally, ABT is contested under ISSF/FITASC rules at world-level events, and the ISSF includes it in its rulebook as "automatic ball trap" (Wikipedia, n (ISSF, n.d.).d.).
 
 ## Rules
 
@@ -18,7 +18,7 @@ Ball trap developed from the single-trap "ball trap" machines invented by the La
 
 ![Targets on a ball-trap range (Terče na Ball - Trap), Czech Republic](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ter%C4%8De_na_Ball_-_Trap_-_ozna%C4%8Den%C3%AD.jpg?width=640)
 
-*Figure: Pohled 111. (2024-05-15 10:53:24). Targets on a ball-trap range (Terče na Ball - Trap), Czech Republic [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Ter%C4%8De_na_Ball_-_Trap_-_ozna%C4%8Den%C3%AD.jpg*
+*Figure: Pohled 111. (2024-05-15 10:53:24). Targets on a ball-trap range (Terče na Ball - Trap), Czech Republic [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Ter%C4%8De_na_Ball_-_Trap_-_ozna%C4%8Den%C3%AD.jpg*
 ## Sources
 
 - FITASC. (n.d.) *FITASC — universal trap / ball trap*. Retrieved November 27, 2026, from https://www.fitasc.com/
@@ -27,8 +27,8 @@ Ball trap developed from the single-trap "ball trap" machines invented by the La
 
 ### Figure Index
 
-- F.Lamiot. (2007-01-07 00:00:19). *Ball-trap laser training device at a clay range* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Ball-trap_laser_bl.jpg (CC BY-SA 3.0)
-- Pohled 111. (2024-05-15 10:53:24). *Targets on a ball-trap range (Terče na Ball - Trap), Czech Republic* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Ter%C4%8De_na_Ball_-_Trap_-_ozna%C4%8Den%C3%AD.jpg (CC BY-SA 4.0)
+- F.Lamiot. (2007-01-07 00:00:19). *Ball-trap laser training device at a clay range* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Ball-trap_laser_bl.jpg (CC BY-SA 3.0)
+- Pohled 111. (2024-05-15 10:53:24). *Targets on a ball-trap range (Terče na Ball - Trap), Czech Republic* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Ter%C4%8De_na_Ball_-_Trap_-_ozna%C4%8Den%C3%AD.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

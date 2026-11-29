@@ -1,6 +1,6 @@
 ## Basic Information
 
-Belote (and its cousin coinche) is the national card game of France and very popular in Eastern Europe: four players in two partnerships with a 32-card deck (7–A); the declarer's team must score more than half of the 162 card points with melds (declarations) and tricks in the trump suit. Within the mind, board and card games on this site, its closest relatives are [Whist](whist.html), [Durak](durak.html), [Sixty-Six](sixty-six.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Belote (and its cousin coinche) is the national card game of France and very popular in Eastern Europe: four players in two partnerships with a 32-card deck (7–A); the declarer's team must score more than half of the 162 card points with melds (declarations) and tricks in the trump suit (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Whist](whist.html), [Durak](durak.html), [Sixty-Six](sixty-six.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![A belote card layout (example)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Belote-exemple5-9.jpg?width=560)
 
@@ -18,9 +18,9 @@ Belote was invented in France in 1921 commonly dated to 1921, possibly derived f
 
 *Figure: fhtrufhd. (2007). Another belote example layout [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Belote-exemple9bis-9.jpg*
 ## Sources
-- Pagat.com.. (n.d.). Belote. Retrieved November 26, 2026, from https://www.pagat.com/belote/
-- Wikipedia.. (n.d.-a). Belote. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Belote
-- Wikipedia.. (n.d.-b). Belote. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Belote
+- Pagat.com. (n.d.). Belote. Retrieved November 26, 2026, from https://www.pagat.com/belote/
+- Wikipedia. (n.d.-a). Belote. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Belote
+- Wikipedia. (n.d.-b). Belote. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Belote
 
 ### Figure Index
 

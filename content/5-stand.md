@@ -4,7 +4,7 @@ Five-stand is a clay-target shooting discipline in which the shooter rotates thr
 
 ![Five-stand shooting range with stands and traps, Hungary](https://commons.wikimedia.org/wiki/Special:Redirect/file/Compak_Sporting_shooting_stands_Hungary.jpg?width=560)
 
-*Figure: 23IVAN. (2026-03-17 13:19:41). Five-stand shooting range with stands and traps, Hungary [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Compak_Sporting_shooting_stands_Hungary.jpg*
+*Figure: 23IVAN. (2026-03-17 13:19:41). Five-stand shooting range with stands and traps, Hungary [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Compak_Sporting_shooting_stands_Hungary.jpg*
 
 The governing body in North America is the NSSA (which runs five-stand as part of its championship program), and internationally the discipline is shot under FITASC/ISSF-style rules at world-level events (NSSA, n.d.). Stations 1–5 each hold up to three traps (high house, low house and a middle/rabbit trap), and the menu specifies which targets are singles and which are pairs, so every competitor shoots the same 25-target course (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ Five-stand was developed in the United States in the 1960s–70s to compress the
 
 ![Clay pigeon launcher and broken targets at a five-stand station](https://commons.wikimedia.org/wiki/Special:Redirect/file/Clay_Pigeon_Launcher.jpg?width=640)
 
-*Figure: Noah Wulf. (Taken on 10 August 2019, 08:51:43). Clay pigeon launcher and broken targets at a five-stand station [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Clay_Pigeon_Launcher.jpg*
+*Figure: Noah Wulf. (Taken on 10 August 2019, 08:51:43). Clay pigeon launcher and broken targets at a five-stand station [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Clay_Pigeon_Launcher.jpg*
 ## Sources
 
 - NSSA. (n.d.) *NSSA — rules, records and world championships*. Retrieved November 27, 2026, from https://mynssa.nssa-nsca.org/
@@ -26,8 +26,8 @@ Five-stand was developed in the United States in the 1960s–70s to compress the
 
 ### Figure Index
 
-- 23IVAN. (2026-03-17 13:19:41). *Five-stand shooting range with stands and traps, Hungary* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Compak_Sporting_shooting_stands_Hungary.jpg (CC BY-SA 4.0)
-- Noah Wulf. (Taken on 10 August 2019, 08:51:43). *Clay pigeon launcher and broken targets at a five-stand station* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Clay_Pigeon_Launcher.jpg (CC BY-SA 4.0)
+- 23IVAN. (2026-03-17 13:19:41). *Five-stand shooting range with stands and traps, Hungary* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Compak_Sporting_shooting_stands_Hungary.jpg (CC BY-SA 4.0)
+- Noah Wulf. (Taken on 10 August 2019, 08:51:43). *Clay pigeon launcher and broken targets at a five-stand station* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Clay_Pigeon_Launcher.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

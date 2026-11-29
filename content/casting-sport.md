@@ -4,7 +4,7 @@ Casting sport (sport casting or fly casting) is the competitive version of the a
 
 ![Caster at the casting pools of the Golden Gate Angling and Casting Club, San Francisco](https://commons.wikimedia.org/wiki/Special:Redirect/file/Fly_Casting_Workshop_at_the_Golden_Gate_Park_casting_pools_%283431879413%29.jpg?width=480)
 
-*Figure: Adam Sharron. (2009-04-11 13:01). Caster at the casting pools of the Golden Gate Angling and Casting Club, San Francisco [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/Fly_Casting_Workshop_at_the_Golden_Gate_Park_casting_pools_%283431879413%29.jpg*
+*Figure: Adam Sharron. (2009-04-11 13:01). Caster at the casting pools of the Golden Gate Angling and Casting Club, San Francisco [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Fly_Casting_Workshop_at_the_Golden_Gate_Park_casting_pools_%283431879413%29.jpg*
 
 The ICSF event program — the "pentathlon" — combines five disciplines: trout accuracy (scored 0–80 points on concentric targets), trout distance, spinning accuracy on the Arenberg and Skish targets, and single-hand spinning distance, with 1 m of distance worth 1 point and plug distance weighted at 1.5 points per metre (ICSF, 2025). At World and Continental Championships these are combined into individual, combination and team scoring (ICSF, n.d.-b). The sport was on the World Games program from 1981 until 2005 (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ Competitive casting grew out of 19th-century angling clubs in Britain and the Un
 
 ![Fly Casting Analyzer tracking a competitive cast](https://commons.wikimedia.org/wiki/Special:Redirect/file/FlyCastingAnalyzer.jpg?width=640)
 
-*Figure: Mike Cline. (2010-03-28). Fly Casting Analyzer tracking a competitive cast [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/FlyCastingAnalyzer.jpg*
+*Figure: Mike Cline. (2010-03-28). Fly Casting Analyzer tracking a competitive cast [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:FlyCastingAnalyzer.jpg*
 ## Sources
 
 - ICSF. (n.d.-a) *International Casting Sport Federation*. Retrieved November 27, 2026, from https://icsf-castingsport.com/
@@ -28,8 +28,8 @@ Competitive casting grew out of 19th-century angling clubs in Britain and the Un
 
 ### Figure Index
 
-- Adam Sharron. (2009-04-11 13:01). *Caster at the casting pools of the Golden Gate Angling and Casting Club, San Francisco* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Fly_Casting_Workshop_at_the_Golden_Gate_Park_casting_pools_%283431879413%29.jpg (CC BY-SA 2.0)
-- Mike Cline. (2010-03-28). *Fly Casting Analyzer tracking a competitive cast* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/FlyCastingAnalyzer.jpg (Public domain)
+- Adam Sharron. (2009-04-11 13:01). *Caster at the casting pools of the Golden Gate Angling and Casting Club, San Francisco* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Fly_Casting_Workshop_at_the_Golden_Gate_Park_casting_pools_%283431879413%29.jpg (CC BY-SA 2.0)
+- Mike Cline. (2010-03-28). *Fly Casting Analyzer tracking a competitive cast* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:FlyCastingAnalyzer.jpg (Public domain)
 
 ## Important Links
 

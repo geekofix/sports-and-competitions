@@ -1,6 +1,6 @@
 ## Basic Information
 
-Ninja sport (ninja-style obstacle course racing) is a competitive format in which athletes race against the clock over short courses with closely spaced technical obstacles — the warped wall, salmon ladder, balance elements, climbing and swinging structures — inspired by the Japanese TV show SASUKE (1997) and its international adaptations such as American Ninja Warrior (Wikipedia, n.d.-a). It is a discipline of the obstacle sports family alongside [obstacle course racing](obstacle-course-racing.html), and it was governed internationally by World Obstacle (FISO), whose structure has been integrating into the Union Internationale de Pentathlon Moderne (UIPM) since 2026; ninja-style obstacle racing will also become the fifth discipline of [modern pentathlon](modern-pentathlon.html) at Los Angeles 2028 (World Obstacle, n.d.-a). Women and men compete in separate elite categories in the Ninja World Championships and in league formats such as the World Ninja League (World Obstacle, n.d.-b).
+Ninja sport (ninja-style obstacle course racing) is a competitive format in which athletes race against the clock over short courses with closely spaced technical obstacles — the warped wall, salmon ladder, balance elements, climbing and swinging structures — inspired by the Japanese TV show SASUKE (1997) and its international adaptations such as American Ninja Warrior (Wikipedia, n.d.-a). It is a discipline of the obstacle sports family alongside [obstacle course racing](obstacle-course-racing.html), and it was governed internationally by World Obstacle (FISO), whose structure has been integrating into the Union Internationale de Pentathlon Moderne (UIPM) since 2026; ninja-style obstacle racing will also become the fifth discipline of [modern pentathlon](modern-pentathlon.html) at Los Angeles 2028 (World Obstacle, n.d.-a). Women and men compete in separate elite categories in the Ninja World Championships and in league formats such as the World Ninja League (World Obstacle, n.d.-a).
 
 ![American Ninja Warrior obstacle course at Cleveland Public Square](https://commons.wikimedia.org/wiki/Special:Redirect/file/American_Ninja_Warrior_at_Clevelnd_Public_Square_%2834804105921%29.jpg?width=500)
 
@@ -10,7 +10,7 @@ Ninja sport (ninja-style obstacle course racing) is a competitive format in whic
 
 ## Rules
 
-In Ninja Speed, the athlete runs a linear course of about 12 obstacles (FISO competition rules) from start line to finish line in the fastest possible time; falling or failing an obstacle ends the run or costs time depending on the ruleset (World Obstacle, n.d.-b). In league formats such as the World Ninja League and the Ultimate Ninja Athlete Association, courses have 10 to 20 obstacles in a predetermined order, athletes get one attempt per obstacle (except the warped wall), and scoring combines points for completed obstacles with the clock time — most points wins, fastest time breaks ties; UNAA allows a maximum of three fails per course (Ultimate Ninja Athlete Association, n.d.). Courses must contain a mix of upper-body, lower-body and balance obstacles, and athletes compete in age divisions from children (as young as 6 in some leagues) to adults, with men's and women's categories at elite level (World Obstacle, n.d.-b; Wikipedia, n.d.-b).
+In Ninja Speed, the athlete runs a linear course of about 12 obstacles (FISO competition rules) from start line to finish line in the fastest possible time; falling or failing an obstacle ends the run or costs time depending on the ruleset (World Obstacle, n.d.-a). In league formats such as the World Ninja League and the Ultimate Ninja Athlete Association, courses have 10 to 20 obstacles in a predetermined order, athletes get one attempt per obstacle (except the warped wall), and scoring combines points for completed obstacles with the clock time — most points wins, fastest time breaks ties; UNAA allows a maximum of three fails per course (Ultimate Ninja Athlete Association, n.d.). Courses must contain a mix of upper-body, lower-body and balance obstacles, and athletes compete in age divisions from children (as young as 6 in some leagues) to adults, with men's and women's categories at elite level (World Obstacle, n.d.-b; Wikipedia, n.d.-b).
 
 ## History
 
@@ -20,8 +20,8 @@ The format originated with SASUKE, first broadcast in Japan in 1997, where 100 c
 - Ultimate Ninja Athlete Association. (n.d.). *Rules — course rules and scoring*. Retrieved November 22, 2026, from https://www.ultimateninja.net/rules
 - Wikipedia. (n.d.-a). *Obstacle sports*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Obstacle_sports
 - Wikipedia. (n.d.-b). *World Ninja League*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/World_Ninja_League
-- World Obstacle. (n.d.-a). *World Obstacle — FISO federation and UIPM integration 2026*. Retrieved November 22, 2026, from https://worldobstacle.org/
-- World Obstacle. (n.d.-b). *Sports — Ninja and obstacle racing competition formats*. Retrieved November 22, 2026, from https://worldobstacle.org/sports
+- World Obstacle. (n.d.-a). *Sports — Ninja and obstacle racing competition formats*. Retrieved November 22, 2026, from https://worldobstacle.org/sports
+- World Obstacle. (n.d.-b). *World Obstacle — FISO federation and UIPM integration 2026*. Retrieved November 22, 2026, from https://worldobstacle.org/
 
 ### Figure Index
 

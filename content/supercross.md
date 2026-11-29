@@ -10,7 +10,7 @@ Supercross is indoor motocross: riders race 250 cc and 450 cc four-stroke machin
 
 ## Rules
 
-A supercross track is roughly 200–300 m of packed dirt inside a stadium, with a starting gate limited to 22 riders for the main events; a round runs heat races and a Last Chance Qualifier (LCQ), then main events — the 450SX main is about 20 minutes plus one lap (Wikipedia, n.d.-a). Riders earn championship points from their main-event finish on a descending scale, double mains and Triple Crown rounds multiply the stakes, and the SMX playoffs combine heat and main-event points across three rounds to crown overall champions (AMA, n.d.). Bikes are 450 cc or 250 cc four-strokes with modified suspension, protective gear (helmet, goggles, chest protector, boots) mandatory; women compete in dedicated women's classes in national series under the same track rules (Wikipedia, n.d.-b).
+A supercross track is roughly 200–300 m of packed dirt inside a stadium, with a starting gate limited to 22 riders for the main events; a round runs heat races and a Last Chance Qualifier (LCQ), then main events — the 450SX main is about 20 minutes plus one lap (Wikipedia, n.d.-a). Riders earn championship points from their main-event finish on a descending scale, double mains and Triple Crown rounds multiply the stakes, and the SMX playoffs combine heat and main-event points across three rounds to crown overall champions (AMA, n.d.). Bikes are 450 cc or 250 cc four-strokes with modified suspension, protective gear (helmet, goggles, chest protector, boots) mandatory; women compete in dedicated women's classes in national series under the same track rules (Wikipedia, n.d.-a).
 
 ## History
 
@@ -19,8 +19,8 @@ Supercross began when promoter Marty Tripes staged the first indoor stadium moto
 
 - AMA. (n.d.). *American Motorcyclist Association — AMA Supercross since 1974, ~17 rounds Jan–May, 450SX and 250SX East/West, 22-rider gate, heats + LCQ + main event, SMX playoffs (2026 overall: Jorge Prado 450, Levi Kitchen 250); 2025 450SX champion Cooper Webb (3rd title), 2024 Jett Lawrence; women's classes in Arenacross*. Retrieved November 23, 2026, from https://www.americanmotorcyclist.com/
 - FIM. (n.d.). *FIM Supercross World Championship (WSX) — rebooted 2022 by SX Global; 2025 SX1 Jason Anderson, SX2 Max Anstie; 2026 cancelled after round 1 (Cooper Webb won it)*. Retrieved November 23, 2026, from https://www.fim-moto.com/
-- Wikipedia. (n.d.-a). *Supercross — Marty Tripes first indoor race LA Coliseum 1972; AMA sanctioned from 1974; stadium dirt tracks with whoops/jumps; icons McGrath 7× AMA SX, Carmichael, Stewart, Villopoto, Reed; Ken Roczen 2016 champion*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Supercross
-- Wikipedia. (n.d.-b). *AMA Supercross Championship — heat/LCQ/main format, 20-minute + 1 lap 450SX mains, championship points, Triple Crown, women's classes in support series*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/AMA_Supercross_Championship
+- Wikipedia. (n.d.-a). *AMA Supercross Championship — heat/LCQ/main format, 20-minute + 1 lap 450SX mains, championship points, Triple Crown, women's classes in support series*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/AMA_Supercross_Championship
+- Wikipedia. (n.d.-b). *Supercross — Marty Tripes first indoor race LA Coliseum 1972; AMA sanctioned from 1974; stadium dirt tracks with whoops/jumps; icons McGrath 7× AMA SX, Carmichael, Stewart, Villopoto, Reed; Ken Roczen 2016 champion*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Supercross
 
 ### Figure Index
 

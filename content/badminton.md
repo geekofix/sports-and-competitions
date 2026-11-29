@@ -1,6 +1,6 @@
 ## Basic Information
 
-Badminton is a racket sport played over a net with a lightweight shuttlecock, in singles or doubles; two or four players hit the shuttlecock back and forth, scoring when it lands in the opponent's court. It is governed by the Badminton World Federation (BWF), founded in 1934, and has been an Olympic medal sport since Barcelona 1992. It is one of the fastest racket sports: smashes regularly exceed 400 km/h (250 mph), and the current recorded fastest smash is over 490 km/h (Badminton World Federation [BWF], n.d.-a) (Badminton World Federation, n.d.-a) (Badminton World Federation, n.d.-b) (Badminton World Federation, n.d.-c). Badminton is the shuttlecock member of the racket family — [Tennis](tennis.html), [Table Tennis](table-tennis.html), [Crossminton](crossminton.html) (its netless cousin), [Pickleball](pickleball.html), [Para Badminton](para-badminton.html) — with the full list under Important Links.
+Badminton is a racket sport played over a net with a lightweight shuttlecock, in singles or doubles; two or four players hit the shuttlecock back and forth, scoring when it lands in the opponent's court (Badminton World Federation, n.d.-b). It is governed by the Badminton World Federation (BWF), founded in 1934, and has been an Olympic medal sport since Barcelona 1992. It is one of the fastest racket sports: smashes regularly exceed 400 km/h (250 mph), and the current recorded fastest smash is over 490 km/h (Badminton World Federation [BWF], n.d.-a) (Badminton World Federation, n.d.-a) (Badminton World Federation, n.d.-a) (Badminton World Federation, n.d.-c). Badminton is the shuttlecock member of the racket family — [Tennis](tennis.html), [Table Tennis](table-tennis.html), [Crossminton](crossminton.html) (its netless cousin), [Pickleball](pickleball.html), [Para Badminton](para-badminton.html) — with the full list under Important Links.
 
 The 2026 season was headlined by the BWF World Championships in New Delhi, India (Indira Gandhi Arena, August 17–23, 2026), the 30th edition: South Korea's An Se-young defended her women's singles title by beating Japan's Akane Yamaguchi 21–17, 21–14, France's Alex Lanier became the first Frenchman to win the men's singles world title (beating Japan's Kodai Naraoka 21–11, 21–11), and France's Thom Gicquel and Delphine Delrue took the first French mixed doubles world title (BWF, n.d.-b). The 2026 Malaysia Open went to Kunlavut Vitidsarn (men's singles) and An Se-young (women's singles) (BWF, n.d.-c).
 
@@ -26,8 +26,8 @@ Badminton became a full Olympic medal sport at Barcelona 1992; the early Olympic
 ## Sources
 
 - All England Open Badminton Championships. (n.d.). *The oldest badminton tournament in the world*. Retrieved November 21, 2026, from https://www.allenglandopen.co.uk/
-- Badminton World Federation. (n.d.-a). *Laws of Badminton*. Retrieved November 21, 2026, from https://bwfbadminton.com/laws-of-badminton/
-- Badminton World Federation. (n.d.-b). *BWF World Championships New Delhi 2026*. Retrieved November 21, 2026, from https://bwfbadminton.com/events/world-championships/
+- Badminton World Federation. (n.d.-a). *BWF World Championships New Delhi 2026*. Retrieved November 21, 2026, from https://bwfbadminton.com/events/world-championships/
+- Badminton World Federation. (n.d.-b). *Laws of Badminton*. Retrieved November 21, 2026, from https://bwfbadminton.com/laws-of-badminton/
 - Badminton World Federation. (n.d.-c). *World Tour — Malaysia Open 2026*. Retrieved November 21, 2026, from https://bwfbadminton.com/tournaments/
 - Olympics.com. (n.d.). *Badminton at the Olympic Games*. Retrieved November 21, 2026, from https://olympics.com/en/sports/badminton/
 

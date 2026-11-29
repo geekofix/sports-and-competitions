@@ -1,6 +1,6 @@
 ## Basic Information
 
-Demolition derby is a full-contact motorsport in which five or more drivers deliberately ram their cars into each other on a dirt or paved arena; the last driver whose vehicle is still operational wins (Wikipedia, n.d.-a). Events are staged mainly at county and state fairs in the United States and at dedicated banger-racing tracks in the UK and Europe, and derbies originated in the United States in the 1940s–1950s, with Australia's first event in January 1963 (Wikipedia, n.d.-a).
+Demolition derby is a full-contact motorsport in which five or more drivers deliberately ram their cars into each other on a dirt or paved arena; the last driver whose vehicle is still operational wins (Wikipedia, n (Mattbull1, 2019) (Mattbull1, 2019).d.-a). Events are staged mainly at county and state fairs in the United States and at dedicated banger-racing tracks in the UK and Europe, and derbies originated in the United States in the 1940s–1950s, with Australia's first event in January 1963 (Wikipedia, n.d.-a). (Mattbull1, 2019)
 
 A typical fair programme runs in stages: cars are split into heats of eight to twelve, heat winners advance, early knockouts get a consolation round, and the survivors meet in the feature event for the top payout (CountyFairsUSA, n.d.). Alongside the main derby many shows add rollover competitions, where drivers take runs at a ramp to roll their car as many times as possible (Wikipedia, n.d.-a).
 

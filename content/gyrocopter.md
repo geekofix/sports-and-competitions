@@ -4,7 +4,7 @@ A gyrocopter (autogyro) is a rotorcraft in which an unpowered rotor autorotates 
 
 ![Gyrocopter in flight, 2010](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gyrocopter_2010.JPG?width=640)
 
-*Figure: Felix König. (2010-08-22). Gyrocopter in flight, 2010 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Gyrocopter_2010.JPG*
+*Figure: Felix König. (2010-08-22). Gyrocopter in flight, 2010 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Gyrocopter_2010.JPG*
 
 FAI rotorcraft competition includes precision flying, navigation and slalom events at the World Gyrocopter Championships, and FAI ratifies gyrocopter speed, altitude and distance records (FAI, n.d.). The class covers gyroplanes from single-seat open frames to enclosed two-seat touring machines (Wikipedia, n.d.-a).
 
@@ -18,7 +18,7 @@ The autogyro was invented by Spanish engineer Juan de la Cierva, whose C.4 made 
 
 ![Gyrocopter on the apron (Rotterdam fire brigade machine)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Brandweer_Rotterdam_Rijnmond_gyrocopter_vliegende_auto_PH-PIO.jpg?width=640)
 
-*Figure: Pimvantend. (2026-09-05 14:24:02). Gyrocopter on the apron (Rotterdam fire brigade machine) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Brandweer_Rotterdam_Rijnmond_gyrocopter_vliegende_auto_PH-PIO.jpg*
+*Figure: Pimvantend. (2026-09-05 14:24:02). Gyrocopter on the apron (Rotterdam fire brigade machine) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Brandweer_Rotterdam_Rijnmond_gyrocopter_vliegende_auto_PH-PIO.jpg*
 ## Sources
 
 - FAI. (n.d.) *Rotorcraft — CIG*. Retrieved November 27, 2026, from https://www.fai.org/commission/cig
@@ -27,8 +27,8 @@ The autogyro was invented by Spanish engineer Juan de la Cierva, whose C.4 made 
 
 ### Figure Index
 
-- Felix König. (2010-08-22). *Gyrocopter in flight, 2010* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Gyrocopter_2010.JPG (CC BY 3.0)
-- Pimvantend. (2026-09-05 14:24:02). *Gyrocopter on the apron (Rotterdam fire brigade machine)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Brandweer_Rotterdam_Rijnmond_gyrocopter_vliegende_auto_PH-PIO.jpg (CC BY-SA 4.0)
+- Felix König. (2010-08-22). *Gyrocopter in flight, 2010* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Gyrocopter_2010.JPG (CC BY 3.0)
+- Pimvantend. (2026-09-05 14:24:02). *Gyrocopter on the apron (Rotterdam fire brigade machine)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Brandweer_Rotterdam_Rijnmond_gyrocopter_vliegende_auto_PH-PIO.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

@@ -4,9 +4,9 @@ Freestyle motocross (FMX) is the acrobatic discipline of motocross: riders perfo
 
 ![Maikel Melero mid-trick at the Freestyle GP, Spain 2013](https://commons.wikimedia.org/wiki/Special:Redirect/file/Maikel_Melero_-_Exhibici%C3%B3n_Freestyle_GP_Cami%C3%B3n_de_Espa%C3%B1a_2013_-_01.jpg?width=640)
 
-*Figure: Carlos Delgado. (2013-10-06 09:29:23). Maikel Melero mid-trick at the Freestyle GP, Spain 2013 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Maikel_Melero_-_Exhibici%C3%B3n_Freestyle_GP_Cami%C3%B3n_de_Espa%C3%B1a_2013_-_01.jpg*
+*Figure: Carlos Delgado. (2013-10-06 09:29:23). Maikel Melero mid-trick at the Freestyle GP, Spain 2013 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Maikel_Melero_-_Exhibici%C3%B3n_Freestyle_GP_Cami%C3%B3n_de_Espa%C3%B1a_2013_-_01.jpg*
 
-Competitions (X Games, Nitro Circus, Red Bull X-Fighters, FIM FMX World Championship) run qualification plus final rounds; each rider gets 1–2 runs of 60–90 seconds with 5–8 tricks, judged on difficulty, execution, variety and style (Wikipedia, n.d.).
+Competitions (X Games, Nitro Circus, Red Bull X-Fighters, FIM FMX World Championship) run qualification plus final rounds; each rider gets 1–2 runs of 60–90 seconds with 5–8 tricks, judged on difficulty, execution, variety and style (Wikipedia, n (FIM, n.d.).d.).
 
 ## Rules
 
@@ -18,7 +18,7 @@ FMX began in the 1990s when motocross riders at shows like the X Games (started 
 
 ![Pedro Moreno in an FMX jump](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pedro_Moreno_Fmx.jpg?width=640)
 
-*Figure: Danimorenofmx. (2020-05-08). Pedro Moreno in an FMX jump [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Pedro_Moreno_Fmx.jpg*
+*Figure: Danimorenofmx. (2020-05-08). Pedro Moreno in an FMX jump [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Pedro_Moreno_Fmx.jpg*
 ## Sources
 
 - FIM. (n.d.) *FMX World Championship*. Retrieved November 27, 2026, from https://www.fim-moto.com/
@@ -26,8 +26,8 @@ FMX began in the 1990s when motocross riders at shows like the X Games (started 
 
 ### Figure Index
 
-- Carlos Delgado. (2013-10-06 09:29:23). *Maikel Melero mid-trick at the Freestyle GP, Spain 2013* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Maikel_Melero_-_Exhibici%C3%B3n_Freestyle_GP_Cami%C3%B3n_de_Espa%C3%B1a_2013_-_01.jpg (CC BY-SA 3.0)
-- Danimorenofmx. (2020-05-08). *Pedro Moreno in an FMX jump* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Pedro_Moreno_Fmx.jpg (CC BY-SA 4.0)
+- Carlos Delgado. (2013-10-06 09:29:23). *Maikel Melero mid-trick at the Freestyle GP, Spain 2013* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Maikel_Melero_-_Exhibici%C3%B3n_Freestyle_GP_Cami%C3%B3n_de_Espa%C3%B1a_2013_-_01.jpg (CC BY-SA 3.0)
+- Danimorenofmx. (2020-05-08). *Pedro Moreno in an FMX jump* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Pedro_Moreno_Fmx.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

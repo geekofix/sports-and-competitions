@@ -1,6 +1,6 @@
 ## Basic Information
 
-Sprouts is the paper-and-pencil game invented in 1967 by John Horton Conway and Michael S. Paterson at Cambridge: start with n spots; each move adds a curve connecting two spots (or a spot to itself) and adds a new spot; no more than three lines may meet at a spot; the last player able to move wins. Within the mind, board and card games on this site, its closest relatives are [Dots and Boxes](dots-and-boxes.html), [Chomp](chomp.html), [Nim](nim.html); the related pages are listed under Important Links (Conway, J. H. & Paterson, M. S, 1967).
+Sprouts is the paper-and-pencil game invented in 1967 by John Horton Conway and Michael S (Wikipedia, n.d.-b). Paterson at Cambridge: start with n spots; each move adds a curve connecting two spots (or a spot to itself) and adds a new spot; no more than three lines may meet at a spot; the last player able to move wins. Within the mind, board and card games on this site, its closest relatives are [Dots and Boxes](dots-and-boxes.html), [Chomp](chomp.html), [Nim](nim.html); the related pages are listed under Important Links (Conway, J. H. & Paterson, M. S, 1967).
 
 ![A sprouts game with maximum moves](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sprouts-max-moves.png?width=560)
 
@@ -18,9 +18,9 @@ Invented by Conway and Paterson in 1967 at Princeton/Cambridge (published in Mar
 
 *Figure: de:User:Shannon. (2004-07-09). Conway's sprouts diagram [Diagram]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Sprouts.png*
 ## Sources
-- Conway, J. H. & Paterson, M. S.. (1967). Sprouts (inventors). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/John_Horton_Conway
-- Wikipedia.. (n.d.-a). Sprouts (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sprouts_(game)
-- Wikipedia.. (n.d.-b). Sprouts (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sprouts_(game)
+- Conway, J. H. & Paterson, M. S. (1967). Sprouts (inventors). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/John_Horton_Conway
+- Wikipedia. (n.d.-a). Sprouts (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sprouts_(game)
+- Wikipedia. (n.d.-b). Sprouts (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sprouts_(game)
 
 ### Figure Index
 

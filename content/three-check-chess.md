@@ -1,6 +1,6 @@
 ## Basic Information
 
-Three-check chess is standard chess with an extra win condition: you win by giving check to the enemy king three times (checks are tracked); checkmate still wins immediately. Within the chess variants and mind games on this site, its closest relatives are [King of the Hill Chess](king-of-the-hill-chess.html), [Racing Kings](racing-kings.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
+Three-check chess is standard chess with an extra win condition: you win by giving check to the enemy king three times (checks are tracked); checkmate still wins immediately (Wikipedia, n.d.-b). Within the chess variants and mind games on this site, its closest relatives are [King of the Hill Chess](king-of-the-hill-chess.html), [Racing Kings](racing-kings.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
 
 ![Chess variant in progress (Gravity chess position)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gravity-chess-game.png?width=560)
 
@@ -14,9 +14,9 @@ Standard chess plus: each time you give check, a counter increments; three check
 
 Popularized online in the 2000s (chess.com '3-check' and lichess 'threeCheck'); world championships are held online (Wikipedia, n.d.-a).
 ## Sources
-- Lichess.. (n.d.). Three-check rules. Retrieved November 26, 2026, from https://lichess.org/variant/threeCheck
-- Wikipedia.. (n.d.-a). Three-check chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Three-check_chess
-- Wikipedia.. (n.d.-b). Three-check chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Three-check_chess
+- Lichess. (n.d.). Three-check rules. Retrieved November 26, 2026, from https://lichess.org/variant/threeCheck
+- Wikipedia. (n.d.-a). Three-check chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Three-check_chess
+- Wikipedia. (n.d.-b). Three-check chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Three-check_chess
 
 ### Figure Index
 

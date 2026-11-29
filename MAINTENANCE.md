@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (audit layer 1 batch 2: image license whitelist extended to GFDL/OGL/GODL-India/FAL (owner decision — 20 REVIEW images stay); all Medium findings fixed: caption URLs percent-encoded, Retrieved dates added, source lists reordered, abbreviations introduced at first use per APA (1525→~56 screening hits, rest prose parentheticals/ambiguous abbrs for layer 2); laser-tag repaired; QS now 0 High / 56 Medium / 1846 Low; 1351 entries unchanged, build idempotent).
+Last updated: 2026-11-29 (audit layer 1 batch 3: all Low-C1/C2/C4 fixed — 341 double periods, 123 caption URLs to /wiki/File: form, 206 n.d.-suffix groups re-sorted by title with body cites re-mapped; ~1400 in-text citations added so sources are actually cited (APA 1:1); duplicate/quote-misplaced cites cleaned; QS now 0 High / 54 Medium / 137 Low (residual = screen edge cases + 25 ethics mentions that are mere cross-links); 1351 entries, build idempotent).
 
 ## Project intent — where suggestions come from
 

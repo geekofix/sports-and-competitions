@@ -1,6 +1,6 @@
 ## Basic Information
 
-DVONN (2001) is the second GIPF-project game by Kris Burm: pieces are stacked on a 11x5 board and move in straight lines a number of spaces equal to the stack height; only stacks topped by a red dvonn piece can move; the largest stack wins by immobilizing all others onto itself; at the end, stacks not containing a dvonn piece are removed; the largest remaining stack wins. Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [TZAAR](tzaar.html), [ZERTZ](zertz.html); the related pages are listed under Important Links (GIPF project, n.d.).
+DVONN (2001) is the second GIPF-project game by Kris Burm: pieces are stacked on a 11x5 board and move in straight lines a number of spaces equal to the stack height; only stacks topped by a red dvonn piece can move; the largest stack wins by immobilizing all others onto itself; at the end, stacks not containing a dvonn piece are removed; the largest remaining stack wins (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [TZAAR](tzaar.html), [ZERTZ](zertz.html); the related pages are listed under Important Links (GIPF project, n.d.).
 
 ![A DVONN game in play](https://commons.wikimedia.org/wiki/Special:Redirect/file/DVONN_in_Play.jpg?width=560)
 
@@ -18,9 +18,9 @@ Designed by Kris Burm in 2001 as part of the GIPF project; it has a world champi
 
 *Figure: Paul2520. (2016-03-02). DVONN game in progress [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:DVONN_game_in_progress.jpg*
 ## Sources
-- GIPF project.. (n.d.). DVONN rules. Retrieved November 26, 2026, from https://www.gipf.com
-- Wikipedia.. (n.d.-a). DVONN. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/DVONN
-- Wikipedia.. (n.d.-b). DVONN. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/DVONN
+- GIPF project. (n.d.). DVONN rules. Retrieved November 26, 2026, from https://www.gipf.com
+- Wikipedia. (n.d.-a). DVONN. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/DVONN
+- Wikipedia. (n.d.-b). DVONN. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/DVONN
 
 ### Figure Index
 

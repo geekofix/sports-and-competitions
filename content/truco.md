@@ -1,6 +1,6 @@
 ## Basic Information
 
-Truco is the South American bluffing trick-taking game (Argentina, Brazil, Uruguay, Chile) played with a 40-card Spanish deck (or 52 without 8s/9s): players bet 'truco' (and 'retruco', 'vale quatro') on winning two of three tricks; the highest single card is the ace of swords (espadas). Within the mind, board and card games on this site, its closest relatives are [Scopa](scopa.html), [Briscola](briscola.html), [Belote](belote.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Truco is the South American bluffing trick-taking game (Argentina, Brazil, Uruguay, Chile) played with a 40-card Spanish deck (or 52 without 8s/9s): players bet 'truco' (and 'retruco', 'vale quatro') on winning two of three tricks; the highest single card is the ace of swords (espadas) (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Scopa](scopa.html), [Briscola](briscola.html), [Belote](belote.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![A 40-card Spanish deck used for truco](https://commons.wikimedia.org/wiki/Special:Redirect/file/Baraja_de_40_cartas.png?width=560)
 
@@ -18,9 +18,9 @@ Truco originated in the Río de la Plata region in the 19th century (from Spanis
 
 *Figure: Malopez 21. (2016-04-09). An 1811 Spanish deck from Madrid [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola,_(1811)_Museo_de_Historia_de_Madrid.JPG*
 ## Sources
-- Pagat.com.. (n.d.). Truco. Retrieved November 26, 2026, from https://www.pagat.com/truco/
-- Wikipedia.. (n.d.-a). Truco. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Truco
-- Wikipedia.. (n.d.-b). Truco. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Truco
+- Pagat.com. (n.d.). Truco. Retrieved November 26, 2026, from https://www.pagat.com/truco/
+- Wikipedia. (n.d.-a). Truco. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Truco
+- Wikipedia. (n.d.-b). Truco. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Truco
 
 ### Figure Index
 

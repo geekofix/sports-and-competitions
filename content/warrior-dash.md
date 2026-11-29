@@ -4,7 +4,7 @@ Warrior Dash is the best-known commercial obstacle course race (OCR): a 5 km cou
 
 ![Mud run obstacle course event](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mudrun1.jpg?width=640)
 
-*Figure: CAMiller62. (2012-06-14). Mud run obstacle course event [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Mudrun1.jpg*
+*Figure: CAMiller62. (2012-06-14). Mud run obstacle course event [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Mudrun1.jpg*
 
 Events run all year in many countries; participants can run competitively (timed, heats) or for fun (untimed waves) (Warrior Dash, n.d.). The course is about 5 km with 12+ obstacles including mud pits and wall climbs; water obstacles are common (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ Warrior Dash was founded in 2011 by former US military officers and held its fir
 
 ![US Marines crawling through a mud pit at a mud run, 2011](https://commons.wikimedia.org/wiki/Special:Redirect/file/USMC-110724-M-AV740-002.jpg?width=640)
 
-*Figure: Staff Sgt. Clinton Firstbrook. (Taken on 23 July 2011). US Marines crawling through a mud pit at a mud run, 2011 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/USMC-110724-M-AV740-002.jpg*
+*Figure: Staff Sgt. Clinton Firstbrook. (Taken on 23 July 2011). US Marines crawling through a mud pit at a mud run, 2011 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:USMC-110724-M-AV740-002.jpg*
 ## Sources
 
 - Warrior Dash. (n.d.) *Official Warrior Dash events*. Retrieved November 27, 2026, from https://www.warriordash.com/
@@ -26,8 +26,8 @@ Warrior Dash was founded in 2011 by former US military officers and held its fir
 
 ### Figure Index
 
-- CAMiller62. (2012-06-14). *Mud run obstacle course event* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Mudrun1.jpg (CC BY-SA 3.0)
-- Staff Sgt. Clinton Firstbrook. (Taken on 23 July 2011). *US Marines crawling through a mud pit at a mud run, 2011* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/USMC-110724-M-AV740-002.jpg (Public domain)
+- CAMiller62. (2012-06-14). *Mud run obstacle course event* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Mudrun1.jpg (CC BY-SA 3.0)
+- Staff Sgt. Clinton Firstbrook. (Taken on 23 July 2011). *US Marines crawling through a mud pit at a mud run, 2011* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:USMC-110724-M-AV740-002.jpg (Public domain)
 
 ## Important Links
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Forza is Microsoft/Turn 10's racing simulation franchise (Forza Motorsport 2023 and the Forza Horizon series); its esport is the Forza Racing Championship (Forza RC), run on Forza Motorsport with open qualifiers, a professional league and a world championship, plus community cups (Turn 10 / Microsoft, n.d.). The 2026 Forza RC season runs on the current Forza Motorsport title on road and oval courses (Wikipedia, n.d.).
+Forza is Microsoft/Turn 10's racing simulation franchise (Forza Motorsport 2023 and the Forza Horizon series); its esport is the Forza Racing Championship (Forza RC), run on Forza Motorsport with open qualifiers, a professional league and a world championship, plus community cups (Turn 10 / Microsoft, n (Turn 10 / Microsoft, n (Turn 10 / Microsoft, n.d.).d.).d.). The 2026 Forza RC season runs on the current Forza Motorsport title on road and oval courses (Wikipedia, n.d.). (Turn 10 / Microsoft, n.d.)
 
 ![Forza Motorsport (2023) new logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Forza_Motorsport_new_logo.png?width=640)
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Jenga is the stacking/dexterity game invented by Leslie Scott in 1983 (name from Swahili 'kujenga', to build) and sold by Parker Brothers: players pull one block from a 54-block tower (3 per level) and place it on top; the tower must not fall. Within the mind, board and card games on this site, its closest relatives are [Twister](twister.html), [Connect Four](connect-four.html), [Blokus](blokus.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Jenga is the stacking/dexterity game invented by Leslie Scott in 1983 (name from Swahili 'kujenga', to build) and sold by Parker Brothers: players pull one block from a 54-block tower (3 per level) and place it on top; the tower must not fall (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Twister](twister.html), [Connect Four](connect-four.html), [Blokus](blokus.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A Jenga tower standing on one tile](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jenga_distorted.jpg?width=560)
 
@@ -18,8 +18,8 @@ Invented by Leslie Scott in the 1970s–83 in Africa (she played with wooden blo
 
 *Figure: Sheila Sund from Salem, United States. (2016-12-30). A Jenga game in progress [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Jenga_(31971964636).jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Jenga. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jenga
-- Wikipedia.. (n.d.-b). Jenga. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jenga
+- Wikipedia. (n.d.-a). Jenga. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jenga
+- Wikipedia. (n.d.-b). Jenga. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jenga
 
 ### Figure Index
 

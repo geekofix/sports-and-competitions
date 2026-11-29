@@ -1,6 +1,6 @@
 ## Basic Information
 
-Capablanca chess is the 10x8 variant proposed by world champion José Raúl Capablanca in 1921: two new pieces — the chancellor (rook+knight) and the archbishop (bishop+knight) — placed between the knights and bishops. Capablanca played it in 1929 (photograph preserved). Within the chess variants and mind games on this site, its closest relatives are [Grand Chess](grand-chess.html), [Glinski Hexagonal Chess](glinski-hexagonal-chess.html), [Chess](chess.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Capablanca chess is the 10x8 variant proposed by world champion José Raúl Capablanca in 1921: two new pieces — the chancellor (rook+knight) and the archbishop (bishop+knight) — placed between the knights and bishops (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Capablanca played it in 1929 (photograph preserved). Within the chess variants and mind games on this site, its closest relatives are [Grand Chess](grand-chess.html), [Glinski Hexagonal Chess](glinski-hexagonal-chess.html), [Chess](chess.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![Capablanca playing his own chess variant, 1929](https://commons.wikimedia.org/wiki/Special:Redirect/file/Capablanca_playing_Capablanca_chess.jpg?width=560)
 
@@ -18,9 +18,9 @@ Capablanca proposed the variant in 1921 after losing the 1921 world title to Las
 
 *Figure: Underwood. (1919). J. R. Capablanca at a chess tournament, 1919 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:J._R._Capablanca_at_chess_tournament.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Capablanca chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Capablanca_chess
-- Wikipedia.. (n.d.-b). Capablanca chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Capablanca_chess
-- Wikipedia.. (n.d.-c). José Raúl Capablanca. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca
+- Wikipedia. (n.d.-a). Capablanca chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Capablanca_chess
+- Wikipedia. (n.d.-b). Capablanca chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Capablanca_chess
+- Wikipedia. (n.d.-c). José Raúl Capablanca. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Stratego is the two-player deduction board game (French origin c. 1900, Milton Bradley 1960): each army has 40 pieces with hidden ranks (flag, bombs, spy, up to marshal); you capture the enemy flag to win. Within the mind, board and card games on this site, its closest relatives are [Risk](risk.html), [Diplomacy](diplomacy.html), [Chess](chess.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Stratego is the two-player deduction board game (French origin c (Wikipedia, n.d.-b; World Stratego / Patras Battles, n.d.). 1900, Milton Bradley 1960): each army has 40 pieces with hidden ranks (flag, bombs, spy, up to marshal); you capture the enemy flag to win. Within the mind, board and card games on this site, its closest relatives are [Risk](risk.html), [Diplomacy](diplomacy.html), [Chess](chess.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![Various Stratego sets at the 2024 Patras Battles tournament](https://commons.wikimedia.org/wiki/Special:Redirect/file/Various_Stratego_Sets_Patras_Battles_2024.jpg?width=560)
 
@@ -18,9 +18,9 @@ Stratego derives from 19th-century French battle games; published around 1900 in
 
 *Figure: JAn Dudík. (2024-03-23). A Stratego game in progress (marshal and spy) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hran%C3%AD_hry_Mar%C5%A1%C3%A1l_a_%C5%A1pion.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Stratego. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Stratego
-- Wikipedia.. (n.d.-b). Stratego. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Stratego
-- World Stratego / Patras Battles.. (n.d.). Tournament. Retrieved November 26, 2026, from https://www.patrasbattles.gr
+- Wikipedia. (n.d.-a). Stratego. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Stratego
+- Wikipedia. (n.d.-b). Stratego. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Stratego
+- World Stratego / Patras Battles. (n.d.). Tournament. Retrieved November 26, 2026, from https://www.patrasbattles.gr
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Schnapsen (Zwicken) is the Austrian two-player trick-taking game with a 20-card deck (A,K,Q,J,10 of each suit): the trump jack ('Unter') and trump queen are key; marriages score; the game is played to 66 points; trick points with A=11,K=4,Q=3,J=2,10=10; first to 66 wins; 'Schneider'/'Schwarz' if loser has 0. Within the mind, board and card games on this site, its closest relatives are [Sixty-Six](sixty-six.html), [Sheepshead](sheepshead.html), [Belote](belote.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Schnapsen (Zwicken) is the Austrian two-player trick-taking game with a 20-card deck (A,K,Q,J,10 of each suit): the trump jack ('Unter') and trump queen are key; marriages score; the game is played to 66 points; trick points with A=11,K=4,Q=3,J=2,10=10; first to 66 wins; 'Schneider'/'Schwarz' if loser has 0 (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Sixty-Six](sixty-six.html), [Sheepshead](sheepshead.html), [Belote](belote.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![Schnapsen scoring cards](https://commons.wikimedia.org/wiki/Special:Redirect/file/Schnapsen01.jpg?width=560)
 
@@ -18,9 +18,9 @@ Schnapsen derives from the German Schafkopf/Skat family of the 18th–19th centu
 
 *Figure: Roland Scheicher. (12.08.2006). German-French schnapsen cards [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Schnapskarten_schnapsen.jpg*
 ## Sources
-- Pagat.com.. (n.d.). Schnapsen. Retrieved November 26, 2026, from https://www.pagat.com/schnapsen/
-- Wikipedia.. (n.d.-a). Schnapsen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Schnapsen
-- Wikipedia.. (n.d.-b). Schnapsen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Schnapsen
+- Pagat.com. (n.d.). Schnapsen. Retrieved November 26, 2026, from https://www.pagat.com/schnapsen/
+- Wikipedia. (n.d.-a). Schnapsen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Schnapsen
+- Wikipedia. (n.d.-b). Schnapsen. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Schnapsen
 
 ### Figure Index
 

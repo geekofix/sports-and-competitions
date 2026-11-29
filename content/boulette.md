@@ -1,6 +1,6 @@
 ## Basic Information
 
-Boulette is a traditional game of the Avesnes region (Nord, France) and Provence: played with a wooden ball (boulette) and cards — the boules-style throwing game with cards; the wooden boulettes of Avesnes are preserved. Within the mind, board and card games on this site, its closest relatives are [Pétanque](petanque.html), [Pétanque](petanque.html), [Belote](belote.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Boulette is a traditional game of the Avesnes region (Nord, France) and Provence: played with a wooden ball (boulette) and cards — the boules-style throwing game with cards; the wooden boulettes of Avesnes are preserved (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Pétanque](petanque.html), [Pétanque](petanque.html), [Belote](belote.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A wooden boulette of Avesnes](https://commons.wikimedia.org/wiki/Special:Redirect/file/Boulette_d%27Avesnes_01.jpg?width=560)
 
@@ -18,9 +18,9 @@ Boulette is documented in northern France (Avesnes) and Brittany/Provence from t
 
 *Figure: Esus bzh. (2018-08-25). A boule bretonne boulodrome at Lac du Bel Air, Priziac [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Boulodrome_pour_jeux_de_boules_type_Boule_bretonne_au_Lac_du_Bel_Air_de_Priziac.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Boule bretonne. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Boule_bretonne
-- Wikipedia.. (n.d.-b). Boulette (jeu). Retrieved November 26, 2026, from https://fr.wikipedia.org/wiki/Boulette_(jeu)
-- Wikipedia.. (n.d.-c). Boulette. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Boulette
+- Wikipedia. (n.d.-a). Boule bretonne. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Boule_bretonne
+- Wikipedia. (n.d.-b). Boulette (jeu). Retrieved November 26, 2026, from https://fr.wikipedia.org/wiki/Boulette_(jeu)
+- Wikipedia. (n.d.-c). Boulette. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Boulette
 
 ### Figure Index
 

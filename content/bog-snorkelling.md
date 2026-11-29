@@ -1,6 +1,6 @@
 ## Basic Information
 
-Bog snorkelling is a quirky British sporting event in which competitors wearing a snorkel, diving mask and flippers race through two consecutive lengths of a 60-yard (55 m) water-filled trench cut through a peat bog — 120 yards (110 m) in total — without using conventional swimming strokes, relying on flipper power alone. The World Bog Snorkelling Championships are organized by Green Events and take place every August bank holiday at the Waen Rhydd bog near Llanwrtyd Wells, Powys, Wales (Green Events, n.d.-a). The 40th edition was held on Sunday, August 30, 2026; the 2026 women's champion was Emily Hall with 1:27.97 (BBC, 2026).
+Bog snorkelling is a quirky British sporting event in which competitors wearing a snorkel, diving mask and flippers race through two consecutive lengths of a 60-yard (55 m) water-filled trench cut through a peat bog — 120 yards (110 m) in total — without using conventional swimming strokes, relying on flipper power alone (Green Events, n.d.). The World Bog Snorkelling Championships are organized by Green Events and take place every August bank holiday at the Waen Rhydd bog near Llanwrtyd Wells, Powys, Wales (Green Events, n.d.-a). The 40th edition was held on Sunday, August 30, 2026; the 2026 women's champion was Emily Hall with 1:27.97 (BBC, 2026).
 
 The standing world records are 1:18.81 for men, set by Neil Rutter at Llanwrtyd Wells in 2018, and 1:22.56 for women, set by Kirsty Johnson in 2014; the event also features a fancy-dress category and raises money for local charities (Green Events, n.d.-a).
 

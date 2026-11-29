@@ -4,9 +4,9 @@ Black powder shooting is the competitive use of muzzleloading and black-powder c
 
 ![Shooter firing a black powder firearm at a 2019 competition in Poland](https://commons.wikimedia.org/wiki/Special:Redirect/file/2019_Strza%C5%82_z_broni_czarnoprochowej_1.jpg?width=640)
 
-*Figure: Jacek Halicki. (2019-09-15 12:05). Shooter firing a black powder firearm at a 2019 competition in Poland [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/2019_Strza%C5%82_z_broni_czarnoprochowej_1.jpg*
+*Figure: Jacek Halicki. (2019-09-15 12:05). Shooter firing a black powder firearm at a 2019 competition in Poland [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2019_Strza%C5%82_z_broni_czarnoprochowej_1.jpg*
 
-Internationally the discipline is coordinated by the Muzzle Loaders Associations International Committee (MLAIC), which runs world championships, while in the United States the National Muzzle Loading Rifle Association (NMLRA) and the NSSA’s black-powder events are the major organizers (Wikipedia, n.d.). Matches include accuracy events at 50–200 yards with patched round ball or conical bullets, and timed "skirmish" and gong shoots (Wikipedia, n.d.).
+Internationally the discipline is coordinated by the Muzzle Loaders Associations International Committee (MLAIC), which runs world championships, while in the United States the National Muzzle Loading Rifle Association (NMLRA) and the NSSA’s black-powder events are the major organizers (Wikipedia, n (MLAIC, n.d.).d.). Matches include accuracy events at 50–200 yards with patched round ball or conical bullets, and timed "skirmish" and gong shoots (Wikipedia, n.d.).
 
 ## Rules
 
@@ -18,7 +18,7 @@ Shooting with black powder arms was universal before smokeless powder appeared i
 
 ![Black powder firearm discharge at a historical reenactment shoot, Poland 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/2019_Strza%C5%82_z_broni_czarnoprochowej_2.jpg?width=640)
 
-*Figure: Jacek Halicki. (2019-09-15 12:05). Black powder firearm discharge at a historical reenactment shoot, Poland 2019 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/2019_Strza%C5%82_z_broni_czarnoprochowej_2.jpg*
+*Figure: Jacek Halicki. (2019-09-15 12:05). Black powder firearm discharge at a historical reenactment shoot, Poland 2019 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2019_Strza%C5%82_z_broni_czarnoprochowej_2.jpg*
 ## Sources
 
 - MLAIC. (n.d.) *Muzzle Loaders Associations International Committee*. Retrieved November 27, 2026, from https://www.mlaic.org/
@@ -27,8 +27,8 @@ Shooting with black powder arms was universal before smokeless powder appeared i
 
 ### Figure Index
 
-- Jacek Halicki. (2019-09-15 12:05). *Shooter firing a black powder firearm at a 2019 competition in Poland* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/2019_Strza%C5%82_z_broni_czarnoprochowej_1.jpg (CC BY-SA 4.0)
-- Jacek Halicki. (2019-09-15 12:05). *Black powder firearm discharge at a historical reenactment shoot, Poland 2019* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/2019_Strza%C5%82_z_broni_czarnoprochowej_2.jpg (CC BY-SA 4.0)
+- Jacek Halicki. (2019-09-15 12:05). *Shooter firing a black powder firearm at a 2019 competition in Poland* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2019_Strza%C5%82_z_broni_czarnoprochowej_1.jpg (CC BY-SA 4.0)
+- Jacek Halicki. (2019-09-15 12:05). *Black powder firearm discharge at a historical reenactment shoot, Poland 2019* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2019_Strza%C5%82_z_broni_czarnoprochowej_2.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

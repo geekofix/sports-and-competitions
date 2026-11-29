@@ -1,6 +1,6 @@
 ## Basic Information
 
-Alquerque (also qirkat) is the 5x5 ancestor of draughts from Moorish Spain (11th century): pieces move one step diagonally forward or sideways; one step in any of the— diagonal directions, and capture by jumping over an enemy piece to an empty square; multiple jumps allowed. It is depicted playing in Alfonso X's 1283 Libro de los juegos. Within the mind, board and card games on this site, its closest relatives are [Draughts](draughts.html), [Konane](konane.html), [Latrunculi](latrunculi.html); the related pages are listed under Important Links (Alfonso X of Castile, 1283).
+Alquerque (also qirkat) is the 5x5 ancestor of draughts from Moorish Spain (11th century): pieces move one step diagonally forward or sideways; one step in any of the— diagonal directions, and capture by jumping over an enemy piece to an empty square; multiple jumps allowed (Wikipedia, n.d.-b). It is depicted playing in Alfonso X's 1283 Libro de los juegos. Within the mind, board and card games on this site, its closest relatives are [Draughts](draughts.html), [Konane](konane.html), [Latrunculi](latrunculi.html); the related pages are listed under Important Links (Alfonso X of Castile, 1283).
 
 ![Alquerque board with algebraic notation](https://commons.wikimedia.org/wiki/Special:Redirect/file/Alquerque_game_board.jpg?width=560)
 
@@ -19,8 +19,8 @@ Alquerque came to Spain with the Moors (11th c.) and is shown in the 1283 Libro 
 *Figure: Alfonso X of Castile and Leon. (1283). Men playing alquerque in the 1283 Libro de los juegos [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Alquerque_in_Libro_de_los_juegos.jpg*
 ## Sources
 - Alfonso X of Castile. (1283). Libro de los juegos — alquerque illustration (public domain).
-- Wikipedia.. (n.d.-a). Alquerque. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Alquerque
-- Wikipedia.. (n.d.-b). Alquerque. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Alquerque
+- Wikipedia. (n.d.-a). Alquerque. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Alquerque
+- Wikipedia. (n.d.-b). Alquerque. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Alquerque
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Sungka (also sungkaan) is the traditional mancala of the Philippines, played especially in Mindanao and the Visayas: a wooden board with two rows of seven pits plus two larger end pits (rumah, “house”), and 98 cowrie shells (7 per pit). It is played by men and women of all ages — often as a pastime in cafés — and sungka tournaments are held across the archipelago. The name is a corruption of Sanskrit sankhya (“number”). Within the mancala and mind games on this site, its closest relatives are [Congkak](congkak.html), [Kalah](kalah.html), [Mancala](mancala.html); the related pages are listed under Important Links.
+Sungka (also sungkaan) is the traditional mancala of the Philippines, played especially in Mindanao and the Visayas: a wooden board with two rows of seven pits plus two larger end pits (rumah, “house”), and 98 cowrie shells (7 per pit) (Ishva, 2020; Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c). It is played by men and women of all ages — often as a pastime in cafés — and sungka tournaments are held across the archipelago. The name is a corruption of Sanskrit sankhya (“number”). Within the mancala and mind games on this site, its closest relatives are [Congkak](congkak.html), [Kalah](kalah.html), [Mancala](mancala.html); the related pages are listed under Important Links.
 
 ![Carved sungka board with cowrie shells from Bukidnon, Philippines](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sungka_from_Bukidnon%2C_Philippines.jpg?width=480)
 

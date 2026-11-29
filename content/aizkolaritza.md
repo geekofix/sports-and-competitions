@@ -1,6 +1,6 @@
 ## Basic Information
 
-Aizkolaritza is the competitive wood chopping of the Basque Country (herri kirolak, rural sports): the aizkolari stands on a vertical trunk (usually aspen or pine, 1–2 m in diameter, debarked) and hacks it through with an axe in a timed heat; the fastest clean cut through all the trunks of the round wins. It grew out of farm and forestry work and became a spectator sport at village festivals from the late 19th century, with organized championships since the 1980s; women's aizkolaritza is contested at modern events. Within the Basque rural sports on this site, its closest relatives are [Harri Jasotzaile](harri-jasotzaile.html), [Idi Probak](idi-probak.html), [Trontza](trontza.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
+Aizkolaritza is the competitive wood chopping of the Basque Country (herri kirolak, rural sports): the aizkolari stands on a vertical trunk (usually aspen or pine, 1–2 m in diameter, debarked) and hacks it through with an axe in a timed heat; the fastest clean cut through all the trunks of the round wins (Wikipedia, n.d.-b). It grew out of farm and forestry work and became a spectator sport at village festivals from the late 19th century, with organized championships since the 1980s; women's aizkolaritza is contested at modern events. Within the Basque rural sports on this site, its closest relatives are [Harri Jasotzaile](harri-jasotzaile.html), [Idi Probak](idi-probak.html), [Trontza](trontza.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
 
 ![Aizkolari chopping a vertical trunk at a competition in the Basque Country, 2016](https://commons.wikimedia.org/wiki/Special:Redirect/file/Aizkolari_%2826121294954%29.jpg?width=560)
 
@@ -18,9 +18,9 @@ Basque farmers and charcoal burners chopped wood daily for centuries, and contes
 
 *Figure: Indalecio Ojanguren. (1949-07-25). The aizkolari Luxia of Deba on a trunk-cutting bet, 1949 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:LuxioApustua.jpg*
 ## Sources
-- Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
-- Wikipedia.. (n.d.-a). Aizkolaritza. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Aizkolaritza
-- Wikipedia.. (n.d.-b). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Euskal Herri Kirolak Elkartea. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
+- Wikipedia. (n.d.-a). Aizkolaritza. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Aizkolaritza
+- Wikipedia. (n.d.-b). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
 
 ### Figure Index
 

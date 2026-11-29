@@ -1,6 +1,6 @@
 ## Basic Information
 
-Cribbage is the counting card game played on a pegging board to 121 points: players meld hands with a shared 'crib', then 'peg' during play counting 15s, pairs, runs and reaching 31; the cribbage board is an iconic handcrafted object (WWI trench art boards are preserved). Within the mind, board and card games on this site, its closest relatives are [Rummy](rummy.html), [Euchre](euchre.html), [Piquet](piquet.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Cribbage is the counting card game played on a pegging board to 121 points: players meld hands with a shared 'crib', then 'peg' during play counting 15s, pairs, runs and reaching 31; the cribbage board is an iconic handcrafted object (WWI trench art boards are preserved) (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Rummy](rummy.html), [Euchre](euchre.html), [Piquet](piquet.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![A cribbage hand mid-game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Cribbage_Hand.jpg?width=560)
 
@@ -18,10 +18,10 @@ Cribbage was invented in 17th-century England (legend credits the Earl of Cumber
 
 *Figure: Aerion. (2006-07-18). A 120-hole cribbage board [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:120-hole_cribbage_board.jpg*
 ## Sources
-- Pagat.com.. (n.d.). Cribbage. Retrieved November 26, 2026, from https://www.pagat.com/cribbage/
-- Wikipedia.. (n.d.-a). Cribbage board. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Cribbage_board
-- Wikipedia.. (n.d.-b). Cribbage. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Cribbage
-- Wikipedia.. (n.d.-c). Cribbage. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Cribbage
+- Pagat.com. (n.d.). Cribbage. Retrieved November 26, 2026, from https://www.pagat.com/cribbage/
+- Wikipedia. (n.d.-a). Cribbage board. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Cribbage_board
+- Wikipedia. (n.d.-b). Cribbage. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Cribbage
+- Wikipedia. (n.d.-c). Cribbage. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Cribbage
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Kamisado is an 8x8 diagonal-movement game (invented in France, commercialized in the 2000s): each player has 8 colored towers on the back rank; on your turn you move a tower forward diagonally as far as you like until blocked; when two enemy towers meet on a diagonal, the higher— the tower whose color matches the squthe tower whose color matches the square it lands on wins the diagonal and may turn; landing on a square of the opponent's tower color activates it. First to reach the opponent's back rank wins. World Kamisado championship exists. Within the mind, board and card games on this site, its closest relatives are [Quoridor](quoridor.html), [Chess](chess.html), [Quarto](quarto.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Kamisado is an 8x8 diagonal-movement game (invented in France, commercialized in the 2000s): each player has 8 colored towers on the back rank; on your turn you move a tower forward diagonally as far as you like until blocked; when two enemy towers meet on a diagonal, the higher— the tower whose color matches the squthe tower whose color matches the square it lands on wins the diagonal and may turn; landing on a square of the opponent's tower color activates it (Wikipedia, n.d.-b). First to reach the opponent's back rank wins. World Kamisado championship exists. Within the mind, board and card games on this site, its closest relatives are [Quoridor](quoridor.html), [Chess](chess.html), [Quarto](quarto.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![Kamisado starting board setup](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kamisado-board1.jpg?width=560)
 
@@ -18,8 +18,8 @@ Kamisado was designed in the 2000s (France) and has a world championship; the su
 
 *Figure: Tremlin. (2010-12-31). A Kamisado sumo tower piece [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Kamisado-sumo-piece.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Kamisado. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kamisado
-- Wikipedia.. (n.d.-b). Kamisado. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kamisado
+- Wikipedia. (n.d.-a). Kamisado. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kamisado
+- Wikipedia. (n.d.-b). Kamisado. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kamisado
 
 ### Figure Index
 

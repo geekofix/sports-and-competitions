@@ -1,6 +1,6 @@
 ## Basic Information
 
-Écarté (French 'pinch') is a two-player French card game with a 32-card deck (7–A): players draw and discard to improve a 5-card hand, then play tricks; the goal is to win the majority of tricks/points over several hands. Within the mind, board and card games on this site, its closest relatives are [Piquet](piquet.html), [Bezique](bezique.html), [Whist](whist.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Écarté (French 'pinch') is a two-player French card game with a 32-card deck (7–A): players draw and discard to improve a 5-card hand, then play tricks; the goal is to win the majority of tricks/points over several hands (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Piquet](piquet.html), [Bezique](bezique.html), [Whist](whist.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![The spade suit of a 52-card pack in the écarté ranking](https://commons.wikimedia.org/wiki/Special:Redirect/file/Suit_of_Spades-%C3%89cart%C3%A9_ranking-52-card_pack.jpg?width=560)
 
@@ -18,9 +18,9 @@
 
 *Figure: Bermicourt. (2019-05-05). The écarté spade-suit order [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Suit_of_Spades-%C3%89cart%C3%A9.jpg*
 ## Sources
-- Pagat.com.. (n.d.). Écarté. Retrieved November 26, 2026, from https://www.pagat.com/ecarte/
-- Wikipedia.. (n.d.-a). %C3%89cart%C3%A9. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/%C3%89cart%C3%A9
-- Wikipedia.. (n.d.-b). Écarté. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/%C3%89cart%C3%A9
+- Pagat.com. (n.d.). Écarté. Retrieved November 26, 2026, from https://www.pagat.com/ecarte/
+- Wikipedia. (n.d.-a). %C3%89cart%C3%A9. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/%C3%89cart%C3%A9
+- Wikipedia. (n.d.-b). Écarté. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/%C3%89cart%C3%A9
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Rummy is the family of melding games: players draw and discard, aiming to form melds — sets (3–4 of a rank) or runs (3+ consecutive of a suit) — and 'go out' by melding all cards; the opponents score penalty points for unmelded cards. Within the mind, board and card games on this site, its closest relatives are [Gin Rummy](gin-rummy.html), [Canasta](canasta.html), [Cribbage](cribbage.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Rummy is the family of melding games: players draw and discard, aiming to form melds — sets (3–4 of a rank) or runs (3+ consecutive of a suit) — and 'go out' by melding all cards; the opponents score penalty points for unmelded cards (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Gin Rummy](gin-rummy.html), [Canasta](canasta.html), [Cribbage](cribbage.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![A game of Rummy 500](https://commons.wikimedia.org/wiki/Special:Redirect/file/A_Game_of_Rummy.JPG?width=560)
 
@@ -18,9 +18,9 @@ Rummy descends from the Mexican game Conquian (19th century) and spread worldwid
 
 *Figure: Adamt. (2010-02-14). A rummy card configuration [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Rummy_(game)-card_deal.JPG*
 ## Sources
-- Pagat.com.. (n.d.). Rummy games index. Retrieved November 26, 2026, from https://www.pagat.com/rummy/
-- Wikipedia.. (n.d.-a). Rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Rummy
-- Wikipedia.. (n.d.-b). Rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Rummy
+- Pagat.com. (n.d.). Rummy games index. Retrieved November 26, 2026, from https://www.pagat.com/rummy/
+- Wikipedia. (n.d.-a). Rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Rummy
+- Wikipedia. (n.d.-b). Rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Rummy
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Bottle-kicking is a centuries-old Easter Monday custom of the Leicestershire villages of Hallaton and Medbourne, England: two teams try to carry or kick three "bottles" — two beer kegs and a solid wooden "dummy" painted red and white — from the Buttercross in Hallaton across a mile-long course to the opposing village's stream, best of three bottles wins. The event is accompanied by the hare pie scramble and the distribution of penny loaves, and the 2026 game was played on Easter Monday, April 6, 2026, with Hallaton scoring first and looking to take a second bottle (BBC, 2026; Harborough Museum, n.d.-a).
+Bottle-kicking is a centuries-old Easter Monday custom of the Leicestershire villages of Hallaton and Medbourne, England: two teams try to carry or kick three "bottles" — two beer kegs and a solid wooden "dummy" painted red and white — from the Buttercross in Hallaton across a mile-long course to the opposing village's stream, best of three bottles wins (Harborough Museum, n.d.). The event is accompanied by the hare pie scramble and the distribution of penny loaves, and the 2026 game was played on Easter Monday, April 6, 2026, with Hallaton scoring first and looking to take a second bottle (BBC, 2026; Harborough Museum, n.d.-a).
 
 Both villages field teams of all ages, and women have always taken part in the scramble and procession; modern teams include mixed squads, though the competitive kicking sides remain traditionally village-based (Harborough Museum, n.d.-a).
 

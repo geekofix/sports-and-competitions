@@ -1,10 +1,10 @@
 ## Basic Information
 
-Paramotoring (powered paragliding) is foot-launched motorized paragliding: a backpack engine with propeller drives a paraglider wing, combining the accessibility of paragliding with powered, level flight (FAI, n.d.). It is an FAI air sport under the Microlight and Paramotor Commission (CIMA) and belongs to the air-sports family with paragliding, microlights and gyrocopters.
+Paramotoring (powered paragliding) is foot-launched motorized paragliding: a backpack engine with propeller drives a paraglider wing, combining the accessibility of paragliding with powered, level flight (FAI, n (Wikipedia, n.d.).d.). It is an FAI air sport under the Microlight and Paramotor Commission (CIMA) and belongs to the air-sports family with paragliding, microlights and gyrocopters.
 
 ![Two-seater paramotor in flight over Don Det, Laos](https://commons.wikimedia.org/wiki/Special:Redirect/file/Two-seater_paramotor_-_Powered_paragliding_in_flight_-_3_quarter_view_a_sunny_afternoon_in_Don_Det_Laos.jpg?width=640)
 
-*Figure: Basile Morin. (2024-12-21 16:36:55). Two-seater paramotor in flight over Don Det, Laos [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Two-seater_paramotor_-_Powered_paragliding_in_flight_-_3_quarter_view_a_sunny_afternoon_in_Don_Det_Laos.jpg*
+*Figure: Basile Morin. (2024-12-21 16:36:55). Two-seater paramotor in flight over Don Det, Laos [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Two-seater_paramotor_-_Powered_paragliding_in_flight_-_3_quarter_view_a_sunny_afternoon_in_Don_Det_Laos.jpg*
 
 Competitive paramotoring covers navigation tasks, precision landing ("bowling landing"), slalom courses with pylons, and economy/distance tasks; the FAI World Paramotor Championship is the pinnacle — the 12th edition was held at Chambley, France, 23–30 August 2025 with 81 pilots from 16 nations across three classes, won overall by 21-year-old Andrea Cecchetto of Italy in the PF1 class, the youngest paramotor world champion ever; France won the team title ahead of Qatar and Czechia (FAI, 2025).
 
@@ -18,7 +18,7 @@ The paramotor was born in the early 1980s when British pilot Mike Byrne combined
 
 ![Paramotor wing on the ground, ready for launch](https://commons.wikimedia.org/wiki/Special:Redirect/file/Powered_Paraglider-001.jpg?width=640)
 
-*Figure: Leo za1. (2012-05-12). Paramotor wing on the ground, ready for launch [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Powered_Paraglider-001.jpg*
+*Figure: Leo za1. (2012-05-12). Paramotor wing on the ground, ready for launch [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Powered_Paraglider-001.jpg*
 ## Sources
 
 - FAI. (n.d.) *Paramotors — CIMA*. Retrieved November 27, 2026, from https://www.fai.org/page/paramotors-0
@@ -28,8 +28,8 @@ The paramotor was born in the early 1980s when British pilot Mike Byrne combined
 
 ### Figure Index
 
-- Basile Morin. (2024-12-21 16:36:55). *Two-seater paramotor in flight over Don Det, Laos* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Two-seater_paramotor_-_Powered_paragliding_in_flight_-_3_quarter_view_a_sunny_afternoon_in_Don_Det_Laos.jpg (CC BY-SA 4.0)
-- Leo za1. (2012-05-12). *Paramotor wing on the ground, ready for launch* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Powered_Paraglider-001.jpg (CC BY-SA 3.0)
+- Basile Morin. (2024-12-21 16:36:55). *Two-seater paramotor in flight over Don Det, Laos* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Two-seater_paramotor_-_Powered_paragliding_in_flight_-_3_quarter_view_a_sunny_afternoon_in_Don_Det_Laos.jpg (CC BY-SA 4.0)
+- Leo za1. (2012-05-12). *Paramotor wing on the ground, ready for launch* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Powered_Paraglider-001.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

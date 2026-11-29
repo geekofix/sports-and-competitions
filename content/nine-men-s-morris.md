@@ -1,6 +1,6 @@
 ## Basic Information
 
-Nine Men's Morris (Mühle, Mills) is the ancient alignment game: two players with nine pieces each place them on a 24-point board and then move them along lines; making a 'mill' (three in a row) lets you capture an enemy piece. Boards are carved into ancient monuments (Egypt c. 1400 BC, Nevern Castle). Within the mind, board and card games on this site, its closest relatives are [Alquerque](alquerque.html), [Draughts](draughts.html), [Latrunculi](latrunculi.html); the related pages are listed under Important Links (Alfonso X of Castile, 1283).
+Nine Men's Morris (Mühle, Mills) is the ancient alignment game: two players with nine pieces each place them on a 24-point board and then move them along lines; making a 'mill' (three in a row) lets you capture an enemy piece (Wikipedia, n.d.-b). Boards are carved into ancient monuments (Egypt c. 1400 BC, Nevern Castle). Within the mind, board and card games on this site, its closest relatives are [Alquerque](alquerque.html), [Draughts](draughts.html), [Latrunculi](latrunculi.html); the related pages are listed under Important Links (Alfonso X of Castile, 1283).
 
 ![A nine men's morris board in play](https://commons.wikimedia.org/wiki/Special:Redirect/file/Morris_game_board.JPG?width=560)
 
@@ -19,8 +19,8 @@ One of the oldest known games: boards carved in the Temple of Kurna (Egypt, c. 1
 *Figure: Alfonso X of Castile and Leon. (1283). Mill game board carved in brick (Abbey Museum of the Dunes) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Nine_Men's_Morris_with_dice_in_Libro_de_los_juegos.jpg*
 ## Sources
 - Alfonso X of Castile. (1283). Libro de los juegos — nine men's morris with dice (public domain).
-- Wikipedia.. (n.d.-a). Nine Men's Morris. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nine_men%27s_morris
-- Wikipedia.. (n.d.-b). Nine men's morris. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nine_men%27s_morris
+- Wikipedia. (n.d.-a). Nine Men's Morris. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nine_men%27s_morris
+- Wikipedia. (n.d.-b). Nine men's morris. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nine_men%27s_morris
 
 ### Figure Index
 

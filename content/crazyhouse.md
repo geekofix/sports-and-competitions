@@ -1,6 +1,6 @@
 ## Basic Information
 
-Crazyhouse is a chess variant: whenever you capture an opponent piece you may place a piece of the same color and type (your own) on any empty square as part of the same move — captured pieces 're-enter' the game. It is one of the most popular online chess variants (played on lichess and chess.com). Within the chess variants and mind games on this site, its closest relatives are [Bughouse](bughouse.html), [Antichess](antichess.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
+Crazyhouse is a chess variant: whenever you capture an opponent piece you may place a piece of the same color and type (your own) on any empty square as part of the same move — captured pieces 're-enter' the game (Wikipedia, n.d.-b). It is one of the most popular online chess variants (played on lichess and chess.com). Within the chess variants and mind games on this site, its closest relatives are [Bughouse](bughouse.html), [Antichess](antichess.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
 
 ![Crazyhouse position diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/Crazyhouse-chess01.png?width=560)
 
@@ -18,9 +18,9 @@ Invented in the 19th century and popularized as 'crazyhouse' in the US; it becam
 
 *Figure: Crazychess. (2011-11-21). Crazyhouse game board [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Crazyhouse.jpg*
 ## Sources
-- Lichess.. (n.d.). Crazyhouse rules. Retrieved November 26, 2026, from https://lichess.org/variant/crazyhouse
-- Wikipedia.. (n.d.-a). Crazyhouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crazyhouse
-- Wikipedia.. (n.d.-b). Crazyhouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crazyhouse
+- Lichess. (n.d.). Crazyhouse rules. Retrieved November 26, 2026, from https://lichess.org/variant/crazyhouse
+- Wikipedia. (n.d.-a). Crazyhouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crazyhouse
+- Wikipedia. (n.d.-b). Crazyhouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crazyhouse
 
 ### Figure Index
 

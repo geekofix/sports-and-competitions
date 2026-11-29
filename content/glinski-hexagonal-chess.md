@@ -1,6 +1,6 @@
 ## Basic Information
 
-Glinski's hexagonal chess is played on a board of 97 hexagonal cells (three hexagon orientations) invented by Władysław Gliński in 1936; pieces move along the six cell directions, giving bishops six diagonals and queens twelve. Within the chess variants and mind games on this site, its closest relatives are [Capablanca Chess](capablanca-chess.html), [Chess](chess.html); the related pages are listed under Important Links (Chessvariants.com, n.d.).
+Glinski's hexagonal chess is played on a board of 97 hexagonal cells (three hexagon orientations) invented by Władysław Gliński in 1936; pieces move along the six cell directions, giving bishops six diagonals and queens twelve (Wikipedia, n.d.-b). Within the chess variants and mind games on this site, its closest relatives are [Capablanca Chess](capablanca-chess.html), [Chess](chess.html); the related pages are listed under Important Links (Chessvariants.com, n.d.).
 
 ![A regular hexagonal chess board (r=6)](https://commons.wikimedia.org/wiki/Special:Redirect/file/R%3D6_hexagonal_board_%28grey%29.png?width=560)
 
@@ -18,9 +18,9 @@ Władysław Gliński, a Polish draughts champion, published the variant in 1936;
 
 *Figure: Ihardlythinkso. (2012-06-12). Brusky's hexagonal chess initial configuration [Diagram]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Brusky's_hexagonal_chess,_init_config.PNG*
 ## Sources
-- Chessvariants.com.. (n.d.). Gliński's hexagonal chess. Retrieved November 26, 2026, from https://www.chessvariants.com/hexagonal.html
-- Wikipedia.. (n.d.-a). Glinski's hexagonal chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Glinski's_hexagonal_chess
-- Wikipedia.. (n.d.-b). Hexagonal chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hexagonal_chess
+- Chessvariants.com. (n.d.). Gliński's hexagonal chess. Retrieved November 26, 2026, from https://www.chessvariants.com/hexagonal.html
+- Wikipedia. (n.d.-a). Glinski's hexagonal chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Glinski's_hexagonal_chess
+- Wikipedia. (n.d.-b). Hexagonal chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hexagonal_chess
 
 ### Figure Index
 

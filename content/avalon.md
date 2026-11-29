@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Resistance: Avalon (2012, Don Eskridge) is a social-deduction board game for 5–10 players with hidden roles: loyal servants of Arthur vs minions of Mordred; Merlin knows the minions; missions succeed or fail by secret votes; three failed missions win for Mordred. Within the mind, board and card games on this site, its closest relatives are [The Resistance](the-resistance.html), [Mafia (Werewolf)](mafia-werewolf.html), [Coup](coup.html); the related pages are listed under Important Links (Indie Boards & Cards, n.d.).
+The Resistance: Avalon (2012, Don Eskridge) is a social-deduction board game for 5–10 players with hidden roles: loyal servants of Arthur vs minions of Mordred; Merlin knows the minions; missions succeed or fail by secret votes; three failed missions win for Mordred (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [The Resistance](the-resistance.html), [Mafia (Werewolf)](mafia-werewolf.html), [Coup](coup.html); the related pages are listed under Important Links (Indie Boards & Cards, n.d.).
 
 ![A board-game fair tournament scene (Deskohraní 2009)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Deskohran%C3%AD_2009_0229.jpg?width=560)
 
@@ -18,9 +18,9 @@ Designed by Don Eskridge, published 2012 by Indie Boards & Cards/Hidden Agenda; 
 
 *Figure: Գայանե Պետրոսյաաան. (2023-09-17). A strategy board game (Avalon Hill-style) box [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Business-game-management-AH.png*
 ## Sources
-- Indie Boards & Cards.. (n.d.). Avalon rules. Retrieved November 26, 2026, from https://www.indieboardsandcards.com
-- Wikipedia.. (n.d.-a). The Resistance: Avalon. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance:_Avalon
-- Wikipedia.. (n.d.-b). The Resistance: Avalon. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance:_Avalon
+- Indie Boards & Cards. (n.d.). Avalon rules. Retrieved November 26, 2026, from https://www.indieboardsandcards.com
+- Wikipedia. (n.d.-a). The Resistance: Avalon. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance:_Avalon
+- Wikipedia. (n.d.-b). The Resistance: Avalon. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance:_Avalon
 
 ### Figure Index
 

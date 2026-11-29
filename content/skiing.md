@@ -19,8 +19,8 @@ Skiing is one of the oldest means of transport, with rock carvings in Rødsand, 
 
 - FIS. (n.d.-a). *FIS Alpine World Cup 2025–26 (60th season) and World Championships; Milano Cortina 2026 alpine skiing at Bormio and Cortina*. Retrieved November 23, 2026, from https://www.fis-ski.com/
 - FIS. (n.d.-b). *International Competition Rules (ICR) — alpine, nordic, freestyle and snowboard disciplines, equipment and safety regulations*. Retrieved November 23, 2026, from https://www.fis-ski.com/
-- Wikipedia. (n.d.-a). *History of skiing — rock carvings 5000 BC, Sondre Norheim, first ski club 1849, Holmenkollen 1892, FIS 1924, icons Killy, Thöni, Stenmark, Tomba, Maier, Vonn*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Skiing
-- Wikipedia. (n.d.-b). *2025–26 FIS Alpine World Cup and alpine skiing at the 2026 Winter Olympics — Shiffrin 110 wins, Odermatt fifth overall title, Val Gardena 1000th downhill*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/2025%E2%80%9326_FIS_Alpine_Ski_World_Cup
+- Wikipedia. (n.d.-a). *2025–26 FIS Alpine World Cup and alpine skiing at the 2026 Winter Olympics — Shiffrin 110 wins, Odermatt fifth overall title, Val Gardena 1000th downhill*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/2025%E2%80%9326_FIS_Alpine_Ski_World_Cup
+- Wikipedia. (n.d.-b). *History of skiing — rock carvings 5000 BC, Sondre Norheim, first ski club 1849, Holmenkollen 1892, FIS 1924, icons Killy, Thöni, Stenmark, Tomba, Maier, Vonn*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Skiing
 
 ### Figure Index
 

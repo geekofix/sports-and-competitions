@@ -1,6 +1,6 @@
 ## Basic Information
 
-Untziketariak is the Basque milk-can carrying race: runners carry two heavy milk churns (traditionally 41 kg each, one in each hand) over a course; the fastest time wins. It tests the endurance of the dairy carriers (untziketariak) who once carried milk from farm to market. Within the Basque rural sports on this site, its closest relatives are [Zaku Lasterka](zaku-lasterka.html), [Giza Probak](giza-probak.html), [Lasto Altxatzea](lasto-altxatzea.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
+Untziketariak is the Basque milk-can carrying race: runners carry two heavy milk churns (traditionally 41 kg each, one in each hand) over a course; the fastest time wins (Wikipedia, n.d.-b). It tests the endurance of the dairy carriers (untziketariak) who once carried milk from farm to market. Within the Basque rural sports on this site, its closest relatives are [Zaku Lasterka](zaku-lasterka.html), [Giza Probak](giza-probak.html), [Lasto Altxatzea](lasto-altxatzea.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
 
 ![A traditional metal milk churn of the type carried in untziketariak races](https://commons.wikimedia.org/wiki/Special:Redirect/file/Milk_churn_-_4716901937.jpg?width=560)
 
@@ -18,9 +18,9 @@ Dairy transport by hand was everyday work in the Basque mountains until the mid-
 
 *Figure: Alan O'Dowd. (2012-09-09). An old metal milk can on a farm fence [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Old_metal_milk_can_on_a_fence,_Milton_of_Ardtalnaig_-_geograph.org.uk_-_3123637.jpg*
 ## Sources
-- Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
-- Wikipedia.. (n.d.-a). Basque rural sports (untziketariak). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
-- Wikipedia.. (n.d.-b). Milk churn. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Milk_churn
+- Euskal Herri Kirolak Elkartea. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
+- Wikipedia. (n.d.-a). Basque rural sports (untziketariak). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Wikipedia. (n.d.-b). Milk churn. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Milk_churn
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Piquet is the classic French two-player trick-taking game with a 32-card deck (7–A): players bid (declare) the points they will score in melds (sequences, aces, etc.) and tricks; it is one of the oldest European card games (16th century). Within the mind, board and card games on this site, its closest relatives are [Écarté](ecarte.html), [Bezique](bezique.html), [Whist](whist.html); the related pages are listed under Important Links (Meissonier, J.-L.-E, 1861).
+Piquet is the classic French two-player trick-taking game with a 32-card deck (7–A): players bid (declare) the points they will score in melds (sequences, aces, etc (Pagat.com, n.d.; Wikipedia, n.d.-b).) and tricks; it is one of the oldest European card games (16th century). Within the mind, board and card games on this site, its closest relatives are [Écarté](ecarte.html), [Bezique](bezique.html), [Whist](whist.html); the related pages are listed under Important Links (Meissonier, J.-L.-E, 1861).
 
 ![The piquet deck layout](https://commons.wikimedia.org/wiki/Special:Redirect/file/Piquet_deck.png?width=560)
 
@@ -18,10 +18,10 @@ Piquet appeared in France in the 16th century (Rabelais mentions piquet); Meisso
 
 *Figure: Jean-Louis-Ernest Meissonier. (1861 date ). Meissonier's 1861 painting 'A Game of Piquet' [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Ernest_Meissonier_-_A_Game_of_Piquet.jpg*
 ## Sources
-- Meissonier, J.-L.-E.. (1861). A Game of Piquet (public domain painting).
-- Pagat.com.. (n.d.). Piquet. Retrieved November 26, 2026, from https://www.pagat.com/piquet/
-- Wikipedia.. (n.d.-a). Piquet. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Piquet
-- Wikipedia.. (n.d.-b). Piquet. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Piquet
+- Meissonier, J.-L.-E. (1861). A Game of Piquet (public domain painting).
+- Pagat.com. (n.d.). Piquet. Retrieved November 26, 2026, from https://www.pagat.com/piquet/
+- Wikipedia. (n.d.-a). Piquet. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Piquet
+- Wikipedia. (n.d.-b). Piquet. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Piquet
 
 ### Figure Index
 

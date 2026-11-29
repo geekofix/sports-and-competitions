@@ -1,6 +1,6 @@
 ## Basic Information
 
-Antichess (suicide chess) inverts the goal: you must lose all your pieces to win. Captures are compulsory whenever possible, which leads to wild, forced sequences. It is a standard variant on lichess and chess.com with its own ratings. Within the chess variants and mind games on this site, its closest relatives are [Losing Chess](losing-chess.html), [Crazyhouse](crazyhouse.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
+Antichess (suicide chess) inverts the goal: you must lose all your pieces to win (Wikipedia, n.d.-b). Captures are compulsory whenever possible, which leads to wild, forced sequences. It is a standard variant on lichess and chess.com with its own ratings. Within the chess variants and mind games on this site, its closest relatives are [Losing Chess](losing-chess.html), [Crazyhouse](crazyhouse.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
 
 ![Chess variant board setup (Castle Siege-style variant board)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Castle_Siege_Chess_using_the_Standard_Army.jpg?width=560)
 
@@ -14,9 +14,9 @@ Normal chess movement, but capturing is mandatory if any capture is available; t
 
 Suicide chess rules were codified in the 19th century (the 'giveaway' game); the variant gained its modern name and online popularity in the 2000s. World championships are held (e.g. by the World Antichess Championship organizers) (Wikipedia, n.d.-a).
 ## Sources
-- Lichess.. (n.d.). Antichess (suicide) rules. Retrieved November 26, 2026, from https://lichess.org/variant/antichess
-- Wikipedia.. (n.d.-a). Antichess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Antichess
-- Wikipedia.. (n.d.-b). Antichess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Antichess
+- Lichess. (n.d.). Antichess (suicide) rules. Retrieved November 26, 2026, from https://lichess.org/variant/antichess
+- Wikipedia. (n.d.-a). Antichess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Antichess
+- Wikipedia. (n.d.-b). Antichess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Antichess
 
 ### Figure Index
 

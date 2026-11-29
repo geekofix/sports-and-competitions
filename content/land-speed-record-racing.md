@@ -1,10 +1,10 @@
 ## Basic Information
 
-Land speed record (LSR) racing is the pursuit of the highest speed ever achieved by a vehicle on land, over a measured mile or kilometre with two runs in opposite directions within one hour; the FIA and FIM recognize the same absolute record for cars and motorcycles since a 1964 agreement (Wikipedia, n.d.-c). It belongs to the motorsport family and is the ultimate speed discipline.
+Land speed record (LSR) racing is the pursuit of the highest speed ever achieved by a vehicle on land, over a measured mile or kilometre with two runs in opposite directions within one hour; the FIA and FIM recognize the same absolute record for cars and motorcycles since a 1964 agreement (Wikipedia, n (FIA, n.d.).d.-c). It belongs to the motorsport family and is the ultimate speed discipline.
 
 ![ThrustSSC at the Coventry Transport Museum](https://commons.wikimedia.org/wiki/Special:Redirect/file/ThrustSSC_at_Coventry_Transport_Museum.jpg?width=640)
 
-*Figure: Tristan Surtel. (2018-04-27 12:57:23). ThrustSSC at the Coventry Transport Museum [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/ThrustSSC_at_Coventry_Transport_Museum.jpg*
+*Figure: Tristan Surtel. (2018-04-27 12:57:23). ThrustSSC at the Coventry Transport Museum [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:ThrustSSC_at_Coventry_Transport_Museum.jpg*
 
 The current absolute land speed record is 1,227.986 km/h (763.035 mph, Mach 1.02), set by RAF pilot Andy Green in the ThrustSSC on 15 October 1997 at Black Rock Desert, Nevada — the first and only officially recognized supersonic land vehicle (Wikipedia, n.d.-d). A new record must exceed the previous one by at least 1% to be validated by the FIA (Wikipedia, n.d.-a). Only jet- and rocket-powered "special vehicles" (FIA Category C) have held the absolute record since 1963 (Wikipedia, n.d.-a).
 
@@ -18,7 +18,7 @@ The LSR story began with steam cars in the 1890s; the 400 mph barrier fell to Jo
 
 ![Bloodhound LSR front view](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bloodhound_LSR_front.jpg?width=640)
 
-*Figure: Jules1982. (2019-04-08). Bloodhound LSR front view [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Bloodhound_LSR_front.jpg*
+*Figure: Jules1982. (2019-04-08). Bloodhound LSR front view [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Bloodhound_LSR_front.jpg*
 ## Sources
 
 - FIA. (n.d.) *FIA land speed records*. Retrieved November 27, 2026, from https://www.fia.com/
@@ -29,8 +29,8 @@ The LSR story began with steam cars in the 1890s; the 400 mph barrier fell to Jo
 
 ### Figure Index
 
-- Tristan Surtel. (2018-04-27 12:57:23). *ThrustSSC at the Coventry Transport Museum* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/ThrustSSC_at_Coventry_Transport_Museum.jpg (CC BY-SA 4.0)
-- Jules1982. (2019-04-08). *Bloodhound LSR front view* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Bloodhound_LSR_front.jpg (CC BY-SA 4.0)
+- Tristan Surtel. (2018-04-27 12:57:23). *ThrustSSC at the Coventry Transport Museum* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:ThrustSSC_at_Coventry_Transport_Museum.jpg (CC BY-SA 4.0)
+- Jules1982. (2019-04-08). *Bloodhound LSR front view* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Bloodhound_LSR_front.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

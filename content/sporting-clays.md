@@ -4,7 +4,7 @@ Sporting clays is the most popular clay-target discipline: shooters move through
 
 ![Sporting clays shooter representing Ukraine at a 2025 competition](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sporting_clays_shooter_representing_Ukraine_during_a_competition_in_2025.jpg?width=420)
 
-*Figure: 23IVAN. (2025-09-06 10:48:44). Sporting clays shooter representing Ukraine at a 2025 competition [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Sporting_clays_shooter_representing_Ukraine_during_a_competition_in_2025.jpg*
+*Figure: 23IVAN. (2025-09-06 10:48:44). Sporting clays shooter representing Ukraine at a 2025 competition [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Sporting_clays_shooter_representing_Ukraine_during_a_competition_in_2025.jpg*
 
 In the United States the National Sporting Clays Association (NSCA), the sister organization of the NSSA, governs the sport and runs the World Skeet/ Sporting championships at the National Shooting Complex in San Antonio, Texas (NSSA-NSCA, n.d.). Internationally the ISSF runs the Olympic trap/skeet program, while FITASC organizes world-level "parcours de chasse" (sporting) competitions (FITASC, n.d.). A standard sporting clays round is 100 targets across 15 stations with pairs and report pairs (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ Sporting clays evolved from the old "live pigeon" and driven-bird shoots of the 
 
 ![Sporting clays competition course with launcher and targets](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sporting_clays_competition.jpg?width=560)
 
-*Figure: 23IVAN. (2025-04-02 08:28:44). Sporting clays competition course with launcher and targets [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Sporting_clays_competition.jpg*
+*Figure: 23IVAN. (2025-04-02 08:28:44). Sporting clays competition course with launcher and targets [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Sporting_clays_competition.jpg*
 ## Sources
 
 - FITASC. (n.d.) *FITASC — competitions and champions*. Retrieved November 27, 2026, from https://www.fitasc.com/en/competitions
@@ -27,8 +27,8 @@ Sporting clays evolved from the old "live pigeon" and driven-bird shoots of the 
 
 ### Figure Index
 
-- 23IVAN. (2025-09-06 10:48:44). *Sporting clays shooter representing Ukraine at a 2025 competition* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Sporting_clays_shooter_representing_Ukraine_during_a_competition_in_2025.jpg (CC BY-SA 4.0)
-- 23IVAN. (2025-04-02 08:28:44). *Sporting clays competition course with launcher and targets* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Sporting_clays_competition.jpg (CC BY-SA 4.0)
+- 23IVAN. (2025-09-06 10:48:44). *Sporting clays shooter representing Ukraine at a 2025 competition* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Sporting_clays_shooter_representing_Ukraine_during_a_competition_in_2025.jpg (CC BY-SA 4.0)
+- 23IVAN. (2025-04-02 08:28:44). *Sporting clays competition course with launcher and targets* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Sporting_clays_competition.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

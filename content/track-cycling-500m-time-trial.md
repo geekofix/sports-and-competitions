@@ -1,6 +1,6 @@
 ## Basic Information
 
-The 500 m time trial is the women's track cycling sprint against the clock — a single rider covers 500 m (two laps on a 250 m velodrome) from a standing start in the gate on an aerodynamic bike, timed electronically to the thousandth of a second (UCI, n.d.-b; Wikipedia, n.d.-a). Men race the 1 km time trial instead; the event has been on the Olympic programme for women since Seoul 1988 and at every World Championships (UCI, n.d.-b; Wikipedia, n.d.-b).
+The 500 m time trial is the women's track cycling sprint against the clock — a single rider covers 500 m (two laps on a 250 m velodrome) from a standing start in the gate on an aerodynamic bike, timed electronically to the thousandth of a second (UCI, n (Olympics, n.d.; Union Cycliste Internationale, n.d.-a; Union Cycliste Internationale, n.d.-b; Union Cycliste Internationale, n.d.-c; Union Cycliste Internationale, n.d.-d).d.-b; Wikipedia, n.d.-a). Men race the 1 km time trial instead; the event has been on the Olympic programme for women since Seoul 1988 and at every World Championships (UCI, n.d.-b; Wikipedia, n.d.-b).
 
 At the 2026 UCI Track Cycling World Championships in Shanghai, 14–18 October 2026, Britain's Emma Finucane — pictured during the women's 500 m time trial — took silver in the individual sprint and team sprint and bronze in the keirin, establishing herself among the world's best sprinters, with the world record in the 500 m around 32–33 seconds (Wikipedia, n.d.-b).
 

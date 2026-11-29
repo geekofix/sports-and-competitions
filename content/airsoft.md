@@ -4,9 +4,9 @@ Airsoft is a team tactical sport in which players eliminate each other with sphe
 
 ![Airsoft sniper in skirmish gear at Exeter](https://commons.wikimedia.org/wiki/Special:Redirect/file/Airsoft_Sniper_Skirmish_Exeter.JPG?width=640)
 
-*Figure: Chriscollins405. (2009-06-25). Airsoft sniper in skirmish gear at Exeter [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Airsoft_Sniper_Skirmish_Exeter.JPG*
+*Figure: Chriscollins405. (2009-06-25). Airsoft sniper in skirmish gear at Exeter [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Airsoft_Sniper_Skirmish_Exeter.JPG*
 
-Game formats range from short skirmishes (team deathmatch, capture the flag, bomb/defuse scenarios) to multi-day military simulation (MILSim) events with realistic rules, medics and night play (Wikipedia, n.d.-a). Fields are dedicated airsoft sites or woodland areas with safety zones; full-seal goggles or mesh masks are mandatory, and barrel socks and minimum engagement distances are standard safety rules (Wikipedia, n.d.-a).
+Game formats range from short skirmishes (team deathmatch, capture the flag, bomb/defuse scenarios) to multi-day military simulation (MILSim) events with realistic rules, medics and night play (Wikipedia, n.d.-a). Fields are dedicated airsoft sites or woodland areas with safety zones; full-seal goggles or mesh masks are mandatory, and barrel socks and minimum engagement distances are standard safety rules (Wikipedia, n (Wikipedia, n.d.-b).d.-a).
 
 ## Rules
 
@@ -18,7 +18,7 @@ Airsoft was developed in Japan in the late 1970s — Tokyo Marui released the fi
 
 ![Airsoft squad advancing in woodland](https://commons.wikimedia.org/wiki/Special:Redirect/file/Airsoft_squad.jpg?width=560)
 
-*Figure: Od5563. (2022-04-03). Airsoft squad advancing in woodland [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/Airsoft_squad.jpg*
+*Figure: Od5563. (2022-04-03). Airsoft squad advancing in woodland [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Airsoft_squad.jpg*
 ## Sources
 
 - Wikipedia. (n.d.-a) *Airsoft*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Airsoft
@@ -26,8 +26,8 @@ Airsoft was developed in Japan in the late 1970s — Tokyo Marui released the fi
 
 ### Figure Index
 
-- Chriscollins405. (2009-06-25). *Airsoft sniper in skirmish gear at Exeter* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Airsoft_Sniper_Skirmish_Exeter.JPG (CC BY-SA 3.0)
-- Od5563. (2022-04-03). *Airsoft squad advancing in woodland* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Airsoft_squad.jpg (CC BY 4.0)
+- Chriscollins405. (2009-06-25). *Airsoft sniper in skirmish gear at Exeter* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Airsoft_Sniper_Skirmish_Exeter.JPG (CC BY-SA 3.0)
+- Od5563. (2022-04-03). *Airsoft squad advancing in woodland* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Airsoft_squad.jpg (CC BY 4.0)
 
 ## Important Links
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Bughouse (also bughouse chess) is a four-player team variant played on two boards: partners sit opposite each other; captured pieces are passed to the partner, who may drop them on their own board (crazyhouse-style). It is played in parks (notably in the US) and online, with world championships. Within the chess variants and mind games on this site, its closest relatives are [Crazyhouse](crazyhouse.html), [Antichess](antichess.html), [Chess](chess.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Bughouse (also bughouse chess) is a four-player team variant played on two boards: partners sit opposite each other; captured pieces are passed to the partner, who may drop them on their own board (crazyhouse-style) (Wikipedia, n.d.-b; Wikipedia, n.d.-c). It is played in parks (notably in the US) and online, with world championships. Within the chess variants and mind games on this site, its closest relatives are [Crazyhouse](crazyhouse.html), [Antichess](antichess.html), [Chess](chess.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![Bughouse chess position](https://commons.wikimedia.org/wiki/Special:Redirect/file/BugHouse.jpg?width=560)
 
@@ -18,9 +18,9 @@ Originated in the early 20th century and popularized in the US; famous park play
 
 *Figure: the Newberry Library. (2015-07-25). Bughouse Square debating event, 2015 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Bughouse_Square_2015_59.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Bughouse Square. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bughouse_Square
-- Wikipedia.. (n.d.-b). Bughouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bughouse
-- Wikipedia.. (n.d.-c). Bughouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bughouse
+- Wikipedia. (n.d.-a). Bughouse Square. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bughouse_Square
+- Wikipedia. (n.d.-b). Bughouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bughouse
+- Wikipedia. (n.d.-c). Bughouse. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bughouse
 
 ### Figure Index
 

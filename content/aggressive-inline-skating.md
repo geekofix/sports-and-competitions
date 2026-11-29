@@ -1,8 +1,8 @@
 ## Basic Information
 
-Aggressive inline skating is the discipline of performing technical tricks on inline skates — grinding rails and ledges, jumping stairs and gaps, and combining maneuvers in skate parks and on street courses. It is governed internationally by World Skate as the "roller freestyle" discipline, with park and street disciplines at its World Championships (World Skate, n.d.-a). See also [Roller Freestyle](roller-freestyle.html), [Inline Speed Skating](inline-speed-skating.html) and [Roller Figure Skating](roller-figure-skating.html) on this site.
+Aggressive inline skating is the discipline of performing technical tricks on inline skates — grinding rails and ledges, jumping stairs and gaps, and combining maneuvers in skate parks and on street courses (World Skate, n.d.-c). It is governed internationally by World Skate as the "roller freestyle" discipline, with park and street disciplines at its World Championships (World Skate, n.d.-b). See also [Roller Freestyle](roller-freestyle.html), [Inline Speed Skating](inline-speed-skating.html) and [Roller Figure Skating](roller-figure-skating.html) on this site.
 
-Among the athletes shaping the sport today are the competitors of the 2025 Roller Freestyle World Championships in Sakai, Japan (November 22–27, 2025), which drew 70 athletes from 21 countries across park and street, senior and junior, with Brazil and France dominating the podiums (World Skate, n.d.-b). The 2026 World Skate Games in Asunción, Paraguay, host the next world-level events (World Skate, n.d.-c).
+Among the athletes shaping the sport today are the competitors of the 2025 Roller Freestyle World Championships in Sakai, Japan (November 22–27, 2025), which drew 70 athletes from 21 countries across park and street, senior and junior, with Brazil and France dominating the podiums (World Skate, n.d.-a). The 2026 World Skate Games in Asunción, Paraguay, host the next world-level events (World Skate, n.d.-b).
 
 Women compete on equal terms with men, including a dedicated women's division at the world championships.
 
@@ -10,7 +10,7 @@ Women compete on equal terms with men, including a dedicated women's division at
 
 ## Rules
 
-In park and street contests, skaters perform runs or best-trick rounds on a course of rails, ledges, stairs, ramps and bowls, and are scored on difficulty, execution, variety and use of the course. Protective gear — helmet, and often knee, elbow and wrist pads — is mandatory at most contests. The skates are hard-boot aggressive skates with a soul plate and H-block for grinding, typically set up with four wheels in a flat or anti-rocker configuration for stability on tricks (World Skate, n.d.-a). There are separate men's and women's divisions at championships, judged under the same scoring system, plus junior categories (World Skate, n.d.-b).
+In park and street contests, skaters perform runs or best-trick rounds on a course of rails, ledges, stairs, ramps and bowls, and are scored on difficulty, execution, variety and use of the course. Protective gear — helmet, and often knee, elbow and wrist pads — is mandatory at most contests. The skates are hard-boot aggressive skates with a soul plate and H-block for grinding, typically set up with four wheels in a flat or anti-rocker configuration for stability on tricks (World Skate, n.d.-b). There are separate men's and women's divisions at championships, judged under the same scoring system, plus junior categories (World Skate, n.d.-a).
 
 ![A rollerblader performing a soul grind on a rail at a street competition](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rollerblader_Soul_Grind.jpg?width=560)
 
@@ -22,9 +22,9 @@ Aggressive inline skating began when Rollerblade, Inc. was founded in 1980 by Mi
 ## Sources
 
 - Wikipedia. (n.d.). *Aggressive inline skating*. Retrieved November 21, 2026, from https://en.wikipedia.org/wiki/Aggressive_inline_skating
-- World Skate. (n.d.-a). *Roller freestyle*. Retrieved November 21, 2026, from https://worldskate.org/roller-freestyle
-- World Skate. (n.d.-b). *2025 Roller Freestyle World Championships, Sakai*. Retrieved November 21, 2026, from https://worldskate.org/
-- World Skate. (n.d.-c). *Results*. Retrieved November 21, 2026, from https://worldskate.org/results.html
+- World Skate. (n.d.-a). *2025 Roller Freestyle World Championships, Sakai*. Retrieved November 21, 2026, from https://worldskate.org/
+- World Skate. (n.d.-b). *Results*. Retrieved November 21, 2026, from https://worldskate.org/results.html
+- World Skate. (n.d.-c). *Roller freestyle*. Retrieved November 21, 2026, from https://worldskate.org/roller-freestyle
 
 ### Figure Index
 

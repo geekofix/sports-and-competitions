@@ -1,6 +1,6 @@
 ## Basic Information
 
-Preferans (preference) is a Russian three-player trick-taking bidding game with a 32-card deck (7–A): players bid the number of tricks they will take in a declared trump (or no-trump); the highest bidder plays the 'contract'; scoring is zero-sum among the three. Within the mind, board and card games on this site, its closest relatives are [Durak](durak.html), [Belote](belote.html), [Whist](whist.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Preferans (preference) is a Russian three-player trick-taking bidding game with a 32-card deck (7–A): players bid the number of tricks they will take in a declared trump (or no-trump); the highest bidder plays the 'contract'; scoring is zero-sum among the three (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Durak](durak.html), [Belote](belote.html), [Whist](whist.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![A preferans game record](https://commons.wikimedia.org/wiki/Special:Redirect/file/Preferans_z%C3%A1pis.jpg?width=560)
 
@@ -18,9 +18,9 @@ Preferans was invented in Russia in the 19th century (mid-1800s, St. Petersburg 
 
 *Figure: Saidaziz. (3 Апреля 2). A preferans bullet photo [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Preferans_pulya.png*
 ## Sources
-- Pagat.com.. (n.d.). Preference. Retrieved November 26, 2026, from https://www.pagat.com/preference/
-- Wikipedia.. (n.d.-a). Preferans. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Preferans
-- Wikipedia.. (n.d.-b). Preferans. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Preferans
+- Pagat.com. (n.d.). Preference. Retrieved November 26, 2026, from https://www.pagat.com/preference/
+- Wikipedia. (n.d.-a). Preferans. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Preferans
+- Wikipedia. (n.d.-b). Preferans. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Preferans
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Autocross — called Solo in the United States — is a timed motorsport in which one car at a time drives through a temporary course marked out with traffic cones on a large paved area such as an airfield or parking lot. The driver with the fastest clean run wins; each cone knocked over adds a two-second penalty. In the United States the discipline is governed by the Sports Car Club of America (SCCA), whose Tire Rack SCCA Solo National Championships are the pinnacle of the sport — the 53rd edition was held at Lincoln Airpark in Nebraska from September 7–11, 2026, with more than 1,200 drivers, roughly 8,400 timed runs and about 80 car classes, including dedicated Ladies classes (Sports Car Club of America [SCCA], n.d.-a). In Europe, autocross is also run as FIA-sanctioned racing on unpaved surfaces, with the FIA European Autocross Championship as its top series (FIA, n.d.) (Sports Car Club of America, n.d.-a) (Sports Car Club of America, n.d.-b).
+Autocross — called Solo in the United States — is a timed motorsport in which one car at a time drives through a temporary course marked out with traffic cones on a large paved area such as an airfield or parking lot (Sports Car Club of America, n.d.-b). The driver with the fastest clean run wins; each cone knocked over adds a two-second penalty. In the United States the discipline is governed by the Sports Car Club of America (SCCA), whose Tire Rack SCCA Solo National Championships are the pinnacle of the sport — the 53rd edition was held at Lincoln Airpark in Nebraska from September 7–11, 2026, with more than 1,200 drivers, roughly 8,400 timed runs and about 80 car classes, including dedicated Ladies classes (Sports Car Club of America [SCCA], n.d.-a). In Europe, autocross is also run as FIA-sanctioned racing on unpaved surfaces, with the FIA European Autocross Championship as its top series (FIA, n.d.) (Sports Car Club of America, n.d.-a) (Sports Car Club of America, n.d.-a).
 
 The sport is one of the most accessible forms of four-wheel motorsport: competitors drive their own road cars, classified from near-stock "Stock" classes through "Street" and "Street Touring" up to heavily modified "Modified" classes, and a ProSolo variant adds a drag-race-style start with starting lights. Because the courses are short — typically 40–70 seconds — autocross is often called grassroots motorsport in its purest form (SCCA, n.d.-b).
 
@@ -28,8 +28,8 @@ In Europe, autocross developed in parallel from the 1950s, particularly in Germa
 ## Sources
 
 - FIA. (n.d.). *FIA European Autocross Championship*. Retrieved November 21, 2026, from https://www.fia.com/events/fia-european-autocross-championship
-- Sports Car Club of America. (n.d.-a). *SCCA — Solo National Championships*. Retrieved November 21, 2026, from https://www.scca.com/pages/solo-nationals
-- Sports Car Club of America. (n.d.-b). *SCCA Solo Rules*. Retrieved November 21, 2026, from https://www.scca.com/pages/solo-rule-book
+- Sports Car Club of America. (n.d.-a). *SCCA Solo Rules*. Retrieved November 21, 2026, from https://www.scca.com/pages/solo-rule-book
+- Sports Car Club of America. (n.d.-b). *SCCA — Solo National Championships*. Retrieved November 21, 2026, from https://www.scca.com/pages/solo-nationals
 
 ### Figure Index
 

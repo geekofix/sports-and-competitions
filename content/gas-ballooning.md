@@ -4,13 +4,13 @@ Gas ballooning is ballooning with hydrogen- or coal-gas-filled balloons — ligh
 
 ![Gas balloon at the Jal Mahotsav festival, India](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gas_balloon_Jal_Mahotsav.jpg?width=640)
 
-*Figure: Sumitsurai. (2016-12-22). Gas balloon at the Jal Mahotsav festival, India [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Gas_balloon_Jal_Mahotsav.jpg*
+*Figure: Sumitsurai. (2016-12-22). Gas balloon at the Jal Mahotsav festival, India [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Gas_balloon_Jal_Mahotsav.jpg*
 
 FAI gas balloon classes (BA-1 to BA-10) are defined by envelope volume, from under 250 m³ to over 100,000 m³; records for distance, duration and altitude in each class are ratified by the FAI (FAI, n.d.). Competition racing uses small (about 1,000 m³) racing balloons, as in the Gordon Bennett Cup (Wikipedia, n.d.-a).
 
 ## Rules
 
-Pilots need a balloon pilot licence with a gas rating; flight planning must consider airspace, weather and ballast, and night flying is allowed with the required experience (FAI, n.d.). Men and women compete and hold records equally — the 1784 first manned flight was by Jacques Charles himself, and women have held FAI gas balloon records since the early 20th century (Wikipedia, n.d.-a).
+Pilots need a balloon pilot licence with a gas rating; flight planning must consider airspace, weather and ballast, and night flying is allowed with the required experience (FAI, n.d.). Men and women compete and hold records equally — the 1784 first manned flight was by Jacques Charles himself, and women have held FAI gas balloon records since the early 20th century (Wikipedia, n (Wikipedia, n.d.-b).d.-a).
 
 ## History
 
@@ -18,7 +18,7 @@ The gas balloon was invented by Professor Jacques Charles in Paris in 1783: on 1
 
 ![Gas balloon launch at Jal Mahotsav, Hanuwantiya, Madhya Pradesh](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gas_Balloon_at_Jal_Mahotsav_-_Hanuwantiya,_Madhya_Pradesh.jpg?width=640)
 
-*Figure: Sumitsurai. (2016-12-22). Gas balloon launch at Jal Mahotsav, Hanuwantiya, Madhya Pradesh [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Gas_Balloon_at_Jal_Mahotsav_-_Hanuwantiya,_Madhya_Pradesh.jpg*
+*Figure: Sumitsurai. (2016-12-22). Gas balloon launch at Jal Mahotsav, Hanuwantiya, Madhya Pradesh [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Gas_Balloon_at_Jal_Mahotsav_-_Hanuwantiya,_Madhya_Pradesh.jpg*
 ## Sources
 
 - FAI. (n.d.) *Ballooning — CIA records*. Retrieved November 27, 2026, from https://www.fai.org/page/cia-records
@@ -27,8 +27,8 @@ The gas balloon was invented by Professor Jacques Charles in Paris in 1783: on 1
 
 ### Figure Index
 
-- Sumitsurai. (2016-12-22). *Gas balloon at the Jal Mahotsav festival, India* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Gas_balloon_Jal_Mahotsav.jpg (CC BY-SA 3.0)
-- Sumitsurai. (2016-12-22). *Gas balloon launch at Jal Mahotsav, Hanuwantiya, Madhya Pradesh* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Gas_Balloon_at_Jal_Mahotsav_-_Hanuwantiya,_Madhya_Pradesh.jpg (CC BY-SA 3.0)
+- Sumitsurai. (2016-12-22). *Gas balloon at the Jal Mahotsav festival, India* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Gas_balloon_Jal_Mahotsav.jpg (CC BY-SA 3.0)
+- Sumitsurai. (2016-12-22). *Gas balloon launch at Jal Mahotsav, Hanuwantiya, Madhya Pradesh* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Gas_Balloon_at_Jal_Mahotsav_-_Hanuwantiya,_Madhya_Pradesh.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

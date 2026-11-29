@@ -1,6 +1,6 @@
 ## Basic Information
 
-Lagori — also called seven stones, pithoo, pittu, satoliya or dabba kali — is a traditional Indian throwing game in which a team tries to knock down a stack of seven flat stones with a ball and then rebuild the stack while the opposing team tries to hit them with the ball (Wikipedia, n.d.-b). It is played across South Asia and by diaspora communities in more than 30 countries, governed internationally by the International Lagori Federation, which organized the inaugural Lagori World Cup in 2015 and the second edition in 2017 with teams from India, Bhutan, Hong Kong, Brazil, Turkey, Sri Lanka, Bangladesh and Nepal (Amateur Lagori Federation of India, n.d.-a; Wikipedia, n.d.-a). In India the game was professionalized with the Indian Lagori Premier League, launched in November 2017 by the Amateur Lagori Federation of India (Wikipedia, n.d.-a). Girls and women play lagori widely in Indian schools and clubs, and women's teams compete at the World Cup — the sport is one of the most gender-inclusive traditional games of India (Amateur Lagori Federation of India, n.d.-a).
+Lagori — also called seven stones, pithoo, pittu, satoliya or dabba kali — is a traditional Indian throwing game in which a team tries to knock down a stack of seven flat stones with a ball and then rebuild the stack while the opposing team tries to hit them with the ball (Wikipedia, n (Amateur Lagori Federation of India, n.d.).d.-b). It is played across South Asia and by diaspora communities in more than 30 countries, governed internationally by the International Lagori Federation, which organized the inaugural Lagori World Cup in 2015 and the second edition in 2017 with teams from India, Bhutan, Hong Kong, Brazil, Turkey, Sri Lanka, Bangladesh and Nepal (Amateur Lagori Federation of India, n.d.-a; Wikipedia, n.d.-a). In India the game was professionalized with the Indian Lagori Premier League, launched in November 2017 by the Amateur Lagori Federation of India (Wikipedia, n.d.-b). Girls and women play lagori widely in Indian schools and clubs, and women's teams compete at the World Cup — the sport is one of the most gender-inclusive traditional games of India (Amateur Lagori Federation of India, n.d.-a).
 
 ![Children playing dabba kali (lagori) in Kerala](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dabba_Kali1.jpg?width=480)
 
@@ -14,12 +14,12 @@ A team has 12 players, of whom 6 are on the court in each set; the game is playe
 
 ## History
 
-Lagori is among the oldest known ball games of India — the Bhagavata Purana describes Krishna playing a seven-stone game, and the game is traditionally associated with Maharashtra, where it has been played for centuries at festivals (Wikipedia, n.d.-a). It spread with Indian traders and migrants to Pakistan, Nepal, Sri Lanka and Southeast Asia, and in the 20th century to the Indian diaspora in the Caribbean, Africa and the Gulf (Wikipedia, n.d.-a). Modern organized competition began with the Amateur Lagori Federation of India, which launched the Indian Lagori Premier League in November 2017, and internationally with the first Lagori World Cup in 2015 and the second in 2017 (Wikipedia, n.d.-a).
+Lagori is among the oldest known ball games of India — the Bhagavata Purana describes Krishna playing a seven-stone game, and the game is traditionally associated with Maharashtra, where it has been played for centuries at festivals (Wikipedia, n.d.-b). It spread with Indian traders and migrants to Pakistan, Nepal, Sri Lanka and Southeast Asia, and in the 20th century to the Indian diaspora in the Caribbean, Africa and the Gulf (Wikipedia, n.d.-b). Modern organized competition began with the Amateur Lagori Federation of India, which launched the Indian Lagori Premier League in November 2017, and internationally with the first Lagori World Cup in 2015 and the second in 2017 (Wikipedia, n.d.-b).
 ## Sources
 
 - Amateur Lagori Federation of India. (n.d.). *Rules of lagori — 12-player teams, 7 stones, 3-minute sets, scoring; World Cup*. Retrieved November 22, 2026, from https://www.indialagori.in/
-- Wikipedia. (n.d.-a). *Seven stones — Bhagavata Purana, Maharashtra origin, World Cup 2015/2017, ILPL 2017*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Seven_stones
-- Wikipedia. (n.d.-b). *Seven stones (lagori)*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Seven_stones
+- Wikipedia. (n.d.-a). *Seven stones (lagori)*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Seven_stones
+- Wikipedia. (n.d.-b). *Seven stones — Bhagavata Purana, Maharashtra origin, World Cup 2015/2017, ILPL 2017*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Seven_stones
 
 ### Figure Index
 

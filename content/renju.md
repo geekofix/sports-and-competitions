@@ -1,6 +1,6 @@
 ## Basic Information
 
-Renju is the strictly regulated form of gomoku: black's double-threes, double-fours and overlines are forbidden, which balances the first-move advantage; the Renju International Federation runs world championships since 1989 and a professional league. Within the mind, board and card games on this site, its closest relatives are [Gomoku](gomoku.html), [Omok](omok.html), [Go](go.html); the related pages are listed under Important Links (Renju International Federation, n.d.).
+Renju is the strictly regulated form of gomoku: black's double-threes, double-fours and overlines are forbidden, which balances the first-move advantage; the Renju International Federation runs world championships since 1989 and a professional league (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Gomoku](gomoku.html), [Omok](omok.html), [Go](go.html); the related pages are listed under Important Links (Renju International Federation, n.d.).
 
 ![Renju board position](https://commons.wikimedia.org/wiki/Special:Redirect/file/Renju.jpg?width=560)
 
@@ -18,9 +18,9 @@ Renju rules were codified in Japan in the 20th century to make gomoku fair; the 
 
 *Figure: Fabi Fuu 76. (2025-02-02). Renju professional opening diagram [Diagram]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Gomoku_Pro_Opening_(RenjuNote).png*
 ## Sources
-- Renju International Federation.. (n.d.). Renju rules. Retrieved November 26, 2026, from https://www.renju.net
-- Wikipedia.. (n.d.-a). Renju. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Renju
-- Wikipedia.. (n.d.-b). Renju. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Renju
+- Renju International Federation. (n.d.). Renju rules. Retrieved November 26, 2026, from https://www.renju.net
+- Wikipedia. (n.d.-a). Renju. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Renju
+- Wikipedia. (n.d.-b). Renju. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Renju
 
 ### Figure Index
 

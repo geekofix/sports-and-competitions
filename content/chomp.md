@@ -1,6 +1,6 @@
 ## Basic Information
 
-Chomp is the mathematical 'poisoned chocolate' game: players take turns choosing a square of a rectangular chocolate bar and 'eating' it plus everything below and to the right; the player forced to eat the poisoned top-left square loses. Within the mind, board and card games on this site, its closest relatives are [Nim](nim.html), [Wythoff's Game](wythoff-s-game.html), [Sprouts](sprouts.html); the related pages are listed under Important Links (Gale, D, 1974).
+Chomp is the mathematical 'poisoned chocolate' game: players take turns choosing a square of a rectangular chocolate bar and 'eating' it plus everything below and to the right; the player forced to eat the poisoned top-left square loses (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Nim](nim.html), [Wythoff's Game](wythoff-s-game.html), [Sprouts](sprouts.html); the related pages are listed under Important Links (Gale, D, 1974).
 
 ![A chomp position diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chomp_game.png?width=560)
 
@@ -18,9 +18,9 @@ Invented by David Gale in the 1970s ; the chomp position diagram shows a move; t
 
 *Figure: Evan-Amos. (2011-06-04). An Australian Chomp candy bar [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Chomp-Aust-Split.jpg*
 ## Sources
-- Gale, D.. (1974). Chomp (inventor). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/David_Gale
-- Wikipedia.. (n.d.-a). Chomp. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chomp
-- Wikipedia.. (n.d.-b). Chomp. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chomp
+- Gale, D. (1974). Chomp (inventor). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/David_Gale
+- Wikipedia. (n.d.-a). Chomp. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chomp
+- Wikipedia. (n.d.-b). Chomp. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chomp
 
 ### Figure Index
 

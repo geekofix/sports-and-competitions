@@ -1,6 +1,6 @@
 ## Basic Information
 
-Segala is the Basque scything contest: competitors mow a marked strip of meadow with a scythe (sega); the fastest clean, even cut wins. It is a harvest herri kirolak that celebrates the scythe, the traditional mowing tool of the Basque mountains before the motor scythe. Within the Basque rural sports on this site, its closest relatives are [Lasto Altxatzea](lasto-altxatzea.html), [Zaku Lasterka](zaku-lasterka.html), [Trontza](trontza.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
+Segala is the Basque scything contest: competitors mow a marked strip of meadow with a scythe (sega); the fastest clean, even cut wins (Wikipedia, n.d.-b). It is a harvest herri kirolak that celebrates the scythe, the traditional mowing tool of the Basque mountains before the motor scythe. Within the Basque rural sports on this site, its closest relatives are [Lasto Altxatzea](lasto-altxatzea.html), [Zaku Lasterka](zaku-lasterka.html), [Trontza](trontza.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
 
 ![Group scything at Southwell, Nottinghamshire](https://commons.wikimedia.org/wiki/Special:Redirect/file/Scything_in_Southwell.jpg?width=560)
 
@@ -18,9 +18,9 @@ Scything was the core summer labour in the Basque highlands until the 1960s; com
 
 *Figure: U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist/USDA/Lance Cheung. (2016-05-20). A scything technique demonstration [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:20160520-RD-LSC-0803_(26795735334).jpg*
 ## Sources
-- Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
-- Wikipedia.. (n.d.-a). Mowing / scything competitions. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
-- Wikipedia.. (n.d.-b). Scythe. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Scythe
+- Euskal Herri Kirolak Elkartea. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
+- Wikipedia. (n.d.-a). Mowing / scything competitions. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Wikipedia. (n.d.-b). Scythe. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Scythe
 
 ### Figure Index
 

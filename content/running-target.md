@@ -4,7 +4,7 @@ Running target — renamed "moving target" in the ISSF rulebook from 2025 — is
 
 ![ISSF running target (moving target) being engaged at an indoor range](https://commons.wikimedia.org/wiki/Special:Redirect/file/Running_target_shooting.jpg?width=560)
 
-*Figure: pxfuel. (Unknown date). ISSF running target (moving target) being engaged at an indoor range [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/Running_target_shooting.jpg*
+*Figure: pxfuel. (Unknown date). ISSF running target (moving target) being engaged at an indoor range [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Running_target_shooting.jpg*
 
 In the 10 m event a single-shot .177 air rifle is used and the target is visible for 5 seconds (slow) or 2.5 seconds (fast) per run, with 20 shots in qualification and a final for the top shooters (Wikipedia, n.d.-a). The 50 m event uses .22 LR and is visible for 5 or 2.5 seconds over the 2 m aisle at 50 m (Wikipedia, n.d.-a). Scoring uses the target’s rings, with the centre worth 10.9 in decimals; mixed team events were added to the ISSF program in the 2010s (Wikipedia, n.d.-a).
 
@@ -18,7 +18,7 @@ Running target shooting developed from the "running deer" and "running boar" sin
 
 ![Historical Großschießsportanlage (large shooting facility), Suhl — running target venue](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bundesarchiv_Bild_183-T0711-0024,_Suhl,_Gro%C3%9Fschie%C3%9Fsportanlage.jpg?width=480)
 
-*Figure: Dieter Demme. (11 July 1978date QS:P571,+1978-07-11T00:00:00Z/11). Historical Großschießsportanlage (large shooting facility), Suhl — running target venue [Photograph]. Wikimedia Commons. CC BY-SA 3.0 de. https://commons.wikimedia.org/wiki/Bundesarchiv_Bild_183-T0711-0024,_Suhl,_Gro%C3%9Fschie%C3%9Fsportanlage.jpg*
+*Figure: Dieter Demme. (11 July 1978date QS:P571,+1978-07-11T00:00:00Z/11). Historical Großschießsportanlage (large shooting facility), Suhl — running target venue [Photograph]. Wikimedia Commons. CC BY-SA 3.0 de. https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-T0711-0024,_Suhl,_Gro%C3%9Fschie%C3%9Fsportanlage.jpg*
 ## Sources
 
 - ISSF. (n.d.) *Records and results*. Retrieved November 27, 2026, from https://www.issf-sports.org/competitions/records
@@ -28,8 +28,8 @@ Running target shooting developed from the "running deer" and "running boar" sin
 
 ### Figure Index
 
-- pxfuel. (Unknown date). *ISSF running target (moving target) being engaged at an indoor range* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Running_target_shooting.jpg (CC0)
-- Dieter Demme. (11 July 1978date QS:P571,+1978-07-11T00:00:00Z/11). *Historical Großschießsportanlage (large shooting facility), Suhl — running target venue* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Bundesarchiv_Bild_183-T0711-0024,_Suhl,_Gro%C3%9Fschie%C3%9Fsportanlage.jpg (CC BY-SA 3.0 de)
+- pxfuel. (Unknown date). *ISSF running target (moving target) being engaged at an indoor range* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Running_target_shooting.jpg (CC0)
+- Dieter Demme. (11 July 1978date QS:P571,+1978-07-11T00:00:00Z/11). *Historical Großschießsportanlage (large shooting facility), Suhl — running target venue* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-T0711-0024,_Suhl,_Gro%C3%9Fschie%C3%9Fsportanlage.jpg (CC BY-SA 3.0 de)
 
 ## Important Links
 

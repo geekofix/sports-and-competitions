@@ -4,7 +4,7 @@ F-Class is a long-range rifle discipline shot prone with a bipod or front rest a
 
 ![Full bore rifle range at Malabar Headland, Sydney](https://commons.wikimedia.org/wiki/Special:Redirect/file/Malabar_Headland_-_Full_Bore_Rifle_Range_2.jpg?width=640)
 
-*Figure: Paul Clarence. (2013-03-05 17:13:39). Full bore rifle range at Malabar Headland, Sydney [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Malabar_Headland_-_Full_Bore_Rifle_Range_2.jpg*
+*Figure: Paul Clarence. (2013-03-05 17:13:39). Full bore rifle range at Malabar Headland, Sydney [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Malabar_Headland_-_Full_Bore_Rifle_Range_2.jpg*
 
 ICFRA manages the F-Class World Championships and standardizes the rules worldwide; the discipline splits into F-Open (any calibre up to 8 mm, any bullet weight) and F-TR (Target Rifle) in which the rifle is limited to .308 Winchester or .223 Remington with iron sights and a 155-grain or 90-grain match bullet (Wikipedia, n.d.-a). Matches are fired in strings of 15–20 shots per target at 600, 800/900 and 1,000 yards, with the centre count counting (Wikipedia, n.d.-a).
 
@@ -18,7 +18,7 @@ The Palma match — a team event at 800/900/1,000 yards named after the Palma Tr
 
 ![U.S. Marines in bilateral long-range rifle training](https://commons.wikimedia.org/wiki/Special:Redirect/file/Finish_Sailors,_U_S_Marines_execute_bilateral_long-range_rifle_training_%289378896%29.jpg?width=640)
 
-*Figure: U.S. Marine Corps photo by Cpl. Apollo Wilson. (Taken on 3 November 2025). U.S. Marines in bilateral long-range rifle training [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Finish_Sailors,_U_S_Marines_execute_bilateral_long-range_rifle_training_%289378896%29.jpg*
+*Figure: U.S. Marine Corps photo by Cpl. Apollo Wilson. (Taken on 3 November 2025). U.S. Marines in bilateral long-range rifle training [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Finish_Sailors,_U_S_Marines_execute_bilateral_long-range_rifle_training_%289378896%29.jpg*
 ## Sources
 
 - ICFRA. (n.d.) *International Confederation of Fullbore Rifle Associations*. Retrieved November 27, 2026, from https://icfra.com/
@@ -27,8 +27,8 @@ The Palma match — a team event at 800/900/1,000 yards named after the Palma Tr
 
 ### Figure Index
 
-- Paul Clarence. (2013-03-05 17:13:39). *Full bore rifle range at Malabar Headland, Sydney* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Malabar_Headland_-_Full_Bore_Rifle_Range_2.jpg (CC BY-SA 3.0)
-- U.S. Marine Corps photo by Cpl. Apollo Wilson. (Taken on 3 November 2025). *U.S. Marines in bilateral long-range rifle training* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Finish_Sailors,_U_S_Marines_execute_bilateral_long-range_rifle_training_%289378896%29.jpg (Public domain)
+- Paul Clarence. (2013-03-05 17:13:39). *Full bore rifle range at Malabar Headland, Sydney* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Malabar_Headland_-_Full_Bore_Rifle_Range_2.jpg (CC BY-SA 3.0)
+- U.S. Marine Corps photo by Cpl. Apollo Wilson. (Taken on 3 November 2025). *U.S. Marines in bilateral long-range rifle training* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Finish_Sailors,_U_S_Marines_execute_bilateral_long-range_rifle_training_%289378896%29.jpg (Public domain)
 
 ## Important Links
 

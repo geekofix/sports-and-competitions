@@ -4,9 +4,9 @@ Wok racing is a German novelty winter sport in which modified woks are ridden do
 
 ![SEAT-Hackl four-person wok team at the finish line, Wok-WM 2006](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wok_WM_2006_SEAT-Hackl-4er-Wok-Team_im_Zieleinlauf.jpg?width=560)
 
-*Figure: Andreas Cappell from Erlangen, Germany. (2006-03-11 22:50). SEAT-Hackl four-person wok team at the finish line, Wok-WM 2006 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Wok_WM_2006_SEAT-Hackl-4er-Wok-Team_im_Zieleinlauf.jpg*
+*Figure: Andreas Cappell from Erlangen, Germany. (2006-03-11 22:50). SEAT-Hackl four-person wok team at the finish line, Wok-WM 2006 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Wok_WM_2006_SEAT-Hackl-4er-Wok-Team_im_Zieleinlauf.jpg*
 
-The public event is the annual "Wok-WM" (World Wok Racing Championship), broadcast since 2003 by ProSieben as a special of Stefan Raab’s TV total — first held at Winterberg on 6 November 2003, with venues including Innsbruck (bobsleigh track, 1,270 m), Altenberg, Oberhof and Königssee (Wikipedia, n.d.). Champions of the one-person wok include Georg Hackl (three-time Olympic luge champion; record 8 titles), Joey Kelly (2022, 2023) and Stefan Raab (2003) (Wikipedia, n.d.).
+The public event is the annual "Wok-WM" (World Wok Racing Championship), broadcast since 2003 by ProSieben as a special of Stefan Raab’s TV total — first held at Winterberg on 6 November 2003, with venues including Innsbruck (bobsleigh track, 1,270 m), Altenberg, Oberhof and Königssee (Wikipedia, n (de.wikipedia, n.d.).d.). Champions of the one-person wok include Georg Hackl (three-time Olympic luge champion; record 8 titles), Joey Kelly (2022, 2023) and Stefan Raab (2003) (Wikipedia, n.d.).
 
 ## Rules
 
@@ -18,7 +18,7 @@ Wok racing was invented by German TV host Stefan Raab after a bet on the show We
 
 ![Stefan Raab at the Wok-WM 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/Stefan_Raab_WokWM2008_001.jpg?width=640)
 
-*Figure: BJ, Ruth Moschner Fanclub. (2008-03-08). Stefan Raab at the Wok-WM 2008 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Stefan_Raab_WokWM2008_001.jpg*
+*Figure: BJ, Ruth Moschner Fanclub. (2008-03-08). Stefan Raab at the Wok-WM 2008 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Stefan_Raab_WokWM2008_001.jpg*
 ## Sources
 
 - de.wikipedia. (n.d.) *Wok-WM*. Retrieved November 27, 2026, from https://de.wikipedia.org/wiki/Wok-WM
@@ -26,8 +26,8 @@ Wok racing was invented by German TV host Stefan Raab after a bet on the show We
 
 ### Figure Index
 
-- Andreas Cappell from Erlangen, Germany. (2006-03-11 22:50). *SEAT-Hackl four-person wok team at the finish line, Wok-WM 2006* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Wok_WM_2006_SEAT-Hackl-4er-Wok-Team_im_Zieleinlauf.jpg (CC BY 2.0)
-- BJ, Ruth Moschner Fanclub. (2008-03-08). *Stefan Raab at the Wok-WM 2008* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Stefan_Raab_WokWM2008_001.jpg (CC BY 3.0)
+- Andreas Cappell from Erlangen, Germany. (2006-03-11 22:50). *SEAT-Hackl four-person wok team at the finish line, Wok-WM 2006* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Wok_WM_2006_SEAT-Hackl-4er-Wok-Team_im_Zieleinlauf.jpg (CC BY 2.0)
+- BJ, Ruth Moschner Fanclub. (2008-03-08). *Stefan Raab at the Wok-WM 2008* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Stefan_Raab_WokWM2008_001.jpg (CC BY 3.0)
 
 ## Important Links
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Battleship (the paper-and-pencil guessing game, 'Battleships') is played by two players on hidden grids: each secretly places ships (lengths 5,4,3,3,2 in the classic set) and calls shots ('B4'); hits/misses are marked; the first to sink all enemy ships wins. The board game was commercialized in 1931. Within the mind, board and card games on this site, its closest relatives are [Mastermind](mastermind.html), [Tic Tac Toe](tic-tac-toe.html), [Stratego](stratego.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Battleship (the paper-and-pencil guessing game, 'Battleships') is played by two players on hidden grids: each secretly places ships (lengths 5,4,3,3,2 in the classic set) and calls shots ('B4'); hits/misses are marked; the first to sink all enemy ships wins (Wikipedia, n.d.-b). The board game was commercialized in 1931. Within the mind, board and card games on this site, its closest relatives are [Mastermind](mastermind.html), [Tic Tac Toe](tic-tac-toe.html), [Stratego](stratego.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![An early-20th-century Battleship board](https://commons.wikimedia.org/wiki/Special:Redirect/file/Battleship_%28game%29_early_20th_c._by_shakko.JPG?width=560)
 
@@ -18,8 +18,8 @@ Paper battleship predates the 1931 Milton Bradley board game (a similar paper ga
 
 *Figure: Official U.S. Navy Page from United States of America Sgt. Abbey Perria/1st Marine Logistics Group. (2016-10-06). Playing Battleship at a children's hospital, 2016 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:U.S._Navy_Capt._plays_the_board_game_Battleship_with_a_patient_at_Children%E2%80%99s_Hospital._(30116294906).jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Battleship (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Battleship_(game)
-- Wikipedia.. (n.d.-b). Battleship (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Battleship_(game)
+- Wikipedia. (n.d.-a). Battleship (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Battleship_(game)
+- Wikipedia. (n.d.-b). Battleship (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Battleship_(game)
 
 ### Figure Index
 

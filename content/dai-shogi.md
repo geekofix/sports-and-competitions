@@ -1,6 +1,6 @@
 ## Basic Information
 
-Dai shogi (great shogi) is the 15x15 shogi variant of the Muromachi period with 96 piece types — the largest historical shogi, played from the 14th century until it was replaced by modern 9x9 shogi in the 16th century. Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Chu Shogi](chu-shogi.html), [Tenjiku Shogi](tenjiku-shogi.html); the related pages are listed under Important Links (Kobayashi Kiyochika, 1904).
+Dai shogi (great shogi) is the 15x15 shogi variant of the Muromachi period with 96 piece types — the largest historical shogi, played from the 14th century until it was replaced by modern 9x9 shogi in the 16th century (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Chu Shogi](chu-shogi.html), [Tenjiku Shogi](tenjiku-shogi.html); the related pages are listed under Important Links (Kobayashi Kiyochika, 1904).
 
 ![Dai dai shogi initial setup diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/DaiDaiShogi.png?width=560)
 
@@ -19,8 +19,8 @@ Dai shogi was the prestige variant of the Muromachi and early Edo periods; the 1
 *Figure: Kobayashi Kiyochika. (1904). 1904 woodblock print of a dai shogi game [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:A_Russian_civilian_gets_upset_during_a_game_of_dai_shogi,_while_his_Japanese_opponent_appears_confident_of_victory_LCCN2009630498.jpg*
 ## Sources
 - Kobayashi Kiyochika. (1904). Dai shogi woodblock print. Public domain via Library of Congress.
-- Wikipedia.. (n.d.-a). Dai shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dai_sh%C5%8Dgi
-- Wikipedia.. (n.d.-b). Dai_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dai_sh%C5%8Dgi
+- Wikipedia. (n.d.-a). Dai shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dai_sh%C5%8Dgi
+- Wikipedia. (n.d.-b). Dai_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dai_sh%C5%8Dgi
 
 ### Figure Index
 

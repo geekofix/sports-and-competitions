@@ -4,7 +4,7 @@ Grass track racing is motorcycle speedway on a grass (or sand/clay) oval instead
 
 ![Grasbahnrennen (grass track race) at Bielefeld](https://commons.wikimedia.org/wiki/Special:Redirect/file/Grasbahnrennen_-_Bielefeld.jpg?width=480)
 
-*Figure: Michael Kipshagen alias MacYukon. (3 October 2007 (original upload date) (Original text: 3. Juni 2007)). Grasbahnrennen (grass track race) at Bielefeld [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Grasbahnrennen_-_Bielefeld.jpg*
+*Figure: Michael Kipshagen alias MacYukon. (3 October 2007 (original upload date) (Original text: 3. Juni 2007)). Grasbahnrennen (grass track race) at Bielefeld [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Grasbahnrennen_-_Bielefeld.jpg*
 
 Grass-track ovals are typically 400–800 m; bikes are 500 cc single-cylinder speedway machines with no brakes, run on methanol (Wikipedia, n.d.). Races are heats plus a final over 4–6 laps with a tape or electronic start (Wikipedia, n.d.). The German Grasbahnrennen (photo: Bielefeld, Klein-Krotzenburg) and the British Masters Grass Track Championship at tracks like Skegness are the classic events (Wikipedia, n.d.).
 
@@ -18,15 +18,15 @@ Grass track speedway began in Britain in the 1920s when riders raced on farm fie
 
 ![Speedway motorcycle racing on a grass track, 2003](https://commons.wikimedia.org/wiki/Special:Redirect/file/Trevor_Banks_2003_grasstrack_speedway.jpg?width=640)
 
-*Figure: Pyeongchang. (2003-05-05 21:30:24). Speedway motorcycle racing on a grass track, 2003 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Trevor_Banks_2003_grasstrack_speedway.jpg*
+*Figure: Pyeongchang. (2003-05-05 21:30:24). Speedway motorcycle racing on a grass track, 2003 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Trevor_Banks_2003_grasstrack_speedway.jpg*
 ## Sources
 
 - Wikipedia. (n.d.) *Speedway racing / grass track*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Motorcycle_speedway
 
 ### Figure Index
 
-- Michael Kipshagen alias MacYukon. (3 October 2007 (original upload date) (Original text: 3. Juni 2007)). *Grasbahnrennen (grass track race) at Bielefeld* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Grasbahnrennen_-_Bielefeld.jpg (CC BY-SA 3.0)
-- Pyeongchang. (2003-05-05 21:30:24). *Speedway motorcycle racing on a grass track, 2003* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Trevor_Banks_2003_grasstrack_speedway.jpg (CC BY-SA 4.0)
+- Michael Kipshagen alias MacYukon. (3 October 2007 (original upload date) (Original text: 3. Juni 2007)). *Grasbahnrennen (grass track race) at Bielefeld* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Grasbahnrennen_-_Bielefeld.jpg (CC BY-SA 3.0)
+- Pyeongchang. (2003-05-05 21:30:24). *Speedway motorcycle racing on a grass track, 2003* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Trevor_Banks_2003_grasstrack_speedway.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

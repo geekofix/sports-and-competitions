@@ -1,6 +1,6 @@
 ## Basic Information
 
-Twister is the physical party game invented by Charles Foley and Harold Funtime in 1966 and sold by Milton Bradley: a spinner calls 'left hand red' etc. on a mat of colored dots; players place limbs without falling. Within the mind, board and card games on this site, its closest relatives are [Jenga](jenga.html), [Connect Four](connect-four.html), [Taboo](taboo.html); the related pages are listed under Important Links (Hasbro/Milton Bradley, n.d.).
+Twister is the physical party game invented by Charles Foley and Harold Funtime in 1966 and sold by Milton Bradley: a spinner calls 'left hand red' etc (Wikipedia, n.d.-b). on a mat of colored dots; players place limbs without falling. Within the mind, board and card games on this site, its closest relatives are [Jenga](jenga.html), [Connect Four](connect-four.html), [Taboo](taboo.html); the related pages are listed under Important Links (Hasbro/Milton Bradley, n.d.).
 
 ![A family game of Twister, 1972](https://commons.wikimedia.org/wiki/Special:Redirect/file/Twister_game_ph.jpg?width=560)
 
@@ -18,9 +18,9 @@ Invented by Charles Foley in 1966 (with Harold Funtime); Milton Bradley publishe
 
 *Figure: Marica Massaro. (2021-08-07). A Twister game in Avezzano, Italy, 2021 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Twister_Avezzano.jpg*
 ## Sources
-- Hasbro/Milton Bradley.. (n.d.). Twister rules. Retrieved November 26, 2026, from https://www.hasbro.com
-- Wikipedia.. (n.d.-a). Twister (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Twister_(game)
-- Wikipedia.. (n.d.-b). Twister (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Twister_(game)
+- Hasbro/Milton Bradley. (n.d.). Twister rules. Retrieved November 26, 2026, from https://www.hasbro.com
+- Wikipedia. (n.d.-a). Twister (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Twister_(game)
+- Wikipedia. (n.d.-b). Twister (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Twister_(game)
 
 ### Figure Index
 

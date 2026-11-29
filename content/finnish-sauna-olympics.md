@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Finnish Sauna Olympics (Maailman saunakisat, World Sauna Championships) were held annually in Heinola, Finland, from 1999 to 2010, crowning the world's best sauna-enduring competitors in a 110 °C sauna. The competition ended after the death of a Russian finalist in 2010; the Finnish Sauna Society had long opposed the extreme format (Divapor, n.d.).
+The Finnish Sauna Olympics (Maailman saunakisat, World Sauna Championships) were held annually in Heinola, Finland, from 1999 to 2010, crowning the world's best sauna-enduring competitors in a 110 °C sauna (Sauna World Championships / saunamm.fi, n.d.; SaunaGeek, n.d.). The competition ended after the death of a Russian finalist in 2010; the Finnish Sauna Society had long opposed the extreme format (Divapor, n.d.).
 
 Women and men have competed in the World Sauna Championships in separate and mixed categories.
 

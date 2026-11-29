@@ -4,7 +4,7 @@ Airship racing was the competitive racing of dirigibles (rigid and non-rigid air
 
 ![Postcard of the 1909 Allentown Fair airship race](https://commons.wikimedia.org/wiki/Special:Redirect/file/1909_-_Allentown_Fiar_-_Airship_Race_-_Postcard_-_Allentown_PA.jpg?width=640)
 
-*Figure: Self Scanned. (1909). Postcard of the 1909 Allentown Fair airship race [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/1909_-_Allentown_Fiar_-_Airship_Race_-_Postcard_-_Allentown_PA.jpg*
+*Figure: Self Scanned. (1909). Postcard of the 1909 Allentown Fair airship race [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:1909_-_Allentown_Fiar_-_Airship_Race_-_Postcard_-_Allentown_PA.jpg*
 
 Races were time trials or mass-start events around pylons or between cities; the Gordon Bennett air races (1906–1913) and the Allentown Fair airship races of 1909 are the best documented, with postcards and photographs showing the great ships competing (Wikipedia, n.d.-a). Airship classes were defined by FAI categories (C for rigid airships), and records were ratified internationally (FAI, n.d.).
 
@@ -14,11 +14,11 @@ Competing required an FAI airship pilot licence, a certified airship, and ground
 
 ## History
 
-Airship racing peaked between 1906 and 1914: the Gordon Bennett Aviation Trophy (for airplanes, from 1909) ran parallel to airship contests, and events such as the 1909 Allentown Fair races and the 1910 races over Paris drew huge crowds (Wikipedia, n.d.-a). The 1910s brought disaster — storms, lightning and the losses of the 1920s (including the R101 in 1930) ended airship racing as a sport, and the FAI’s airship records now stand as memorials of the era (Wikipedia, n.d.-a).
+Airship racing peaked between 1906 and 1914: the Gordon Bennett Aviation Trophy (for airplanes, from 1909) ran parallel to airship contests, and events such as the 1909 Allentown Fair races and the 1910 races over Paris drew huge crowds (Wikipedia, n (Wikipedia, n.d.-b).d.-a). The 1910s brought disaster — storms, lightning and the losses of the 1920s (including the R101 in 1930) ended airship racing as a sport, and the FAI’s airship records now stand as memorials of the era (Wikipedia, n.d.-a).
 
 ![Historical print "The Airship Race"](https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Airship_Race_-_DPLA_-_eacdf8b4b9cfd6d252b38e5e5094616d.jpg?width=640)
 
-*Figure: Bartholomew, Charles Lewis 'Bart', 1869-1949. (2024-11-29 21:02:38). Historical print "The Airship Race" [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/The_Airship_Race_-_DPLA_-_eacdf8b4b9cfd6d252b38e5e5094616d.jpg*
+*Figure: Bartholomew, Charles Lewis 'Bart', 1869-1949. (2024-11-29 21:02:38). Historical print "The Airship Race" [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:The_Airship_Race_-_DPLA_-_eacdf8b4b9cfd6d252b38e5e5094616d.jpg*
 ## Sources
 
 - FAI. (n.d.) *Airship records*. Retrieved November 27, 2026, from https://www.fai.org/records
@@ -27,8 +27,8 @@ Airship racing peaked between 1906 and 1914: the Gordon Bennett Aviation Trophy 
 
 ### Figure Index
 
-- Self Scanned. (1909). *Postcard of the 1909 Allentown Fair airship race* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/1909_-_Allentown_Fiar_-_Airship_Race_-_Postcard_-_Allentown_PA.jpg (Public domain)
-- Bartholomew, Charles Lewis 'Bart', 1869-1949. (2024-11-29 21:02:38). *Historical print "The Airship Race"* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/The_Airship_Race_-_DPLA_-_eacdf8b4b9cfd6d252b38e5e5094616d.jpg (Public domain)
+- Self Scanned. (1909). *Postcard of the 1909 Allentown Fair airship race* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:1909_-_Allentown_Fiar_-_Airship_Race_-_Postcard_-_Allentown_PA.jpg (Public domain)
+- Bartholomew, Charles Lewis 'Bart', 1869-1949. (2024-11-29 21:02:38). *Historical print "The Airship Race"* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:The_Airship_Race_-_DPLA_-_eacdf8b4b9cfd6d252b38e5e5094616d.jpg (Public domain)
 
 ## Important Links
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-3D archery is a form of field archery shot at life-size foam animal targets set along an outdoor course, usually over unmarked distances that the archer must estimate by eye. In the United States the main bodies are the National Field Archery Association (NFAA) and the International Bowhunting Organization (IBO); the Archery Shooters Association (ASA) runs a major 3D tour, and internationally World Archery sanctions 3D world championship events (World Archery, n.d.-a). Closely related disciplines on this site are [Archery](archery.html) and [Field Archery](field-archery.html).
+3D archery is a form of field archery shot at life-size foam animal targets set along an outdoor course, usually over unmarked distances that the archer must estimate by eye (USA Archery, n.d.; Wikipedia, n.d.). In the United States the main bodies are the National Field Archery Association (NFAA) and the International Bowhunting Organization (IBO); the Archery Shooters Association (ASA) runs a major 3D tour, and internationally World Archery sanctions 3D world championship events (World Archery, n.d.-b). Closely related disciplines on this site are [Archery](archery.html) and [Field Archery](field-archery.html).
 
 Among the athletes shaping the sport today are France's Virginie Chevrier, the 2026 world 3D champion in the women's barebow class, and Slovenia's Tim Jevsnik, the 2026 men's compound world 3D champion, alongside France's David Jackson, who won a third men's barebow world 3D title in 2026 (World Archery, n.d.-b). These titles were decided at the 2026 World Archery 3D Championships in Yankton, South Dakota (September 28 to October 3, 2026), which drew 246 archers from 24 countries (World Archery, n.d.-b).
 
@@ -24,8 +24,8 @@ Archers shoot one arrow per target — two arrows per target at World Archery 3D
 - National Field Archery Association. (n.d.). *NFAA constitution — official rounds (3-D rules and regulations)*. Retrieved November 21, 2026, from https://nfaausa.com/about/constitution/official-nfaa-rounds
 - USA Archery. (n.d.). *USA Archery — national governing body*. Retrieved November 21, 2026, from https://www.usashooting.org/
 - Wikipedia. (n.d.). *3D archery*. Retrieved November 21, 2026, from https://en.wikipedia.org/wiki/3D_archery
-- World Archery. (n.d.-a). *Field and 3D archery*. Retrieved November 21, 2026, from https://worldarchery.sport/
-- World Archery. (n.d.-b). *2026 World Archery 3D Championships, Yankton*. Retrieved November 21, 2026, from https://worldarchery.sport/competition/29775
+- World Archery. (n.d.-a). *2026 World Archery 3D Championships, Yankton*. Retrieved November 21, 2026, from https://worldarchery.sport/competition/29775
+- World Archery. (n.d.-b). *Field and 3D archery*. Retrieved November 21, 2026, from https://worldarchery.sport/
 
 ### Figure Index
 

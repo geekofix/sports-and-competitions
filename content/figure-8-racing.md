@@ -4,7 +4,7 @@ Figure-8 racing is stock-car racing on a track shaped like a figure eight, so th
 
 ![Figure 8 action on the track (historical)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Figure_8_Action.jpg?width=420)
 
-*Figure: Rigdon at English Wikipedia. (17 August 2006 (original upload date)). Figure 8 action on the track (historical) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Figure_8_Action.jpg*
+*Figure: Rigdon at English Wikipedia. (17 August 2006 (original upload date)). Figure 8 action on the track (historical) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Figure_8_Action.jpg*
 
 Tracks are typically short ovals (about 1/5 to 1/2 mile) with the crossover paved; races run heats plus a main event, and the figure-8 format awards points for both loops of the figure (Wikipedia, n.d.). Safety rules require roll cages, racing seats, harnesses and helmets; the crossover is marshalled to avoid head-on contact where possible (Wikipedia, n.d.).
 
@@ -18,15 +18,15 @@ Figure-8 racing began in the United States in the 1930s–40s at county fairs an
 
 ![Figure-8 trailer racing at the Eastern Michigan State Fair](https://commons.wikimedia.org/wiki/Special:Redirect/file/Figure_8_Trailer_Racing_at_the_Eastern_Michigan_State_Fair.jpg?width=640)
 
-*Figure: Squidington. (2026-07-30). Figure-8 trailer racing at the Eastern Michigan State Fair [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/Figure_8_Trailer_Racing_at_the_Eastern_Michigan_State_Fair.jpg*
+*Figure: Squidington. (2026-07-30). Figure-8 trailer racing at the Eastern Michigan State Fair [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Figure_8_Trailer_Racing_at_the_Eastern_Michigan_State_Fair.jpg*
 ## Sources
 
 - Wikipedia. (n.d.) *Figure-8 racing*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Figure-8_racing
 
 ### Figure Index
 
-- Rigdon at English Wikipedia. (17 August 2006 (original upload date)). *Figure 8 action on the track (historical)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Figure_8_Action.jpg (Public domain)
-- Squidington. (2026-07-30). *Figure-8 trailer racing at the Eastern Michigan State Fair* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Figure_8_Trailer_Racing_at_the_Eastern_Michigan_State_Fair.jpg (CC BY 4.0)
+- Rigdon at English Wikipedia. (17 August 2006 (original upload date)). *Figure 8 action on the track (historical)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Figure_8_Action.jpg (Public domain)
+- Squidington. (2026-07-30). *Figure-8 trailer racing at the Eastern Michigan State Fair* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Figure_8_Trailer_Racing_at_the_Eastern_Michigan_State_Fair.jpg (CC BY 4.0)
 
 ## Important Links
 

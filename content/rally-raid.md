@@ -1,12 +1,12 @@
 ## Basic Information
 
-Rally raid is long-distance cross-country rallying over deserts, steppes and mountains — the Dakar Rally is the most famous event — with cars, motorcycles, quads, SxS buggies and trucks racing against the clock over stages of hundreds of kilometres (Wikipedia, n.d.). It belongs to the rallying family of motorsport, distinct from stage rallying (WRC).
+Rally raid is long-distance cross-country rallying over deserts, steppes and mountains — the Dakar Rally is the most famous event — with cars, motorcycles, quads, SxS buggies and trucks racing against the clock over stages of hundreds of kilometres (Wikipedia, n (Dakar, n.d.).d.). It belongs to the rallying family of motorsport, distinct from stage rallying (WRC).
 
 ![Dakar Rally 2021, stage 10 — car in the dunes](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dakar_Rally_2021_-_Stage_10_%2850831571643%29.jpg?width=640)
 
-*Figure: EKSRX. (2021-01-13 11:49). Dakar Rally 2021, stage 10 — car in the dunes [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Dakar_Rally_2021_-_Stage_10_%2850831571643%29.jpg*
+*Figure: EKSRX. (2021-01-13 11:49). Dakar Rally 2021, stage 10 — car in the dunes [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Dakar_Rally_2021_-_Stage_10_%2850831571643%29.jpg*
 
-The FIA World Rally-Raid Championship (W2RC) is the top series, with the Dakar Rally (run by ASO since 1979, in South America 2009–2019 and Saudi Arabia since 2020) as its flagship; categories include cars (T1+ Ultimate), SSV (T3/T4), motorcycles and quads, and the new sustainable-fuel Mission 1000 category, won by Spain’s Jordi Juvanteny in 2024, 2025 and 2026 (Wikipedia, n.d.).
+The FIA World Rally-Raid Championship (W2RC) is the top series, with the Dakar Rally (run by ASO since 1979, in South America 2009–2019 and Saudi Arabia since 2020) as its flagship; categories include cars (T1+ Ultimate), SSV (T3/T4), motorcycles and quads, and the new sustainable-fuel Mission 1000 category, won by Spain’s Jordi Juvanteny in 2024, 2025 and 2026 (Wikipedia, n (FIA, n.d.).d.).
 
 ## Rules
 
@@ -18,7 +18,7 @@ The Paris–Dakar Rally was founded by Thierry Sabine, who got lost in the Tén�
 
 ![Rally Dakar 2009 — bivouac and service](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rally_Dakar_2009_5.jpg?width=640)
 
-*Figure: Dakar organization. (2009-01). Rally Dakar 2009 — bivouac and service [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Rally_Dakar_2009_5.jpg*
+*Figure: Dakar organization. (2009-01). Rally Dakar 2009 — bivouac and service [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Rally_Dakar_2009_5.jpg*
 ## Sources
 
 - Dakar. (n.d.) *Dakar Rally — official site*. Retrieved November 27, 2026, from https://www.dakar.com/
@@ -27,8 +27,8 @@ The Paris–Dakar Rally was founded by Thierry Sabine, who got lost in the Tén�
 
 ### Figure Index
 
-- EKSRX. (2021-01-13 11:49). *Dakar Rally 2021, stage 10 — car in the dunes* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Dakar_Rally_2021_-_Stage_10_%2850831571643%29.jpg (CC BY 2.0)
-- Dakar organization. (2009-01). *Rally Dakar 2009 — bivouac and service* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Rally_Dakar_2009_5.jpg (Public domain)
+- EKSRX. (2021-01-13 11:49). *Dakar Rally 2021, stage 10 — car in the dunes* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Dakar_Rally_2021_-_Stage_10_%2850831571643%29.jpg (CC BY 2.0)
+- Dakar organization. (2009-01). *Rally Dakar 2009 — bivouac and service* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Rally_Dakar_2009_5.jpg (Public domain)
 
 ## Important Links
 

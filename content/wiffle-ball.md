@@ -1,6 +1,6 @@
 ## Basic Information
 
-Wiffle ball is a scaled-down version of baseball played with a perforated, hollow, lightweight plastic ball and a long hollow plastic bat; one half of the ball carries eight oblong holes, which let pitchers throw curveballs and risers (Wikipedia, n.d.-b). Teams of one to five players each try to advance runners around the bases and score based on where the batter places the ball (Wikipedia, n.d.-b). The ball was invented in the summer of 1953 in Fairfield, Connecticut, by David N. Mullany, who watched his 12-year-old son David A. and friends break windows playing baseball with a perforated plastic golf ball and a broom handle, and designed a ball that curved easily; the name drops the "h" from "whiff", the neighborhood word for a strikeout (Wikipedia, n.d.-b; Wiffle Ball, Inc., n.d.). The patent (No. 2,776,139) was granted in 1957, the first balls sold for 49 cents from the family station wagon, a 1959 order from F.W. Woolworth took the toy national, and production moved to a factory in Shelton, Connecticut, in 1959 (Wiffle Ball, Inc., n.d.).
+Wiffle ball is a scaled-down version of baseball played with a perforated, hollow, lightweight plastic ball and a long hollow plastic bat; one half of the ball carries eight oblong holes, which let pitchers throw curveballs and risers (Wikipedia, n.d.-b). Teams of one to five players each try to advance runners around the bases and score based on where the batter places the ball (Wikipedia, n.d.-b). The ball was invented in the summer of 1953 in Fairfield, Connecticut, by David N (Wiffle Ball, Inc, n.d.). Mullany, who watched his 12-year-old son David A. and friends break windows playing baseball with a perforated plastic golf ball and a broom handle, and designed a ball that curved easily; the name drops the "h" from "whiff", the neighborhood word for a strikeout (Wikipedia, n.d.-b; Wiffle Ball, Inc., n.d.). The patent (No. 2,776,139) was granted in 1957, the first balls sold for 49 cents from the family station wagon, a 1959 order from F.W. Woolworth took the toy national, and production moved to a factory in Shelton, Connecticut, in 1959 (Wiffle Ball, Inc., n.d.).
 
 ![U.S. soldiers playing Wiffle ball as off-duty entertainment](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wiffle_Ball-_the_choice_for_off-time_entertainment_%286672273%29.jpg?width=640)
 
@@ -22,7 +22,7 @@ David N. Mullany, a former semi-professional baseball pitcher, created the ball 
 ## Sources
 
 - Baseball Hall of Fame. (n.d.) *No Whiffs Here: The History of the Wiffle Ball*. Retrieved November 27, 2026, from https://baseballhall.org/discover/wiffle-ball
-- Wiffle Ball, Inc.. (n.d.) *History — Connecticut’s original since 1953*. Retrieved November 27, 2026, from https://wiffle.com/history
+- Wiffle Ball, Inc. (n.d.) *History — Connecticut’s original since 1953*. Retrieved November 27, 2026, from https://wiffle.com/history
 - Wikipedia. (n.d.-a) *Major League Wiffle Ball*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Major_League_Wiffle_Ball
 - Wikipedia. (n.d.-b) *Wiffle ball*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Wiffle_ball
 

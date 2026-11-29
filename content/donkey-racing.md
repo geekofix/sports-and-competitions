@@ -1,6 +1,6 @@
 ## Basic Information
 
-Donkey racing — best known as the charity donkey derby in the UK, run at racecourses such as Beverley and Ruthin — is a regulated, licensed equestrian-style activity in which donkeys race over a short course with child riders within strict weight and age limits (The Donkey Sanctuary, n.d.; Watson et al., 2026). The Donkey Sanctuary recognizes that donkeys are used in such novelty events and publishes welfare guidelines: riders under 8 stone (about 51 kg) and under 16 years, rest periods, tack removal between races, and veterinary oversight (The Donkey Sanctuary, n.d.).
+Donkey racing — best known as the charity donkey derby in the UK, run at racecourses such as Beverley and Ruthin — is a regulated, licensed equestrian-style activity in which donkeys race over a short course with child riders within strict weight and age limits (The Donkey Sanctuary, n (Watson, T., et al, 2026).d.; Watson et al., 2026). The Donkey Sanctuary recognizes that donkeys are used in such novelty events and publishes welfare guidelines: riders under 8 stone (about 51 kg) and under 16 years, rest periods, tack removal between races, and veterinary oversight (The Donkey Sanctuary, n.d.).
 
 A 2026 peer-reviewed study of licensed donkey businesses in Great Britain found that donkey derbies are among the licensed commercial roles of donkeys and that licensing does not always guarantee welfare, which is why the published guidelines matter (Watson et al., 2026). Unlike horse racing, there is no betting market — the derbies are community fundraisers (The Donkey Sanctuary, n.d.).
 
@@ -18,7 +18,7 @@ Seaside donkey rides and derbies have been a British seaside tradition since the
 ## Sources
 
 - The Donkey Sanctuary. (n.d.). *Working donkeys — guidelines for riding and donkey derbies*. Retrieved November 28, 2026, from https://www.thedonkeysanctuary.org.uk/for-professionals/professional-resources/working-donkeys
-- Watson, T., et al.. (2026). *Distribution, health and welfare of donkeys working in licensed commercial operations throughout Great Britain*. Retrieved November 28, 2026, from https://pmc.ncbi.nlm.nih.gov/articles/PMC13543709/
+- Watson, T., et al. (2026). *Distribution, health and welfare of donkeys working in licensed commercial operations throughout Great Britain*. Retrieved November 28, 2026, from https://pmc.ncbi.nlm.nih.gov/articles/PMC13543709/
 
 ## Important Links
 

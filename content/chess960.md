@@ -1,6 +1,6 @@
 ## Basic Information
 
-Chess960 (Fischer random chess) is standard chess with one of 960 possible starting positions of the back-rank pieces (bishops on opposite colors, king between rooks), chosen at random per game; castling rules are adjusted accordingly. It was invented by Bobby Fischer in 1996 to eliminate memorized opening theory; FIDE held its first world championship in 2019 (Wesley So won the 2019 event; Magnus Carlsen won the 2022 title). Within the chess variants and mind games on this site, its closest relatives are [Crazyhouse](crazyhouse.html), [Bughouse](bughouse.html), [Capablanca Chess](capablanca-chess.html); the related pages are listed under Important Links (FIDE, n.d.).
+Chess960 (Fischer random chess) is standard chess with one of 960 possible starting positions of the back-rank pieces (bishops on opposite colors, king between rooks), chosen at random per game; castling rules are adjusted accordingly (Wikipedia, n.d.-b). It was invented by Bobby Fischer in 1996 to eliminate memorized opening theory; FIDE held its first world championship in 2019 (Wesley So won the 2019 event; Magnus Carlsen won the 2022 title). Within the chess variants and mind games on this site, its closest relatives are [Crazyhouse](crazyhouse.html), [Bughouse](bughouse.html), [Capablanca Chess](capablanca-chess.html); the related pages are listed under Important Links (FIDE, n.d.).
 
 ![Chess960 example initial position (one of the 960)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chess960_example_init_position.png?width=560)
 
@@ -18,9 +18,9 @@ Fischer proposed the variant in 1996 in Buenos Aires; it is also called Fischera
 
 *Figure: Lennart Ootes. (2019-10-29). FIDE World Fischer Random Chess Championship 2019 — Carlsen vs Caruana [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:FIDE_World_FR_Chess_Championship_2019_-_Carlsen_v_Caruana.jpg*
 ## Sources
-- FIDE.. (n.d.). Chess960 / Fischer random chess rules. Retrieved November 26, 2026, from https://www.fide.com
-- Wikipedia.. (n.d.-a). Chess960. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chess960
-- Wikipedia.. (n.d.-b). Chess960. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chess960
+- FIDE. (n.d.). Chess960 / Fischer random chess rules. Retrieved November 26, 2026, from https://www.fide.com
+- Wikipedia. (n.d.-a). Chess960. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chess960
+- Wikipedia. (n.d.-b). Chess960. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chess960
 
 ### Figure Index
 

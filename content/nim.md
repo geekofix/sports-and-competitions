@@ -1,6 +1,6 @@
 ## Basic Information
 
-Nim is the mathematical take-away game: players alternately remove any positive number of counters from one of several heaps; the player taking the last counter wins (normal play) or loses (misère); the winning strategy uses the nim-sum (XOR) of heap sizes — solved by Charles Bouton in 1901. Within the mind, board and card games on this site, its closest relatives are [Wythoff's Game](wythoff-s-game.html), [Chomp](chomp.html), [Sprouts](sprouts.html); the related pages are listed under Important Links (Bouton, C. L, 1901).
+Nim is the mathematical take-away game: players alternately remove any positive number of counters from one of several heaps; the player taking the last counter wins (normal play) or loses (misère); the winning strategy uses the nim-sum (XOR) of heap sizes — solved by Charles Bouton in 1901 (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Wythoff's Game](wythoff-s-game.html), [Chomp](chomp.html), [Sprouts](sprouts.html); the related pages are listed under Important Links (Bouton, C. L, 1901).
 
 ![A Nim game exhibit at Saint-Quentin](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jeu_de_Nim_-_Village_des_m%C3%A9tiers_d%27antan_de_Saint-Quentin.jpg?width=560)
 
@@ -14,9 +14,9 @@ Several heaps of counters; a move takes 1+ from exactly one heap; normal or mis�
 
 Nim's name and rules were the game is ancient (a Chinese ancestor, 'tsyan shid', is documented); Charles Bouton solved it mathematically in 1901 ('Nim, a game in a pile of—'); the Saint-Quentin 'village des métiers d'antan' photo shows a nim exhibit (Wikipedia, n.d.-a).
 ## Sources
-- Bouton, C. L.. (1901). Nim, a game in a pile of counters. Annals of Mathematics. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Charles_Bouton
-- Wikipedia.. (n.d.-a). Nim. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nim_(game)
-- Wikipedia.. (n.d.-b). Nim. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nim
+- Bouton, C. L. (1901). Nim, a game in a pile of counters. Annals of Mathematics. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Charles_Bouton
+- Wikipedia. (n.d.-a). Nim. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nim_(game)
+- Wikipedia. (n.d.-b). Nim. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nim
 
 ### Figure Index
 

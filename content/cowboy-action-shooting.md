@@ -4,7 +4,7 @@ Cowboy action shooting (CAS) is a timed, accuracy-based multigun sport dressed i
 
 ![Cowboy action shooting stage with targets and range officer](https://commons.wikimedia.org/wiki/Special:Redirect/file/Cowboy_Action_Shooting_stage.JPG?width=640)
 
-*Figure: Kenneaal. (2012-06-29). Cowboy action shooting stage with targets and range officer [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Cowboy_Action_Shooting_stage.JPG*
+*Figure: Kenneaal. (2012-06-29). Cowboy action shooting stage with targets and range officer [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Cowboy_Action_Shooting_stage.JPG*
 
 The main sanctioning body worldwide is the Single Action Shooting Society (SASS), an international membership organization formed in 1987 that sanctions State, Regional, National and World Championship matches; other bodies include the Western Action Shootists Association (WASA), the National Congress of Old West Shooters (NCOWS) and Single Action Shooting Australia (SASA) (Wikipedia, n.d.; SASS, 2026). The annual world championship is "End of Trail", held at the Founders Ranch in Eunice, Louisiana (SASS, n.d.).
 
@@ -18,7 +18,7 @@ Cowboy action shooting originated in 1981 at the Coto de Caza Shooting Range in 
 
 ![Steel stage targets at a cowboy action shooting match](https://commons.wikimedia.org/wiki/Special:Redirect/file/Cowboy_Action_Shooting_-_stage_targets.JPG?width=640)
 
-*Figure: Kenneaal. (2012-06-30). Steel stage targets at a cowboy action shooting match [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Cowboy_Action_Shooting_-_stage_targets.JPG*
+*Figure: Kenneaal. (2012-06-30). Steel stage targets at a cowboy action shooting match [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Cowboy_Action_Shooting_-_stage_targets.JPG*
 ## Sources
 
 - SASS. (n.d.) *Handbooks & rules*. Retrieved November 27, 2026, from https://sassnet.com/the-shooting/cowboy-action-shooting/handbooks-rules
@@ -27,8 +27,8 @@ Cowboy action shooting originated in 1981 at the Coto de Caza Shooting Range in 
 
 ### Figure Index
 
-- Kenneaal. (2012-06-29). *Cowboy action shooting stage with targets and range officer* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Cowboy_Action_Shooting_stage.JPG (CC BY-SA 3.0)
-- Kenneaal. (2012-06-30). *Steel stage targets at a cowboy action shooting match* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Cowboy_Action_Shooting_-_stage_targets.JPG (CC BY-SA 3.0)
+- Kenneaal. (2012-06-29). *Cowboy action shooting stage with targets and range officer* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Cowboy_Action_Shooting_stage.JPG (CC BY-SA 3.0)
+- Kenneaal. (2012-06-30). *Steel stage targets at a cowboy action shooting match* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Cowboy_Action_Shooting_-_stage_targets.JPG (CC BY-SA 3.0)
 
 ## Important Links
 

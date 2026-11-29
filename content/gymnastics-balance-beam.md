@@ -1,6 +1,6 @@
 ## Basic Information
 
-The balance beam is the women's artistic gymnastics apparatus of precision: a 5 m long, 10 cm wide beam set 1.25 m above the floor, on which the gymnast performs a routine of at most 90 s — acrobatic series, leaps, turns, balances and a dismount — without music (Fédération Internationale de Gymnastique, n.d.-c; Fédération Internationale de Gymnastique, n.d.-a; Wikipedia, n.d.-b). It is the third women's apparatus in the rotation; at Paris 2024 the podium was headed by the Italians Alice D'Amato and Manila Esposito (Wikipedia, n.d.-a; Olympics, n.d.).
+The balance beam is the women's artistic gymnastics apparatus of precision: a 5 m long, 10 cm wide beam set 1 (Fédération Internationale de Gymnastique, n.d.-d).25 m above the floor, on which the gymnast performs a routine of at most 90 s — acrobatic series, leaps, turns, balances and a dismount — without music (Fédération Internationale de Gymnastique, n.d.-c; Fédération Internationale de Gymnastique, n.d.-a; Wikipedia, n.d.-b). It is the third women's apparatus in the rotation; at Paris 2024 the podium was headed by the Italians Alice D'Amato and Manila Esposito (Wikipedia, n.d.-a; Olympics, n.d.).
 
 Among the leading beam workers of the 2026 season: Skye Blakely of the United States (pictured), the 2026 world all-around champion, Kaylia Nemour of Algeria, and the Italian duo Alice D'Amato and Manila Esposito, with China's Zhou Yaqin among the other 2026 stars (Fédération Internationale de Gymnastique, n.d.-b; Wikipedia, n.d.-a).
 

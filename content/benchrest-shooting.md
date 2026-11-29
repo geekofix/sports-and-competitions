@@ -4,7 +4,7 @@ Benchrest shooting is the precision rifle discipline in which the firearm is fir
 
 ![Benchrest rifle with front rest on the firing bench](https://commons.wikimedia.org/wiki/Special:Redirect/file/Benchrest_mauser_rifle.jpg?width=640)
 
-*Figure: PretoriaTravel. (2012-06-17). Benchrest rifle with front rest on the firing bench [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Benchrest_mauser_rifle.jpg*
+*Figure: PretoriaTravel. (2012-06-17). Benchrest rifle with front rest on the firing bench [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Benchrest_mauser_rifle.jpg*
 
 The international body is the World Benchrest Shooting Federation (WBSF), which runs world championships in classes such as Light Varmint, Heavy Varmint and Hunter; in the United States the International Benchrest Shooters (IBS) is the major organization (Wikipedia, n.d.-a). A standard match is five 5-shot groups per card, and the group size is measured in thousandths of an inch between the two most widely separated shots; aggregates (group average, match score or grand aggregate over several distances) decide the winner (WBSF, n.d.).
 
@@ -18,7 +18,7 @@ Benchrest shooting as a scored sport developed in the United States in the mid-2
 
 ![Shooter aiming a benchrest rifle from the bench](https://commons.wikimedia.org/wiki/Special:Redirect/file/JGA1903-BR50.jpg?width=560)
 
-*Figure: PMateus. (2009-06-14). Shooter aiming a benchrest rifle from the bench [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/JGA1903-BR50.jpg*
+*Figure: PMateus. (2009-06-14). Shooter aiming a benchrest rifle from the bench [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:JGA1903-BR50.jpg*
 ## Sources
 
 - WBSF. (n.d.) *World Benchrest Shooting Federation*. Retrieved November 27, 2026, from https://www.wbsf.org/
@@ -27,8 +27,8 @@ Benchrest shooting as a scored sport developed in the United States in the mid-2
 
 ### Figure Index
 
-- PretoriaTravel. (2012-06-17). *Benchrest rifle with front rest on the firing bench* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Benchrest_mauser_rifle.jpg (CC BY-SA 3.0)
-- PMateus. (2009-06-14). *Shooter aiming a benchrest rifle from the bench* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/JGA1903-BR50.jpg (CC BY 3.0)
+- PretoriaTravel. (2012-06-17). *Benchrest rifle with front rest on the firing bench* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Benchrest_mauser_rifle.jpg (CC BY-SA 3.0)
+- PMateus. (2009-06-14). *Shooter aiming a benchrest rifle from the bench* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:JGA1903-BR50.jpg (CC BY 3.0)
 
 ## Important Links
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Adventure racing is a multi-discipline endurance team sport in which teams navigate a course of 50 km to well over 500 km using a combination of disciplines — trail running, mountain biking, orienteering, paddling, climbing and rope sections — finding checkpoints with map and compass. Teams consist of four athletes and must be mixed-sex, with at least one woman on every team (Adventure Race World Series [ARWS], n.d.-b). The sport is organized internationally by the Adventure Race World Series (ARWS), whose flagship event is the Adventure Racing World Championship (ARWC). See also [Foot Orienteering](foot-orienteering.html), [Trail Orienteering](trail-orienteering.html) and [Skyrunning](skyrunning.html) on this site (Adventure Race World Series, n.d.-a) (Adventure Race World Series, n.d.-b).
+Adventure racing is a multi-discipline endurance team sport in which teams navigate a course of 50 km to well over 500 km using a combination of disciplines — trail running, mountain biking, orienteering, paddling, climbing and rope sections — finding checkpoints with map and compass (Adventure Race World Series, n (Raid in France 2026, n.d.).d.-a; Raid in France 2026, n.d.; Wikipedia, n.d.). Teams consist of four athletes and must be mixed-sex, with at least one woman on every team (Adventure Race World Series [ARWS], n.d.-b). The sport is organized internationally by the Adventure Race World Series (ARWS), whose flagship event is the Adventure Racing World Championship (ARWC). See also [Foot Orienteering](foot-orienteering.html), [Trail Orienteering](trail-orienteering.html) and [Skyrunning](skyrunning.html) on this site (Adventure Race World Series, n.d.-b) (Adventure Race World Series, n.d.-b). (Adventure Race World Series, n.d.-a) (Raid in France 2026, n.d.) (Wikipedia, n.d.)
 
 Among the teams shaping the sport today are Estonia's ACE / La Sportiva — Rain Eensaar, Reeda Tuula-Fjodorov, Timmo Tammenae and Tauno Riiback, with two women on the team — who won the 2026 Adventure Racing World Championship, "Raid in France — Corsica is Magic," and the Swedish Armed Forces Adventure Team, winners of the 2025 ARWC at Expedition Canada (ARWS, n.d.-a; Raid in France 2026, n.d.). The ARWS world ranking is refreshed every four months and is based on each team's best four results over the previous two years (ARWS, n.d.-b).
 
@@ -23,8 +23,8 @@ Adventure racing traces its origin to the Raid Gauloises, first held in 1989, wh
 *Figure: Ianadamson. (2006, August 22). 2006 Adventure Race World Champions [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2006_Adventure_Race_World_Champions.jpg*
 ## Sources
 
-- Adventure Race World Series. (n.d.-a). *Previous world champions*. Retrieved November 21, 2026, from https://arworldseries.com/world-championship/previous-winners
-- Adventure Race World Series. (n.d.-b). *Adventure Race World Series*. Retrieved November 21, 2026, from https://arworldseries.com/
+- Adventure Race World Series. (n.d.-a). *Adventure Race World Series*. Retrieved November 21, 2026, from https://arworldseries.com/
+- Adventure Race World Series. (n.d.-b). *Previous world champions*. Retrieved November 21, 2026, from https://arworldseries.com/world-championship/previous-winners
 - International Trail Running Association. (n.d.). *ITRA — International Trail Running Association*. Retrieved November 21, 2026, from https://itra.run/
 - Raid in France 2026. (n.d.). *ARWC 2026 — Raid in France, Corsica is Magic*. Retrieved November 21, 2026, from https://www.arwc2026.com/
 - Wikipedia. (n.d.). *Adventure racing*. Retrieved November 21, 2026, from https://en.wikipedia.org/wiki/Adventure_racing

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Senet is the most famous ancient Egyptian board game (c. 3100 BC, played until the Roman era): a 3x10 grid of 30 squares; players move pieces according to dice/throw-sticks, with special squares (e.g. the 'House of Rebirth'); the goal is to move all your pieces off the board first. Within the mind, board and card games on this site, its closest relatives are [Mehen](mehen.html), [Latrunculi](latrunculi.html), [Nine Men's Morris](nine-men-s-morris.html); the related pages are listed under Important Links (Walters Art Museum, n.d.).
+Senet is the most famous ancient Egyptian board game (c (Wikipedia, n.d.-b; Wikipedia, n.d.-c). 3100 BC, played until the Roman era): a 3x10 grid of 30 squares; players move pieces according to dice/throw-sticks, with special squares (e.g. the 'House of Rebirth'); the goal is to move all your pieces off the board first. Within the mind, board and card games on this site, its closest relatives are [Mehen](mehen.html), [Latrunculi](latrunculi.html), [Nine Men's Morris](nine-men-s-morris.html); the related pages are listed under Important Links (Walters Art Museum, n.d.).
 
 ![A senet game set in the Egyptian Museum, Berlin](https://commons.wikimedia.org/wiki/Special:Redirect/file/Senet_game_in_Berlin.jpg?width=560)
 
@@ -19,9 +19,9 @@ Senet appears in tomb paintings from c. 3100 BC (e.g. Nefertari's tomb, photogra
 *Figure: Anonymous ( Egypt ) Unknown author. (between 13). A senet board on display at the Royal Ontario Museum [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Egyptian_-_"Senet"_Board_-_Walters_48408_-_Three_Quarter.jpg*
 ## Sources
 - Walters Art Museum. (n.d.). Senet board and pieces, Egypt. Public domain.
-- Wikipedia.. (n.d.-a). History of board games. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/History_of_board_games
-- Wikipedia.. (n.d.-b). Senet. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Senet
-- Wikipedia.. (n.d.-c). Senet. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Senet
+- Wikipedia. (n.d.-a). History of board games. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/History_of_board_games
+- Wikipedia. (n.d.-b). Senet. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Senet
+- Wikipedia. (n.d.-c). Senet. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Senet
 
 ### Figure Index
 

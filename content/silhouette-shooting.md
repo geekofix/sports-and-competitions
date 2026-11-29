@@ -4,7 +4,7 @@ Metallic silhouette shooting is a handgun and rifle discipline in which competit
 
 ![Metallic silhouette pistols at Boomershoot, Washington State](https://commons.wikimedia.org/wiki/Special:Redirect/file/Metallic_Silhouette_Pistols_at_Boomershoot_%281%29.jpg?width=640)
 
-*Figure: Flicr user davidwhitewolf. (2007-04-27 20:16:43). Metallic silhouette pistols at Boomershoot, Washington State [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/Metallic_Silhouette_Pistols_at_Boomershoot_%281%29.jpg*
+*Figure: Flicr user davidwhitewolf. (2007-04-27 20:16:43). Metallic silhouette pistols at Boomershoot, Washington State [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Metallic_Silhouette_Pistols_at_Boomershoot_%281%29.jpg*
 
 A standard course has 40 handgun targets — five each of chickens (50 m), pigs (75 m), turkeys (100 m) and rams (150 m) for smallbore, with big-bore rams out to 200 m — and rifles shoot a separate course with rams out to 500 m (IHMSA, n.d.). Each target must fall to count; a target that only wobbles scores nothing, and the match score is simply the number of knocked-down silhouettes out of 40 (or 60/80 in combined matches) (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ Silhouette shooting began in Mexico in the 1940s–50s, where shooters informall
 
 ![Metallic silhouette bow targets of the IHMSA](https://commons.wikimedia.org/wiki/Special:Redirect/file/IHMSA_silhouetten_bogenscheiben.jpg?width=640)
 
-*Figure: InterPixel.de. (2005). Metallic silhouette bow targets of the IHMSA [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/IHMSA_silhouetten_bogenscheiben.jpg*
+*Figure: InterPixel.de. (2005). Metallic silhouette bow targets of the IHMSA [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:IHMSA_silhouetten_bogenscheiben.jpg*
 ## Sources
 
 - IHMSA. (n.d.) *Desert Sportsman’s Rifle & Pistol Club — IHMSA*. Retrieved November 27, 2026, from https://dsrpc.org/ihmsa/
@@ -26,8 +26,8 @@ Silhouette shooting began in Mexico in the 1940s–50s, where shooters informall
 
 ### Figure Index
 
-- Flicr user davidwhitewolf. (2007-04-27 20:16:43). *Metallic silhouette pistols at Boomershoot, Washington State* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Metallic_Silhouette_Pistols_at_Boomershoot_%281%29.jpg (CC BY-SA 2.0)
-- InterPixel.de. (2005). *Metallic silhouette bow targets of the IHMSA* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/IHMSA_silhouetten_bogenscheiben.jpg (CC BY-SA 3.0)
+- Flicr user davidwhitewolf. (2007-04-27 20:16:43). *Metallic silhouette pistols at Boomershoot, Washington State* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Metallic_Silhouette_Pistols_at_Boomershoot_%281%29.jpg (CC BY-SA 2.0)
+- InterPixel.de. (2005). *Metallic silhouette bow targets of the IHMSA* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:IHMSA_silhouetten_bogenscheiben.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

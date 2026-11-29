@@ -1,6 +1,6 @@
 ## Basic Information
 
-The 24 Hours of Le Mans is the world's oldest active endurance race, held annually since 1923 on the Circuit de la Sarthe near Le Mans, France. It is organized by the Automobile Club de l'Ouest (ACO), forms the centerpiece rounds of the FIA World Endurance Championship — see also [World Endurance Championship](world-endurance-championship.html) on this site — and is one leg of motorsport's Triple Crown alongside the Monaco Grand Prix and the Indianapolis 500 (FIA World Endurance Championship, n.d.-a) (FIA World Endurance Championship, n.d.-b).
+The 24 Hours of Le Mans is the world's oldest active endurance race, held annually since 1923 on the Circuit de la Sarthe near Le Mans, France (Automobile Club de l'Ouest, n.d.; Automobile Club de l'Ouest, 2025). It is organized by the Automobile Club de l'Ouest (ACO), forms the centerpiece rounds of the FIA World Endurance Championship — see also [World Endurance Championship](world-endurance-championship.html) on this site — and is one leg of motorsport's Triple Crown alongside the Monaco Grand Prix and the Indianapolis 500 (FIA World Endurance Championship, n.d.-a) (FIA World Endurance Championship, n.d.-b).
 
 The most recent edition, held on 13–14 June 2026, was won by the No. 7 Toyota GR010 Hybrid of Mike Conway, Kamui Kobayashi and Nyck de Vries, ending Ferrari's three-year winning streak of 2023–2025 (FIA World Endurance Championship [FIA WEC], n.d.-b). Among the current top teams is the all-female Iron Dames squad, which races a Lamborghini in the LMGT3 class.
 

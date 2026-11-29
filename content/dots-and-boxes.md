@@ -1,6 +1,6 @@
 ## Basic Information
 
-Dots and boxes (timbiriche in Latin America) is the paper game: players alternately draw a line between adjacent dots on a grid; completing the fourth side of a 1x1 box scores it and grants another turn. Within the mind, board and card games on this site, its closest relatives are [Tic Tac Toe](tic-tac-toe.html), [Sprouts](sprouts.html), [Chomp](chomp.html); the related pages are listed under Important Links (Lucas, É, n.d.).
+Dots and boxes (timbiriche in Latin America) is the paper game: players alternately draw a line between adjacent dots on a grid; completing the fourth side of a 1x1 box scores it and grants another turn (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Tic Tac Toe](tic-tac-toe.html), [Sprouts](sprouts.html), [Chomp](chomp.html); the related pages are listed under Important Links (Lucas, É, n.d.).
 
 ![A timbiriche (dots and boxes) game between an adult and a child](https://commons.wikimedia.org/wiki/Special:Redirect/file/Timbiriche_0.jpg?width=560)
 
@@ -15,8 +15,8 @@ Grid of dots (5x5 typical); one line per turn; a completed box scores a point an
 Published as a game by Édouard Lucas in the 1880s (France); known worldwide; the timbiriche photo (2022, Brazil) shows a game between an adult and a child (Wikipedia, n.d.-a).
 ## Sources
 - Lucas, É. (n.d.). Récréations mathématiques (dots game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/%C3%89douard_Lucas
-- Wikipedia.. (n.d.-a). Dots and boxes. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dots_and_boxes
-- Wikipedia.. (n.d.-b). Dots and boxes. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dots_and_boxes
+- Wikipedia. (n.d.-a). Dots and boxes. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dots_and_boxes
+- Wikipedia. (n.d.-b). Dots and boxes. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dots_and_boxes
 
 ### Figure Index
 

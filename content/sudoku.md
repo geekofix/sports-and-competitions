@@ -1,6 +1,6 @@
 ## Basic Information
 
-Sudoku is the logic number-placement puzzle on a 9x9 grid: fill each row, column and 3x3 box with 1–9; the World Sudoku Championship (WSC) has been held since 2006 (e.g. Sofia 2015, photographed). Within the mind, board and card games on this site, its closest relatives are [Crossword](crossword.html), [Kakuro](kakuro.html), [Nonogram](nonogram.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Sudoku is the logic number-placement puzzle on a 9x9 grid: fill each row, column and 3x3 box with 1–9; the World Sudoku Championship (WSC) has been held since 2006 (e (Wikipedia, n.d.-b; World Puzzle Federation, n.d.).g. Sofia 2015, photographed). Within the mind, board and card games on this site, its closest relatives are [Crossword](crossword.html), [Kakuro](kakuro.html), [Nonogram](nonogram.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![World Sudoku Championship 2015, Sofia](https://commons.wikimedia.org/wiki/Special:Redirect/file/World_Sudoku_Championship_2015_Sofia_Bulgaria_01.JPG?width=560)
 
@@ -18,10 +18,10 @@ Sudoku was popularized by Nikoli in Japan from the 1980s (name from 'sūji wa do
 
 *Figure: Jzverina. (2018-11-08). The World Sudoku Championship 2018 in Prague [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:MS_v_sudoku_2018.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Sudoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sudoku
-- Wikipedia.. (n.d.-b). Sudoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sudoku
-- World Puzzle Federation.. (n.d.). WSC. Retrieved November 26, 2026, from https://www.worldpuzzle.org
-- World Sudoku Championship.. (n.d.). Rules and results. Retrieved November 26, 2026, from https://www.worldsudoku.com
+- Wikipedia. (n.d.-a). Sudoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sudoku
+- Wikipedia. (n.d.-b). Sudoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sudoku
+- World Puzzle Federation. (n.d.). WSC. Retrieved November 26, 2026, from https://www.worldpuzzle.org
+- World Sudoku Championship. (n.d.). Rules and results. Retrieved November 26, 2026, from https://www.worldsudoku.com
 
 ### Figure Index
 

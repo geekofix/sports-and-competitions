@@ -4,7 +4,7 @@ Speed flying is paragliding with a small, fast wing flown close to the terrain: 
 
 ![Speed flyer swooping above a snowy slope](https://commons.wikimedia.org/wiki/Special:Redirect/file/Detmold_-_2021-02-14_-_Linnenkamp_%28DSC03594%29.jpg?width=640)
 
-*Figure: Tsungam. (2021-02-14 14:33:06). Speed flyer swooping above a snowy slope [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Detmold_-_2021-02-14_-_Linnenkamp_%28DSC03594%29.jpg*
+*Figure: Tsungam. (2021-02-14 14:33:06). Speed flyer swooping above a snowy slope [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Detmold_-_2021-02-14_-_Linnenkamp_%28DSC03594%29.jpg*
 
 Competitions are judged on speed runs down a marked course and on precision/slalom tasks; the FAI ratifies speed-flying records and organizes world championships in the discipline (FAI, n.d.). Wings are typically 9–14 m², much smaller than a paraglider, with high trim speed (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ Speed flying emerged in the early 2000s in the French Alps when paragliders bega
 
 ![Speedflying wing close to the ground](https://commons.wikimedia.org/wiki/Special:Redirect/file/Speedflying.jpg?width=320)
 
-*Figure: Pastelitodepapa. (2012-09-04 13:11:48). Speedflying wing close to the ground [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/Speedflying.jpg*
+*Figure: Pastelitodepapa. (2012-09-04 13:11:48). Speedflying wing close to the ground [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Speedflying.jpg*
 ## Sources
 
 - FAI. (n.d.) *Hang gliding & paragliding — CIVL records*. Retrieved November 27, 2026, from https://www.fai.org/records
@@ -26,8 +26,8 @@ Speed flying emerged in the early 2000s in the French Alps when paragliders bega
 
 ### Figure Index
 
-- Tsungam. (2021-02-14 14:33:06). *Speed flyer swooping above a snowy slope* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Detmold_-_2021-02-14_-_Linnenkamp_%28DSC03594%29.jpg (CC BY-SA 4.0)
-- Pastelitodepapa. (2012-09-04 13:11:48). *Speedflying wing close to the ground* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Speedflying.jpg (CC0)
+- Tsungam. (2021-02-14 14:33:06). *Speed flyer swooping above a snowy slope* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Detmold_-_2021-02-14_-_Linnenkamp_%28DSC03594%29.jpg (CC BY-SA 4.0)
+- Pastelitodepapa. (2012-09-04 13:11:48). *Speedflying wing close to the ground* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Speedflying.jpg (CC0)
 
 ## Important Links
 

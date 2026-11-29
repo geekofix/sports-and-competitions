@@ -4,7 +4,7 @@ Free flight model aircraft are uncontrolled models that, once launched, fly enti
 
 ![F1A free flight glider on tow line](https://commons.wikimedia.org/wiki/Special:Redirect/file/Aeromodel_F1A_Towing.jpg?width=560)
 
-*Figure: Ismail SARIOGLU. (2006). F1A free flight glider on tow line [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Aeromodel_F1A_Towing.jpg*
+*Figure: Ismail SARIOGLU. (2006). F1A free flight glider on tow line [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Aeromodel_F1A_Towing.jpg*
 
 In competition, each flyer gets a set number of flights (typically 5–7, with a max of 3 minutes per flight in F1A/F1B/F1C, longer for F1D indoors up to 30–40 minutes); the best times count, and fly-offs with extended max times decide ties (FAI, n.d.). Models must meet class limits — F1B rubber models carry a maximum 40 g of rubber motor; F1C engines are 2.5 cc maximum with a limited fuel charge; F1D indoor models have a 55 cm span limit and weigh grams (FAI, n.d.).
 
@@ -18,7 +18,7 @@ Free flight modelling dates to the 1870s–1900s, when Alphonse Pénaud’s rubb
 
 ![F1B Wakefield rubber model being wound for launch](https://commons.wikimedia.org/wiki/Special:Redirect/file/Aeromodel_F1B_Lunch.jpg?width=560)
 
-*Figure: Ismail SARIOGLU. (2004). F1B Wakefield rubber model being wound for launch [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Aeromodel_F1B_Lunch.jpg*
+*Figure: Ismail SARIOGLU. (2004). F1B Wakefield rubber model being wound for launch [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Aeromodel_F1B_Lunch.jpg*
 ## Sources
 
 - FAI. (n.d.) *Aeromodelling records — F1 classes*. Retrieved November 27, 2026, from https://www.fai.org/page/ciam-records
@@ -26,8 +26,8 @@ Free flight modelling dates to the 1870s–1900s, when Alphonse Pénaud’s rubb
 
 ### Figure Index
 
-- Ismail SARIOGLU. (2006). *F1A free flight glider on tow line* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Aeromodel_F1A_Towing.jpg (Public domain)
-- Ismail SARIOGLU. (2004). *F1B Wakefield rubber model being wound for launch* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Aeromodel_F1B_Lunch.jpg (Public domain)
+- Ismail SARIOGLU. (2006). *F1A free flight glider on tow line* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Aeromodel_F1A_Towing.jpg (Public domain)
+- Ismail SARIOGLU. (2004). *F1B Wakefield rubber model being wound for launch* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Aeromodel_F1B_Lunch.jpg (Public domain)
 
 ## Important Links
 

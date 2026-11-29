@@ -1,6 +1,6 @@
 ## Basic Information
 
-Euchre is a four-player partnership trick-taking game played with a 24-card deck (9–A) or 28/32-card variants: one suit is trump (called by the dealer's partner after picking up the 'upcard'); the 'right bower' (J of trump) and 'left bower' (J of same color) are the top trumps. It is the classic Midwestern American card game. Within the mind, board and card games on this site, its closest relatives are [Whist](whist.html), [Pinochle](pinochle.html), [Sheepshead](sheepshead.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Euchre is a four-player partnership trick-taking game played with a 24-card deck (9–A) or 28/32-card variants: one suit is trump (called by the dealer's partner after picking up the 'upcard'); the 'right bower' (J of trump) and 'left bower' (J of same color) are the top trumps (Wikipedia, n.d.-b). It is the classic Midwestern American card game. Within the mind, board and card games on this site, its closest relatives are [Whist](whist.html), [Pinochle](pinochle.html), [Sheepshead](sheepshead.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![A game of euchre being played](https://commons.wikimedia.org/wiki/Special:Redirect/file/Euchre_time._%288537512069%29.jpg?width=560)
 
@@ -18,9 +18,9 @@ Euchre descends from the German game jücker/euchre it arrived in North America 
 
 *Figure: Poster Nutbag. (2020-08-04). Euchre scorekeeping with counters [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Euchre_scorekeeping.png*
 ## Sources
-- Pagat.com.. (n.d.). Euchre rules. Retrieved November 26, 2026, from https://www.pagat.com/euchre/euchre.html
-- Wikipedia.. (n.d.-a). Euchre. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Euchre
-- Wikipedia.. (n.d.-b). Euchre. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Euchre
+- Pagat.com. (n.d.). Euchre rules. Retrieved November 26, 2026, from https://www.pagat.com/euchre/euchre.html
+- Wikipedia. (n.d.-a). Euchre. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Euchre
+- Wikipedia. (n.d.-b). Euchre. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Euchre
 
 ### Figure Index
 

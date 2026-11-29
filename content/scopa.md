@@ -1,6 +1,6 @@
 ## Basic Information
 
-Scopa is the classic Italian 'broom' game: with a 40-card deck, players capture table cards by matching rank (sum combinations in scopone), and score for cards captured (especially sevens of— diamonds); the national Italian card game with championships. Within the mind, board and card games on this site, its closest relatives are [Briscola](briscola.html), [Truco](truco.html), [Canasta](canasta.html); the related pages are listed under Important Links (FIS, n.d.).
+Scopa is the classic Italian 'broom' game: with a 40-card deck, players capture table cards by matching rank (sum combinations in scopone), and score for cards captured (especially sevens of— diamonds); the national Italian card game with championships (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Briscola](briscola.html), [Truco](truco.html), [Canasta](canasta.html); the related pages are listed under Important Links (FIS, n.d.).
 
 ![A trick being played in scopa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Scopa_02.png?width=560)
 
@@ -18,9 +18,9 @@ Scopa is documented in Italy from the 18th century and is the national game (the
 
 *Figure: No machine-readable author provided. Krankman assumed (based on copyright claims).. (28 Septemb). An Italian Modiano deck used for scopa [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Scopa.jpg*
 ## Sources
-- FIS.. (n.d.). Federazione Italiana Scopa — rules. Retrieved November 26, 2026, from https://www.federazionescopa.it
-- Wikipedia.. (n.d.-a). Scopa. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Scopa
-- Wikipedia.. (n.d.-b). Scopa. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Scopa
+- FIS. (n.d.). Federazione Italiana Scopa — rules. Retrieved November 26, 2026, from https://www.federazionescopa.it
+- Wikipedia. (n.d.-a). Scopa. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Scopa
+- Wikipedia. (n.d.-b). Scopa. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Scopa
 
 ### Figure Index
 

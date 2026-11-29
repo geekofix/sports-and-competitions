@@ -4,13 +4,13 @@ Control line speed (FAI class F2A) is model aeroplane racing on two steel lines:
 
 ![Model aircraft under construction with tools on the workbench](https://commons.wikimedia.org/wiki/Special:Redirect/file/72nd_36-12.JPG?width=640)
 
-*Figure: Operator III. (1899-11-30). Model aircraft under construction with tools on the workbench [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/72nd_36-12.JPG*
+*Figure: Operator III. (1899-11-30). Model aircraft under construction with tools on the workbench [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:72nd_36-12.JPG*
 
 The F2A model has one inner wing panel, an outside stabilizer, a 2.5 cc (.15 ci) engine with tuned pipe and a one-bladed propeller; speeds above 300 km/h have been recorded, and the FAI ratifies world records in the class (FAI, n.d.). At the 2025 US National Aeromodeling Championships, Bill Hughes won F2A with 293.3 km/h (182.25 mph) (AMA, 2025).
 
 ## Rules
 
-Competition rules (FAI Sporting Code, Volume F2) define the 15.92 m line length, the pylon/circle dimensions, fuel (standard FAI fuel for F2A), and the number of attempts per round; timing is electronic over a set number of laps (FAI, n.d.). The World Championships for control line are held every two years with F2A, F2B (aerobatics), F2C (team racing) and F2D (combat) (FAI, n.d.). Pilots of all ages compete; juniors fly the same class with the same rules.
+Competition rules (FAI Sporting Code, Volume F2) define the 15.92 m line length, the pylon/circle dimensions, fuel (standard FAI fuel for F2A), and the number of attempts per round; timing is electronic over a set number of laps (FAI, n.d.). The World Championships for control line are held every two years with F2A, F2B (aerobatics), F2C (team racing) and F2D (combat) (FAI, n (BMFA, n.d.).d.). Pilots of all ages compete; juniors fly the same class with the same rules.
 
 ## History
 
@@ -18,7 +18,7 @@ Control line aeromodelling began in the 1930s — the first model control-line c
 
 ![Finished control line model ready for flight on the pavement](https://commons.wikimedia.org/wiki/Special:Redirect/file/72nd_36-5.JPG?width=640)
 
-*Figure: Operator III. (1899-11-30). Finished control line model ready for flight on the pavement [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/72nd_36-5.JPG*
+*Figure: Operator III. (1899-11-30). Finished control line model ready for flight on the pavement [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:72nd_36-5.JPG*
 ## Sources
 
 - AMA. (2025) *Control line speed at the 2025 Nats*. Retrieved November 27, 2026, from https://nats.modelaircraft.org/nats-news/july-8-2025-control-line-speed
@@ -28,8 +28,8 @@ Control line aeromodelling began in the 1930s — the first model control-line c
 
 ### Figure Index
 
-- Operator III. (1899-11-30). *Model aircraft under construction with tools on the workbench* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/72nd_36-12.JPG (CC BY-SA 3.0)
-- Operator III. (1899-11-30). *Finished control line model ready for flight on the pavement* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/72nd_36-5.JPG (CC BY-SA 3.0)
+- Operator III. (1899-11-30). *Model aircraft under construction with tools on the workbench* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:72nd_36-12.JPG (CC BY-SA 3.0)
+- Operator III. (1899-11-30). *Finished control line model ready for flight on the pavement* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:72nd_36-5.JPG (CC BY-SA 3.0)
 
 ## Important Links
 

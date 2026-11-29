@@ -1,6 +1,6 @@
 ## Basic Information
 
-Pithoo (pittu, pithu garam, gol garam — “pitcher and stones”) is the Pakistani and North Indian name for the seven-stones game: one team knocks over a pile of seven flat stones with a ball while the other team tries to hit them before the pile is rebuilt. It is played by boys and girls across Pakistan and the Punjab, and organized pithoo matches are held in schools and clubs. Within the folk, festival and novelty games on this site, its closest relatives are [Seven Stones](seven-stones.html), [Gilli Danda](gilli-danda.html), [Maram Pitti](maram-pitti.html); the related pages are listed under Important Links.
+Pithoo (pittu, pithu garam, gol garam — “pitcher and stones”) is the Pakistani and North Indian name for the seven-stones game: one team knocks over a pile of seven flat stones with a ball while the other team tries to hit them before the pile is rebuilt (Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d). It is played by boys and girls across Pakistan and the Punjab, and organized pithoo matches are held in schools and clubs. Within the folk, festival and novelty games on this site, its closest relatives are [Seven Stones](seven-stones.html), [Gilli Danda](gilli-danda.html), [Maram Pitti](maram-pitti.html); the related pages are listed under Important Links.
 
 ![Children playing lagori (pithoo), the seven-stones game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lagori_Play.jpg?width=560)
 

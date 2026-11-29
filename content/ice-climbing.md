@@ -19,8 +19,8 @@ Competition ice climbing grew out of alpine ice and waterfall climbing in the 19
 
 - International Climbing and Mountaineering Federation. (n.d.-a). *2026 UIAA Ice Climbing Competition Regulations (approved 9 October 2025)*. Retrieved November 22, 2026, from https://iceclimbing.sport/
 - International Climbing and Mountaineering Federation. (n.d.-b). *UIAA Ice Climbing World Cup and World Championships — structure, disciplines and rankings*. Retrieved November 22, 2026, from https://www.theuiaa.org/
-- Wikipedia. (n.d.-a). *UIAA Ice Climbing World Cup*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/UIAA_Ice_Climbing_World_Cup
-- Wikipedia. (n.d.-b). *Ice climbing*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Ice_climbing
+- Wikipedia. (n.d.-a). *Ice climbing*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Ice_climbing
+- Wikipedia. (n.d.-b). *UIAA Ice Climbing World Cup*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/UIAA_Ice_Climbing_World_Cup
 
 ### Figure Index
 

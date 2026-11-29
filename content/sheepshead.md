@@ -1,6 +1,6 @@
 ## Basic Information
 
-Sheepshead is a three- or five-player American trick-taking/melding game with a 32-card deck (7–A) and a 'widow' (kitty); the Queens and Jacks are the trump 'barn' (Q♣Q♠Q♦Q♥J♦J♠ = the 'barn'); it was called 'the national card game of America' in the 19th century. It is the namesake of Sheepshead Bay, Brooklyn. Within the mind, board and card games on this site, its closest relatives are [Euchre](euchre.html), [Pinochle](pinochle.html), [Schnapsen](schnapsen.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Sheepshead is a three- or five-player American trick-taking/melding game with a 32-card deck (7–A) and a 'widow' (kitty); the Queens and Jacks are the trump 'barn' (Q♣Q♠Q♦Q♥J♦J♠ = the 'barn'); it was called 'the national card game of America' in the 19th century (Wikipedia, n.d.-b). It is the namesake of Sheepshead Bay, Brooklyn. Within the mind, board and card games on this site, its closest relatives are [Euchre](euchre.html), [Pinochle](pinochle.html), [Schnapsen](schnapsen.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![A perfect Sheepshead hand ('Gradma hand')](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sheepshead_Card_Game.JPG?width=560)
 
@@ -14,9 +14,9 @@ Sheepshead is a three- or five-player American trick-taking/melding game with a 
 
 Sheepshead came to America with German immigrants (Pennsylvania Dutch) in the 18th century and dominated in the 19th century (Wisconsin especially today); the 'Gradma Hand' photo shows a perfect hand (Wikipedia, n.d.-a).
 ## Sources
-- Pagat.com.. (n.d.). Sheepshead. Retrieved November 26, 2026, from https://www.pagat.com/sheepshead/
-- Wikipedia.. (n.d.-a). Sheepshead (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sheepshead_(card_game)
-- Wikipedia.. (n.d.-b). Sheepshead. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sheepshead_(card_game)
+- Pagat.com. (n.d.). Sheepshead. Retrieved November 26, 2026, from https://www.pagat.com/sheepshead/
+- Wikipedia. (n.d.-a). Sheepshead (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sheepshead_(card_game)
+- Wikipedia. (n.d.-b). Sheepshead. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sheepshead_(card_game)
 
 ### Figure Index
 

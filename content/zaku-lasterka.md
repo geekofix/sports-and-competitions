@@ -1,6 +1,6 @@
 ## Basic Information
 
-Zaku lasterka (sack race) is the Basque sack race: competitors hop a marked course inside heavy grain sacks — classically 81 kg sacks — individually or in relays; the first to the finish wins. Sack racing is a staple of Basque and European village fêtes (the same tradition as the Indonesian balap karung and the British village-show sack race). Within the Basque rural sports on this site, its closest relatives are [Untziketariak](untziketariak.html), [Segala](segala.html), [Lasto Altxatzea](lasto-altxatzea.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
+Zaku lasterka (sack race) is the Basque sack race: competitors hop a marked course inside heavy grain sacks — classically 81 kg sacks — individually or in relays; the first to the finish wins (Wikipedia, n.d.-b). Sack racing is a staple of Basque and European village fêtes (the same tradition as the Indonesian balap karung and the British village-show sack race). Within the Basque rural sports on this site, its closest relatives are [Untziketariak](untziketariak.html), [Segala](segala.html), [Lasto Altxatzea](lasto-altxatzea.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
 
 ![Balap karung — Indonesian sack race, the same festival tradition](https://commons.wikimedia.org/wiki/Special:Redirect/file/Balap_Karung.jpg?width=560)
 
@@ -18,9 +18,9 @@ Sack racing appears in Basque festa programmes from the late 19th century and re
 
 *Figure: Chris Reynolds. (2009-08-01). Sack race at the Long Marston Village Show, 2009 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Sack_Race_at_the_Long_Marston_Village_Show,_2009_-_geograph.org.uk_-_1425889.jpg*
 ## Sources
-- Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
-- Wikipedia.. (n.d.-a). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
-- Wikipedia.. (n.d.-b). Sack race. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sack_race
+- Euskal Herri Kirolak Elkartea. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
+- Wikipedia. (n.d.-a). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Wikipedia. (n.d.-b). Sack race. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sack_race
 
 ### Figure Index
 

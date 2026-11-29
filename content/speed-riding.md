@@ -4,7 +4,7 @@ Speed riding combines skiing with a small paraglider wing: the rider is pulled a
 
 ![Speed rider with paraglider wing on a snowy slope](https://commons.wikimedia.org/wiki/Special:Redirect/file/Francois_Bon.jpg?width=640)
 
-*Figure: Tomroo. (2008-01-21). Speed rider with paraglider wing on a snowy slope [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Francois_Bon.jpg*
+*Figure: Tomroo. (2008-01-21). Speed rider with paraglider wing on a snowy slope [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Francois_Bon.jpg*
 
 The wing is a small paraglider (roughly 10–18 m²) attached to the skier via a harness; the rider steers with the skis and the wing risers, using the slope and wind to stay aloft (Wikipedia, n.d.). FAI ratifies speed-riding records and the discipline has world-championship status under CIVL (FAI, n.d.).
 
@@ -18,7 +18,7 @@ Speed riding was invented in the early 2000s in the French Alps — the first de
 
 ![Speed rider skiing with the wing overhead on a mountain](https://commons.wikimedia.org/wiki/Special:Redirect/file/Joseph_INNES.jpg?width=640)
 
-*Figure: Jan thinoks. (2016-06-15). Speed rider skiing with the wing overhead on a mountain [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Joseph_INNES.jpg*
+*Figure: Jan thinoks. (2016-06-15). Speed rider skiing with the wing overhead on a mountain [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Joseph_INNES.jpg*
 ## Sources
 
 - FAI. (n.d.) *CIVL — paragliding records*. Retrieved November 27, 2026, from https://www.fai.org/records
@@ -26,8 +26,8 @@ Speed riding was invented in the early 2000s in the French Alps — the first de
 
 ### Figure Index
 
-- Tomroo. (2008-01-21). *Speed rider with paraglider wing on a snowy slope* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Francois_Bon.jpg (CC BY-SA 3.0)
-- Jan thinoks. (2016-06-15). *Speed rider skiing with the wing overhead on a mountain* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Joseph_INNES.jpg (CC BY-SA 4.0)
+- Tomroo. (2008-01-21). *Speed rider with paraglider wing on a snowy slope* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Francois_Bon.jpg (CC BY-SA 3.0)
+- Jan thinoks. (2016-06-15). *Speed rider skiing with the wing overhead on a mountain* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Joseph_INNES.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

@@ -27,8 +27,8 @@ The sport reached Europe and the United States in the 20th century — the first
 *Figure: Cafe Wiedza. (2021, June 6). The boomerang from Obłazowa Cave in Poland, ca. 30,000 BC — one of the oldest known boomerangs [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:01985_Boomerang_from_the_Ob%C5%82azowa_Cave,_ca_30_000_BC,_Ob%C5%82azowa_Cave,_Poland.jpg*
 ## Sources
 
-- International Federation of Boomerang Associations. (n.d.-a). *IFBA — International Federation of Boomerang Associations; promotes and develops the sport of boomerang throwing, establishes international rules and helps organise the biennial World Championships*. Retrieved November 25, 2026, from https://www.ifbaonline.com/
-- International Federation of Boomerang Associations. (n.d.-b). *IFBA tournaments — World Championships, national tournaments and state competitions with sport boomerangs worldwide*. Retrieved November 25, 2026, from https://www.ifbaonline.com/tournaments
+- International Federation of Boomerang Associations. (n.d.-a). *IFBA tournaments — World Championships, national tournaments and state competitions with sport boomerangs worldwide*. Retrieved November 25, 2026, from https://www.ifbaonline.com/tournaments
+- International Federation of Boomerang Associations. (n.d.-b). *IFBA — International Federation of Boomerang Associations; promotes and develops the sport of boomerang throwing, establishes international rules and helps organise the biennial World Championships*. Retrieved November 25, 2026, from https://www.ifbaonline.com/
 - United States Boomerang Association. (n.d.). *USBA — competition rules, tournament calendar and Team USA at the 2026 World Boomerang Championships in Bandung, Indonesia, 26 July–5 August 2026 (Team USA 'Raditude' won the overall team title)*. Retrieved November 25, 2026, from https://www.usba.org/competition/
 - Wikipedia. (n.d.). *Boomerang*. Retrieved November 25, 2026, from https://en.wikipedia.org/wiki/Boomerang
 

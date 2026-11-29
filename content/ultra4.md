@@ -4,7 +4,7 @@ Ultra4 racing is the unlimited off-road class that combines high-speed desert ru
 
 ![King of the Hammers 2019 — cars on the course](https://commons.wikimedia.org/wiki/Special:Redirect/file/King_of_the_Hammers_2019_%2846934615182%29.jpg?width=640)
 
-*Figure: Bureau of Land Management California. (2019-02-04 13:44). King of the Hammers 2019 — cars on the course [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/King_of_the_Hammers_2019_%2846934615182%29.jpg*
+*Figure: Bureau of Land Management California. (2019-02-04 13:44). King of the Hammers 2019 — cars on the course [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:King_of_the_Hammers_2019_%2846934615182%29.jpg*
 
 The King of the Hammers race week includes the Ultra4 vs Rock Bouncer shootout, the Every Man Challenge, the Toyo Desert Invitational and the 4400 Race of Kings — the main event combining a desert loop with the Hammers trails (Wikipedia, n.d.). The 2025 edition (23 Jan–8 Feb) drew over 80,000 spectators; Kyle Chaney won the 2025 Ultra4 4400 race, and in 2026 Loren Healy took the 4400 Race of Kings (GearJunkie, 2026; Ford Racing, 2026).
 
@@ -18,7 +18,7 @@ The King of the Hammers began in 2007 when Jeff Kincaid and a small group of roc
 
 ![Ultra4 car at full speed, qualifying at the Hammers](https://commons.wikimedia.org/wiki/Special:Redirect/file/Qualifying_Full_Throttle_%2818374263%29.jpeg?width=640)
 
-*Figure: Thom Kingston. (9 November 2012, 05:00:00 (UTC)). Ultra4 car at full speed, qualifying at the Hammers [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Qualifying_Full_Throttle_%2818374263%29.jpeg*
+*Figure: Thom Kingston. (9 November 2012, 05:00:00 (UTC)). Ultra4 car at full speed, qualifying at the Hammers [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Qualifying_Full_Throttle_%2818374263%29.jpeg*
 ## Sources
 
 - Ford Racing. (2026) *Baja 1000 win Ford Racing 2026 (KOTH 2026 report)*. Retrieved November 27, 2026, from https://www.fordracing.com/articles/series/off-road-racing/2026/11/baja-1000-win-ford-racing-2026
@@ -27,8 +27,8 @@ The King of the Hammers began in 2007 when Jeff Kincaid and a small group of roc
 
 ### Figure Index
 
-- Bureau of Land Management California. (2019-02-04 13:44). *King of the Hammers 2019 — cars on the course* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/King_of_the_Hammers_2019_%2846934615182%29.jpg (Public domain)
-- Thom Kingston. (9 November 2012, 05:00:00 (UTC)). *Ultra4 car at full speed, qualifying at the Hammers* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Qualifying_Full_Throttle_%2818374263%29.jpeg (CC BY 3.0)
+- Bureau of Land Management California. (2019-02-04 13:44). *King of the Hammers 2019 — cars on the course* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:King_of_the_Hammers_2019_%2846934615182%29.jpg (Public domain)
+- Thom Kingston. (9 November 2012, 05:00:00 (UTC)). *Ultra4 car at full speed, qualifying at the Hammers* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Qualifying_Full_Throttle_%2818374263%29.jpeg (CC BY 3.0)
 
 ## Important Links
 

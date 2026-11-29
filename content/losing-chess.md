@@ -1,6 +1,6 @@
 ## Basic Information
 
-Losing chess (giveaway chess) is antichess with normal starting position and no compulsory captures; like antichess the goal is to lose all your pieces, but unlike antichess captures are NOT compulsory — you may choose to give pieces away; the player who loses all pieces (or cannot move) wins. Within the chess variants and mind games on this site, its closest relatives are [Antichess](antichess.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
+Losing chess (giveaway chess) is antichess with normal starting position and no compulsory captures; like antichess the goal is to lose all your pieces, but unlike antichess captures are NOT compulsory — you may choose to give pieces away; the player who loses all pieces (or cannot move) wins (Wikipedia, n.d.-b). Within the chess variants and mind games on this site, its closest relatives are [Antichess](antichess.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
 
 ![Chess variant board (Castle Siege setup)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Castle_Siege_Chess_using_the_Standard_Army.jpg?width=560)
 
@@ -14,9 +14,9 @@ Standard chess setup and movement; the winner is the first player with no pieces
 
 The giveaway game dates to the 19th century; 'losing chess' as a distinct variant is played online (Wikipedia, n.d.-a).
 ## Sources
-- Lichess.. (n.d.). Losing chess (giveaway) rules. Retrieved November 26, 2026, from https://lichess.org/variant/giveaway
-- Wikipedia.. (n.d.-a). Losing chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Losing_chess
-- Wikipedia.. (n.d.-b). Losing chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Losing_chess
+- Lichess. (n.d.). Losing chess (giveaway) rules. Retrieved November 26, 2026, from https://lichess.org/variant/giveaway
+- Wikipedia. (n.d.-a). Losing chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Losing_chess
+- Wikipedia. (n.d.-b). Losing chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Losing_chess
 
 ### Figure Index
 

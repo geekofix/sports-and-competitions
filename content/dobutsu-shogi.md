@@ -1,6 +1,6 @@
 ## Basic Information
 
-Dobutsu shogi ('animal shogi') is the 3x4 children's game invented by professional shogi player Madoka Kitao in 2008; players move animal pieces (lion, giraffe, chick, hen, elephant) and win by capturing the enemy lion or moving their own lion to the far rank. It is the standard entry game to shogi worldwide. Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Minishogi](minishogi.html); the related pages are listed under Important Links (Kitao, M, 2008).
+Dobutsu shogi ('animal shogi') is the 3x4 children's game invented by professional shogi player Madoka Kitao in 2008; players move animal pieces (lion, giraffe, chick, hen, elephant) and win by capturing the enemy lion or moving their own lion to the far rank (Wikipedia, n.d.-b). It is the standard entry game to shogi worldwide. Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Minishogi](minishogi.html); the related pages are listed under Important Links (Kitao, M, 2008).
 
 ![Dobutsu shogi set](https://commons.wikimedia.org/wiki/Special:Redirect/file/D%C5%8Dbutsu_Sh%C5%8Dgi_Set-01.jpg?width=560)
 
@@ -18,9 +18,9 @@ Madoka Kitao designed dobutsu shogi in 2008 to teach children shogi; it is now u
 
 *Figure: Rui314 ( talk ). (2010-01-19). Dobutsu shogi board (public domain) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Doubutsu-shogi.jpg*
 ## Sources
-- Kitao, M.. (2008). Dobutsu shogi (designer). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Madoka_Kitao
-- Wikipedia.. (n.d.-a). D%C5%8Dbutsu_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi
-- Wikipedia.. (n.d.-b). Dobutsu shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi
+- Kitao, M. (2008). Dobutsu shogi (designer). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Madoka_Kitao
+- Wikipedia. (n.d.-a). D%C5%8Dbutsu_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi
+- Wikipedia. (n.d.-b). Dobutsu shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi
 
 ### Figure Index
 

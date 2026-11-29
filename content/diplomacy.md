@@ -1,6 +1,6 @@
 ## Basic Information
 
-Diplomacy is the classic seven-player strategy board game invented by Allan B. Calhamer in 1959: players control the great powers of pre-WWI Europe, negotiating alliances and writing orders (move/support/hold/convoy) simultaneously each turn. Within the mind, board and card games on this site, its closest relatives are [Risk](risk.html), [Stratego](stratego.html), [Avalon](avalon.html); the related pages are listed under Important Links (Diplomacy Players / World Diplomacy Championship, n.d.).
+Diplomacy is the classic seven-player strategy board game invented by Allan B (Wikipedia, n.d.-b). Calhamer in 1959: players control the great powers of pre-WWI Europe, negotiating alliances and writing orders (move/support/hold/convoy) simultaneously each turn. Within the mind, board and card games on this site, its closest relatives are [Risk](risk.html), [Stratego](stratego.html), [Avalon](avalon.html); the related pages are listed under Important Links (Diplomacy Players / World Diplomacy Championship, n.d.).
 
 ![The Diplomacy board map](https://commons.wikimedia.org/wiki/Special:Redirect/file/DiplomacyBoard.png?width=560)
 
@@ -18,9 +18,9 @@ Invented by Allan B. Calhamer (University of Chicago law student) in 1959, publi
 
 *Figure: EWhale. (2014-12-05). A classic Diplomacy game board [Diagram]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Diplomacy_Game_Board_-_"Classic".png*
 ## Sources
-- Diplomacy Players / World Diplomacy Championship.. (n.d.). Rules. Retrieved November 26, 2026, from https://www.worlddiplomacychampionship.com
-- Wikipedia.. (n.d.-a). Diplomacy (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Diplomacy_(game)
-- Wikipedia.. (n.d.-b). Diplomacy (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Diplomacy_(game)
+- Diplomacy Players / World Diplomacy Championship. (n.d.). Rules. Retrieved November 26, 2026, from https://www.worlddiplomacychampionship.com
+- Wikipedia. (n.d.-a). Diplomacy (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Diplomacy_(game)
+- Wikipedia. (n.d.-b). Diplomacy (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Diplomacy_(game)
 
 ### Figure Index
 

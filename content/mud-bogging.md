@@ -4,7 +4,7 @@ Mud bogging is an American off-road motorsport in which modified trucks, jeeps a
 
 ![Truck mud bogging at full spray](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mud_bogging.jpg?width=420)
 
-*Figure: Heightsalum at English Wikipedia. (30 March 2008 (original upload date)). Truck mud bogging at full spray [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Mud_bogging.jpg*
+*Figure: Heightsalum at English Wikipedia. (30 March 2008 (original upload date)). Truck mud bogging at full spray [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Mud_bogging.jpg*
 
 Events run as straight-line drags through a water-filled trench (typically 50–100 m of deep mud) or as oval mud circuits with jumps and whoops; classes range from stock 4x4s to unlimited tube-frame "boggers" with huge paddle tyres (Wikipedia, n.d.).
 
@@ -18,15 +18,15 @@ Mud bogging began in the 1960s–70s at US fairgrounds and farm fields after log
 
 ![Mud bogging competition, September 2007](https://commons.wikimedia.org/wiki/Special:Redirect/file/MudBoggingSeptember2007%28cropped%29.jpg?width=640)
 
-*Figure: Kev from Filthadelphia,PA. (2007-09-16 12:19). Mud bogging competition, September 2007 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/MudBoggingSeptember2007%28cropped%29.jpg*
+*Figure: Kev from Filthadelphia,PA. (2007-09-16 12:19). Mud bogging competition, September 2007 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:MudBoggingSeptember2007%28cropped%29.jpg*
 ## Sources
 
 - Wikipedia. (n.d.) *Mud bogging*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Mud_bogging
 
 ### Figure Index
 
-- Heightsalum at English Wikipedia. (30 March 2008 (original upload date)). *Truck mud bogging at full spray* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Mud_bogging.jpg (Public domain)
-- Kev from Filthadelphia,PA. (2007-09-16 12:19). *Mud bogging competition, September 2007* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/MudBoggingSeptember2007%28cropped%29.jpg (CC BY-SA 2.0)
+- Heightsalum at English Wikipedia. (30 March 2008 (original upload date)). *Truck mud bogging at full spray* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Mud_bogging.jpg (Public domain)
+- Kev from Filthadelphia,PA. (2007-09-16 12:19). *Mud bogging competition, September 2007* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:MudBoggingSeptember2007%28cropped%29.jpg (CC BY-SA 2.0)
 
 ## Important Links
 

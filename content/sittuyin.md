@@ -1,6 +1,6 @@
 ## Basic Information
 
-Sittuyin (Burmese chess) is the chess of Myanmar: like western chess on 8x8, but the pieces (called by Burmese names) have a distinctive initial setup and the 'feuda' (ferz-like queen move) distinguishes it from international chess in some accounts. Within the mind, board and card games on this site, its closest relatives are [Chess](chess.html), [Chaturaji](chaturaji.html), [Banqi](banqi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Sittuyin (Burmese chess) is the chess of Myanmar: like western chess on 8x8, but the pieces (called by Burmese names) have a distinctive initial setup and the 'feuda' (ferz-like queen move) distinguishes it from international chess in some accounts (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Chess](chess.html), [Chaturaji](chaturaji.html), [Banqi](banqi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![Sittuyin starting position diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sittuyin-castle2.jpg?width=560)
 
@@ -18,9 +18,9 @@ Sittuyin descends from chaturaṅga via India/Burma; it is documented from the K
 
 *Figure: Wikimerge. (2008-02-08). Sittuyin pieces [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Sittuyin-pieces.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Chaturaṅga. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chaturanga
-- Wikipedia.. (n.d.-b). Sittuyin. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sittuyin
-- Wikipedia.. (n.d.-c). Sittuyin. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sittuyin
+- Wikipedia. (n.d.-a). Chaturaṅga. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chaturanga
+- Wikipedia. (n.d.-b). Sittuyin. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sittuyin
+- Wikipedia. (n.d.-c). Sittuyin. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sittuyin
 
 ### Figure Index
 

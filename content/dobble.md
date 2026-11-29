@@ -1,6 +1,6 @@
 ## Basic Information
 
-Dobble (Spot it! in the US) is the speed observation card game invented by Denis Blanchot: 55 round cards each with 8 symbols; any two cards share exactly one symbol; players race to spot it. Within the mind, board and card games on this site, its closest relatives are [Set](set.html), [Halli Galli](halli-galli.html), [Uno](uno.html); the related pages are listed under Important Links (Asmodée, n.d.).
+Dobble (Spot it (Wikipedia, n.d.-b)! in the US) is the speed observation card game invented by Denis Blanchot: 55 round cards each with 8 symbols; any two cards share exactly one symbol; players race to spot it. Within the mind, board and card games on this site, its closest relatives are [Set](set.html), [Halli Galli](halli-galli.html), [Uno](uno.html); the related pages are listed under Important Links (Asmodée, n.d.).
 
 ![A game of Dobble being played](https://commons.wikimedia.org/wiki/Special:Redirect/file/Playing_Dobble.jpg?width=560)
 
@@ -18,9 +18,9 @@ Invented by Denis Blanchot in 2009 (published by Play Factory, Asmodée); sold 1
 
 *Figure: zizou man. (2010-10-22). The Dobble card game [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Dobble_jeu.jpg*
 ## Sources
-- Asmodée.. (n.d.). Dobble rules. Retrieved November 26, 2026, from https://www.asmodee.com
-- Wikipedia.. (n.d.-a). Dobble. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dobble
-- Wikipedia.. (n.d.-b). Dobble. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dobble
+- Asmodée. (n.d.). Dobble rules. Retrieved November 26, 2026, from https://www.asmodee.com
+- Wikipedia. (n.d.-a). Dobble. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dobble
+- Wikipedia. (n.d.-b). Dobble. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dobble
 
 ### Figure Index
 

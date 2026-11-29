@@ -1,6 +1,6 @@
 ## Basic Information
 
-Petteia ('lines game') is the ancient Greek board game played on a grid (8x8 or larger) where pieces move along lines and are captured by custodial enclosure (flanking on opposite sides); it is a candidate ancestor of latrunculi and chess. Within the mind, board and card games on this site, its closest relatives are [Latrunculi](latrunculi.html), [Alquerque](alquerque.html), [Nine Men's Morris](nine-men-s-morris.html); the related pages are listed under Important Links (Kotsanas Museum of Ancient Greek Technology, n.d.).
+Petteia ('lines game') is the ancient Greek board game played on a grid (8x8 or larger) where pieces move along lines and are captured by custodial enclosure (flanking on opposite sides); it is a candidate ancestor of latrunculi and chess (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Latrunculi](latrunculi.html), [Alquerque](alquerque.html), [Nine Men's Morris](nine-men-s-morris.html); the related pages are listed under Important Links (Kotsanas Museum of Ancient Greek Technology, n.d.).
 
 ![The ostomakhion (ancient Greek mathematical game), Kotsanas Museum](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ostomakhion%2C_ancient_Greek_board_game%2C_Museum_of_ancient_Greek_technology.jpg?width=560)
 
@@ -18,9 +18,9 @@ Petteia was played across ancient Greece (Athens, Sparta, Thessaly) from the 8th
 
 *Figure: Gary Todd from Xinzheng, China. (2016-07-20). Ancient Greece board game among friends, National Archaeological Museum Athens [Photograph]. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:Ancient_Greece_Board_Game_Among_Friends_(28459324966).jpg*
 ## Sources
-- Kotsanas Museum of Ancient Greek Technology.. (n.d.). Ancient Greek board games (ostomakhion, enneas). Retrieved November 26, 2026, from https://kotsanasmuseum.gr
-- Wikipedia.. (n.d.-a). Petteia. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Petteia
-- Wikipedia.. (n.d.-b). Petteia. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Petteia
+- Kotsanas Museum of Ancient Greek Technology. (n.d.). Ancient Greek board games (ostomakhion, enneas). Retrieved November 26, 2026, from https://kotsanasmuseum.gr
+- Wikipedia. (n.d.-a). Petteia. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Petteia
+- Wikipedia. (n.d.-b). Petteia. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Petteia
 
 ### Figure Index
 

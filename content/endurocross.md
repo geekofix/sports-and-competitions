@@ -1,10 +1,10 @@
 ## Basic Information
 
-EnduroCross (Enduro-X) is indoor motorcycle racing that mixes supercross jumps with hard enduro obstacles — rock beds, log piles, tire walls, water crossings — inside arenas; in Europe the same format is the FIM SuperEnduro World Championship (Wikipedia, n.d.-b). It belongs to the motorcycle racing family with supercross, enduro and motocross.
+EnduroCross (Enduro-X) is indoor motorcycle racing that mixes supercross jumps with hard enduro obstacles — rock beds, log piles, tire walls, water crossings — inside arenas; in Europe the same format is the FIM SuperEnduro World Championship (Wikipedia, n (Wikipedia, n.d.-c) (EnduroCross, n.d.).d.-b). It belongs to the motorcycle racing family with supercross, enduro and motocross.
 
 ![Rider on a dirt track during a SuperEnduro round, Kraków 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/Teodor_Kabakchiev_at_FIM_Superenduro_World_Championship_in_Krakow_-_December_2019.jpg?width=640)
 
-*Figure: Excf23. (2020-02-01). Rider on a dirt track during a SuperEnduro round, Kraków 2019 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Teodor_Kabakchiev_at_FIM_Superenduro_World_Championship_in_Krakow_-_December_2019.jpg*
+*Figure: Excf23. (2020-02-01). Rider on a dirt track during a SuperEnduro round, Kraków 2019 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Teodor_Kabakchiev_at_FIM_Superenduro_World_Championship_in_Krakow_-_December_2019.jpg*
 
 The AMA EnduroCross Championship has run in North America since 2007 (first one-off event at the Orleans Arena, Las Vegas, 2004, organized by Eric Peronnard and Tim Clark); it was an X Games event in 2011–2013 (Wikipedia, n.d.-a). The European FIM SuperEnduro World Championship debuted with the Barcelona Indoor Enduro in 2000 and runs October–March in arenas across Europe (Wikipedia, n.d.-b).
 
@@ -18,7 +18,7 @@ Indoor enduro debuted in 2000 as a support event at the Barcelona Trial Indoor, 
 
 ![Motorcycle crossing a log obstacle in an indoor arena, Lievin](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lievin_last_round_superenduro.jpg?width=640)
 
-*Figure: Elias manganelli. (2025-03-08 19:00:21). Motorcycle crossing a log obstacle in an indoor arena, Lievin [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/Lievin_last_round_superenduro.jpg*
+*Figure: Elias manganelli. (2025-03-08 19:00:21). Motorcycle crossing a log obstacle in an indoor arena, Lievin [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Lievin_last_round_superenduro.jpg*
 ## Sources
 
 - EnduroCross. (n.d.) *Official EnduroCross series*. Retrieved November 27, 2026, from https://endurocross.com/
@@ -28,8 +28,8 @@ Indoor enduro debuted in 2000 as a support event at the Barcelona Trial Indoor, 
 
 ### Figure Index
 
-- Excf23. (2020-02-01). *Rider on a dirt track during a SuperEnduro round, Kraków 2019* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Teodor_Kabakchiev_at_FIM_Superenduro_World_Championship_in_Krakow_-_December_2019.jpg (CC BY-SA 4.0)
-- Elias manganelli. (2025-03-08 19:00:21). *Motorcycle crossing a log obstacle in an indoor arena, Lievin* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Lievin_last_round_superenduro.jpg (CC BY 4.0)
+- Excf23. (2020-02-01). *Rider on a dirt track during a SuperEnduro round, Kraków 2019* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Teodor_Kabakchiev_at_FIM_Superenduro_World_Championship_in_Krakow_-_December_2019.jpg (CC BY-SA 4.0)
+- Elias manganelli. (2025-03-08 19:00:21). *Motorcycle crossing a log obstacle in an indoor arena, Lievin* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Lievin_last_round_superenduro.jpg (CC BY 4.0)
 
 ## Important Links
 

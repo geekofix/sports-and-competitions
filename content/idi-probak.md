@@ -1,6 +1,6 @@
 ## Basic Information
 
-Idi probak (ox test) is the Basque oxen-pulling contest: a pair of oxen (idiak) harnessed to a wooden sledge drags an irregular stone — typically 1,500–4,500 kg — along a marked course in the town square; the heaviest stone moved, or the longest pull within the time limit, wins. It is one of the most photographed herri kirolak, held at fiestas in Elgeta, Astigarraga, Urduliz and across Gipuzkoa and Bizkaia. Within the Basque rural sports on this site, its closest relatives are [Zaldi Probak](zaldi-probak.html), [Asto Probak](asto-probak.html), [Giza Probak](giza-probak.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
+Idi probak (ox test) is the Basque oxen-pulling contest: a pair of oxen (idiak) harnessed to a wooden sledge drags an irregular stone — typically 1,500–4,500 kg — along a marked course in the town square; the heaviest stone moved, or the longest pull within the time limit, wins (Wikipedia, n.d.-b). It is one of the most photographed herri kirolak, held at fiestas in Elgeta, Astigarraga, Urduliz and across Gipuzkoa and Bizkaia. Within the Basque rural sports on this site, its closest relatives are [Zaldi Probak](zaldi-probak.html), [Asto Probak](asto-probak.html), [Giza Probak](giza-probak.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
 
 ![Two oxen pulling an irregular contest stone at Elgeta (idi probak), 1944](https://commons.wikimedia.org/wiki/Special:Redirect/file/IdiProbainElgeta.jpg?width=560)
 
@@ -18,9 +18,9 @@ Ox-drawn stone pulling comes from agricultural life — oxen were the farm's eng
 
 *Figure: Josu Goñi Etxabe. (2007-05-27). Contest stones for idi dema (ox pulling) in Astigarraga, Gipuzkoa [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Astigarraga_idi_dema_harriak.JPG*
 ## Sources
-- Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
-- Wikipedia.. (n.d.-a). Basque rural sports (idi probak). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
-- Wikipedia.. (n.d.-b). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Euskal Herri Kirolak Elkartea. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
+- Wikipedia. (n.d.-a). Basque rural sports (idi probak). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Wikipedia. (n.d.-b). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
 
 ### Figure Index
 

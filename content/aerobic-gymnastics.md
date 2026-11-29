@@ -1,6 +1,6 @@
 ## Basic Information
 
-Aerobic gymnastics is a FIG discipline in which athletes perform a high-intensity routine of continuous, complex movement patterns — derived from traditional aerobics — to music on a 10 × 10 m floor, with a senior routine lasting about 1 minute 20 seconds (Fédération Internationale de Gymnastique [FIG], n.d.-a). It has been an official FIG discipline since 1995, when the first World Championships were held in Paris (FIG, n.d.-b). The competition categories are individual women, individual men, pair, trio, group of five, aerobic dance and aerobic step (FIG, n.d.-a). See also [Gymnastics](gymnastics.html) and [Acrobatic Gymnastics](acrobatic-gymnastics.html) on this site (Fédération Internationale de Gymnastique, n.d.-a) (Fédération Internationale de Gymnastique, n.d.-b).
+Aerobic gymnastics is a FIG discipline in which athletes perform a high-intensity routine of continuous, complex movement patterns — derived from traditional aerobics — to music on a 10 × 10 m floor, with a senior routine lasting about 1 minute 20 seconds (Fédération Internationale de Gymnastique [FIG], n (Fédération Internationale de Gymnastique, n.d.-a; Wikipedia, n.d.).d.-a). It has been an official FIG discipline since 1995, when the first World Championships were held in Paris (FIG, n.d.-b). The competition categories are individual women, individual men, pair, trio, group of five, aerobic dance and aerobic step (FIG, n.d.-a). See also [Gymnastics](gymnastics.html) and [Acrobatic Gymnastics](acrobatic-gymnastics.html) on this site (Fédération Internationale de Gymnastique, n.d.-b) (Fédération Internationale de Gymnastique, n.d.-b).
 
 Among the athletes shaping the sport today are Russia's Anastasia Dmitrieva, the 2026 women's individual world champion, and Spain's Miquel Mañé, who won a third consecutive men's individual world title at the 19th World Championships in Pamplona, Spain (September 11–13, 2026), alongside the Russian mixed pair of Elashvili and Shikhaleev; in the team/nation classification, Russia won gold ahead of China and South Korea (FIG, n.d.-b).
 
@@ -19,8 +19,8 @@ Routines are performed on a 10 × 10 m floor and last 1 minute 20 seconds (± 5 
 Aerobic gymnastics emerged from the aerobics fitness boom of the 1980s, when choreographed aerobic routines began to be performed competitively, and the first World Championships were held in Paris in 1995 under the FIG, which made the discipline official that same year (FIG, n.d.-b). Since then the Code of Points has been revised repeatedly as difficulty increased, and the aerobic dance and aerobic step categories were added to broaden participation. Nations such as France, Romania, Russia, China and Spain have traditionally dominated the medal tables, and the women's individual event has produced icons such as Angela McKinnon and, more recently, world champions from Russia and Spain (FIG, n.d.-b).
 ## Sources
 
-- Fédération Internationale de Gymnastique. (n.d.-a). *Aerobic gymnastics — rules and categories*. Retrieved November 21, 2026, from https://www.gymnastics.sport/site/discipline.php?disc=9
-- Fédération Internationale de Gymnastique. (n.d.-b). *Aerobic gymnastics — competitions and results*. Retrieved November 21, 2026, from https://www.gymnastics.sport/
+- Fédération Internationale de Gymnastique. (n.d.-a). *Aerobic gymnastics — competitions and results*. Retrieved November 21, 2026, from https://www.gymnastics.sport/
+- Fédération Internationale de Gymnastique. (n.d.-b). *Aerobic gymnastics — rules and categories*. Retrieved November 21, 2026, from https://www.gymnastics.sport/site/discipline.php?disc=9
 - Wikipedia. (n.d.). *Aerobic gymnastics*. Retrieved November 21, 2026, from https://en.wikipedia.org/wiki/Aerobic_gymnastics
 
 ### Figure Index

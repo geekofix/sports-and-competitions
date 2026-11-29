@@ -1,6 +1,6 @@
 ## Basic Information
 
-Para golf is golf played by athletes with physical, visual or intellectual impairments, organized by EDGA (formerly the European Disabled Golf Association) with its own sport classes and the WR4GD world ranking, while the International Golf Federation (IGF) runs the classification system used for IGF-covered competitions and the Paralympic pathway (EDGA, n.d.; International Golf Federation [IGF], n.d.). EDGA sport classes, introduced at the 2023 G4D Open, comprise Standing 1–3, Seated 1–2, Visual 1–2 and Intellectual 1–2 — a lower number means a greater impairment, with Visual 1 covering totally blind golfers (EDGA, n.d.).
+Para golf is golf played by athletes with physical, visual or intellectual impairments, organized by EDGA (formerly the European Disabled Golf Association) with its own sport classes and the WR4GD world ranking, while the International Golf Federation (IGF) runs the classification system used for IGF-covered competitions and the Paralympic pathway (EDGA, n (International Golf Federation, n.d.).d.; International Golf Federation [IGF], n.d.). EDGA sport classes, introduced at the 2023 G4D Open, comprise Standing 1–3, Seated 1–2, Visual 1–2 and Intellectual 1–2 — a lower number means a greater impairment, with Visual 1 covering totally blind golfers (EDGA, n.d.).
 
 The flagship event is the G4D Open (Golf for the Disabled), staged with The R&A and the DP World Tour at Woburn, alongside national opens and the EDGA World Championships (EDGA, n.d.).
 

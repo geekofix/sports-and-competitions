@@ -1,6 +1,6 @@
 ## Basic Information
 
-Backgammon is one of the oldest known board games, played by two players who move 15 checkers each across a board of 24 points according to the roll of two dice, aiming to bear all checkers off first. The modern competitive game is governed by the World Backgammon Federation (WBGF), founded in 1991, which sanctions the World Backgammon Championship and maintains the official world rankings; the 57th World Championship was held in Monte Carlo from July 25 to August 2, 2026, where Petko Kostadinov of the USA (born in Bulgaria) won the main event, defeating Jason Pack in the final with Naoki Iketani third, and Martha Ghio of the USA won the Women's World Championship (World Backgammon Federation [WBGF], n.d.-a; World Backgammon Championship, n.d.). Alongside the main event, Monte Carlo hosts the Monte Carlo Open and the Ultimate Backgammon Challenge, and the 2026 women's champion Ghio also competed at the top tables (World Backgammon Championship, n.d.) (World Backgammon Federation, n.d.-a) (World Backgammon Federation, n.d.-b).
+Backgammon is one of the oldest known board games, played by two players who move 15 checkers each across a board of 24 points according to the roll of two dice, aiming to bear all checkers off first (World Backgammon Federation, n.d.-b). The modern competitive game is governed by the World Backgammon Federation (WBGF), founded in 1991, which sanctions the World Backgammon Championship and maintains the official world rankings; the 57th World Championship was held in Monte Carlo from July 25 to August 2, 2026, where Petko Kostadinov of the USA (born in Bulgaria) won the main event, defeating Jason Pack in the final with Naoki Iketani third, and Martha Ghio of the USA won the Women's World Championship (World Backgammon Federation [WBGF], n.d.-a; World Backgammon Championship, n.d.). Alongside the main event, Monte Carlo hosts the Monte Carlo Open and the Ultimate Backgammon Challenge, and the 2026 women's champion Ghio also competed at the top tables (World Backgammon Championship, n.d.) (World Backgammon Federation, n.d.-a) (World Backgammon Federation, n.d.-a).
 
 Backgammon is also a major money game: online platforms and live tournaments with buy-ins of thousands of dollars are common, and the doubling cube — introduced in the 1920s in New York — doubles the stakes and lets either player offer to double the wager, which the opponent may accept (take) or refuse (drop), conceding the current stake (WBGF, n.d.-b).
 
@@ -28,8 +28,8 @@ On the women's side, the dedicated Women's World Championship has been held sinc
 ## Sources
 
 - World Backgammon Championship. (n.d.). *World Backgammon Championship Monte Carlo 2026 — results*. Retrieved November 21, 2026, from https://www.backgammonworldchampionship.com/
-- World Backgammon Federation. (n.d.-a). *WBGF — world championship, rules and events*. Retrieved November 21, 2026, from https://www.wbgf.info/
-- World Backgammon Federation. (n.d.-b). *Rules of backgammon*. Retrieved November 21, 2026, from https://www.wbgf.info/rules
+- World Backgammon Federation. (n.d.-a). *Rules of backgammon*. Retrieved November 21, 2026, from https://www.wbgf.info/rules
+- World Backgammon Federation. (n.d.-b). *WBGF — world championship, rules and events*. Retrieved November 21, 2026, from https://www.wbgf.info/
 
 ### Figure Index
 

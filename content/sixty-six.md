@@ -1,6 +1,6 @@
 ## Basic Information
 
-Sixty-six (Hungarian/Slovak 'hatvanhat') is the two-player trick-taking game with a 24-card deck (A,10,K,Q,J,9 of each suit): the last trick scores 10 and marriages in trump score; the first player to reach 66 points wins; it is the national game of Hungary. Within the mind, board and card games on this site, its closest relatives are [Schnapsen](schnapsen.html), [Belote](belote.html), [Preferans](preferans.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Sixty-six (Hungarian/Slovak 'hatvanhat') is the two-player trick-taking game with a 24-card deck (A,10,K,Q,J,9 of each suit): the last trick scores 10 and marriages in trump score; the first player to reach 66 points wins; it is the national game of Hungary (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Schnapsen](schnapsen.html), [Belote](belote.html), [Preferans](preferans.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![Old Hungarian playing cards, 1930s](https://commons.wikimedia.org/wiki/Special:Redirect/file/The_old_cards_of_Hungary_-_1930%27s_year.jpg?width=560)
 
@@ -18,9 +18,9 @@ Sixty-six is documented in Hungary from the 19th century and is played across Ce
 
 *Figure: Unknown author Unknown author. (2006-05-05). Hungarian castle-themed deck [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Castles_in_Hungary_Playing-cards.jpg*
 ## Sources
-- Pagat.com.. (n.d.). Sixty-six. Retrieved November 26, 2026, from https://www.pagat.com/sixtysix/
-- Wikipedia.. (n.d.-a). Sixty-six (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sixty-six_(card_game)
-- Wikipedia.. (n.d.-b). Sixty-six (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sixty-six_(card_game)
+- Pagat.com. (n.d.). Sixty-six. Retrieved November 26, 2026, from https://www.pagat.com/sixtysix/
+- Wikipedia. (n.d.-a). Sixty-six (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sixty-six_(card_game)
+- Wikipedia. (n.d.-b). Sixty-six (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Sixty-six_(card_game)
 
 ### Figure Index
 

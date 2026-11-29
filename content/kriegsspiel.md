@@ -1,6 +1,6 @@
 ## Basic Information
 
-Kriegsspiel ('war game') is hidden-information chess: each player sees only their own pieces and the squares their pieces attack; an umpire (or software) adjudicates illegal moves and reveals captures. It was developed as a military training game by Georg von Reisswitz in 1824. Within the chess variants and mind games on this site, its closest relatives are [Antichess](antichess.html), [Chess](chess.html), [Go](go.html); the related pages are listed under Important Links (Kirschenbaum, M, n.d.).
+Kriegsspiel ('war game') is hidden-information chess: each player sees only their own pieces and the squares their pieces attack; an umpire (or software) adjudicates illegal moves and reveals captures (Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c). It was developed as a military training game by Georg von Reisswitz in 1824. Within the chess variants and mind games on this site, its closest relatives are [Antichess](antichess.html), [Chess](chess.html), [Go](go.html); the related pages are listed under Important Links (Kirschenbaum, M, n.d.).
 
 ![A match of Kriegsspiel in progress](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kriegsspiel-match.jpg?width=560)
 
@@ -18,10 +18,10 @@ Georg Leopold von Reisswitz published Kriegsspiel in 1824 in Leipzig; his son Ge
 
 *Figure: Joseph Nash. (17 August ). Army officers playing Kriegsspiel, illustration 1872 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Joseph_Nash_Kriegsspiel.png*
 ## Sources
-- Kirschenbaum, M.. (n.d.). Kriegsspiel history (1824 Reisswitz). Retrieved November 26, 2026, from https://www.chessvariants.com/kriegspiel.html
-- Wikipedia.. (n.d.-a). Georg von Reisswitz. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Georg_Leopold_von_Reisswitz
-- Wikipedia.. (n.d.-b). Kriegsspiel. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kriegsspiel
-- Wikipedia.. (n.d.-c). Kriegsspiel. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kriegsspiel
+- Kirschenbaum, M. (n.d.). Kriegsspiel history (1824 Reisswitz). Retrieved November 26, 2026, from https://www.chessvariants.com/kriegspiel.html
+- Wikipedia. (n.d.-a). Georg von Reisswitz. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Georg_Leopold_von_Reisswitz
+- Wikipedia. (n.d.-b). Kriegsspiel. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kriegsspiel
+- Wikipedia. (n.d.-c). Kriegsspiel. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kriegsspiel
 
 ### Figure Index
 

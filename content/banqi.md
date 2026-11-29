@@ -1,6 +1,6 @@
 ## Basic Information
 
-Banqi ('dark chess', also half-board chess) is a Chinese gambling/strategy game played on half a xiangqi board (4 files x 8 ranks) with pieces placed face-down; ranks are revealed only when a piece moves or captures. Within the mind, board and card games on this site, its closest relatives are [Xiangqi](xiangqi.html), [Minixiangqi](minixiangqi.html), [Sittuyin](sittuyin.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Banqi ('dark chess', also half-board chess) is a Chinese gambling/strategy game played on half a xiangqi board (4 files x 8 ranks) with pieces placed face-down; ranks are revealed only when a piece moves or captures (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Xiangqi](xiangqi.html), [Minixiangqi](minixiangqi.html), [Sittuyin](sittuyin.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A Banqi game on half a xiangqi board](https://commons.wikimedia.org/wiki/Special:Redirect/file/BanQi.jpg?width=560)
 
@@ -18,9 +18,9 @@ Banqi derives from xiangqi and is played throughout China (played in Temple of H
 
 *Figure: Daniel Case. (2014-03-31). Banqi players at Temple of Heaven Park, Beijing [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Banqi_players_at_Temple_of_Heaven_Park.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Banqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Banqi
-- Wikipedia.. (n.d.-b). Banqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Banqi
-- Wikipedia.. (n.d.-c). Xiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Xiangqi
+- Wikipedia. (n.d.-a). Banqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Banqi
+- Wikipedia. (n.d.-b). Banqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Banqi
+- Wikipedia. (n.d.-c). Xiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Xiangqi
 
 ### Figure Index
 

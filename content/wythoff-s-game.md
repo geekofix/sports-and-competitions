@@ -1,6 +1,6 @@
 ## Basic Information
 
-Wythoff's game is a two-pile Nim variant invented by the Dutch mathematician W. A. Wythoff in 1907: players remove any number from one pile or the same number from both; the player taking the last counter wins; losing positions are the Wythoff pairs (Beatty sequences of φ). Within the mind, board and card games on this site, its closest relatives are [Nim](nim.html), [Chomp](chomp.html), [Sprouts](sprouts.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Wythoff's game is a two-pile Nim variant invented by the Dutch mathematician W (Wikipedia, n.d.-b; Wythoff, W. A, 1907). A. Wythoff in 1907: players remove any number from one pile or the same number from both; the player taking the last counter wins; losing positions are the Wythoff pairs (Beatty sequences of φ). Within the mind, board and card games on this site, its closest relatives are [Nim](nim.html), [Chomp](chomp.html), [Sprouts](sprouts.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![Wythoff's game two-pile diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/TwoPile.jpg?width=560)
 
@@ -14,9 +14,9 @@ Two piles; a move takes k>0 from one pile or k from both; last counter wins (nor
 
 Described by W. A. Wythoff in 1907 ('Ein Spiel mit zwei Haufen'); the TwoPile diagram (2025, CC0) shows a position; it is a classic combinatorial game theory example (Wikipedia, n.d.-a).
 ## Sources
-- Wikipedia.. (n.d.-a). Wythoff's game. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Wythoff%27s_game
-- Wikipedia.. (n.d.-b). Wythoff's game. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Wythoff%27s_game
-- Wythoff, W. A.. (1907). Ein Spiel mit zwei Haufen (inventor). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Willem_Abraham_Wythoff
+- Wikipedia. (n.d.-a). Wythoff's game. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Wythoff%27s_game
+- Wikipedia. (n.d.-b). Wythoff's game. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Wythoff%27s_game
+- Wythoff, W. A. (1907). Ein Spiel mit zwei Haufen (inventor). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Willem_Abraham_Wythoff
 
 ### Figure Index
 

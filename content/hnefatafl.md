@@ -1,6 +1,6 @@
 ## Basic Information
 
-Hnefatafl ('king's table') is the Norse tafl game documented since the 8th century (Gokstad ship burial pieces): on an 11x11 board the king with 12 defenders faces 24 attackers; the king wins by escaping to the edge/corner, the attackers by capturing the king. Within the mind, board and card games on this site, its closest relatives are [Tablut](tablut.html), [Brandubh](brandubh.html), [Latrunculi](latrunculi.html); the related pages are listed under Important Links (NTNU Vitenskapsmuseet, n.d.).
+Hnefatafl ('king's table') is the Norse tafl game documented since the 8th century (Gokstad ship burial pieces): on an 11x11 board the king with 12 defenders faces 24 attackers; the king wins by escaping to the edge/corner, the attackers by capturing the king (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Tablut](tablut.html), [Brandubh](brandubh.html), [Latrunculi](latrunculi.html); the related pages are listed under Important Links (NTNU Vitenskapsmuseet, n.d.).
 
 ![Hnefatafl pawns](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hnefatafl_pawns.jpg?width=560)
 
@@ -18,10 +18,10 @@ Hnefatafl is the best-documented Viking board game (boards from the Gokstad and 
 
 *Figure: NTNU Vitenskapsmuseet. (2014-11-10). The 12th-century nefatafl board from Trondheim [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Nefatafl_fra_Trondheim_(19896084560).jpg*
 ## Sources
-- NTNU Vitenskapsmuseet.. (n.d.). Nefatafl board from Trondheim, 1100s. Retrieved November 26, 2026, from https://www.ntnu.no
-- Wikipedia.. (n.d.-a). Hnefatafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hnefatafl
-- Wikipedia.. (n.d.-b). Hnefatafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hnefatafl
-- Wikipedia.. (n.d.-c). Tafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tafl
+- NTNU Vitenskapsmuseet. (n.d.). Nefatafl board from Trondheim, 1100s. Retrieved November 26, 2026, from https://www.ntnu.no
+- Wikipedia. (n.d.-a). Hnefatafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hnefatafl
+- Wikipedia. (n.d.-b). Hnefatafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hnefatafl
+- Wikipedia. (n.d.-c). Tafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tafl
 
 ### Figure Index
 

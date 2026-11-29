@@ -33,8 +33,8 @@ The FIA World Rallycross Championship launched in 2014 above the European series
 
 - CNMOTOS. (2026). *Why the World Rallycross Championship ended — 2026 as European championship, FIA Rallycross World Cup in Jakarta December 2026, relaunch planned 2028; Kristoffersson swept Lousada for first European RX title*. Retrieved November 26, 2026, from https://www.cnmotos.com/rallycross/2026-rallycross-world-rx-ended-feature/
 - FIA. (n.d.). *FIA Rallycross Championships — official site; 2026 European Rallycross Championship sporting regulations*. Retrieved November 26, 2026, from https://www.fia-rallycross.com/
-- Wikipedia. (n.d.-a). *FIA World Rallycross Championship — track format, joker lap, RX1e/RX2e specifications (680 hp, 1.8 s to 60 mph, 1,300 kg), history from 1967 Lydden Hill*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/FIA_World_Rallycross_Championship
-- Wikipedia. (n.d.-b). *2025 FIA World Rallycross Championship — twelfth and last season; replaced by European Rallycross Championship for 2026*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/2025_FIA_World_Rallycross_Championship
+- Wikipedia. (n.d.-a). *2025 FIA World Rallycross Championship — twelfth and last season; replaced by European Rallycross Championship for 2026*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/2025_FIA_World_Rallycross_Championship
+- Wikipedia. (n.d.-b). *FIA World Rallycross Championship — track format, joker lap, RX1e/RX2e specifications (680 hp, 1.8 s to 60 mph, 1,300 kg), history from 1967 Lydden Hill*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/FIA_World_Rallycross_Championship
 - Wikipedia. (n.d.-c). *Johan Kristoffersson — eight World RX titles 2017, 2018, 2020–2025; record 11/12 wins in 2018*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Johan_Kristoffersson
 - Wikipedia. (n.d.-d). *Rallycross — 2025 heat system: 4-lap heats, 5-lap semifinals, 6-lap final, SuperPole*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Rallycross
 

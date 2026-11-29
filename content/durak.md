@@ -1,6 +1,6 @@
 ## Basic Information
 
-Durak ('fool') is the most popular Russian card game: an attacker plays cards of the same rank as cards on the table; the defender must beat each with a higher card of the same suit or a trump; undefended cards are taken up; the player left holding cards at the end is the fool (durak). Within the mind, board and card games on this site, its closest relatives are [Preferans](preferans.html), [Belote](belote.html), [Euchre](euchre.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Durak ('fool') is the most popular Russian card game: an attacker plays cards of the same rank as cards on the table; the defender must beat each with a higher card of the same suit or a trump; undefended cards are taken up; the player left holding cards at the end is the fool (durak) (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Preferans](preferans.html), [Belote](belote.html), [Euchre](euchre.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![A three-player durak game with a 1974 deck](https://commons.wikimedia.org/wiki/Special:Redirect/file/Russian_card_game_Durak.jpg?width=560)
 
@@ -18,9 +18,9 @@ Durak developed in Russia in the 18th–19th centuries; it spread across the for
 
 *Figure: Iste Praetor. (2012-10-19). Five persons playing durak [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Durak.jpg*
 ## Sources
-- Pagat.com.. (n.d.). Durak. Retrieved November 26, 2026, from https://www.pagat.com/durak/
-- Wikipedia.. (n.d.-a). Durak. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Durak
-- Wikipedia.. (n.d.-b). Durak. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Durak
+- Pagat.com. (n.d.). Durak. Retrieved November 26, 2026, from https://www.pagat.com/durak/
+- Wikipedia. (n.d.-a). Durak. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Durak
+- Wikipedia. (n.d.-b). Durak. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Durak
 
 ### Figure Index
 

@@ -4,9 +4,9 @@ Banger racing is a British oval-track stock-car formula in which drivers deliber
 
 ![Unlimited National Banger World Final at Foxhall Stadium, Ipswich](https://commons.wikimedia.org/wiki/Special:Redirect/file/Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg?width=640)
 
-*Figure: Mattbull1. (2019-10-05 20:02:50). Unlimited National Banger World Final at Foxhall Stadium, Ipswich [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg*
+*Figure: Mattbull1. (2019-10-05 20:02:50). Unlimited National Banger World Final at Foxhall Stadium, Ipswich [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg*
 
-The premier UK series is BriSCA F1 Stock Cars, whose highlight is the Unlimited National Banger World Final at Foxhall Stadium, Ipswich (photo above); other classes include F2 and Ministox (Wikipedia, n.d.). Races are points-scored over heats, semi-finals and a final, with points for finishing position and for "contact made" in some formulas (Wikipedia, n.d.).
+The premier UK series is BriSCA F1 Stock Cars, whose highlight is the Unlimited National Banger World Final at Foxhall Stadium, Ipswich (photo above); other classes include F2 and Ministox (Wikipedia, n (BriSCA, n.d.).d.). Races are points-scored over heats, semi-finals and a final, with points for finishing position and for "contact made" in some formulas (Wikipedia, n.d.).
 
 ## Rules
 
@@ -18,7 +18,7 @@ Banger racing grew out of the 1960s British "folkstock" and contact racing scene
 
 ![Banger racing at Tolyatti, Russia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Banger_racing_in_Toliatty.jpg?width=560)
 
-*Figure: Александр Усталов. (1997). Banger racing at Tolyatti, Russia [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Banger_racing_in_Toliatty.jpg*
+*Figure: Александр Усталов. (1997). Banger racing at Tolyatti, Russia [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Banger_racing_in_Toliatty.jpg*
 ## Sources
 
 - BriSCA. (n.d.) *BriSCA F1 Stock Cars*. Retrieved November 27, 2026, from https://www.brisca.co.uk/
@@ -26,8 +26,8 @@ Banger racing grew out of the 1960s British "folkstock" and contact racing scene
 
 ### Figure Index
 
-- Mattbull1. (2019-10-05 20:02:50). *Unlimited National Banger World Final at Foxhall Stadium, Ipswich* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg (CC BY-SA 4.0)
-- Александр Усталов. (1997). *Banger racing at Tolyatti, Russia* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Banger_racing_in_Toliatty.jpg (CC BY-SA 4.0)
+- Mattbull1. (2019-10-05 20:02:50). *Unlimited National Banger World Final at Foxhall Stadium, Ipswich* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg (CC BY-SA 4.0)
+- Александр Усталов. (1997). *Banger racing at Tolyatti, Russia* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Banger_racing_in_Toliatty.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

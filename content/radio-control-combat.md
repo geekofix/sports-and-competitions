@@ -4,7 +4,7 @@ Control line combat (FAI class F2D) is model aeroplane dogfighting: two pilots f
 
 ![F2D combat model on the grass](https://commons.wikimedia.org/wiki/Special:Redirect/file/F2d-modell.jpg?width=420)
 
-*Figure: Benutzer:MinCe. (4 July 2006 (original upload date)). F2D combat model on the grass [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/F2d-modell.jpg*
+*Figure: Benutzer:MinCe. (4 July 2006 (original upload date)). F2D combat model on the grass [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:F2d-modell.jpg*
 
 A bout lasts up to 4 minutes (with a maximum engine run of 7 seconds plus 2 minutes of landing time in competition formats); each cut of the opponent’s streamer scores a point, and a mid-air collision costs the colliding pilot points (FAI, n.d.). Models are 2.5 cc diesel-powered, with a 3 m wingspan limit and a minimum weight; the streamer is 3 m of crepe paper on a 2 m line (FAI, n.d.).
 
@@ -18,7 +18,7 @@ F2D combat was developed in the Soviet Union and Eastern Europe in the 1950s–6
 
 ![F2D combat models lined up at the 2013 world championships](https://commons.wikimedia.org/wiki/Special:Redirect/file/2013._%D0%A1%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D0%B8%D0%B0%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2_F2D_017.jpg?width=640)
 
-*Figure: Andrey Butko. (2013-05-03). F2D combat models lined up at the 2013 world championships [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/2013._%D0%A1%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D0%B8%D0%B0%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2_F2D_017.jpg*
+*Figure: Andrey Butko. (2013-05-03). F2D combat models lined up at the 2013 world championships [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:2013._%D0%A1%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D0%B8%D0%B0%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2_F2D_017.jpg*
 ## Sources
 
 - FAI. (n.d.) *Sporting Code — Volume F2, class F2D combat*. Retrieved November 27, 2026, from https://www.fai.org/sites/default/files/document/file/SC4_volume_F2_ControlLine_2026_1.pdf
@@ -26,8 +26,8 @@ F2D combat was developed in the Soviet Union and Eastern Europe in the 1950s–6
 
 ### Figure Index
 
-- Benutzer:MinCe. (4 July 2006 (original upload date)). *F2D combat model on the grass* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/F2d-modell.jpg (CC BY-SA 3.0)
-- Andrey Butko. (2013-05-03). *F2D combat models lined up at the 2013 world championships* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/2013._%D0%A1%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D0%B8%D0%B0%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2_F2D_017.jpg (CC BY-SA 3.0)
+- Benutzer:MinCe. (4 July 2006 (original upload date)). *F2D combat model on the grass* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:F2d-modell.jpg (CC BY-SA 3.0)
+- Andrey Butko. (2013-05-03). *F2D combat models lined up at the 2013 world championships* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2013._%D0%A1%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D0%B8%D0%B0%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2_F2D_017.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

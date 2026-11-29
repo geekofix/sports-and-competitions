@@ -4,9 +4,9 @@ Clout archery is a traditional long-distance form of archery in which archers sh
 
 ![Archers collecting arrows in the scoring zones at a clout shoot](https://commons.wikimedia.org/wiki/Special:Redirect/file/Clout_Archery_Collecting_Arrows.jpg?width=640)
 
-*Figure: Mr Barndoor (talk). (2007-10-20 11:29:27). Archers collecting arrows in the scoring zones at a clout shoot [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Clout_Archery_Collecting_Arrows.jpg*
+*Figure: Mr Barndoor (talk). (2007-10-20 11:29:27). Archers collecting arrows in the scoring zones at a clout shoot [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Clout_Archery_Collecting_Arrows.jpg*
 
-In the Archery GB version, a single clout round is three dozen arrows in ends of six, and major shoots are double clout rounds of six dozen; flags are set at defined distances by age and gender — for example 180 yd (160 m) for senior men and 140 yd (130 m) for senior women in the imperial round, with corresponding metric distances (Archery GB, n.d.-a). Scoring zones are measured from the flag pole: 18 in (45 cm) scores 5 points, 3 ft (0.9 m) scores 4, 6 ft 3, 9 ft 2 and 12 ft (3.5 m) 1 point, anything wider scores zero (Wikipedia, n.d.). The National Clout Championships are the highlight of the British clout calendar and carry UK record and tassel status (Archery GB, n.d.-b).
+In the Archery GB version, a single clout round is three dozen arrows in ends of six, and major shoots are double clout rounds of six dozen; flags are set at defined distances by age and gender — for example 180 yd (160 m) for senior men and 140 yd (130 m) for senior women in the imperial round, with corresponding metric distances (Archery GB, n.d.-a). Scoring zones are measured from the flag pole: 18 in (45 cm) scores 5 points, 3 ft (0.9 m) scores 4, 6 ft 3, 9 ft 2 and 12 ft (3.5 m) 1 point, anything wider scores zero (Wikipedia, n.d.). The National Clout Championships are the highlight of the British clout calendar and carry UK record and tassel status (Archery GB, n (Archery GB, n.d.-c).d.-b).
 
 ## Rules
 
@@ -18,7 +18,7 @@ Clout shooting is first documented in England in the 14th century and was a favo
 
 ![Archers lined up with bows at a clout competition on a grass field](https://commons.wikimedia.org/wiki/Special:Redirect/file/HACloutScoring.jpg?width=640)
 
-*Figure: Quilarc. (2015-03-15). Archers lined up with bows at a clout competition on a grass field [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/HACloutScoring.jpg*
+*Figure: Quilarc. (2015-03-15). Archers lined up with bows at a clout competition on a grass field [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:HACloutScoring.jpg*
 ## Sources
 
 - Archery GB. (n.d.-a) *Archery GB*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Archery_GB
@@ -28,8 +28,8 @@ Clout shooting is first documented in England in the 14th century and was a favo
 
 ### Figure Index
 
-- Mr Barndoor (talk). (2007-10-20 11:29:27). *Archers collecting arrows in the scoring zones at a clout shoot* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Clout_Archery_Collecting_Arrows.jpg (CC BY 3.0)
-- Quilarc. (2015-03-15). *Archers lined up with bows at a clout competition on a grass field* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/HACloutScoring.jpg (CC BY-SA 4.0)
+- Mr Barndoor (talk). (2007-10-20 11:29:27). *Archers collecting arrows in the scoring zones at a clout shoot* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Clout_Archery_Collecting_Arrows.jpg (CC BY 3.0)
+- Quilarc. (2015-03-15). *Archers lined up with bows at a clout competition on a grass field* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:HACloutScoring.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

@@ -4,7 +4,7 @@ Static apnoea (STA) is the pool discipline of competitive freediving: the athlet
 
 ![Herbert Nitsch at the Freediving Team World Championships 2006](https://commons.wikimedia.org/wiki/Special:Redirect/file/Herbert_Nitsch_at_the_Freediving_Team_World_Championships_2006_%28317185613%29.jpg?width=320)
 
-*Figure: jayhem from Antibes, France. (2006-11-30 12:13). Herbert Nitsch at the Freediving Team World Championships 2006 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Herbert_Nitsch_at_the_Freediving_Team_World_Championships_2006_%28317185613%29.jpg*
+*Figure: jayhem from Antibes, France. (2006-11-30 12:13). Herbert Nitsch at the Freediving Team World Championships 2006 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Herbert_Nitsch_at_the_Freediving_Team_World_Championships_2006_%28317185613%29.jpg*
 
 The world governing bodies are AIDA International (founded 1992) and CMAS, which ratify separate world records under strict protocols — video evidence, doping control, and medical safety with a rescue team and oxygen at the venue (AIDA, n.d.). The AIDA men’s world record is 11 min 35 s, set by France’s Stéphane Mifsud in 2009; the women’s record is 9 min 22 s by Germany’s Heike Schwerdtner, set in Stockholm in May 2025, breaking Natalia Molchanova’s 9:02 from 2013 (Freediving Base, 2026).
 
@@ -18,7 +18,7 @@ Freediving as a sport was formalized by AIDA in 1992, inspired by the exploits o
 
 ![Freediver floating face-down during a static apnoea attempt](https://commons.wikimedia.org/wiki/Special:Redirect/file/%22I%27m_going_in%22_%28210768879%29.jpg?width=640)
 
-*Figure: Gerry Thomasen from Nanaimo, Canada. (2006-08-06 16:36). Freediver floating face-down during a static apnoea attempt [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/%22I%27m_going_in%22_%28210768879%29.jpg*
+*Figure: Gerry Thomasen from Nanaimo, Canada. (2006-08-06 16:36). Freediver floating face-down during a static apnoea attempt [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:%22I%27m_going_in%22_%28210768879%29.jpg*
 ## Sources
 
 - AIDA. (n.d.) *AIDA world records*. Retrieved November 27, 2026, from https://www.aidainternational.org/
@@ -27,8 +27,8 @@ Freediving as a sport was formalized by AIDA in 1992, inspired by the exploits o
 
 ### Figure Index
 
-- jayhem from Antibes, France. (2006-11-30 12:13). *Herbert Nitsch at the Freediving Team World Championships 2006* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Herbert_Nitsch_at_the_Freediving_Team_World_Championships_2006_%28317185613%29.jpg (CC BY 2.0)
-- Gerry Thomasen from Nanaimo, Canada. (2006-08-06 16:36). *Freediver floating face-down during a static apnoea attempt* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/%22I%27m_going_in%22_%28210768879%29.jpg (CC BY 2.0)
+- jayhem from Antibes, France. (2006-11-30 12:13). *Herbert Nitsch at the Freediving Team World Championships 2006* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Herbert_Nitsch_at_the_Freediving_Team_World_Championships_2006_%28317185613%29.jpg (CC BY 2.0)
+- Gerry Thomasen from Nanaimo, Canada. (2006-08-06 16:36). *Freediver floating face-down during a static apnoea attempt* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:%22I%27m_going_in%22_%28210768879%29.jpg (CC BY 2.0)
 
 ## Important Links
 

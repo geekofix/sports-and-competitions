@@ -4,7 +4,7 @@ Offshore powerboat racing is long-distance circuit racing of high-performance ca
 
 ![Class 1 offshore powerboat MAXEDRUSH at full speed (Jimmy Cazzani)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jimmy_Cazzani_MAXEDRUSH_ThaLia_Ann_Angela.jpg?width=640)
 
-*Figure: Opac1cat. (2019-11-09). Class 1 offshore powerboat MAXEDRUSH at full speed (Jimmy Cazzani) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Jimmy_Cazzani_MAXEDRUSH_ThaLia_Ann_Angela.jpg*
+*Figure: Opac1cat. (2019-11-09). Class 1 offshore powerboat MAXEDRUSH at full speed (Jimmy Cazzani) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jimmy_Cazzani_MAXEDRUSH_ThaLia_Ann_Angela.jpg*
 
 Class 1 boats are 10–14 m catamarans with twin engines of 2,000+ hp total, running on race fuel; the UIM (Union Internationale Motonautique) governs the World Championship, which has raced since the 1980s in Europe, the Middle East, Asia and the US (UIM, n.d.). The Italian Cazzani boats in the photo are long-time front-runners of the class (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ Offshore racing grew out of 1960s US ocean racing (Miami–Nassau etc.); the UIM
 
 ![Cazzani offshore powerboat in the pits](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jimmy_Cazzani_Offshore_Powerboat_Racing_Serafino_Cazzani_7.jpg?width=640)
 
-*Figure: Champ4x. (2015-11-07). Cazzani offshore powerboat in the pits [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Jimmy_Cazzani_Offshore_Powerboat_Racing_Serafino_Cazzani_7.jpg*
+*Figure: Champ4x. (2015-11-07). Cazzani offshore powerboat in the pits [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jimmy_Cazzani_Offshore_Powerboat_Racing_Serafino_Cazzani_7.jpg*
 ## Sources
 
 - UIM. (n.d.) *Union Internationale Motonautique*. Retrieved November 27, 2026, from https://www.uim.sport/
@@ -26,8 +26,8 @@ Offshore racing grew out of 1960s US ocean racing (Miami–Nassau etc.); the UIM
 
 ### Figure Index
 
-- Opac1cat. (2019-11-09). *Class 1 offshore powerboat MAXEDRUSH at full speed (Jimmy Cazzani)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Jimmy_Cazzani_MAXEDRUSH_ThaLia_Ann_Angela.jpg (CC BY-SA 4.0)
-- Champ4x. (2015-11-07). *Cazzani offshore powerboat in the pits* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Jimmy_Cazzani_Offshore_Powerboat_Racing_Serafino_Cazzani_7.jpg (CC BY-SA 4.0)
+- Opac1cat. (2019-11-09). *Class 1 offshore powerboat MAXEDRUSH at full speed (Jimmy Cazzani)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Jimmy_Cazzani_MAXEDRUSH_ThaLia_Ann_Angela.jpg (CC BY-SA 4.0)
+- Champ4x. (2015-11-07). *Cazzani offshore powerboat in the pits* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Jimmy_Cazzani_Offshore_Powerboat_Racing_Serafino_Cazzani_7.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

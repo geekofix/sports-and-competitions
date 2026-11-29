@@ -1,6 +1,6 @@
 ## Basic Information
 
-Tic-tac-toe (noughts and crosses) is the 3x3 two-player game: players alternate X/O aiming for three in a row; with perfect play it always draws. Variants (3D boards, on walls/glass) are photographed; 'world championships' exist as a novelty (e.g. ultimate tic-tac-toe). Within the mind, board and card games on this site, its closest relatives are [Connect Four](connect-four.html), [Dots and Boxes](dots-and-boxes.html), [Hex](hex.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Tic-tac-toe (noughts and crosses) is the 3x3 two-player game: players alternate X/O aiming for three in a row; with perfect play it always draws (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Variants (3D boards, on walls/glass) are photographed; 'world championships' exist as a novelty (e.g. ultimate tic-tac-toe). Within the mind, board and card games on this site, its closest relatives are [Connect Four](connect-four.html), [Dots and Boxes](dots-and-boxes.html), [Hex](hex.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A 3D wooden noughts-and-crosses board](https://commons.wikimedia.org/wiki/Special:Redirect/file/3D_Tic_Tac_Toe_made_of_wood_10.jpg?width=560)
 
@@ -18,9 +18,9 @@ Tic-tac-toe is ancient (Roman 'terni lapilli' boards, 1st century BC); it got it
 
 *Figure: PantheraLeo1359531. (2020-10-03). Tic-tac-toe drawn on a wall in Mödlareuth [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Tic-Tac-Toe_M%C3%B6dlareuth_20201003_DSC4494.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Terni lapilli. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Terni_lapilli
-- Wikipedia.. (n.d.-b). Tic-tac-toe. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tic-tac-toe
-- Wikipedia.. (n.d.-c). Tic-tac-toe. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tic-tac-toe
+- Wikipedia. (n.d.-a). Terni lapilli. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Terni_lapilli
+- Wikipedia. (n.d.-b). Tic-tac-toe. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tic-tac-toe
+- Wikipedia. (n.d.-c). Tic-tac-toe. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tic-tac-toe
 
 ### Figure Index
 

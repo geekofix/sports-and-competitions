@@ -4,7 +4,7 @@ A microlight trike (ultralight trike) is a weight-shift aircraft: a lightweight 
 
 ![Ultralight trike ready at the airfield](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ultralight_Trike_01.JPG?width=640)
 
-*Figure: Oliver Ren. (2012-01-25). Ultralight trike ready at the airfield [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Ultralight_Trike_01.JPG*
+*Figure: Oliver Ren. (2012-01-25). Ultralight trike ready at the airfield [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Ultralight_Trike_01.JPG*
 
 FAI microlight classes cover single-seat and two-seat landplanes, amphibians, gyroplanes and paramotors, split by engine type (conventional, electric) and control (weight-shift, aerodynamic) (FAI, n.d.). Competition includes precision tasks, navigation rallies, STOL (short take-off and landing) contests and slalom, with the FAI Microlight World Championships as the pinnacle (FAI, n.d.).
 
@@ -18,7 +18,7 @@ The microlight trike was developed in the late 1970s from the hang glider: the F
 
 ![Ultralight trike in flight over the countryside](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ultralight_trike,_18-RY.jpg?width=640)
 
-*Figure: Cjp24. (2018-08-15 18:37:28). Ultralight trike in flight over the countryside [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Ultralight_trike,_18-RY.jpg*
+*Figure: Cjp24. (2018-08-15 18:37:28). Ultralight trike in flight over the countryside [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Ultralight_trike,_18-RY.jpg*
 ## Sources
 
 - FAI. (n.d.) *Microlights and paramotors — records*. Retrieved November 27, 2026, from https://www.fai.org/page/cima-records
@@ -26,8 +26,8 @@ The microlight trike was developed in the late 1970s from the hang glider: the F
 
 ### Figure Index
 
-- Oliver Ren. (2012-01-25). *Ultralight trike ready at the airfield* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Ultralight_Trike_01.JPG (CC BY-SA 3.0)
-- Cjp24. (2018-08-15 18:37:28). *Ultralight trike in flight over the countryside* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Ultralight_trike,_18-RY.jpg (CC BY-SA 4.0)
+- Oliver Ren. (2012-01-25). *Ultralight trike ready at the airfield* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Ultralight_Trike_01.JPG (CC BY-SA 3.0)
+- Cjp24. (2018-08-15 18:37:28). *Ultralight trike in flight over the countryside* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Ultralight_trike,_18-RY.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

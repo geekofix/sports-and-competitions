@@ -1,6 +1,6 @@
 ## Basic Information
 
-Congkak (dakon) is the mancala of Malaysia and Indonesia, played with cowrie shells on a boat-shaped wooden board with two rows of seven pits and two end stores (rumah): 98 shells, seven per pit. It is traditionally played by women and girls — often in longhouse verandas — but men and boys play too, and congkak tournaments are held in Malaysia and in the diaspora. The name dakon refers to the pebble counters. Within the mancala and mind games on this site, its closest relatives are [Sungka](sungka.html), [Mancala](mancala.html), [Kalah](kalah.html); the related pages are listed under Important Links.
+Congkak (dakon) is the mancala of Malaysia and Indonesia, played with cowrie shells on a boat-shaped wooden board with two rows of seven pits and two end stores (rumah): 98 shells, seven per pit (Mancala World, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c). It is traditionally played by women and girls — often in longhouse verandas — but men and boys play too, and congkak tournaments are held in Malaysia and in the diaspora. The name dakon refers to the pebble counters. Within the mancala and mind games on this site, its closest relatives are [Sungka](sungka.html), [Mancala](mancala.html), [Kalah](kalah.html); the related pages are listed under Important Links.
 
 ![Congkak board with cowrie shells, Malaysia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Congkak.jpg?width=480)
 

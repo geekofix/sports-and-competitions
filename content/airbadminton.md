@@ -1,6 +1,6 @@
 ## Basic Information
 
-AirBadminton is the outdoor variant of badminton launched by the Badminton World Federation (BWF) together with HSBC on May 13, 2019, when BWF president Poul-Erik Høyer Larsen and Chinese star Dong Jiong unveiled the new AirShuttle shuttlecock outside the Tianhe Gymnasium in Guangzhou, China (Badminton World Federation [BWF], n.d.-a). The AirShuttle is designed to resist wind — rallies continue in winds up to 12 km/h — and can be played with normal badminton rackets on grass, sand, hard courts, beaches or streets, which makes the game playable almost anywhere (BWF, n.d.-b). Since 2025 the BWF has staged an inaugural AirBadminton World Cup, continental championships followed in 2026 — Africa in Entebbe, Uganda (September 16–19, 14 countries, more than 120 athletes) and Oceania in Brisbane (August 28–30) — and the sport will make its debut at the World Games 2029 in Karlsruhe, Germany (BWF, n.d.-a). Men and women compete in the same singles, doubles and mixed events (Badminton World Federation, n.d.-a) (Badminton World Federation, n.d.-b) (Badminton World Federation, n.d.-c).
+AirBadminton is the outdoor variant of badminton launched by the Badminton World Federation (BWF) together with HSBC on May 13, 2019, when BWF president Poul-Erik Høyer Larsen and Chinese star Dong Jiong unveiled the new AirShuttle shuttlecock outside the Tianhe Gymnasium in Guangzhou, China (Badminton World Federation [BWF], n (Badminton World Federation, n.d.-a).d.-a). The AirShuttle is designed to resist wind — rallies continue in winds up to 12 km/h — and can be played with normal badminton rackets on grass, sand, hard courts, beaches or streets, which makes the game playable almost anywhere (BWF, n.d.-b). Since 2025 the BWF has staged an inaugural AirBadminton World Cup, continental championships followed in 2026 — Africa in Entebbe, Uganda (September 16–19, 14 countries, more than 120 athletes) and Oceania in Brisbane (August 28–30) — and the sport will make its debut at the World Games 2029 in Karlsruhe, Germany (BWF, n.d.-a). Men and women compete in the same singles, doubles and mixed events (Badminton World Federation, n.d.-b) (Badminton World Federation, n.d.-b) (Badminton World Federation, n.d.-c).
 
 ![Outdoor shuttlecock set lying in the sand](https://commons.wikimedia.org/wiki/Special:Redirect/file/Beachminton-beachcrossminton-speedminton-im-sand-berlin.jpg?width=480)
 
@@ -18,8 +18,8 @@ AirBadminton follows the Laws of Badminton — rally-point scoring to 21, win by
 The BWF developed AirBadminton between 2018 and 2019 as part of its strategy to grow participation beyond traditional badminton halls, and launched it worldwide in Guangzhou in May 2019. The inaugural BWF AirBadminton World Cup was held in 2025, the sport was included in the ANOC World Beach Games program, and in September 2026 its debut at the World Games 2029 in Karlsruhe was announced (BWF, n.d.-a).
 ## Sources
 
-- Badminton World Federation. (n.d.-a). *AirBadminton — world championships and events*. Retrieved November 21, 2026, from https://corporate.bwfbadminton.com/air-badminton/
-- Badminton World Federation. (n.d.-b). *AirBadminton rules and equipment*. Retrieved November 21, 2026, from https://development.bwfbadminton.com/airbadminton/
+- Badminton World Federation. (n.d.-a). *AirBadminton rules and equipment*. Retrieved November 21, 2026, from https://development.bwfbadminton.com/airbadminton/
+- Badminton World Federation. (n.d.-b). *AirBadminton — world championships and events*. Retrieved November 21, 2026, from https://corporate.bwfbadminton.com/air-badminton/
 - Badminton World Federation. (n.d.-c). *BWF — world governing body*. Retrieved November 21, 2026, from https://bwfbadminton.com/
 
 ### Figure Index

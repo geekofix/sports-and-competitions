@@ -4,7 +4,7 @@ F1H2O is the sprint world championship of powerboat racing, sanctioned by the UI
 
 ![UIM F1H2O Grand Prix of Kyrgyzstan, Issyk-Kul, 2 August 2026](https://commons.wikimedia.org/wiki/Special:Redirect/file/UIM_F1H2O_Grand_Prix_of_Kyrgyzstan_%E2%80%94_Issyk-Kul_%2802-08-2026%29_%2850%29.jpg?width=640)
 
-*Figure: Ch. (2026-08-02 15:34:28). UIM F1H2O Grand Prix of Kyrgyzstan, Issyk-Kul, 2 August 2026 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/UIM_F1H2O_Grand_Prix_of_Kyrgyzstan_%E2%80%94_Issyk-Kul_%2802-08-2026%29_%2850%29.jpg*
+*Figure: Ch. (2026-08-02 15:34:28). UIM F1H2O Grand Prix of Kyrgyzstan, Issyk-Kul, 2 August 2026 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:UIM_F1H2O_Grand_Prix_of_Kyrgyzstan_%E2%80%94_Issyk-Kul_%2802-08-2026%29_%2850%29.jpg*
 
 The UIM F1H2O World Championship has run since 1984; each Grand Prix is about 6 laps on a 1.5–2 km buoy course with a standing start, and the season champion is decided over 6–10 rounds worldwide (UIM, n.d.). Boats reach about 250 km/h on the straights (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ F1H2O was founded in 1984 by UIM president Bill Braden and promoter Jean-Maurice
 
 ![F1H2O racer in Indonesia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pembalap_F1H2O_di_Indonesia.jpg?width=640)
 
-*Figure: AntaraTV. (2023-02-24). F1H2O racer in Indonesia [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/Pembalap_F1H2O_di_Indonesia.jpg*
+*Figure: AntaraTV. (2023-02-24). F1H2O racer in Indonesia [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Pembalap_F1H2O_di_Indonesia.jpg*
 ## Sources
 
 - UIM. (2026) *UIM F1H2O Grand Prix of Kyrgyzstan — Issyk-Kul*. Retrieved November 27, 2026, from https://www.uim.sport/
@@ -26,8 +26,8 @@ F1H2O was founded in 1984 by UIM president Bill Braden and promoter Jean-Maurice
 
 ### Figure Index
 
-- Ch. (2026-08-02 15:34:28). *UIM F1H2O Grand Prix of Kyrgyzstan, Issyk-Kul, 2 August 2026* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/UIM_F1H2O_Grand_Prix_of_Kyrgyzstan_%E2%80%94_Issyk-Kul_%2802-08-2026%29_%2850%29.jpg (CC BY-SA 4.0)
-- AntaraTV. (2023-02-24). *F1H2O racer in Indonesia* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Pembalap_F1H2O_di_Indonesia.jpg (CC BY 3.0)
+- Ch. (2026-08-02 15:34:28). *UIM F1H2O Grand Prix of Kyrgyzstan, Issyk-Kul, 2 August 2026* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:UIM_F1H2O_Grand_Prix_of_Kyrgyzstan_%E2%80%94_Issyk-Kul_%2802-08-2026%29_%2850%29.jpg (CC BY-SA 4.0)
+- AntaraTV. (2023-02-24). *F1H2O racer in Indonesia* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Pembalap_F1H2O_di_Indonesia.jpg (CC BY 3.0)
 
 ## Important Links
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Connect Four is the two-player connection game invented by Howard Wexler in 1974 and sold by Milton Bradley: players drop colored discs into a 7x6 vertical grid; first to connect four in a row (horizontal, vertical, diagonal) wins. Within the mind, board and card games on this site, its closest relatives are [Tic Tac Toe](tic-tac-toe.html), [Hex](hex.html), [Gomoku](gomoku.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Connect Four is the two-player connection game invented by Howard Wexler in 1974 and sold by Milton Bradley: players drop colored discs into a 7x6 vertical grid; first to connect four in a row (horizontal, vertical, diagonal) wins (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Tic Tac Toe](tic-tac-toe.html), [Hex](hex.html), [Gomoku](gomoku.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![The classic Connect Four board](https://commons.wikimedia.org/wiki/Special:Redirect/file/Connect_Four.jpg?width=560)
 
@@ -18,8 +18,8 @@ Patented by Howard Wexler in 1974; Milton Bradley (Hasbro) published it; the 200
 
 *Figure: Bubba73. (2025-07-02). A Connect 4 game in progress [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Connect_4_game.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Connect Four. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect_Four
-- Wikipedia.. (n.d.-b). Connect Four. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect_Four
+- Wikipedia. (n.d.-a). Connect Four. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect_Four
+- Wikipedia. (n.d.-b). Connect Four. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Connect_Four
 
 ### Figure Index
 

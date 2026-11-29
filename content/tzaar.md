@@ -1,6 +1,6 @@
 ## Basic Information
 
-TZAAR (2005) is the third GIPF-project game by Kris Burm: on a triangular board players stack their pieces to make them taller; you must either move a stack onto another (capturing it, making yours taller) or pass — but you may not pass; the first unable to move loses. TZAAR won the— it is the 2006— it won the Golden Geek— and has a world championship. Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [DVONN](dvonn.html), [ZERTZ](zertz.html); the related pages are listed under Important Links (GIPF project, n.d.).
+TZAAR (2005) is the third GIPF-project game by Kris Burm: on a triangular board players stack their pieces to make them taller; you must either move a stack onto another (capturing it, making yours taller) or pass — but you may not pass; the first unable to move loses (Wikipedia, n.d.-b). TZAAR won the— it is the 2006— it won the Golden Geek— and has a world championship. Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [DVONN](dvonn.html), [ZERTZ](zertz.html); the related pages are listed under Important Links (GIPF project, n.d.).
 
 ![A TZAAR game in progress](https://commons.wikimedia.org/wiki/Special:Redirect/file/TZAAR_game_in_progress.jpg?width=560)
 
@@ -18,9 +18,9 @@ Designed by Kris Burm in 2005; won the 2006 International Gamers Award; it is a 
 
 *Figure: Matěj Baťha. (2007-10-24). TZAAR at Essen Spiel'07 [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Tzaar_1.jpg*
 ## Sources
-- GIPF project.. (n.d.). TZAAR rules. Retrieved November 26, 2026, from https://www.gipf.com
-- Wikipedia.. (n.d.-a). TZAAR. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/TZAAR
-- Wikipedia.. (n.d.-b). TZAAR. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/TZAAR
+- GIPF project. (n.d.). TZAAR rules. Retrieved November 26, 2026, from https://www.gipf.com
+- Wikipedia. (n.d.-a). TZAAR. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/TZAAR
+- Wikipedia. (n.d.-b). TZAAR. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/TZAAR
 
 ### Figure Index
 

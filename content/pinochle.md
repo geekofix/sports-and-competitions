@@ -1,6 +1,6 @@
 ## Basic Information
 
-Pinochle is a melding-and-trick-taking game played with a special 48-card double pinochle deck (A,10,K,Q,J of each suit, twice): players bid, then meld runs/marriages/aces and take tricks; it has been popular in the USA since the 1880s. Within the mind, board and card games on this site, its closest relatives are [Euchre](euchre.html), [Whist](whist.html), [Sheepshead](sheepshead.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Pinochle is a melding-and-trick-taking game played with a special 48-card double pinochle deck (A,10,K,Q,J of each suit, twice): players bid, then meld runs/marriages/aces and take tricks; it has been popular in the USA since the 1880s (Tad Dorgan, 1914) (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Euchre](euchre.html), [Whist](whist.html), [Sheepshead](sheepshead.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![Pinochle meld cards](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pinochle_meld.jpg?width=560)
 
@@ -18,10 +18,10 @@ Invented in the 1880s in the US Midwest (attributed to a German immigrant in Mil
 
 *Figure: Tad Dorgan. (1914-06-06). 1914 Pinochle cartoon [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Indoor_Sports_-_Pinochle_-_Bidding_400.jpg*
 ## Sources
-- Pagat.com.. (n.d.). Pinochle. Retrieved November 26, 2026, from https://www.pagat.com/pinochle/pinochle.html
+- Pagat.com. (n.d.). Pinochle. Retrieved November 26, 2026, from https://www.pagat.com/pinochle/pinochle.html
 - Tad Dorgan. (1914). Indoor Sports — Pinochle bidding (public domain cartoon).
-- Wikipedia.. (n.d.-a). Pinochle. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Pinochle
-- Wikipedia.. (n.d.-b). Pinochle. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Pinochle
+- Wikipedia. (n.d.-a). Pinochle. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Pinochle
+- Wikipedia. (n.d.-b). Pinochle. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Pinochle
 
 ### Figure Index
 

@@ -4,7 +4,7 @@ Model rocketry is the sport and hobby of launching small rockets powered by comm
 
 ![Model rocket launching, photographed in 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/An_photograph_of_a_model_rocket_being_launched,_taken_in_2019.jpg?width=640)
 
-*Figure: newmexico.photographer. (2019-04-19 05:03:46). Model rocket launching, photographed in 2019 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/An_photograph_of_a_model_rocket_being_launched,_taken_in_2019.jpg*
+*Figure: newmexico.photographer. (2019-04-19 05:03:46). Model rocket launching, photographed in 2019 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:An_photograph_of_a_model_rocket_being_launched,_taken_in_2019.jpg*
 
 Competition (NAR "sport rocketry" / FAI spacemodelling) covers altitude events (S1), payload (S2), duration with parachute/streamer (S3, S6), boost-glider duration (S4, S8), scale (S5), scale altitude (S7), gyrocopter and flex-wing duration (S9, S10) and helicopter duration (S9) (FAI, n.d.). Rockets are classed by motor impulse from 1/4A (small) up to high-power O motors, and the NAR runs national performance records per motor class (NAR, n.d.).
 
@@ -18,7 +18,7 @@ Modern model rocketry began with G. Harry Stine’s founding of the NAR in 1957 
 
 ![Model rocket launch at a club field (Starwiz)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Model_rocket_launch_%28Starwiz%29.jpg?width=640)
 
-*Figure: Justin Lebar. (2006-07-09). Model rocket launch at a club field (Starwiz) [Photograph]. Wikimedia Commons. CC BY 2.5. https://commons.wikimedia.org/wiki/Model_rocket_launch_%28Starwiz%29.jpg*
+*Figure: Justin Lebar. (2006-07-09). Model rocket launch at a club field (Starwiz) [Photograph]. Wikimedia Commons. CC BY 2.5. https://commons.wikimedia.org/wiki/File:Model_rocket_launch_%28Starwiz%29.jpg*
 ## Sources
 
 - FAI. (n.d.) *Aeromodelling and spacemodelling records (S classes)*. Retrieved November 27, 2026, from https://www.fai.org/page/ciam-records
@@ -27,8 +27,8 @@ Modern model rocketry began with G. Harry Stine’s founding of the NAR in 1957 
 
 ### Figure Index
 
-- newmexico.photographer. (2019-04-19 05:03:46). *Model rocket launching, photographed in 2019* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/An_photograph_of_a_model_rocket_being_launched,_taken_in_2019.jpg (CC BY 2.0)
-- Justin Lebar. (2006-07-09). *Model rocket launch at a club field (Starwiz)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Model_rocket_launch_%28Starwiz%29.jpg (CC BY 2.5)
+- newmexico.photographer. (2019-04-19 05:03:46). *Model rocket launching, photographed in 2019* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:An_photograph_of_a_model_rocket_being_launched,_taken_in_2019.jpg (CC BY 2.0)
+- Justin Lebar. (2006-07-09). *Model rocket launch at a club field (Starwiz)* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Model_rocket_launch_%28Starwiz%29.jpg (CC BY 2.5)
 
 ## Important Links
 

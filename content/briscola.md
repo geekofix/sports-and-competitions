@@ -1,6 +1,6 @@
 ## Basic Information
 
-Briscola is the most popular Italian trick-taking game with a 40-card Italian/Spanish deck: a trump suit (briscola) ranks A,3,K,Q,J,7,6,5,4,2 ((points 11, 10, 4, 3, 2); capture tricks score points; played by 2–4 players. Within the mind, board and card games on this site, its closest relatives are [Scopa](scopa.html), [Truco](truco.html), [Belote](belote.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Briscola is the most popular Italian trick-taking game with a 40-card Italian/Spanish deck: a trump suit (briscola) ranks A,3,K,Q,J,7,6,5,4,2 ((points 11, 10, 4, 3, 2); capture tricks score points; played by 2–4 players (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Scopa](scopa.html), [Truco](truco.html), [Belote](belote.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![Briscola card hierarchy](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gerarchia_carte_Briscola.jpg?width=560)
 
@@ -18,9 +18,9 @@ Briscola's name and rules are documented in Italy from the 18th century; paintin
 
 *Figure: Michele Cammarano. (1886). Cammarano's 1886 painting of a briscola game in Trastevere [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Michele_Cammarano_-_Una_partita_a_briscola_o_Rissa_a_Trastevere.jpg*
 ## Sources
-- Pagat.com.. (n.d.). Briscola. Retrieved November 26, 2026, from https://www.pagat.com/briscola/
-- Wikipedia.. (n.d.-a). Briscola. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Briscola
-- Wikipedia.. (n.d.-b). Briscola. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Briscola
+- Pagat.com. (n.d.). Briscola. Retrieved November 26, 2026, from https://www.pagat.com/briscola/
+- Wikipedia. (n.d.-a). Briscola. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Briscola
+- Wikipedia. (n.d.-b). Briscola. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Briscola
 
 ### Figure Index
 

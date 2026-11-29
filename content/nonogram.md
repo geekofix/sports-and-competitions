@@ -1,6 +1,6 @@
 ## Basic Information
 
-Nonogram (Picross in Nintendo games, 1990s) is the logic picture puzzle: row/column clue numbers give the lengths of consecutive filled blocks; shading cells according to clues reveals a hidden picture. Within the mind, board and card games on this site, its closest relatives are [Kakuro](kakuro.html), [Sudoku](sudoku.html), [Crossword](crossword.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Nonogram (Picross in Nintendo games, 1990s) is the logic picture puzzle: row/column clue numbers give the lengths of consecutive filled blocks; shading cells according to clues reveals a hidden picture (Wikipedia, n.d.-b; World Puzzle Championship, n.d.). Within the mind, board and card games on this site, its closest relatives are [Kakuro](kakuro.html), [Sudoku](sudoku.html), [Crossword](crossword.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A nonogram puzzle (Android Easter egg)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Nonogram_Android_10_Easter_egg.jpg?width=560)
 
@@ -18,9 +18,9 @@ Nonograms were popularized by Japanese publisher Nikoli in the 1980s–90s; Nint
 
 *Figure: kulupu pi lipu tenpo. (2023-08-24). A nonogram illustration diagram [Diagram]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lipu_tenpo_nanpa_ma_-_sitelen_Non_01.png*
 ## Sources
-- Wikipedia.. (n.d.-a). Nonogram. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nonogram
-- Wikipedia.. (n.d.-b). Nonogram. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nonogram
-- World Puzzle Championship.. (n.d.). Nonogram events. Retrieved November 26, 2026, from https://www.worldpuzzle.org
+- Wikipedia. (n.d.-a). Nonogram. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nonogram
+- Wikipedia. (n.d.-b). Nonogram. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Nonogram
+- World Puzzle Championship. (n.d.). Nonogram events. Retrieved November 26, 2026, from https://www.worldpuzzle.org
 
 ### Figure Index
 

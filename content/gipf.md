@@ -1,6 +1,6 @@
 ## Basic Information
 
-GIPF is the first game of Kris Burm's GIPF project (1997, Belgium): two players move marbles on a hexagonal board of 37 intersections, aiming to make lines of four of their color, which are then removed (capturing opponent pieces in them); a player who cannot move loses. Within the mind, board and card games on this site, its closest relatives are [DVONN](dvonn.html), [TZAAR](tzaar.html), [ZERTZ](zertz.html); the related pages are listed under Important Links (GIPF project, n.d.).
+GIPF is the first game of Kris Burm's GIPF project (1997, Belgium): two players move marbles on a hexagonal board of 37 intersections, aiming to make lines of four of their color, which are then removed (capturing opponent pieces in them); a player who cannot move loses (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [DVONN](dvonn.html), [TZAAR](tzaar.html), [ZERTZ](zertz.html); the related pages are listed under Important Links (GIPF project, n.d.).
 
 ![GIPF in play](https://commons.wikimedia.org/wiki/Special:Redirect/file/GIPF_in_Play.jpg?width=560)
 
@@ -18,9 +18,9 @@ Designed by Kris Burm (Belgium) in 1997 and self-published; it founded the GIPF 
 
 *Figure: Matěj Baťha. (04.11. 200). GIPF tournament at the Deskohraní game fair, Prague 2008 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Deskohran%C3%AD_08s4_090_-_GIPF.jpg*
 ## Sources
-- GIPF project.. (n.d.). Rules and the GIPF series. Retrieved November 26, 2026, from https://www.gipf.com
-- Wikipedia.. (n.d.-a). GIPF. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/GIPF
-- Wikipedia.. (n.d.-b). GIPF. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/GIPF
+- GIPF project. (n.d.). Rules and the GIPF series. Retrieved November 26, 2026, from https://www.gipf.com
+- Wikipedia. (n.d.-a). GIPF. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/GIPF
+- Wikipedia. (n.d.-b). GIPF. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/GIPF
 
 ### Figure Index
 

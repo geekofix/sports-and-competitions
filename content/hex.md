@@ -1,6 +1,6 @@
 ## Basic Information
 
-Hex is a connection game on an 11x11 rhombus of hexagonal cells: two players (red/blue) alternately place stones and try to connect their two opposite sides; a chain cannot be blocked. It was independently invented by Piet Hein (1942, Denmark) and John Nash (1948, USA). Nash proved with a strategy-stealing argument that the first player can force a win; a draw is impossible. Within the mind, board and card games on this site, its closest relatives are [Havannah](havannah.html), [Go](go.html), [Connect6](connect6.html); the related pages are listed under Important Links (Hex Wiki / International Hex Federation, n.d.).
+Hex is a connection game on an 11x11 rhombus of hexagonal cells: two players (red/blue) alternately place stones and try to connect their two opposite sides; a chain cannot be blocked (Wikipedia, n.d.-b). It was independently invented by Piet Hein (1942, Denmark) and John Nash (1948, USA). Nash proved with a strategy-stealing argument that the first player can force a win; a draw is impossible. Within the mind, board and card games on this site, its closest relatives are [Havannah](havannah.html), [Go](go.html), [Connect6](connect6.html); the related pages are listed under Important Links (Hex Wiki / International Hex Federation, n.d.).
 
 ![Hex being played on a board in Laos (the 'honeycomb game')](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hex_game_in_Laos.jpg?width=560)
 
@@ -18,9 +18,9 @@ Piet Hein published Hex in Politiken (1942); John Nash at Princeton co-invented 
 
 *Figure: Dvortygirl. (2007-01-27). An 11x11 Hex board diagram [Diagram]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Hex11.PNG*
 ## Sources
-- Hex Wiki / International Hex Federation.. (n.d.). World Hex Championship. Retrieved November 26, 2026, from https://www.hexinfo.org
-- Wikipedia.. (n.d.-a). Hex (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hex_(board_game)
-- Wikipedia.. (n.d.-b). Hex. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hex_(board_game)
+- Hex Wiki / International Hex Federation. (n.d.). World Hex Championship. Retrieved November 26, 2026, from https://www.hexinfo.org
+- Wikipedia. (n.d.-a). Hex (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hex_(board_game)
+- Wikipedia. (n.d.-b). Hex. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Hex_(board_game)
 
 ### Figure Index
 

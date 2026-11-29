@@ -1,6 +1,6 @@
 ## Basic Information
 
-Gin rummy is the two-player rummy variant invented in 1909 in New York (by Elwood T. Baker, ): players form melds and 'knock' when their deadwood (unmelded cards) is 10 or less; the opponent may 'lay off' on your melds. Within the mind, board and card games on this site, its closest relatives are [Rummy](rummy.html), [Canasta](canasta.html), [Piquet](piquet.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Gin rummy is the two-player rummy variant invented in 1909 in New York (by Elwood T (Wikipedia, n.d.-b). Baker, ): players form melds and 'knock' when their deadwood (unmelded cards) is 10 or less; the opponent may 'lay off' on your melds. Within the mind, board and card games on this site, its closest relatives are [Rummy](rummy.html), [Canasta](canasta.html), [Piquet](piquet.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![A gin rummy card image](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gin_Rummy.jpg?width=560)
 
@@ -18,9 +18,9 @@ Invented in 1909 in Brooklyn/New York by Elwood T. Baker ; it became a US classi
 
 *Figure: United States Navy. (1947 date ). Navy officers playing gin rummy, Bikini 1947 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Mr_J_P_Pflueger,_Jr,_LT_V_H_Dower_and_CDR_O_H_Marix_playing_a_game_of_gin-rummy,_Bikini_Island,_1947_(DONALDSON_177).jpeg*
 ## Sources
-- Pagat.com.. (n.d.). Gin rummy. Retrieved November 26, 2026, from https://www.pagat.com/rummy/ginrummy.html
-- Wikipedia.. (n.d.-a). Gin rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gin_rummy
-- Wikipedia.. (n.d.-b). Gin rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gin_rummy
+- Pagat.com. (n.d.). Gin rummy. Retrieved November 26, 2026, from https://www.pagat.com/rummy/ginrummy.html
+- Wikipedia. (n.d.-a). Gin rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gin_rummy
+- Wikipedia. (n.d.-b). Gin rummy. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gin_rummy
 
 ### Figure Index
 

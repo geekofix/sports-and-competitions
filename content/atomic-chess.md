@@ -1,6 +1,6 @@
 ## Basic Information
 
-Atomic chess is a chess variant in which every capture also 'explodes': the captured piece and all pieces on adjacent squares (except kings) are removed from the board. Checkmate still wins; a king can also be 'mated' by explosion; kings are immune to capture but can be checkmated. Within the chess variants and mind games on this site, its closest relatives are [Antichess](antichess.html), [King of the Hill Chess](king-of-the-hill-chess.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
+Atomic chess is a chess variant in which every capture also 'explodes': the captured piece and all pieces on adjacent squares (except kings) are removed from the board (Wikipedia, n.d.-b). Checkmate still wins; a king can also be 'mated' by explosion; kings are immune to capture but can be checkmated. Within the chess variants and mind games on this site, its closest relatives are [Antichess](antichess.html), [King of the Hill Chess](king-of-the-hill-chess.html), [Chess](chess.html); the related pages are listed under Important Links (Lichess, n.d.).
 
 ![Chess variant board (Castle Siege setup)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Castle_Siege_Chess_using_the_Standard_Army.jpg?width=560)
 
@@ -14,9 +14,9 @@ Standard moves; on a capture, the captured piece and every piece (own or enemy) 
 
 Atomic chess appeared in the 1980s and became a standard online variant in the 2000s; lichess runs an annual atomic world championship (Wikipedia, n.d.-a).
 ## Sources
-- Lichess.. (n.d.). Atomic chess rules. Retrieved November 26, 2026, from https://lichess.org/variant/atomic
-- Wikipedia.. (n.d.-a). Atomic chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Atomic_chess
-- Wikipedia.. (n.d.-b). Atomic chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Atomic_chess
+- Lichess. (n.d.). Atomic chess rules. Retrieved November 26, 2026, from https://lichess.org/variant/atomic
+- Wikipedia. (n.d.-a). Atomic chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Atomic_chess
+- Wikipedia. (n.d.-b). Atomic chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Atomic_chess
 
 ### Figure Index
 

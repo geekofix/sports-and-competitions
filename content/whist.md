@@ -1,6 +1,6 @@
 ## Basic Information
 
-Whist is the classic four-player partnership trick-taking game with a full 52-card deck and a trump suit; it is the direct ancestor of bridge. Played since the 18th century in England; the 1874 caricature 'Le whist' (Bertall) shows its social heyday. Within the mind, board and card games on this site, its closest relatives are [Euchre](euchre.html), [Contract Bridge](contract-bridge.html), [Pinochle](pinochle.html); the related pages are listed under Important Links (Bertall, 1874).
+Whist is the classic four-player partnership trick-taking game with a full 52-card deck and a trump suit; it is the direct ancestor of bridge (Pagat.com, n.d.; Wikipedia, n.d.-b). Played since the 18th century in England; the 1874 caricature 'Le whist' (Bertall) shows its social heyday. Within the mind, board and card games on this site, its closest relatives are [Euchre](euchre.html), [Contract Bridge](contract-bridge.html), [Pinochle](pinochle.html); the related pages are listed under Important Links (Bertall, 1874).
 
 !['Le whist' caricature, 1874](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bertall_-_Le_whist_1.jpg?width=560)
 
@@ -19,9 +19,9 @@ Whist evolved from 'triumph' in the 17th century and dominated English card room
 *Figure: Charles Goodall. (1860-01-01). A leather whist marker, 1860 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Whist_marker.jpg*
 ## Sources
 - Bertall. (1874). Le whist — caricature (public domain).
-- Pagat.com.. (n.d.). Whist. Retrieved November 26, 2026, from https://www.pagat.com/whist/whist.html
-- Wikipedia.. (n.d.-a). Whist. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Whist
-- Wikipedia.. (n.d.-b). Whist. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Whist
+- Pagat.com. (n.d.). Whist. Retrieved November 26, 2026, from https://www.pagat.com/whist/whist.html
+- Wikipedia. (n.d.-a). Whist. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Whist
+- Wikipedia. (n.d.-b). Whist. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Whist
 
 ### Figure Index
 

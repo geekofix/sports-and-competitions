@@ -1,6 +1,6 @@
 ## Basic Information
 
-Zorhana (zorkhana, “house of strength”) is the traditional Azerbaijani and Iranian system of strength games and folk wrestling performed in a special arena; it was shown as a demonstration sport at the first World Nomad Games in 2014 (described there as “a form of wrestling from Azerbaijan and Iran”) and at the 2016 Games. UNESCO inscribed “Pahlevani and zoorkhaneh rituals” (2010) and “Pehlevanliq culture: traditional zorkhana games, sports and wrestling” (Azerbaijan, 2022) on the Representative List of the Intangible Cultural Heritage of Humanity. Women's zorkhana clubs have also emerged in Iran in recent decades.
+Zorhana (zorkhana, “house of strength”) is the traditional Azerbaijani and Iranian system of strength games and folk wrestling performed in a special arena; it was shown as a demonstration sport at the first World Nomad Games in 2014 (described there as “a form of wrestling from Azerbaijan and Iran”) and at the 2016 Games (Sports Science Journal, n.d.; UNESCO, 2010; UNESCO, 2022; Visions of Azerbaijan, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-b). UNESCO inscribed “Pahlevani and zoorkhaneh rituals” (2010) and “Pehlevanliq culture: traditional zorkhana games, sports and wrestling” (Azerbaijan, 2022) on the Representative List of the Intangible Cultural Heritage of Humanity. Women's zorkhana clubs have also emerged in Iran in recent decades.
 
 ![Traditional zorkhana strength games with heavy clubs, 2022](https://commons.wikimedia.org/wiki/Special:Redirect/file/Traditional_zorkhana_games.jpg?width=560)
 

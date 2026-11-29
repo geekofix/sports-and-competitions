@@ -1,6 +1,6 @@
 ## Basic Information
 
-Uno is the shedding card game invented by Merle Robbins in 1971 (Cincinnati) and sold by Mattel from 1972: players match the top discard by color or number/symbol; action cards (Skip, Reverse, Draw Two, Wild, Wild Draw Four) change play; first to shed all cards wins (others score penalty points). Within the mind, board and card games on this site, its closest relatives are [Halli Galli](halli-galli.html), [Dobble](dobble.html), [Dou Dizhu](dou-dizhu.html); the related pages are listed under Important Links (Mattel, n.d.).
+Uno is the shedding card game invented by Merle Robbins in 1971 (Cincinnati) and sold by Mattel from 1972: players match the top discard by color or number/symbol; action cards (Skip, Reverse, Draw Two, Wild, Wild Draw Four) change play; first to shed all cards wins (others score penalty points) (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Halli Galli](halli-galli.html), [Dobble](dobble.html), [Dou Dizhu](dou-dizhu.html); the related pages are listed under Important Links (Mattel, n.d.).
 
 ![The Uno game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Uno.jpg?width=560)
 
@@ -18,9 +18,9 @@ Invented by Merle Robbins in 1971 (the name from Spanish 'one', (after the Spani
 
 *Figure: Unknown author. (2005-06-09). A Uno deck [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Baraja_de_UNO.JPG*
 ## Sources
-- Mattel.. (n.d.). Uno rules. Retrieved November 26, 2026, from https://www.mattel.com
-- Wikipedia.. (n.d.-a). Uno. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Uno
-- Wikipedia.. (n.d.-b). Uno. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Uno
+- Mattel. (n.d.). Uno rules. Retrieved November 26, 2026, from https://www.mattel.com
+- Wikipedia. (n.d.-a). Uno. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Uno
+- Wikipedia. (n.d.-b). Uno. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Uno
 
 ### Figure Index
 

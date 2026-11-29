@@ -1,6 +1,6 @@
 ## Basic Information
 
-Chaturaji ('four armies') is the four-player chess of ancient India, played on 8x8 with four colored armies (red, yellow, green, black), each with king, minister (queen), chariot (rook), horse (knight), boat (bishop) and pawns; it is the ancestor of modern chess via shatranj. Within the mind, board and card games on this site, its closest relatives are [Chess](chess.html), [Sittuyin](sittuyin.html), [Shogi](shogi.html); the related pages are listed under Important Links (Alfonso X of Castile, 1283).
+Chaturaji ('four armies') is the four-player chess of ancient India, played on 8x8 with four colored armies (red, yellow, green, black), each with king, minister (queen), chariot (rook), horse (knight), boat (bishop) and pawns; it is the ancestor of modern chess via shatranj (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Chess](chess.html), [Sittuyin](sittuyin.html), [Shogi](shogi.html); the related pages are listed under Important Links (Alfonso X of Castile, 1283).
 
 ![Antique four-player chaturaji chess set arranged for play](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chaturaji_Chess_Arrangement.jpg?width=560)
 
@@ -19,9 +19,9 @@ Chaturaji is depicted in al-Beruni's 1030 account and in the 1283 Libro de los j
 *Figure: H.J.R. Murray (1913). (1913). 1030/1500 illustration of four-player chess from Murray's History of Chess [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Beruni(1030)raghunandana(1500).png*
 ## Sources
 - Alfonso X of Castile. (1283). Libro de los juegos — chaturaji with dice (public domain illustration).
-- Wikipedia.. (n.d.-a). Chaturaji. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chaturaji
-- Wikipedia.. (n.d.-b). Chaturaji. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chaturaji
-- Wikipedia.. (n.d.-c). History of chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/History_of_chess
+- Wikipedia. (n.d.-a). Chaturaji. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chaturaji
+- Wikipedia. (n.d.-b). Chaturaji. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Chaturaji
+- Wikipedia. (n.d.-c). History of chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/History_of_chess
 
 ### Figure Index
 

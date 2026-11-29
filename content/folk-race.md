@@ -4,7 +4,7 @@ Folkrace is a Swedish grassroots rallycross class run on gravel ovals with near-
 
 ![Folkrace cars at the Caravanhallen Cup](https://commons.wikimedia.org/wiki/Special:Redirect/file/Folkrace_caravanhallen_cup_%286109773142%29.jpg?width=640)
 
-*Figure: bengt-re from Sweden. (2011-09-03 13:49). Folkrace cars at the Caravanhallen Cup [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Folkrace_caravanhallen_cup_%286109773142%29.jpg*
+*Figure: bengt-re from Sweden. (2011-09-03 13:49). Folkrace cars at the Caravanhallen Cup [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Folkrace_caravanhallen_cup_%286109773142%29.jpg*
 
 Folkrace ovals are typically 600–1,000 m of mixed gravel and asphalt; races run heats and finals over a set number of laps, with contact allowed within reason (Wikipedia, n.d.). Cars are production-based with mandatory safety equipment — roll cage, racing seat, harness, helmet — and engine modifications limited to keep costs down (Wikipedia, n.d.).
 
@@ -18,15 +18,15 @@ Folkrace began in Sweden in the 1950s–60s as farmers and mechanics raced old V
 
 ![Folkrace Volvo on the gravel oval](https://commons.wikimedia.org/wiki/Special:Redirect/file/Folkrace_%284957302350%29.jpg?width=640)
 
-*Figure: bengt-re from Sweden. (2010-09-04 12:36). Folkrace Volvo on the gravel oval [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Folkrace_%284957302350%29.jpg*
+*Figure: bengt-re from Sweden. (2010-09-04 12:36). Folkrace Volvo on the gravel oval [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Folkrace_%284957302350%29.jpg*
 ## Sources
 
 - Wikipedia. (n.d.) *Folkrace*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Folkrace
 
 ### Figure Index
 
-- bengt-re from Sweden. (2011-09-03 13:49). *Folkrace cars at the Caravanhallen Cup* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Folkrace_caravanhallen_cup_%286109773142%29.jpg (CC BY 2.0)
-- bengt-re from Sweden. (2010-09-04 12:36). *Folkrace Volvo on the gravel oval* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Folkrace_%284957302350%29.jpg (CC BY 2.0)
+- bengt-re from Sweden. (2011-09-03 13:49). *Folkrace cars at the Caravanhallen Cup* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Folkrace_caravanhallen_cup_%286109773142%29.jpg (CC BY 2.0)
+- bengt-re from Sweden. (2010-09-04 12:36). *Folkrace Volvo on the gravel oval* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Folkrace_%284957302350%29.jpg (CC BY 2.0)
 
 ## Important Links
 

@@ -20,9 +20,9 @@ The modern regu format crystallised when officials from Malaysia, Singapore, Tha
 ## Sources
 
 - ISTAF. (n.d.). *International Sepaktakraw Federation — laws of the game, regu positions (tekong, apit kiri, apit kanan), 15-point sets, team event, King's Cup*. Retrieved November 23, 2026, from https://www.sepaktakraw.org/
-- Wikipedia. (n.d.-a). *Sepak takraw — court, net, service circle and quarter circles, ball specifications, regu rules, 1960 standardisation, ASTAF 1965, ISTAF 1988, Asian Games since 1990*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Sepak_takraw
+- Wikipedia. (n.d.-a). *Khushbu (sepak takraw); Sepak takraw at the 2018 Asian Games — women's team regu; India women's regu bronze 2018 and 2022*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Khushbu_(sepak_takraw)
 - Wikipedia. (n.d.-b). *Sepak takraw at the 2026 Asian Games — men's regu: Thailand gold 2–0 over Malaysia; women's team regu: Thailand fifth straight title, 2–0 over South Korea*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Sepak_takraw_at_the_2026_Asian_Games
-- Wikipedia. (n.d.-c). *Khushbu (sepak takraw); Sepak takraw at the 2018 Asian Games — women's team regu; India women's regu bronze 2018 and 2022*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Khushbu_(sepak_takraw)
+- Wikipedia. (n.d.-c). *Sepak takraw — court, net, service circle and quarter circles, ball specifications, regu rules, 1960 standardisation, ASTAF 1965, ISTAF 1988, Asian Games since 1990*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Sepak_takraw
 - Wikipedia. (n.d.-d). *Yuki Sato (sepak takraw) — Japan men's team regu bronze and quadrant gold at the 2026 Asian Games*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Yuki_Sato_(sepak_takraw)
 
 ### Figure Index

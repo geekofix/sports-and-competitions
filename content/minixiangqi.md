@@ -1,6 +1,6 @@
 ## Basic Information
 
-Minixiangqi is the 7x7 compact variant of xiangqi (Chinese chess) for quick games: the same pieces on a smaller board with a smaller palace; it is popular in China and Vietnam as a casual park game. Within the mind, board and card games on this site, its closest relatives are [Xiangqi](xiangqi.html), [Banqi](banqi.html), [Manchu Chess](manchu-chess.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Minixiangqi is the 7x7 compact variant of xiangqi (Chinese chess) for quick games: the same pieces on a smaller board with a smaller palace; it is popular in China and Vietnam as a casual park game (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Xiangqi](xiangqi.html), [Banqi](banqi.html), [Manchu Chess](manchu-chess.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A Banqi (dark chess) game on half a xiangqi board — related compact play](https://commons.wikimedia.org/wiki/Special:Redirect/file/BanQi.jpg?width=560)
 
@@ -14,9 +14,9 @@ Minixiangqi is the 7x7 compact variant of xiangqi (Chinese chess) for quick game
 
 Minixiangqi emerged in the 20th century as a faster casual form of xiangqi; it is sold as travel sets and played in parks (Wikipedia, n.d.-a).
 ## Sources
-- Wikipedia.. (n.d.-a). Minixiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minixiangqi
-- Wikipedia.. (n.d.-b). Minixiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minixiangqi
-- Wikipedia.. (n.d.-c). Xiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Xiangqi
+- Wikipedia. (n.d.-a). Minixiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minixiangqi
+- Wikipedia. (n.d.-b). Minixiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minixiangqi
+- Wikipedia. (n.d.-c). Xiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Xiangqi
 
 ### Figure Index
 

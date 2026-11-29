@@ -1,6 +1,6 @@
 ## Basic Information
 
-ZERTZ (1998) is a marble game by Kris Burm on a board that shrinks as marbles are removed: players place rings on a hexagonal board and remove their own marbles; a player unable to place a ring loses; the goal is to force the opponent into a losing position (zugzwang). Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [Abalone](abalone.html), [DVONN](dvonn.html); the related pages are listed under Important Links (GIPF project, n.d.).
+ZERTZ (1998) is a marble game by Kris Burm on a board that shrinks as marbles are removed: players place rings on a hexagonal board and remove their own marbles; a player unable to place a ring loses; the goal is to force the opponent into a losing position (zugzwang) (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [Abalone](abalone.html), [DVONN](dvonn.html); the related pages are listed under Important Links (GIPF project, n.d.).
 
 ![ZERTZ game at Essen Spiel'07](https://commons.wikimedia.org/wiki/Special:Redirect/file/Zertz_1.jpg?width=560)
 
@@ -18,9 +18,9 @@ Designed by Kris Burm in 1998 as part of the GIPF project; it is known for its e
 
 *Figure: Matěj Baťha. (7.11. 2007). ZERTZ detail view [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Zertz_-_detail_1.jpg*
 ## Sources
-- GIPF project.. (n.d.). ZERTZ rules. Retrieved November 26, 2026, from https://www.gipf.com
-- Wikipedia.. (n.d.-a). ZERTZ. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ZERTZ
-- Wikipedia.. (n.d.-b). ZERTZ. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ZERTZ
+- GIPF project. (n.d.). ZERTZ rules. Retrieved November 26, 2026, from https://www.gipf.com
+- Wikipedia. (n.d.-a). ZERTZ. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ZERTZ
+- Wikipedia. (n.d.-b). ZERTZ. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ZERTZ
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Konane ('Hawaiian checkers') is the traditional jumping game of Hawaii played on an 8x8 (or larger) board filled with alternating black/white stones; players jump over an adjacent enemy stone into an empty space, removing it; the player left without a move loses. Within the mind, board and card games on this site, its closest relatives are [Draughts](draughts.html), [Alquerque](alquerque.html), [Senet](senet.html); the related pages are listed under Important Links (Hawai'i Volcanoes NPS, n.d.).
+Konane ('Hawaiian checkers') is the traditional jumping game of Hawaii played on an 8x8 (or larger) board filled with alternating black/white stones; players jump over an adjacent enemy stone into an empty space, removing it; the player left without a move loses (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Draughts](draughts.html), [Alquerque](alquerque.html), [Senet](senet.html); the related pages are listed under Important Links (Hawai'i Volcanoes NPS, n.d.).
 
 ![Konane being played at Puʻuhonua o Hōnaunau National Historical Park](https://commons.wikimedia.org/wiki/Special:Redirect/file/Konane_at_Pu%CA%BBuhonua_o_H%C5%8Dnaunau_National_Historical_Park.jpg?width=560)
 
@@ -19,8 +19,8 @@ Konane is ancient in Hawaii (documented in 19th-century accounts); it is a cousi
 *Figure: Hawai‘i Volcanoes NPS. (Taken on 8). Learning konane — NPS photo [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Hawaiian_checkers_-_konane_(40829470781).jpg*
 ## Sources
 - Hawai'i Volcanoes NPS. (n.d.). Learn konane (Hawaiian checkers). Retrieved November 26, 2026, from https://www.nps.gov/havo
-- Wikipedia.. (n.d.-a). Konane. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Konane
-- Wikipedia.. (n.d.-b). Konane. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Konane
+- Wikipedia. (n.d.-a). Konane. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Konane
+- Wikipedia. (n.d.-b). Konane. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Konane
 
 ### Figure Index
 

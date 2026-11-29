@@ -1,6 +1,6 @@
 ## Basic Information
 
-Tablut is the Swedish tafl variant (from the Fetlar/Hnefatafl family) reconstructed from Carl Linnaeus's 18th-century notes: the king with his 8 defenders faces 16 attackers on a 9x9 board; the king escapes to a corner to win, the attackers capture the king to win. Within the mind, board and card games on this site, its closest relatives are [Hnefatafl](hnefatafl.html), [Brandubh](brandubh.html), [Latrunculi](latrunculi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Tablut is the Swedish tafl variant (from the Fetlar/Hnefatafl family) reconstructed from Carl Linnaeus's 18th-century notes: the king with his 8 defenders faces 16 attackers on a 9x9 board; the king escapes to a corner to win, the attackers capture the king to win (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Hnefatafl](hnefatafl.html), [Brandubh](brandubh.html), [Latrunculi](latrunculi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![The 12th-century nefatafl board from Trondheim](https://commons.wikimedia.org/wiki/Special:Redirect/file/Nefatafl_fra_Trondheim_%2819896084560%29.jpg?width=560)
 
@@ -18,9 +18,9 @@ Tablut was played in Sweden until the 19th century; Linnaeus documented the rule
 
 *Figure: Mrund. (2005-09-01). Amber gaming pieces from a 9th-century boat burial (Kuddby) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Aska_in_Kuddby,_amber_gaming_pieces_from_a_9th_century_AD_boat_burial.jpg*
 ## Sources
-- Wikipedia.. (n.d.-a). Tablut. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tablut
-- Wikipedia.. (n.d.-b). Tablut. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tablut
-- Wikipedia.. (n.d.-c). Tafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tafl
+- Wikipedia. (n.d.-a). Tablut. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tablut
+- Wikipedia. (n.d.-b). Tablut. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tablut
+- Wikipedia. (n.d.-c). Tafl. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tafl
 
 ### Figure Index
 

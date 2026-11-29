@@ -1,10 +1,10 @@
 ## Basic Information
 
-The E1 Series is the world’s first all-electric offshore powerboat championship, sanctioned by the UIM: identical RaceBird hydrofoil boats race on tight city waterfront circuits (Wikipedia, n.d.). It belongs to the powerboat family with F1H2O and offshore racing, and to the electric-racing family with Formula E and Extreme E.
+The E1 Series is the world’s first all-electric offshore powerboat championship, sanctioned by the UIM: identical RaceBird hydrofoil boats race on tight city waterfront circuits (Wikipedia, n (UIM, n.d.).d.). It belongs to the powerboat family with F1H2O and offshore racing, and to the electric-racing family with Formula E and Extreme E.
 
 ![E1 Series logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/E1_Series_logo.png?width=320)
 
-*Figure: E1 Series. (2022-06-28). E1 Series logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/E1_Series_logo.png*
+*Figure: E1 Series. (2022-06-28). E1 Series logo [Logo]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:E1_Series_logo.png*
 
 The series was created in 2020 by Rodi Basso (ex-F1/McLaren Applied) and Alejandro Agag (founder of Formula E and Extreme E), announced at the Monaco Yacht Club on 25 September 2020; the inaugural 2024 season started in Jeddah on 2 February 2024 and was won by Team Brady — owned by Tom Brady, with Sam Coleman and Emma Kimiläinen as pilots; Team Brady also won the 2025 championship, decided at the Miami finale (Wikipedia, n.d.).
 
@@ -22,7 +22,7 @@ The series launched with 9 teams and 18 pilots and has grown — team owners inc
 
 ### Figure Index
 
-- E1 Series. (2022-06-28). *E1 Series logo* [Logo]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/E1_Series_logo.png (Public domain)
+- E1 Series. (2022-06-28). *E1 Series logo* [Logo]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:E1_Series_logo.png (Public domain)
 
 ## Important Links
 

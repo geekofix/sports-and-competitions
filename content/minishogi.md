@@ -1,6 +1,6 @@
 ## Basic Information
 
-Minishogi is the 5x5 variant of shogi (Japanese chess): no piece drops, the king starts on the board, and the goal is checkmate; it is the most popular shogi variant for beginners and quick games. Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Dobutsu Shogi](dobutsu-shogi.html), [Kyoto Shogi](kyoto-shogi.html); the related pages are listed under Important Links (Shogi Association, n.d.).
+Minishogi is the 5x5 variant of shogi (Japanese chess): no piece drops, the king starts on the board, and the goal is checkmate; it is the most popular shogi variant for beginners and quick games (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Dobutsu Shogi](dobutsu-shogi.html), [Kyoto Shogi](kyoto-shogi.html); the related pages are listed under Important Links (Shogi Association, n.d.).
 
 ![GNU minishogi console menu](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gnuminishogi-konsole-menu.jpg?width=560)
 
@@ -14,9 +14,9 @@ Minishogi is the 5x5 variant of shogi (Japanese chess): no piece drops, the king
 
 Minishogi was formalized in Japan in the 20th century as an introduction to shogi; it is now a standard variant on shogi servers and in schools (Wikipedia, n.d.-a).
 ## Sources
-- Shogi Association.. (n.d.). Shogi variants. Retrieved November 26, 2026, from https://www.shogi.or.jp/
-- Wikipedia.. (n.d.-a). Minishogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minishogi
-- Wikipedia.. (n.d.-b). Minishogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minishogi
+- Shogi Association. (n.d.). Shogi variants. Retrieved November 26, 2026, from https://www.shogi.or.jp/
+- Wikipedia. (n.d.-a). Minishogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minishogi
+- Wikipedia. (n.d.-b). Minishogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minishogi
 
 ### Figure Index
 

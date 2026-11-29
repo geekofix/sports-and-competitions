@@ -4,7 +4,7 @@ Flight archery is the oldest competitive form of archery: the sole objective is 
 
 ![Medal ceremony at the traditional flight (limitless) archery event, 2021 Islamic Solidarity Games, Konya](https://commons.wikimedia.org/wiki/Special:Redirect/file/5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Men_Limitless_Flight_Shooting_20220816.jpg?width=640)
 
-*Figure: Astro medya Org. Ltd. ŞTİ. (2022-08-16 15:09). Medal ceremony at the traditional flight (limitless) archery event, 2021 Islamic Solidarity Games, Konya [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Men_Limitless_Flight_Shooting_20220816.jpg*
+*Figure: Astro medya Org. Ltd. ŞTİ. (2022-08-16 15:09). Medal ceremony at the traditional flight (limitless) archery event, 2021 Islamic Solidarity Games, Konya [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Men_Limitless_Flight_Shooting_20220816.jpg*
 
 The current elite level of the sport is documented in class record tables: in 1987 Don Brown shot a Conventional Flight Unlimited arrow 1,222 m (1,336 yd), a mark that long stood as the benchmark of the discipline (Wikipedia, n.d.). At multi-sport events, traditional flight shooting is still contested with historical bows — at the 2021 Islamic Solidarity Games in Konya, Türkiye, men and women competed in the "limitless flight" (flight) event with Ottoman-style equipment, and medals were decided at the award ceremony shown in the photo above (Wikipedia, n.d.). Women compete on equal terms with men in flight archery; there are separate men’s and women’s record categories.
 
@@ -18,7 +18,7 @@ Flight archery almost certainly began on the open steppes of Central Asia, but i
 
 ![Archers shooting in the limitless flight event, 2021 Islamic Solidarity Games, Konya](https://commons.wikimedia.org/wiki/Special:Redirect/file/5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Women_Limitless_Flight_Shooting_20220816_1.jpg?width=640)
 
-*Figure: Astro medya Org. Ltd. ŞTİ. (2022-08-16 15:02). Archers shooting in the limitless flight event, 2021 Islamic Solidarity Games, Konya [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Women_Limitless_Flight_Shooting_20220816_1.jpg*
+*Figure: Astro medya Org. Ltd. ŞTİ. (2022-08-16 15:02). Archers shooting in the limitless flight event, 2021 Islamic Solidarity Games, Konya [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Women_Limitless_Flight_Shooting_20220816_1.jpg*
 ## Sources
 
 - Archery GB. (n.d.) *UK national archery records (flight, clout)*. Retrieved November 27, 2026, from https://archerygb.org/competitions/national-archery-records
@@ -29,8 +29,8 @@ Flight archery almost certainly began on the open steppes of Central Asia, but i
 
 ### Figure Index
 
-- Astro medya Org. Ltd. ŞTİ. (2022-08-16 15:09). *Medal ceremony at the traditional flight (limitless) archery event, 2021 Islamic Solidarity Games, Konya* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Men_Limitless_Flight_Shooting_20220816.jpg (CC BY 2.0)
-- Astro medya Org. Ltd. ŞTİ. (2022-08-16 15:02). *Archers shooting in the limitless flight event, 2021 Islamic Solidarity Games, Konya* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Women_Limitless_Flight_Shooting_20220816_1.jpg (CC BY 2.0)
+- Astro medya Org. Ltd. ŞTİ. (2022-08-16 15:09). *Medal ceremony at the traditional flight (limitless) archery event, 2021 Islamic Solidarity Games, Konya* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Men_Limitless_Flight_Shooting_20220816.jpg (CC BY 2.0)
+- Astro medya Org. Ltd. ŞTİ. (2022-08-16 15:02). *Archers shooting in the limitless flight event, 2021 Islamic Solidarity Games, Konya* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:5._Islamic_Solidarity_Games_2021_Konya_Archery_Traditional_Turkish_Women_Limitless_Flight_Shooting_20220816_1.jpg (CC BY 2.0)
 
 ## Important Links
 

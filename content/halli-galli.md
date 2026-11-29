@@ -1,6 +1,6 @@
 ## Basic Information
 
-Halli Galli is the speed card game by Haim Shafir: 56 cards with fruit symbols; when exactly five of one fruit are visible, the first to ring the bell takes the cards. Within the mind, board and card games on this site, its closest relatives are [Dobble](dobble.html), [Set](set.html), [Uno](uno.html); the related pages are listed under Important Links (Amigo Spiele, n.d.).
+Halli Galli is the speed card game by Haim Shafir: 56 cards with fruit symbols; when exactly five of one fruit are visible, the first to ring the bell takes the cards (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Dobble](dobble.html), [Set](set.html), [Uno](uno.html); the related pages are listed under Important Links (Amigo Spiele, n.d.).
 
 ![The Halli Galli card game in play](https://commons.wikimedia.org/wiki/Special:Redirect/file/Halli_Galli_2.JPG?width=560)
 
@@ -18,9 +18,9 @@ Invented by Haim Shafir and published by Amigo Spiele in 1983; one of the best-s
 
 *Figure: joho345. (18 Februar). The Halli Galli cards [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Halli_Galli.jpg*
 ## Sources
-- Amigo Spiele.. (n.d.). Halli Galli rules. Retrieved November 26, 2026, from https://www.amigo-spiele.de
-- Wikipedia.. (n.d.-a). Halli Galli. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Halli_Galli
-- Wikipedia.. (n.d.-b). Halli Galli. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Halli_Galli
+- Amigo Spiele. (n.d.). Halli Galli rules. Retrieved November 26, 2026, from https://www.amigo-spiele.de
+- Wikipedia. (n.d.-a). Halli Galli. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Halli_Galli
+- Wikipedia. (n.d.-b). Halli Galli. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Halli_Galli
 
 ### Figure Index
 

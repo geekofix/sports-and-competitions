@@ -1,6 +1,6 @@
 ## Basic Information
 
-Dou dizhu ('Fight the Landlord') is the most played card game in China: three players with a 54-card deck; one 'landlord' (with 3 extra cards) against two 'peasants'; climbing game — play higher combinations (singles, pairs, triples, straights, bombs) to empty your hand first. Within the mind, board and card games on this site, its closest relatives are [Rummy](rummy.html), [Canasta](canasta.html), [Uno](uno.html); the related pages are listed under Important Links (Pagat.com, n.d.).
+Dou dizhu ('Fight the Landlord') is the most played card game in China: three players with a 54-card deck; one 'landlord' (with 3 extra cards) against two 'peasants'; climbing game — play higher combinations (singles, pairs, triples, straights, bombs) to empty your hand first (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Rummy](rummy.html), [Canasta](canasta.html), [Uno](uno.html); the related pages are listed under Important Links (Pagat.com, n.d.).
 
 ![The bomb cards of dou dizhu](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dou_dizhu_bombs.jpg?width=560)
 
@@ -18,9 +18,9 @@ Dou dizhu was invented in Hubei, China in the late 1970s–80s in Hubei and expl
 
 *Figure: Stougard. (Taken on 3). People playing card games in the street, Nanjing [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:People_playing_card_games_in_the_street.jpg*
 ## Sources
-- Pagat.com.. (n.d.). Fight the Landlord. Retrieved November 26, 2026, from https://www.pagat.com/climbing/doudizhu.html
-- Wikipedia.. (n.d.-a). Dou dizhu. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dou_dizhu
-- Wikipedia.. (n.d.-b). Dou dizhu. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dou_dizhu
+- Pagat.com. (n.d.). Fight the Landlord. Retrieved November 26, 2026, from https://www.pagat.com/climbing/doudizhu.html
+- Wikipedia. (n.d.-a). Dou dizhu. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dou_dizhu
+- Wikipedia. (n.d.-b). Dou dizhu. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dou_dizhu
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Gomoku ('five in a row') is played on a 15x15 go board (intersections): players alternate placing black/white stones; the first to make an unbroken line of exactly five (freestyle: five or more) wins. The Renju International Federation (RIF) organizes world championships since 1989. Within the mind, board and card games on this site, its closest relatives are [Go](go.html), [Renju](renju.html), [Omok](omok.html); the related pages are listed under Important Links (Renju International Federation, n.d.).
+Gomoku ('five in a row') is played on a 15x15 go board (intersections): players alternate placing black/white stones; the first to make an unbroken line of exactly five (freestyle: five or more) wins (Wikipedia, n.d.-b). The Renju International Federation (RIF) organizes world championships since 1989. Within the mind, board and card games on this site, its closest relatives are [Go](go.html), [Renju](renju.html), [Omok](omok.html); the related pages are listed under Important Links (Renju International Federation, n.d.).
 
 ![Gomoku professional opening (RenjuNote)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gomoku_Pro_Opening_%28RenjuNote%29.png?width=560)
 
@@ -18,9 +18,9 @@ Gomoku is documented in China (wuziqi) from the 17th century and in Japan from t
 
 *Figure: Marcus Quigmire from Florida, USA. (2009-01-17). A 5-in-a-row game position [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:5_in_a_row_(3204502117).jpg*
 ## Sources
-- Renju International Federation.. (n.d.). Gomoku rules and world championships. Retrieved November 26, 2026, from https://www.renju.net
-- Wikipedia.. (n.d.-a). Gomoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gomoku
-- Wikipedia.. (n.d.-b). Gomoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gomoku
+- Renju International Federation. (n.d.). Gomoku rules and world championships. Retrieved November 26, 2026, from https://www.renju.net
+- Wikipedia. (n.d.-a). Gomoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gomoku
+- Wikipedia. (n.d.-b). Gomoku. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gomoku
 
 ### Figure Index
 

@@ -1,10 +1,10 @@
 ## Basic Information
 
-F1 Academy is an all-female, Formula 4-level single-seater racing championship founded by the Formula One Group and run by Formula Motorsport Limited — a spec series in which all drivers race identical Tatuus F4-T421 chassis on Pirelli tyres at selected Formula 1 Grands Prix (F1 Academy, n.d.). It is part of the formula-racing ladder below F3 and belongs to the motorsport family.
+F1 Academy is an all-female, Formula 4-level single-seater racing championship founded by the Formula One Group and run by Formula Motorsport Limited — a spec series in which all drivers race identical Tatuus F4-T421 chassis on Pirelli tyres at selected Formula 1 Grands Prix (F1 Academy, n (F1 Academy, n (F1 Academy, n.d.).d.).d.). It is part of the formula-racing ladder below F3 and belongs to the motorsport family. (F1 Academy, n.d.)
 
 ![Shi Wei (Hitech) at qualifying, 2026 F1 Academy Shanghai](https://commons.wikimedia.org/wiki/Special:Redirect/file/2026_F1_Academy_Shanghai_-_Hitech_-_Shi_Wei_-_Qualifying.jpg?width=640)
 
-*Figure: Liauzh. (2026-03-13 14:30:41). Shi Wei (Hitech) at qualifying, 2026 F1 Academy Shanghai [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/2026_F1_Academy_Shanghai_-_Hitech_-_Shi_Wei_-_Qualifying.jpg*
+*Figure: Liauzh. (2026-03-13 14:30:41). Shi Wei (Hitech) at qualifying, 2026 F1 Academy Shanghai [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:2026_F1_Academy_Shanghai_-_Hitech_-_Shi_Wei_-_Qualifying.jpg*
 
 Champions so far: Marta García (2023), Abbi Pulling (2024) and Doriane Pin (2025, with Prema Racing also taking the teams’ title) — the 2025 title was decided at the season finale in Las Vegas; the champion receives a fully funded seat in the next step of the ladder (F1 Academy, n.d.). The grid expanded to 18 cars in 2025 with Hitech TGR joining as the sixth team, and wildcard entries at each round bring in local talent — at Shanghai 2026, for example, Chinese driver Shi Wei (photo above) (Wikipedia, n.d.-a).
 
@@ -18,7 +18,7 @@ F1 Academy was announced in March 2023 as the successor to the W Series (which f
 
 ![Chiara Bättig at the 2026 F1 Academy round at Silverstone](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chiara_B%C3%A4ttig_-_2026_F1_Academy_Silverstone.jpg?width=640)
 
-*Figure: Steve Gregory (User:Gasheadsteve). (2026-07-03). Chiara Bättig at the 2026 F1 Academy round at Silverstone [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Chiara_B%C3%A4ttig_-_2026_F1_Academy_Silverstone.jpg*
+*Figure: Steve Gregory (User:Gasheadsteve). (2026-07-03). Chiara Bättig at the 2026 F1 Academy round at Silverstone [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Chiara_B%C3%A4ttig_-_2026_F1_Academy_Silverstone.jpg*
 ## Sources
 
 - F1 Academy. (n.d.) *The category*. Retrieved November 27, 2026, from https://www.f1academy.com/About/79XbfF862Vdt6jxMtsIzq3/the-category-f1a
@@ -27,8 +27,8 @@ F1 Academy was announced in March 2023 as the successor to the W Series (which f
 
 ### Figure Index
 
-- Liauzh. (2026-03-13 14:30:41). *Shi Wei (Hitech) at qualifying, 2026 F1 Academy Shanghai* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/2026_F1_Academy_Shanghai_-_Hitech_-_Shi_Wei_-_Qualifying.jpg (CC BY 4.0)
-- Steve Gregory (User:Gasheadsteve). (2026-07-03). *Chiara Bättig at the 2026 F1 Academy round at Silverstone* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Chiara_B%C3%A4ttig_-_2026_F1_Academy_Silverstone.jpg (CC BY-SA 4.0)
+- Liauzh. (2026-03-13 14:30:41). *Shi Wei (Hitech) at qualifying, 2026 F1 Academy Shanghai* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2026_F1_Academy_Shanghai_-_Hitech_-_Shi_Wei_-_Qualifying.jpg (CC BY 4.0)
+- Steve Gregory (User:Gasheadsteve). (2026-07-03). *Chiara Bättig at the 2026 F1 Academy round at Silverstone* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Chiara_B%C3%A4ttig_-_2026_F1_Academy_Silverstone.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

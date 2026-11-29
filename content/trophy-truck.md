@@ -1,10 +1,10 @@
 ## Basic Information
 
-The Trophy Truck is the premier unlimited off-road racing class of SCORE International and BITD in North America: a tube-frame, long-travel pickup-style truck with 900+ hp, built to race the Baja 1000 and desert events at over 200 km/h (Wikipedia, n.d.). It belongs to the desert/off-road racing family with rally raid and Ultra4.
+The Trophy Truck is the premier unlimited off-road racing class of SCORE International and BITD in North America: a tube-frame, long-travel pickup-style truck with 900+ hp, built to race the Baja 1000 and desert events at over 200 km/h (Wikipedia, n (SCORE, n.d.).d.). It belongs to the desert/off-road racing family with rally raid and Ultra4.
 
 ![2009 Trophy Truck at speed](https://commons.wikimedia.org/wiki/Special:Redirect/file/2009_Trophy_Truck_-_Flickr_-_exfordy.jpg?width=640)
 
-*Figure: Brian Snelson from Hockley, Essex, England. (2009-07-05 11:01). 2009 Trophy Truck at speed [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/2009_Trophy_Truck_-_Flickr_-_exfordy.jpg*
+*Figure: Brian Snelson from Hockley, Essex, England. (2009-07-05 11:01). 2009 Trophy Truck at speed [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:2009_Trophy_Truck_-_Flickr_-_exfordy.jpg*
 
 Trophy Trucks (SCORE "Trophy Truck" class, formerly Class 8) have no body-shell requirement — a space frame with composite body panels — but must look like a production truck; suspension travel of 36+ inches and 40-inch tyres handle whoops at speed (Wikipedia, n.d.). Races are point-to-point desert races (Baja 1000, Baja 500, Vegas to Reno) with no closed course; crews of driver/co-driver race against the clock with chase teams (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ The class evolved from the 1970s–80s Class 8 "funco" sand rails and pickups; b
 
 ![Kyle LeDuc’s 2009 BorgWarner winning Trophy Truck](https://commons.wikimedia.org/wiki/Special:Redirect/file/KyleLeDuc2009BorgWarnerWinningTrophyTruck.jpg?width=640)
 
-*Figure: Royalbroil. (2009-09-06). Kyle LeDuc’s 2009 BorgWarner winning Trophy Truck [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/KyleLeDuc2009BorgWarnerWinningTrophyTruck.jpg*
+*Figure: Royalbroil. (2009-09-06). Kyle LeDuc’s 2009 BorgWarner winning Trophy Truck [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:KyleLeDuc2009BorgWarnerWinningTrophyTruck.jpg*
 ## Sources
 
 - SCORE. (n.d.) *SCORE International — Baja 1000*. Retrieved November 27, 2026, from https://www.scoreinternational.com/
@@ -26,8 +26,8 @@ The class evolved from the 1970s–80s Class 8 "funco" sand rails and pickups; b
 
 ### Figure Index
 
-- Brian Snelson from Hockley, Essex, England. (2009-07-05 11:01). *2009 Trophy Truck at speed* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/2009_Trophy_Truck_-_Flickr_-_exfordy.jpg (CC BY 2.0)
-- Royalbroil. (2009-09-06). *Kyle LeDuc’s 2009 BorgWarner winning Trophy Truck* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/KyleLeDuc2009BorgWarnerWinningTrophyTruck.jpg (CC BY-SA 3.0)
+- Brian Snelson from Hockley, Essex, England. (2009-07-05 11:01). *2009 Trophy Truck at speed* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2009_Trophy_Truck_-_Flickr_-_exfordy.jpg (CC BY 2.0)
+- Royalbroil. (2009-09-06). *Kyle LeDuc’s 2009 BorgWarner winning Trophy Truck* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:KyleLeDuc2009BorgWarnerWinningTrophyTruck.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

@@ -1,10 +1,10 @@
 ## Basic Information
 
-High-power rocketry (HPR) is the branch of model rocketry using motors from H impulse (160 N·s) up to O (large research motors), in rockets that can weigh tens of kilograms and reach several kilometres of altitude (Wikipedia, n.d.-b). It is sanctioned by the Tripoli Rocketry Association and the NAR in the US, with Level 1–3 pilot certifications, and belongs to the rocketry family.
+High-power rocketry (HPR) is the branch of model rocketry using motors from H impulse (160 N·s) up to O (large research motors), in rockets that can weigh tens of kilograms and reach several kilometres of altitude (Wikipedia, n (NAR, n.d.).d.-b). It is sanctioned by the Tripoli Rocketry Association and the NAR in the US, with Level 1–3 pilot certifications, and belongs to the rocketry family.
 
 ![Level 3 high-power rocket on the launch pad](https://commons.wikimedia.org/wiki/Special:Redirect/file/Level_3_high_power_rocket_at_launch_pad.jpg?width=420)
 
-*Figure: National Association of Rocketry. (2014). Level 3 high-power rocket on the launch pad [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/Level_3_high_power_rocket_at_launch_pad.jpg*
+*Figure: National Association of Rocketry. (2014). Level 3 high-power rocket on the launch pad [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Level_3_high_power_rocket_at_launch_pad.jpg*
 
 By the NFPA definition, a high-power rocket has a motor with more than 125 g of propellant, total impulse above 160.1 N·s, or average thrust above 80 N; such flights follow NFPA 1127 and need FAA waivers above certain altitudes and motor sizes (Wikipedia, n.d.-b). Certification: Level 1 (H–I), Level 2 (J–L), Level 3 (M–O) with witnessed flights and documentation (Tripoli, n.d.).
 
@@ -18,7 +18,7 @@ High-power rocketry grew out of the 1960s–70s amateur rocketry scene — the R
 
 ![High-power three-stage N-motor rocket at BALLS 27](https://commons.wikimedia.org/wiki/Special:Redirect/file/High-Power_Three-Stage_N-Motor_Rocket_at_BALLS_27_%2831150018798%29.jpg?width=640)
 
-*Figure: jurvetson. (Taken on 21 September 2018, 13:00:23). High-power three-stage N-motor rocket at BALLS 27 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/High-Power_Three-Stage_N-Motor_Rocket_at_BALLS_27_%2831150018798%29.jpg*
+*Figure: jurvetson. (Taken on 21 September 2018, 13:00:23). High-power three-stage N-motor rocket at BALLS 27 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:High-Power_Three-Stage_N-Motor_Rocket_at_BALLS_27_%2831150018798%29.jpg*
 ## Sources
 
 - NAR. (n.d.) *High power rocketry — performance records*. Retrieved November 27, 2026, from https://www.nar.org/RecordsRecordAttempts
@@ -29,8 +29,8 @@ High-power rocketry grew out of the 1960s–70s amateur rocketry scene — the R
 
 ### Figure Index
 
-- National Association of Rocketry. (2014). *Level 3 high-power rocket on the launch pad* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Level_3_high_power_rocket_at_launch_pad.jpg (CC BY-SA 3.0)
-- jurvetson. (Taken on 21 September 2018, 13:00:23). *High-power three-stage N-motor rocket at BALLS 27* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/High-Power_Three-Stage_N-Motor_Rocket_at_BALLS_27_%2831150018798%29.jpg (CC BY 2.0)
+- National Association of Rocketry. (2014). *Level 3 high-power rocket on the launch pad* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Level_3_high_power_rocket_at_launch_pad.jpg (CC BY-SA 3.0)
+- jurvetson. (Taken on 21 September 2018, 13:00:23). *High-power three-stage N-motor rocket at BALLS 27* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:High-Power_Three-Stage_N-Motor_Rocket_at_BALLS_27_%2831150018798%29.jpg (CC BY 2.0)
 
 ## Important Links
 

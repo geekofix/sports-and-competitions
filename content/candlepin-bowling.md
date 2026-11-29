@@ -29,8 +29,8 @@ Originally the pins were thin dowels — one-inch-thick pins resembling actual c
 *Figure: RCraig09. (2019, May 25). A candlepin ball in front of a full rack of ten numbered candlepins on a lane [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:20190525_Candlepin_ball_and_pins_on_lane.png*
 ## Sources
 
-- International Candlepin Bowling Association. (n.d.-a). *ICBA — International Candlepin Bowling Association, governing body since 1986*. Retrieved November 26, 2026, from https://www.candlepin.org/
-- International Candlepin Bowling Association. (n.d.-b). *ICBA rules & regulations — pin and deadwood rules, deadwood line, "fair" call*. Retrieved November 26, 2026, from https://www.candlepin.org/icba-rules-regulations
+- International Candlepin Bowling Association. (n.d.-a). *ICBA rules & regulations — pin and deadwood rules, deadwood line, "fair" call*. Retrieved November 26, 2026, from https://www.candlepin.org/icba-rules-regulations
+- International Candlepin Bowling Association. (n.d.-b). *ICBA — International Candlepin Bowling Association, governing body since 1986*. Retrieved November 26, 2026, from https://www.candlepin.org/
 - International Candlepin Bowling Association. (n.d.-c). *Tournaments — annual ICBA Adult Championship with separate male and female champions, and ICBA Youth Championship*. Retrieved November 26, 2026, from https://www.candlepin.org/tournaments
 - Wikipedia. (n.d.-a). *Candlepin bowling*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Candlepin_bowling
 - Wikipedia. (n.d.-b). *Stasia Czernicki*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Stasia_Czernicki

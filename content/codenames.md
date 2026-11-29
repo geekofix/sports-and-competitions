@@ -1,6 +1,6 @@
 ## Basic Information
 
-Codenames (Vlaada Chvátil, 2015, Czech Games Edition) is the word-association party game for 2+ teams: spymasters give one-word clues + a number to identify their agents on a 5x5 grid; avoid the assassin. Within the mind, board and card games on this site, its closest relatives are [Taboo](taboo.html), [Mastermind](mastermind.html), [Avalon](avalon.html); the related pages are listed under Important Links (Czech Games Edition, n.d.).
+Codenames (Vlaada Chvátil, 2015, Czech Games Edition) is the word-association party game for 2+ teams: spymasters give one-word clues + a number to identify their agents on a 5x5 grid; avoid the assassin (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Taboo](taboo.html), [Mastermind](mastermind.html), [Avalon](avalon.html); the related pages are listed under Important Links (Czech Games Edition, n.d.).
 
 ![A game of Codenames at a board-game festival](https://commons.wikimedia.org/wiki/Special:Redirect/file/Codenames_board_game.jpg?width=560)
 
@@ -18,9 +18,9 @@ Designed by Vlaada Chvátil, published 2015 by Czech Games Edition; won the 2016
 
 *Figure: JIP. (2019-10-19). Codenames with the key card revealed [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Codenames_with_key_card.jpg*
 ## Sources
-- Czech Games Edition.. (n.d.). Codenames rules. Retrieved November 26, 2026, from https://czechgames.com
-- Wikipedia.. (n.d.-a). Codenames. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Codenames
-- Wikipedia.. (n.d.-b). Codenames. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Codenames
+- Czech Games Edition. (n.d.). Codenames rules. Retrieved November 26, 2026, from https://czechgames.com
+- Wikipedia. (n.d.-a). Codenames. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Codenames
+- Wikipedia. (n.d.-b). Codenames. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Codenames
 
 ### Figure Index
 

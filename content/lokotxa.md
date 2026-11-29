@@ -1,6 +1,6 @@
 ## Basic Information
 
-Lokotxa is the Basque corn-cob collecting race: teams or individuals strip as many corn cobs (lokoak) from a set pile as possible within a time limit, traditionally at harvest time (artoa) in Gipuzkoa and Nafarroa. It is a harvest-festival herri kirolak closely tied to maize-shelling work. Within the Basque rural sports on this site, its closest relatives are [Lasto Altxatzea](lasto-altxatzea.html), [Zaku Lasterka](zaku-lasterka.html), [Segala](segala.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
+Lokotxa is the Basque corn-cob collecting race: teams or individuals strip as many corn cobs (lokoak) from a set pile as possible within a time limit, traditionally at harvest time (artoa) in Gipuzkoa and Nafarroa (Wikipedia, n.d.-b). It is a harvest-festival herri kirolak closely tied to maize-shelling work. Within the Basque rural sports on this site, its closest relatives are [Lasto Altxatzea](lasto-altxatzea.html), [Zaku Lasterka](zaku-lasterka.html), [Segala](segala.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
 
 ![Manual maize shelling — the labour behind the lokotxa race](https://commons.wikimedia.org/wiki/Special:Redirect/file/Local_maize_shelling_in_Uganda.jpg?width=560)
 
@@ -18,9 +18,9 @@ Maize (artoa) arrived in the Basque Country in the 17th century and became a sta
 
 *Figure: Wencharles. (2017-08-12). Maize shelling in progress [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Shelling_of_maize.jpg*
 ## Sources
-- Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
-- Wikipedia.. (n.d.-a). Basque rural sports (lokotxa). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
-- Wikipedia.. (n.d.-b). Corn husking. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Corn_husking
+- Euskal Herri Kirolak Elkartea. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
+- Wikipedia. (n.d.-a). Basque rural sports (lokotxa). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Wikipedia. (n.d.-b). Corn husking. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Corn_husking
 
 ### Figure Index
 

@@ -14,8 +14,8 @@ A lift counts when the anvil is held stably at shoulder height with one hand; ch
 
 Anvils were the blacksmith's core tool in every Basque village; lifting contests at the forge are documented from the 19th century. The historic 1928 photograph shows Biktor Zabala in competition; today the event is part of the Herri Kirolak circuit with standardized anvils (Wikipedia, n.d.).
 ## Sources
-- Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
-- Wikipedia.. (n.d.). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Euskal Herri Kirolak Elkartea. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
+- Wikipedia. (n.d.). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
 
 ### Figure Index
 

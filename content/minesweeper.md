@@ -1,6 +1,6 @@
 ## Basic Information
 
-Minesweeper is the single-player logic game shipped with Windows since 1990: clear a minefield using number clues (adjacent mine counts) without detonating a mine; speedrunning (beginner/intermediate/expert) has world records (Minesweeper.info). Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Nonogram](nonogram.html), [Kakuro](kakuro.html); the related pages are listed under Important Links (Minesweeper.info, n.d.).
+Minesweeper is the single-player logic game shipped with Windows since 1990: clear a minefield using number clues (adjacent mine counts) without detonating a mine; speedrunning (beginner/intermediate/expert) has world records (Minesweeper (Wikipedia, n.d.-b).info). Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Nonogram](nonogram.html), [Kakuro](kakuro.html); the related pages are listed under Important Links (Minesweeper.info, n.d.).
 
 ![A Minesweeper game board (ship-themed variant)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Minesweeper_Mesta.jpg?width=560)
 
@@ -18,9 +18,9 @@ Written by Curt Johnson for Windows 2.0 (written in 1989, shipped with Windows i
 
 *Figure: Javier Perez Montes. (2023-02-16). A DOS Minesweeper clone screen [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:The_Buzca_Minaz_-_DOS_Minesweeper_Clone_01.png*
 ## Sources
-- Minesweeper.info.. (n.d.). World rankings. Retrieved November 26, 2026, from https://minesweeper.info
-- Wikipedia.. (n.d.-a). Minesweeper (video game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minesweeper_(video_game)
-- Wikipedia.. (n.d.-b). Minesweeper. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minesweeper_(video_game)
+- Minesweeper.info. (n.d.). World rankings. Retrieved November 26, 2026, from https://minesweeper.info
+- Wikipedia. (n.d.-a). Minesweeper (video game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minesweeper_(video_game)
+- Wikipedia. (n.d.-b). Minesweeper. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Minesweeper_(video_game)
 
 ### Figure Index
 

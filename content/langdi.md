@@ -1,6 +1,6 @@
 ## Basic Information
 
-Langdi is a traditional South Asian field sport of Maharashtra that combines tag and hopscotch: the chasing team's players hop on one leg and try to tag the defenders, who are out if they step over the line. Two sides of 12 players (plus three substitutes) play a 36-minute match of four 9-minute innings, alternating chasing and defending; the National Langdi Federation received national recognition in 2010, national men's and women's championships are held (the fourth in Chandigarh, May 2013), the first International Langadi Championship took place in Bhutan in May 2014, and Mumbai University introduced langdi at college level for female students in 2014.
+Langdi is a traditional South Asian field sport of Maharashtra that combines tag and hopscotch: the chasing team's players hop on one leg and try to tag the defenders, who are out if they step over the line (Bharatiya Khel, n.d.; ICTSG, n.d.; Indianetzone, n.d.; Wikipedia, n.d.). Two sides of 12 players (plus three substitutes) play a 36-minute match of four 9-minute innings, alternating chasing and defending; the National Langdi Federation received national recognition in 2010, national men's and women's championships are held (the fourth in Chandigarh, May 2013), the first International Langadi Championship took place in Bhutan in May 2014, and Mumbai University introduced langdi at college level for female students in 2014.
 
 ![Children playing langdi — hopping on one leg to tag defenders](https://commons.wikimedia.org/wiki/Special:Redirect/file/Langadi.jpg?width=560)
 

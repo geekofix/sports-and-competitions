@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Resistance (2009, Don Eskridge) is the original social-deduction game: 5–10 resistance members with 3 hidden spies; mission teams vote; spies can sabotage; three successful missions win for the resistance. Within the mind, board and card games on this site, its closest relatives are [Avalon](avalon.html), [Mafia (Werewolf)](mafia-werewolf.html), [Codenames](codenames.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+The Resistance (2009, Don Eskridge) is the original social-deduction game: 5–10 resistance members with 3 hidden spies; mission teams vote; spies can sabotage; three successful missions win for the resistance (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Avalon](avalon.html), [Mafia (Werewolf)](mafia-werewolf.html), [Codenames](codenames.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A strategy-game scene (board game event, 2017)](https://commons.wikimedia.org/wiki/Special:Redirect/file/25A6528_%2832073310170%29.jpg?width=560)
 
@@ -14,8 +14,8 @@ The Resistance (2009, Don Eskridge) is the original social-deduction game: 5–1
 
 Designed by Don Eskridge and published in 2009; it created the modern social-deduction genre and has a world championship; Avalon (2012) is its Arthurian successor (Wikipedia, n.d.-a).
 ## Sources
-- Wikipedia.. (n.d.-a). The Resistance (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance_(board_game)
-- Wikipedia.. (n.d.-b). The Resistance (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance_(board_game)
+- Wikipedia. (n.d.-a). The Resistance (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance_(board_game)
+- Wikipedia. (n.d.-b). The Resistance (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/The_Resistance_(board_game)
 
 ### Figure Index
 

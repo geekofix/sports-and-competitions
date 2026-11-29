@@ -1,6 +1,6 @@
 ## Basic Information
 
-Set is the real-time card game invented by Marsha Falco in 1988 (popularized 1991, Mensa Select): 81 cards with 4 attributes (number, shape, shading, color); players race to find 'sets' of 3 cards where each attribute is all-same or all-different. Within the mind, board and card games on this site, its closest relatives are [Dobble](dobble.html), [Halli Galli](halli-galli.html), [Uno](uno.html); the related pages are listed under Important Links (Set Enterprises, n.d.).
+Set is the real-time card game invented by Marsha Falco in 1988 (popularized 1991, Mensa Select): 81 cards with 4 attributes (number, shape, shading, color); players race to find 'sets' of 3 cards where each attribute is all-same or all-different (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Dobble](dobble.html), [Halli Galli](halli-galli.html), [Uno](uno.html); the related pages are listed under Important Links (Set Enterprises, n.d.).
 
 ![Three Set cards showing all variations](https://commons.wikimedia.org/wiki/Special:Redirect/file/Set-game-cards.png?width=560)
 
@@ -18,9 +18,9 @@ Designed by Marsha Falco (geneticist) in 1988, published by Set Enterprises 1991
 
 *Figure: Cstanford.math. (2015-03-13). A custom projective-set deck [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Projective-set-deck.jpg*
 ## Sources
-- Set Enterprises.. (n.d.). Rules. Retrieved November 26, 2026, from https://www.setgame.com
-- Wikipedia.. (n.d.-a). Set (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Set_(card_game)
-- Wikipedia.. (n.d.-b). Set (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Set_(card_game)
+- Set Enterprises. (n.d.). Rules. Retrieved November 26, 2026, from https://www.setgame.com
+- Wikipedia. (n.d.-a). Set (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Set_(card_game)
+- Wikipedia. (n.d.-b). Set (card game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Set_(card_game)
 
 ### Figure Index
 

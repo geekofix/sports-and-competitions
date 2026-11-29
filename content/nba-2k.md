@@ -1,6 +1,6 @@
 ## Basic Information
 
-NBA 2K is 2K/Visual Concepts' NBA basketball simulation (annual releases); its esport is the NBA 2K League, a franchised league tied to NBA teams playing 5v5 matches with custom player builds in fixed positions (PG/SG/SF/PF/C), plus open community tournaments (NBA 2K League, n.d.). The 2026 season runs on the current NBA 2K title (Wikipedia, n.d.).
+NBA 2K is 2K/Visual Concepts' NBA basketball simulation (annual releases); its esport is the NBA 2K League, a franchised league tied to NBA teams playing 5v5 matches with custom player builds in fixed positions (PG/SG/SF/PF/C), plus open community tournaments (NBA 2K League, n (NBA 2K League, n (NBA 2K League, n.d.).d.).d.). The 2026 season runs on the current NBA 2K title (Wikipedia, n.d.). (NBA 2K League, n.d.)
 
 ![NBA 2K (2000) official logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/NBA_2K1_%282000%29_logo_official_%28SGDB_98091%29.png?width=640)
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Risk is the world-conquest board game invented by Albert Lamorisse and published in France in 1957 (Milton Bradley in the US 1959): 2–6 players deploy armies on a world map, attack adjacent territories with dice, and collect card sets for reinforcements; eliminate all opponents to win. Within the mind, board and card games on this site, its closest relatives are [Diplomacy](diplomacy.html), [Stratego](stratego.html), [Avalon](avalon.html); the related pages are listed under Important Links (Hasbro/Milton Bradley, n.d.).
+Risk is the world-conquest board game invented by Albert Lamorisse and published in France in 1957 (Milton Bradley in the US 1959): 2–6 players deploy armies on a world map, attack adjacent territories with dice, and collect card sets for reinforcements; eliminate all opponents to win (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Diplomacy](diplomacy.html), [Stratego](stratego.html), [Avalon](avalon.html); the related pages are listed under Important Links (Hasbro/Milton Bradley, n.d.).
 
 ![Probability-of-conquest chart used in Risk analysis](https://commons.wikimedia.org/wiki/Special:Redirect/file/Probabilities_of_victory_3_3.png?width=560)
 
@@ -14,9 +14,9 @@ World map of 42 territories in 6 continents; setup by territory allocation; each
 
 Invented by French film director Albert Lamorisse in 1957 ; published by Miro in France; Milton Bradley 1959 US; the probability plot photo documents its math; world championships are held (Wikipedia, n.d.-a).
 ## Sources
-- Hasbro/Milton Bradley.. (n.d.). Risk rules. Retrieved November 26, 2026, from https://www.hasbro.com
-- Wikipedia.. (n.d.-a). Risk (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Risk_(game)
-- Wikipedia.. (n.d.-b). Risk (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Risk_(game)
+- Hasbro/Milton Bradley. (n.d.). Risk rules. Retrieved November 26, 2026, from https://www.hasbro.com
+- Wikipedia. (n.d.-a). Risk (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Risk_(game)
+- Wikipedia. (n.d.-b). Risk (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Risk_(game)
 
 ### Figure Index
 

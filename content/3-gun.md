@@ -4,7 +4,7 @@
 
 ![Shooter on a rifle stage at the 2018 USPSA Multigun Championship, Boulder City](https://commons.wikimedia.org/wiki/Special:Redirect/file/Andrew_Durkee_during_a_rifle_stage_at_the_2018_USPSA_Multigun_Championship.jpg?width=640)
 
-*Figure: US Air Force: Senior Airman Kevin Tanenbaum. (2018-05-01 20:00:00). Shooter on a rifle stage at the 2018 USPSA Multigun Championship, Boulder City [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Andrew_Durkee_during_a_rifle_stage_at_the_2018_USPSA_Multigun_Championship.jpg*
+*Figure: US Air Force: Senior Airman Kevin Tanenbaum. (2018-05-01 20:00:00). Shooter on a rifle stage at the 2018 USPSA Multigun Championship, Boulder City [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Andrew_Durkee_during_a_rifle_stage_at_the_2018_USPSA_Multigun_Championship.jpg*
 
 The USPSA Multigun Championship — yearly since 1990, first held at PASA in Barry, Illinois — is the premier national event, and 3-Gun Nation runs a professional points series culminating in a year-end shoot-off (Wikipedia, n.d.-d). Divisions reflect equipment levels: Open/Unlimited (optics, compensators, bipods), Tactical/Practical (one rifle optic, iron sights on pistol and shotgun), Limited/Factory (one non-magnifying optic), Heavy (major power-factor calibres such as .45 ACP and .308 Win), plus PCC and rimfire classes (Wikipedia, n.d.-c). Scoring is hit-factor — points divided by time — with penalties for misses, and matches are freestyle: the competitor solves each stage as they see fit (USPSA, n.d.).
 
@@ -18,7 +18,7 @@ The first 3-gun matches were the Soldier of Fortune games in Missouri starting i
 
 ![Shooter on a shotgun stage at the 2018 USPSA Multigun Championship, Boulder City](https://commons.wikimedia.org/wiki/Special:Redirect/file/Casey_Ryan_during_a_shotgun_stage_at_the_2018_USPSA_Multigun_Championship.jpg?width=640)
 
-*Figure: U.S. Air Force photo by Senior Airman Kevin Tanenbaum. (2018-04-21 06:16:18). Shooter on a shotgun stage at the 2018 USPSA Multigun Championship, Boulder City [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/Casey_Ryan_during_a_shotgun_stage_at_the_2018_USPSA_Multigun_Championship.jpg*
+*Figure: U.S. Air Force photo by Senior Airman Kevin Tanenbaum. (2018-04-21 06:16:18). Shooter on a shotgun stage at the 2018 USPSA Multigun Championship, Boulder City [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Casey_Ryan_during_a_shotgun_stage_at_the_2018_USPSA_Multigun_Championship.jpg*
 ## Sources
 
 - USPSA. (n.d.) *Rules — USPSA/SCSA/Multigun, current editions*. Retrieved November 27, 2026, from https://uspsa.org/rules
@@ -29,8 +29,8 @@ The first 3-gun matches were the Soldier of Fortune games in Missouri starting i
 
 ### Figure Index
 
-- US Air Force: Senior Airman Kevin Tanenbaum. (2018-05-01 20:00:00). *Shooter on a rifle stage at the 2018 USPSA Multigun Championship, Boulder City* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Andrew_Durkee_during_a_rifle_stage_at_the_2018_USPSA_Multigun_Championship.jpg (Public domain)
-- U.S. Air Force photo by Senior Airman Kevin Tanenbaum. (2018-04-21 06:16:18). *Shooter on a shotgun stage at the 2018 USPSA Multigun Championship, Boulder City* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Casey_Ryan_during_a_shotgun_stage_at_the_2018_USPSA_Multigun_Championship.jpg (Public domain)
+- US Air Force: Senior Airman Kevin Tanenbaum. (2018-05-01 20:00:00). *Shooter on a rifle stage at the 2018 USPSA Multigun Championship, Boulder City* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Andrew_Durkee_during_a_rifle_stage_at_the_2018_USPSA_Multigun_Championship.jpg (Public domain)
+- U.S. Air Force photo by Senior Airman Kevin Tanenbaum. (2018-04-21 06:16:18). *Shooter on a shotgun stage at the 2018 USPSA Multigun Championship, Boulder City* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Casey_Ryan_during_a_shotgun_stage_at_the_2018_USPSA_Multigun_Championship.jpg (Public domain)
 
 ## Important Links
 

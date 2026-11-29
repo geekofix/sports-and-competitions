@@ -1,6 +1,6 @@
 ## Basic Information
 
-The crossword is the word puzzle of interlocking answers in a grid with numbered clues; competitive solving (American-style and cryptic) has world championships (e.g. the American Crossword Puzzle Tournament since 1978). Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Kakuro](kakuro.html), [Scrabble](scrabble.html); the related pages are listed under Important Links (American Crossword Puzzle Tournament, n.d.).
+The crossword is the word puzzle of interlocking answers in a grid with numbered clues; competitive solving (American-style and cryptic) has world championships (e (Wikipedia, n.d.-a; Wikipedia, n.d.-b).g. the American Crossword Puzzle Tournament since 1978). Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Kakuro](kakuro.html), [Scrabble](scrabble.html); the related pages are listed under Important Links (American Crossword Puzzle Tournament, n.d.).
 
 ![A Signpost crossword puzzle cover](https://commons.wikimedia.org/wiki/Special:Redirect/file/Signpost_Crossword_puzzle.png?width=560)
 
@@ -18,9 +18,9 @@ Crosswords appeared in the New York World in 1913 (Arthur Wynne); cryptic crossw
 
 *Figure: John Halpern. (2018-10-11). A top cryptic setter writing clues [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:John_Halpern_writing_cryptic_crossword_clues.jpg*
 ## Sources
-- American Crossword Puzzle Tournament.. (n.d.). History and rules. Retrieved November 26, 2026, from https://www.acpt.info
-- Wikipedia.. (n.d.-a). Crossword. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crossword
-- Wikipedia.. (n.d.-b). Crossword. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crossword
+- American Crossword Puzzle Tournament. (n.d.). History and rules. Retrieved November 26, 2026, from https://www.acpt.info
+- Wikipedia. (n.d.-a). Crossword. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crossword
+- Wikipedia. (n.d.-b). Crossword. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crossword
 
 ### Figure Index
 

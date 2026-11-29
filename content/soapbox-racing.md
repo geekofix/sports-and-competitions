@@ -4,7 +4,7 @@ Soapbox racing is gravity-powered racing: unpowered, homemade carts — soapboxe
 
 ![Red Bull Soapbox Race 2017 at Alexandra Palace, London — a cart on the course](https://commons.wikimedia.org/wiki/Special:Redirect/file/Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835734832872%29.jpg?width=640)
 
-*Figure: Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom. (2017-07-09 13:14). Red Bull Soapbox Race 2017 at Alexandra Palace, London — a cart on the course [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835734832872%29.jpg*
+*Figure: Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom. (2017-07-09 13:14). Red Bull Soapbox Race 2017 at Alexandra Palace, London — a cart on the course [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835734832872%29.jpg*
 
 The Red Bull Soapbox Race is the most famous modern series: teams build unpowered, steering-and-brake-equipped carts and race down a city-hill course — the 2017 race at Alexandra Palace, London (photo above) is a classic (Red Bull, 2017). Judging is split between race time and audience appeal/design (Wikipedia, n.d.).
 
@@ -18,7 +18,7 @@ Soapbox derbies date to the 1930s — the first "soapbox derby" was held in Dayt
 
 ![Red Bull Soapbox Race 2017 at Alexandra Palace — carts racing downhill](https://commons.wikimedia.org/wiki/Special:Redirect/file/Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835790393181%29.jpg?width=640)
 
-*Figure: Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom. (2017-07-09 13:29). Red Bull Soapbox Race 2017 at Alexandra Palace — carts racing downhill [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835790393181%29.jpg*
+*Figure: Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom. (2017-07-09 13:29). Red Bull Soapbox Race 2017 at Alexandra Palace — carts racing downhill [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835790393181%29.jpg*
 ## Sources
 
 - Red Bull. (2017) *Red Bull Soapbox Race 2017 — Alexandra Palace, London*. Retrieved November 27, 2026, from https://www.redbull.com/
@@ -26,8 +26,8 @@ Soapbox derbies date to the 1930s — the first "soapbox derby" was held in Dayt
 
 ### Figure Index
 
-- Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom. (2017-07-09 13:14). *Red Bull Soapbox Race 2017 at Alexandra Palace, London — a cart on the course* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835734832872%29.jpg (CC BY 2.0)
-- Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom. (2017-07-09 13:29). *Red Bull Soapbox Race 2017 at Alexandra Palace — carts racing downhill* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835790393181%29.jpg (CC BY 2.0)
+- Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom. (2017-07-09 13:14). *Red Bull Soapbox Race 2017 at Alexandra Palace, London — a cart on the course* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835734832872%29.jpg (CC BY 2.0)
+- Karen Roe from Bury St Edmunds, Suffolk, UK, United Kingdom. (2017-07-09 13:29). *Red Bull Soapbox Race 2017 at Alexandra Palace — carts racing downhill* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Red_Bull_Soapbox_Race_2017_-_Alexandra_Palace,_London_%2835790393181%29.jpg (CC BY 2.0)
 
 ## Important Links
 

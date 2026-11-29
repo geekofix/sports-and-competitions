@@ -1,10 +1,10 @@
 ## Basic Information
 
-Formula 4 (F4) is the entry level of the FIA Global Pathway from karting to Formula 1: a single-seater category created by the FIA in 2013 (approved by the World Motor Sport Council), with a minimum driver age of 15 (Wikipedia, n.d.). It belongs to the formula-racing family with F1, F2, F3 and F1 Academy.
+Formula 4 (F4) is the entry level of the FIA Global Pathway from karting to Formula 1: a single-seater category created by the FIA in 2013 (approved by the World Motor Sport Council), with a minimum driver age of 15 (Wikipedia, n (FIA, n.d.).d.). It belongs to the formula-racing family with F1, F2, F3 and F1 Academy.
 
 ![Formula 4 Gen2 car at Winfield Racing School](https://commons.wikimedia.org/wiki/Special:Redirect/file/Formule_4_Gen2_-_Winfield_Racing_School.jpg?width=640)
 
-*Figure: AlexisWRS2. (2025-06-11). Formula 4 Gen2 car at Winfield Racing School [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Formule_4_Gen2_-_Winfield_Racing_School.jpg*
+*Figure: AlexisWRS2. (2025-06-11). Formula 4 Gen2 car at Winfield Racing School [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Formule_4_Gen2_-_Winfield_Racing_School.jpg*
 
 As of 2025 the FIA recognizes thirteen national and regional F4 championships (British, Italian, Spanish, German, French, US, Japanese, Chinese, UAE, Brazilian, Indian, SEA, NACAM and more), and the inaugural FIA F4 World Cup was held at the 2025 Macau Grand Prix on 16 November 2025, won by Jules Roussel of France ahead of Emanuele Olivieri and Rintaro Sato, with a 20-car invite-only field of reigning F4 champions (Wikipedia, 2025).
 
@@ -18,7 +18,7 @@ The FIA’s F4 plan was revealed in 2013 by the WMSC to create a standardized, a
 
 ![Oscar Wurz in a Jenzer Motorsport F4 at F4 CEZ 2024](https://commons.wikimedia.org/wiki/Special:Redirect/file/Oscar_Wurz_Jenzer_Motorsport_F4_CEZ_2024.jpg?width=640)
 
-*Figure: Pitstop 007. (2024-08-04 15:12:28). Oscar Wurz in a Jenzer Motorsport F4 at F4 CEZ 2024 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Oscar_Wurz_Jenzer_Motorsport_F4_CEZ_2024.jpg*
+*Figure: Pitstop 007. (2024-08-04 15:12:28). Oscar Wurz in a Jenzer Motorsport F4 at F4 CEZ 2024 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Oscar_Wurz_Jenzer_Motorsport_F4_CEZ_2024.jpg*
 ## Sources
 
 - FIA. (n.d.) *FIA single-seater pathway*. Retrieved November 27, 2026, from https://www.fia.com/
@@ -27,8 +27,8 @@ The FIA’s F4 plan was revealed in 2013 by the WMSC to create a standardized, a
 
 ### Figure Index
 
-- AlexisWRS2. (2025-06-11). *Formula 4 Gen2 car at Winfield Racing School* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Formule_4_Gen2_-_Winfield_Racing_School.jpg (CC BY-SA 4.0)
-- Pitstop 007. (2024-08-04 15:12:28). *Oscar Wurz in a Jenzer Motorsport F4 at F4 CEZ 2024* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/Oscar_Wurz_Jenzer_Motorsport_F4_CEZ_2024.jpg (CC BY-SA 4.0)
+- AlexisWRS2. (2025-06-11). *Formula 4 Gen2 car at Winfield Racing School* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Formule_4_Gen2_-_Winfield_Racing_School.jpg (CC BY-SA 4.0)
+- Pitstop 007. (2024-08-04 15:12:28). *Oscar Wurz in a Jenzer Motorsport F4 at F4 CEZ 2024* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Oscar_Wurz_Jenzer_Motorsport_F4_CEZ_2024.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

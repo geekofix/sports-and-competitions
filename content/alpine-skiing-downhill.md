@@ -1,6 +1,6 @@
 ## Basic Information
 
-Downhill (DH) is the fastest and most spectacular alpine skiing discipline: athletes make a single timed run down a steep, icy course marked with wide gates, reaching speeds above 130 km/h (81 mph) — and up to around 160 km/h on the legendary Stelvio course in Bormio, Italy. It is governed by the International Ski and Snowboard Federation (FIS) and has been an Olympic event since the first Winter Games in Chamonix 1924 (International Ski and Snowboard Federation [FIS], n.d.-a; Olympics.com, n.d.) (International Ski and Snowboard Federation, n.d.-a) (International Ski and Snowboard Federation, n.d.-b) (International Ski and Snowboard Federation, n.d.-c).
+Downhill (DH) is the fastest and most spectacular alpine skiing discipline: athletes make a single timed run down a steep, icy course marked with wide gates, reaching speeds above 130 km/h (81 mph) — and up to around 160 km/h on the legendary Stelvio course in Bormio, Italy (International Ski and Snowboard Federation, n.d.-c). It is governed by the International Ski and Snowboard Federation (FIS) and has been an Olympic event since the first Winter Games in Chamonix 1924 (International Ski and Snowboard Federation [FIS], n.d.-a; Olympics.com, n.d.) (International Ski and Snowboard Federation, n.d.-a) (International Ski and Snowboard Federation, n.d.-b) (International Ski and Snowboard Federation, n.d.-b).
 
 Among the athletes who shape the discipline today, the leading women come first: the United States' Breezy Johnson won Olympic downhill gold at Milano-Cortina 2026 in 1:36.10 on the Olimpia delle Tofane in Cortina, and her compatriot Mikaela Shiffrin took the 2025/26 FIS World Cup overall title. On the men's side, Switzerland's Franjo von Allmen won Olympic gold on the Stelvio in Bormio in 1:51.61 at Milano-Cortina 2026, and his compatriot Marco Odermatt is the reigning World Cup overall champion; the 2026/27 World Cup season opened in Sölden on October 25, 2026, with Lucas Pinheiro Braathen (BRA) and Emma Aicher (GER) leading the early standings (FIS, n.d.-a; FIS, n.d.-b).
 
@@ -28,8 +28,8 @@ Downhill has been on the Olympic program since Chamonix 1924 and on the FIS Alpi
 ## Sources
 
 - International Ski and Snowboard Federation. (n.d.-a). *Alpine skiing — World Cup and results*. Retrieved November 21, 2026, from https://www.fis-ski.com/
-- International Ski and Snowboard Federation. (n.d.-b). *World Cup standings*. Retrieved November 21, 2026, from https://www.fis-ski.com/DB/alpine-skiing/cup-standings.html
-- International Ski and Snowboard Federation. (n.d.-c). *International Competition Rules (ICR) — alpine skiing*. Retrieved November 21, 2026, from https://www.fis-ski.com/
+- International Ski and Snowboard Federation. (n.d.-b). *International Competition Rules (ICR) — alpine skiing*. Retrieved November 21, 2026, from https://www.fis-ski.com/
+- International Ski and Snowboard Federation. (n.d.-c). *World Cup standings*. Retrieved November 21, 2026, from https://www.fis-ski.com/DB/alpine-skiing/cup-standings.html
 - Olympics.com. (n.d.). *Alpine skiing at the Olympic Winter Games*. Retrieved November 21, 2026, from https://olympics.com/en/sports/alpine-skiing/
 
 ### Figure Index

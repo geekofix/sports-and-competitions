@@ -1,6 +1,6 @@
 ## Basic Information
 
-Bodyboarding is wave riding on a short, rectangular foam board (about 40–42 inches / 100–107 cm long) that the rider wears with swim fins and holds with their arms while riding prone or drop-knee. It is governed by the International Surfing Association (International Surfing Association [ISA], n.d.-a), which runs the ISA World Bodyboard Championship as a standalone event since 2011. The 2026 men's world title went to Tristan Roberts of South Africa — his third crown after 2019 — secured at the Gran Canaria Frontón King / El Frontón in the Canary Islands in 2026 (ISA, n.d.-b) (International Surfing Association, n.d.-a) (International Surfing Association, n.d.-b).
+Bodyboarding is wave riding on a short, rectangular foam board (about 40–42 inches / 100–107 cm long) that the rider wears with swim fins and holds with their arms while riding prone or drop-knee (International Surfing Association, n.d.-b). It is governed by the International Surfing Association (International Surfing Association [ISA], n.d.-a), which runs the ISA World Bodyboard Championship as a standalone event since 2011. The 2026 men's world title went to Tristan Roberts of South Africa — his third crown after 2019 — secured at the Gran Canaria Frontón King / El Frontón in the Canary Islands in 2026 (ISA, n.d.-b) (International Surfing Association, n.d.-a) (International Surfing Association, n.d.-a).
 
 On the women's side, Natasha Sagardia of Puerto Rico is the most successful female bodyboarder in history with multiple IBA world titles, and the women's division is a full medal event at every ISA World Bodyboard Championship; the 2026 ISA World Surfing Games in Surf City El Salvador (an LA28 Olympic qualifier) and the 2026 World Junior Surfing Championship there, both swept by Australia, included bodyboarding divisions (ISA, n.d.-b).
 
@@ -23,8 +23,8 @@ In competition, each heat lasts 20–30 minutes; riders are judged on the best w
 Bodyboarding was invented in 1971 by Tom Morey in Hawaii, who created the "Boogie Board" — a half-size foam surfboard ridden prone; the sport exploded in the 1970s–1980s, and Hawaii's Mike Stewart became its most dominant champion with nine world titles and a record number of Pipeline bodysurfing/bodyboarding wins. The IBA (International Bodyboarding Association) ran the world tour from the 1980s, and the ISA took over the world championship as a standalone event in the Canary Islands in 2011. The 2026 title for Tristan Roberts at El Frontón, the wave that also hosts the Frontón King, continued the Canary Islands' status as the spiritual home of the sport (ISA, n.d.-b).
 ## Sources
 
-- International Surfing Association. (n.d.-a). *ISA World Bodyboard Championship — competition rules and judging*. Retrieved November 21, 2026, from https://isasurf.org/
-- International Surfing Association. (n.d.-b). *ISA World Bodyboard Championship 2026, Gran Canaria; World Surfing Games 2026, El Salvador*. Retrieved November 21, 2026, from https://isasurf.org/
+- International Surfing Association. (n.d.-a). *ISA World Bodyboard Championship 2026, Gran Canaria; World Surfing Games 2026, El Salvador*. Retrieved November 21, 2026, from https://isasurf.org/
+- International Surfing Association. (n.d.-b). *ISA World Bodyboard Championship — competition rules and judging*. Retrieved November 21, 2026, from https://isasurf.org/
 
 ### Figure Index
 

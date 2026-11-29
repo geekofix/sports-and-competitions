@@ -1,6 +1,6 @@
 ## Basic Information
 
-Mondioring is the popular name for disc dog competition — also called canine disc — in which a handler throws flying discs and the dog catches them; it is the same sport covered on this site as [disc dog](disc-dog.html) (Wikipedia, n.d.-a). Pairs compete in events such as toss and fetch, freestyle and long distance at national and world championships organized by bodies such as Skyhoundz (Skyhoundz, n.d.). Men and women compete together in the same divisions — handlers of both genders lead the world rankings, and all breeds of dog are eligible (Wikipedia, n.d.-b). The flagship event is the Skyhoundz World Canine Disc Championship, whose 25th edition was held 13–20 September 2026 in Chattanooga/East Ridge, Tennessee (Skyhoundz, n.d.).
+Mondioring is the popular name for disc dog competition — also called canine disc — in which a handler throws flying discs and the dog catches them; it is the same sport covered on this site as [disc dog](disc-dog (Wikipedia, n.d.-a).html) (Wikipedia, n.d.-b). Pairs compete in events such as toss and fetch, freestyle and long distance at national and world championships organized by bodies such as Skyhoundz (Skyhoundz, n.d.). Men and women compete together in the same divisions — handlers of both genders lead the world rankings, and all breeds of dog are eligible (Wikipedia, n.d.-b). The flagship event is the Skyhoundz World Canine Disc Championship, whose 25th edition was held 13–20 September 2026 in Chattanooga/East Ridge, Tennessee (Skyhoundz, n.d.).
 
 ![A border collie leaping to catch a disc in disc dog competition](https://commons.wikimedia.org/wiki/Special:Redirect/file/Border_Collie_discdog_jump.jpg?width=480)
 
@@ -14,12 +14,12 @@ In toss and fetch, the team has 60 seconds to make as many catches as possible; 
 
 ## History
 
-Disc dog began on 5 August 1974, when Alex Stein and his dog Ashley Whippet ran onto the field between games of a Los Angeles Dodgers baseball game, leapt up to nine feet to catch a fast-moving disc and delighted the crowd (Wikipedia, n.d.-a). Inspired by that performance, Irv Lander organized the first disc dog world championship in 1975 — the Ashley Whippet Invitational — which Stein and Ashley won in 1975, 1976 and 1977 (Wikipedia, n.d.-a). The sport then grew through organizations such as the AWI, the USDDN, UFO and Quadruped, and in 2000 Skyhoundz was founded together with the disc manufacturer Hyperflite to run the world championship (Wikipedia, n.d.-a). A famous icon of the sport was Wallace the pit bull, the 2006 Cynosport champion celebrated in Jim Gorant's book on the team (Wikipedia, n.d.-a).
+Disc dog began on 5 August 1974, when Alex Stein and his dog Ashley Whippet ran onto the field between games of a Los Angeles Dodgers baseball game, leapt up to nine feet to catch a fast-moving disc and delighted the crowd (Wikipedia, n.d.-b). Inspired by that performance, Irv Lander organized the first disc dog world championship in 1975 — the Ashley Whippet Invitational — which Stein and Ashley won in 1975, 1976 and 1977 (Wikipedia, n.d.-b). The sport then grew through organizations such as the AWI, the USDDN, UFO and Quadruped, and in 2000 Skyhoundz was founded together with the disc manufacturer Hyperflite to run the world championship (Wikipedia, n.d.-b). A famous icon of the sport was Wallace the pit bull, the 2006 Cynosport champion celebrated in Jim Gorant's book on the team (Wikipedia, n.d.-b).
 ## Sources
 
 - Skyhoundz. (n.d.). *Skyhoundz World Canine Disc Championship — 25th edition 13–20 September 2026, Chattanooga/East Ridge, Tennessee; event rulebooks*. Retrieved November 22, 2026, from https://skyhoundz.com/
-- Wikipedia. (n.d.-a). *Disc dog — Alex Stein and Ashley Whippet at the Dodgers game on 5 August 1974; first world championship 1975 by Irv Lander; Stein/Ashley won 1975–1977; Skyhoundz founded 2000; Wallace the pit bull 2006 Cynosport champion*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Disc_dog
-- Wikipedia. (n.d.-b). *Canine disc — toss and fetch, freestyle and long distance events; co-ed divisions; all breeds eligible*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Canine_disc
+- Wikipedia. (n.d.-a). *Canine disc — toss and fetch, freestyle and long distance events; co-ed divisions; all breeds eligible*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Canine_disc
+- Wikipedia. (n.d.-b). *Disc dog — Alex Stein and Ashley Whippet at the Dodgers game on 5 August 1974; first world championship 1975 by Irv Lander; Stein/Ashley won 1975–1977; Skyhoundz founded 2000; Wallace the pit bull 2006 Cynosport champion*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Disc_dog
 
 ### Figure Index
 

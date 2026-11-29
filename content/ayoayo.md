@@ -1,6 +1,6 @@
 ## Basic Information
 
-Ayoayo (ayo, ayo) is the Yoruba mancala of southwestern Nigeria and Benin, played on a carved wooden board of two rows of six pits with 48 cowrie shells — one of the most widespread mancala variants of West Africa and the closest relative of oware. It is a staple of Nigerian markets and festivals, played by men, women and children, with national championships organized in Nigeria; the game also travelled with the Yoruba diaspora. Within the mancala and mind games on this site, its closest relatives are [Oware](oware.html), [Dara](dara.html), [Mancala](mancala.html); the related pages are listed under Important Links.
+Ayoayo (ayo, ayo) is the Yoruba mancala of southwestern Nigeria and Benin, played on a carved wooden board of two rows of six pits with 48 cowrie shells — one of the most widespread mancala variants of West Africa and the closest relative of oware (Oware.org, n.d.; UltraBoardGames, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c). It is a staple of Nigerian markets and festivals, played by men, women and children, with national championships organized in Nigeria; the game also travelled with the Yoruba diaspora. Within the mancala and mind games on this site, its closest relatives are [Oware](oware.html), [Dara](dara.html), [Mancala](mancala.html); the related pages are listed under Important Links.
 
 ![A carved ayo (mancala) board from Nigeria](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ayo_Game.jpg?width=560)
 

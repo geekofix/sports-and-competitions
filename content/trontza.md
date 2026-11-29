@@ -1,6 +1,6 @@
 ## Basic Information
 
-Trontza is the Basque two-man crosscut-sawing contest: a pair saws through a log of set diameter with a large two-man saw (trontza); the fastest clean cut wins. It is a classic herri kirolak at lumberjack-style festivals and ties wood chopping (aizkolaritza) to team work. Within the Basque rural sports on this site, its closest relatives are [Aizkolaritza](aizkolaritza.html), [Segala](segala.html), [Harri Jasotzaile](harri-jasotzaile.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
+Trontza is the Basque two-man crosscut-sawing contest: a pair saws through a log of set diameter with a large two-man saw (trontza); the fastest clean cut wins (Wikipedia, n.d.-b). It is a classic herri kirolak at lumberjack-style festivals and ties wood chopping (aizkolaritza) to team work. Within the Basque rural sports on this site, its closest relatives are [Aizkolaritza](aizkolaritza.html), [Segala](segala.html), [Harri Jasotzaile](harri-jasotzaile.html); the related pages are listed under Important Links (Euskal Herri Kirolak Elkartea, n.d.).
 
 ![Two men with a two-man crosscut saw sawing a log, historic photograph](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wood_chopping_competition_%28AM_86088-1%29.jpg?width=560)
 
@@ -18,9 +18,9 @@ Two-man crosscut saws were the tool of Basque forestry for centuries; competitiv
 
 *Figure: Benjamin Faske. (Taken on 2). Soldiers at a long-saw team event [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100421-D-8594F-057.jpg*
 ## Sources
-- Euskal Herri Kirolak Elkartea.. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
-- Wikipedia.. (n.d.-a). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
-- Wikipedia.. (n.d.-b). Two-man saw / crosscut saw. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crosscut_saw
+- Euskal Herri Kirolak Elkartea. (n.d.). Herri kirolak — rules, circuit and championships. Retrieved November 26, 2026, from https://www.herrikirolak.eus/
+- Wikipedia. (n.d.-a). Basque rural sports. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Basque_rural_sports
+- Wikipedia. (n.d.-b). Two-man saw / crosscut saw. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Crosscut_saw
 
 ### Figure Index
 

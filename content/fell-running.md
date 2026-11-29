@@ -4,7 +4,7 @@ Fell running (hill running) is the sport of racing off-road over the uplands ("f
 
 ![Runners at the 2014 Nine Standards Fell Race, Yorkshire](https://commons.wikimedia.org/wiki/Special:Redirect/file/2014_Nine_Standards_Fell_Race_Hugh_Symonds.jpg?width=640)
 
-*Figure: Paul dobson from ENGLAND. (2014-01-01 13:51). Runners at the 2014 Nine Standards Fell Race, Yorkshire [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/2014_Nine_Standards_Fell_Race_Hugh_Symonds.jpg*
+*Figure: Paul dobson from ENGLAND. (2014-01-01 13:51). Runners at the 2014 Nine Standards Fell Race, Yorkshire [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:2014_Nine_Standards_Fell_Race_Hugh_Symonds.jpg*
 
 The sport is governed by the Fell Runners Association (FRA, founded 1970) in England, with separate associations in Scotland, Wales and Northern Ireland (Wikipedia, n.d.). Races are categorized by distance and ascent (e.g. Ben Nevis Race: 16 km, 1,340 m ascent), run over marked or unmarked terrain with marshals at checkpoints; the fastest time wins, and races often include a "not north of the line" rule on some courses (Wikipedia, n.d.).
 
@@ -14,11 +14,11 @@ The Ben Nevis Race, run since 1937 (first timed ascent in 1895 by Fort William b
 
 ## History
 
-Fell running has roots in the shepherds’ and miners’ hill races of the Lake District and Pennines in the 19th century; the FRA was founded in 1970 to standardize races and records (Wikipedia, n.d.). Legends include Kenny Stuart (6-time Ben Nevis winner, record holder) and Jasmin Paris, whose 2019 Montane Spine Race exploits while breastfeeding made her a global icon of ultra racing (Wikipedia, n.d.).
+Fell running has roots in the shepherds’ and miners’ hill races of the Lake District and Pennines in the 19th century; the FRA was founded in 1970 to standardize races and records (Wikipedia, n (Fell Runners Association, n.d.).d.). Legends include Kenny Stuart (6-time Ben Nevis winner, record holder) and Jasmin Paris, whose 2019 Montane Spine Race exploits while breastfeeding made her a global icon of ultra racing (Wikipedia, n.d.).
 
 ![Runner at the 2015 Dale Head Fell Race](https://commons.wikimedia.org/wiki/Special:Redirect/file/2015_Dale_Head_Fell_Race_Carl_Bell.jpg?width=640)
 
-*Figure: Paul dobson from ENGLAND. (2015-09-20 14:43). Runner at the 2015 Dale Head Fell Race [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/2015_Dale_Head_Fell_Race_Carl_Bell.jpg*
+*Figure: Paul dobson from ENGLAND. (2015-09-20 14:43). Runner at the 2015 Dale Head Fell Race [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:2015_Dale_Head_Fell_Race_Carl_Bell.jpg*
 ## Sources
 
 - Ben Nevis Race. (n.d.) *Current record holders*. Retrieved November 27, 2026, from https://bennevisrace.co.uk/?page_id=2
@@ -27,8 +27,8 @@ Fell running has roots in the shepherds’ and miners’ hill races of the Lake 
 
 ### Figure Index
 
-- Paul dobson from ENGLAND. (2014-01-01 13:51). *Runners at the 2014 Nine Standards Fell Race, Yorkshire* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/2014_Nine_Standards_Fell_Race_Hugh_Symonds.jpg (CC BY 2.0)
-- Paul dobson from ENGLAND. (2015-09-20 14:43). *Runner at the 2015 Dale Head Fell Race* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/2015_Dale_Head_Fell_Race_Carl_Bell.jpg (CC BY 2.0)
+- Paul dobson from ENGLAND. (2014-01-01 13:51). *Runners at the 2014 Nine Standards Fell Race, Yorkshire* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2014_Nine_Standards_Fell_Race_Hugh_Symonds.jpg (CC BY 2.0)
+- Paul dobson from ENGLAND. (2015-09-20 14:43). *Runner at the 2015 Dale Head Fell Race* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:2015_Dale_Head_Fell_Race_Carl_Bell.jpg (CC BY 2.0)
 
 ## Important Links
 

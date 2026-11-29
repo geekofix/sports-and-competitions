@@ -1,6 +1,6 @@
 ## Basic Information
 
-Quarto is a 4x4x4x4 deduction game invented in 1991 by Swiss mathematician Roland Siegwalt: 16 pieces each with four binary attributes (tall/short, round/square, black/white, solid/hollow); players alternately place a piece chosen by the opponent; the first to complete a line of four sharing an attribute wins. Within the mind, board and card games on this site, its closest relatives are [Blokus](blokus.html), [Kamisado](kamisado.html), [Amazons](amazons.html); the related pages are listed under Important Links (Gigamic, n.d.).
+Quarto is a 4x4x4x4 deduction game invented in 1991 by Swiss mathematician Roland Siegwalt: 16 pieces each with four binary attributes (tall/short, round/square, black/white, solid/hollow); players alternately place a piece chosen by the opponent; the first to complete a line of four sharing an attribute wins (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Blokus](blokus.html), [Kamisado](kamisado.html), [Amazons](amazons.html); the related pages are listed under Important Links (Gigamic, n.d.).
 
 ![Quarto as a large outdoor game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Quarto%C7%83_als_Gro%C3%9Fspiel.png?width=560)
 
@@ -18,9 +18,9 @@ Invented by Roland Siegwalt in 1991 (Switzerland) and published by Gigamic; it b
 
 *Figure: Unknown author. (2005-04-20). A Quarto set [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:QuartoSpiel.JPG*
 ## Sources
-- Gigamic.. (n.d.). Quarto rules. Retrieved November 26, 2026, from https://www.gigamic.com
-- Wikipedia.. (n.d.-a). Quarto (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quarto_(board_game)
-- Wikipedia.. (n.d.-b). Quarto. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quarto_(board_game)
+- Gigamic. (n.d.). Quarto rules. Retrieved November 26, 2026, from https://www.gigamic.com
+- Wikipedia. (n.d.-a). Quarto (board game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quarto_(board_game)
+- Wikipedia. (n.d.-b). Quarto. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quarto_(board_game)
 
 ### Figure Index
 

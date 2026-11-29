@@ -1,6 +1,6 @@
 ## Basic Information
 
-Luciano Pucci Burti, known as "Lelo" Burti (born 27 March 1975 in São Paulo, Brazil), is a Brazilian racing driver who competed in Formula One in 2000 and 2001 for Jaguar Racing, making 26 Grand Prix starts without a podium (Wikipedia, n.d.-a). After Formula One he became a long-time competitor in the Brazilian Stock Car Pro Series and in the A1 Grand Prix for A1 Team Brazil, and he won the 2008 Race of Champions at Wembley Stadium in London — one of the biggest individual honors in motorsport's all-star event (Wikipedia, n.d.-a). Since 2010 he has also worked as a motor-racing commentator for TV Globo in Brazil (Wikipedia, n.d.-a). The list entry "Lelo Burti" refers to this driver, and women have increasingly taken part in Brazilian touring-car and stock-car series in the decades since his career began, competing in the same national championships he raced (Wikipedia, n.d.-b).
+Luciano Pucci Burti, known as "Lelo" Burti (born 27 March 1975 in São Paulo, Brazil), is a Brazilian racing driver who competed in Formula One in 2000 and 2001 for Jaguar Racing, making 26 Grand Prix starts without a podium (Wikipedia, n (Wikipedia, n.d.-b).d.-a). After Formula One he became a long-time competitor in the Brazilian Stock Car Pro Series and in the A1 Grand Prix for A1 Team Brazil, and he won the 2008 Race of Champions at Wembley Stadium in London — one of the biggest individual honors in motorsport's all-star event (Wikipedia, n.d.-a). Since 2010 he has also worked as a motor-racing commentator for TV Globo in Brazil (Wikipedia, n.d.-a). The list entry "Lelo Burti" refers to this driver, and women have increasingly taken part in Brazilian touring-car and stock-car series in the decades since his career began, competing in the same national championships he raced (Wikipedia, n.d.-c).
 
 ![Luciano Burti in his Peugeot 408 during a Stock Car Brasil round at Campo Grande](https://commons.wikimedia.org/wiki/Special:Redirect/file/Luciano_Burti_%285797860059%29.jpg?width=480)
 
@@ -10,7 +10,7 @@ Luciano Pucci Burti, known as "Lelo" Burti (born 27 March 1975 in São Paulo, Br
 
 ## Rules
 
-The disciplines Burti competed in each have their own rulebooks. In Formula One at the time, cars raced on FIA-homologated circuits, scored under the 10–8–6–5–4–3–2–1 points system for the top eight, with one-off qualifying sessions and refuelling allowed during races (Wikipedia, n.d.-c). The Stock Car Pro Series races silhouette-style touring cars on a mix of street circuits and ovals in Brazil under a points championship, with a race format of a single long race per round and a grid set by qualifying (Wikipedia, n.d.-b). The Race of Champions is an invitational all-star event in which drivers race identical cars in a knockout bracket on a short stadium circuit, with the winner taking the Champion of Champions trophy (Wikipedia, n.d.-c). Safety rules in all three series mandate helmets, fireproof suits, harnesses and, increasingly from the 2000s, the HANS device (Wikipedia, n.d.-c). Men and women compete under the same technical regulations in these series; the Race of Champions has also invited leading women drivers from series such as the W Series (Wikipedia, n.d.-c).
+The disciplines Burti competed in each have their own rulebooks. In Formula One at the time, cars raced on FIA-homologated circuits, scored under the 10–8–6–5–4–3–2–1 points system for the top eight, with one-off qualifying sessions and refuelling allowed during races (Wikipedia, n.d.-c). The Stock Car Pro Series races silhouette-style touring cars on a mix of street circuits and ovals in Brazil under a points championship, with a race format of a single long race per round and a grid set by qualifying (Wikipedia, n.d.-c). The Race of Champions is an invitational all-star event in which drivers race identical cars in a knockout bracket on a short stadium circuit, with the winner taking the Champion of Champions trophy (Wikipedia, n.d.-c). Safety rules in all three series mandate helmets, fireproof suits, harnesses and, increasingly from the 2000s, the HANS device (Wikipedia, n.d.-c). Men and women compete under the same technical regulations in these series; the Race of Champions has also invited leading women drivers from series such as the W Series (Wikipedia, n.d.-c).
 
 ## History
 
@@ -18,8 +18,8 @@ Burti came up through Brazilian karting and the single-seater ladder — Formula
 ## Sources
 
 - Wikipedia. (n.d.-a). *Luciano Burti — born 1975 São Paulo, Jaguar F1 2000–2001, 26 GP, Stock Car, A1GP, 2008 Race of Champions winner*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Luciano_Burti
-- Wikipedia. (n.d.-b). *Stock Car Pro Series — Brazilian touring-car championship, formats, participating women drivers*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Stock_Car_Pro_Series
-- Wikipedia. (n.d.-c). *Race of Champions — knockout format, identical cars, Wembley 2008; Formula One points system 10-8-6-5-4-3-2-1*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Race_of_Champions
+- Wikipedia. (n.d.-b). *Race of Champions — knockout format, identical cars, Wembley 2008; Formula One points system 10-8-6-5-4-3-2-1*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Race_of_Champions
+- Wikipedia. (n.d.-c). *Stock Car Pro Series — Brazilian touring-car championship, formats, participating women drivers*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Stock_Car_Pro_Series
 
 ### Figure Index
 

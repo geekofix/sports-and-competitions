@@ -1,6 +1,6 @@
 ## Basic Information
 
-Bezique (bésigue) is a French trick-taking game for two (or more) with a 64-card double deck: players declare 'bezigue' combinations (four queens etc.) and score in tricks; it is the ancestor of pinochle. Within the mind, board and card games on this site, its closest relatives are [Piquet](piquet.html), [Pinochle](pinochle.html), [Écarté](ecarte.html); the related pages are listed under Important Links (Caillebotte, G, 1880).
+Bezique (bésigue) is a French trick-taking game for two (or more) with a 64-card double deck: players declare 'bezigue' combinations (four queens etc (Pagat.com, n.d.; Wikipedia, n.d.-b).) and score in tricks; it is the ancestor of pinochle. Within the mind, board and card games on this site, its closest relatives are [Piquet](piquet.html), [Pinochle](pinochle.html), [Écarté](ecarte.html); the related pages are listed under Important Links (Caillebotte, G, 1880).
 
 ![Caillebotte's 1880 painting of a bezique game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gustave_caillebotte%2C_partita_a_bezique%2C_1880.jpg?width=560)
 
@@ -18,10 +18,10 @@ Bezique was invented in France in the 19th century (c. 1850s) and directly inspi
 
 *Figure: Lewis Carroll. (2019-04-30). Lewis Carroll: 'This is harder than bezique!' (1897, PD) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Rhyme_and_Reason_-_This_is_harder_than_bezique!.jpg*
 ## Sources
-- Caillebotte, G.. (1880). Partita a bezique (painting, CC BY-SA 4.0 via Louvre Abu Dhabi).
-- Pagat.com.. (n.d.). Bezique. Retrieved November 26, 2026, from https://www.pagat.com/bezique/
-- Wikipedia.. (n.d.-a). Bezique. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bezique
-- Wikipedia.. (n.d.-b). Bezique. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bezique
+- Caillebotte, G. (1880). Partita a bezique (painting, CC BY-SA 4.0 via Louvre Abu Dhabi).
+- Pagat.com. (n.d.). Bezique. Retrieved November 26, 2026, from https://www.pagat.com/bezique/
+- Wikipedia. (n.d.-a). Bezique. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bezique
+- Wikipedia. (n.d.-b). Bezique. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bezique
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Onyx is a 19x19 go-like alignment game invented in 2004 in Brussels: players place black and white rings; a player wins by connecting two opposite edges with a chain of their color or by capturing— the goal is to form a connected path of your color across the board. Within the mind, board and card games on this site, its closest relatives are [Go](go.html), [Hex](hex.html), [Havannah](havannah.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Onyx is a 19x19 go-like alignment game invented in 2004 in Brussels: players place black and white rings; a player wins by connecting two opposite edges with a chain of their color or by capturing— the goal is to form a connected path of your color across the board (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Go](go.html), [Hex](hex.html), [Havannah](havannah.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A hexagonal board used for hex-family connection games (Onyx is played on the go grid)](https://commons.wikimedia.org/wiki/Special:Redirect/file/R%3D6_hexagonal_board_%28grey%29.png?width=560)
 
@@ -14,8 +14,8 @@ Onyx is a 19x19 go-like alignment game invented in 2004 in Brussels: players pla
 
 Invented in 2004 (Brussels) as a go-like connection game; it is played competitively online (Wikipedia, n.d.-a).
 ## Sources
-- Wikipedia.. (n.d.-a). Onyx (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Onyx_(game)
-- Wikipedia.. (n.d.-b). Onyx (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Onyx_(game)
+- Wikipedia. (n.d.-a). Onyx (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Onyx_(game)
+- Wikipedia. (n.d.-b). Onyx (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Onyx_(game)
 
 ### Figure Index
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-The individual sprint is track cycling's flagship head-to-head event: after a 200 m flying-start qualifying time trial that ranks the field, riders advance to knockout matches raced over three laps (750 m on a 250 m track), best of three races — first to two wins — with a third-place race at championships (UCI, n.d.-b; Wikipedia, n.d.-a). It has been on the Olympic programme since the first modern Games in 1896 for men and since Seoul 1988 for women (Wikipedia, n.d.-a, n.d.-b).
+The individual sprint is track cycling's flagship head-to-head event: after a 200 m flying-start qualifying time trial that ranks the field, riders advance to knockout matches raced over three laps (750 m on a 250 m track), best of three races — first to two wins — with a third-place race at championships (UCI, n (Olympics, n.d.; Union Cycliste Internationale, n.d.-a; Union Cycliste Internationale, n.d.-b; Union Cycliste Internationale, n.d.-c; Union Cycliste Internationale, n.d.-d).d.-b; Wikipedia, n.d.-a). It has been on the Olympic programme since the first modern Games in 1896 for men and since Seoul 1988 for women (Wikipedia, n.d.-a, n.d.-b).
 
 At the 2026 UCI Track Cycling World Championships in Shanghai, 14–18 October 2026, the women lead: Britain's Emma Finucane (pictured) took silver in the individual sprint and the team sprint plus bronze in the keirin, while the Netherlands' Harrie Lavreysen won the men's sprint, keirin and team sprint — his eighth consecutive sprint world title (Wikipedia, n.d.-b).
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Quoridor is a pawn-race game invented by Mirko Marchesi in 1997: two or four players race a pawn from the back rank to the opposite side on a 9x9 board, placing up to 10 wall segments each to block the opponent — but never completely. Within the mind, board and card games on this site, its closest relatives are [Blokus](blokus.html), [Kamisado](kamisado.html), [Chess](chess.html); the related pages are listed under Important Links (Gigamic, n.d.).
+Quoridor is a pawn-race game invented by Mirko Marchesi in 1997: two or four players race a pawn from the back rank to the opposite side on a 9x9 board, placing up to 10 wall segments each to block the opponent — but never completely (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Blokus](blokus.html), [Kamisado](kamisado.html), [Chess](chess.html); the related pages are listed under Important Links (Gigamic, n.d.).
 
 ![Quoridor board in play](https://commons.wikimedia.org/wiki/Special:Redirect/file/Quoridor_1.jpg?width=560)
 
@@ -18,9 +18,9 @@ Invented in 1997 by Mirko Marchesi (published by Gigamic, France); the World Quo
 
 *Figure: Ceruza. (2008). A Quoridor game (Czech version) [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Quoridor_j%C3%A1t%C3%A9k.jpg*
 ## Sources
-- Gigamic.. (n.d.). Quoridor official rules. Retrieved November 26, 2026, from https://www.gigamic.com
-- Wikipedia.. (n.d.-a). Quoridor. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quoridor
-- Wikipedia.. (n.d.-b). Quoridor. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quoridor
+- Gigamic. (n.d.). Quoridor official rules. Retrieved November 26, 2026, from https://www.gigamic.com
+- Wikipedia. (n.d.-a). Quoridor. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quoridor
+- Wikipedia. (n.d.-b). Quoridor. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Quoridor
 
 ### Figure Index
 

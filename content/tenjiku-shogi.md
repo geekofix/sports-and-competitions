@@ -1,6 +1,6 @@
 ## Basic Information
 
-Tenjiku shogi ('astronomical shogi') is the largest historical shogi variant on a 16x16 board, named after the tenjiku (heavenly) theme of its pieces; it is played today by enthusiasts. Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Dai Shogi](dai-shogi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Tenjiku shogi ('astronomical shogi') is the largest historical shogi variant on a 16x16 board, named after the tenjiku (heavenly) theme of its pieces; it is played today by enthusiasts (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Dai Shogi](dai-shogi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A handmade tenjiku shogi set, 2022](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tenjiku_shogi_set.jpg?width=560)
 
@@ -14,8 +14,8 @@ Tenjiku shogi ('astronomical shogi') is the largest historical shogi variant on 
 
 Tenjiku shogi represents the peak of the shogi-variant tradition before the 16th-century standardization on the 9x9 board; modern handmade sets (e.g. the 2022 set by John Redford of Austin, Texas) reconstruct it (Wikipedia, n.d.-a).
 ## Sources
-- Wikipedia.. (n.d.-a). Tenjiku shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tenjiku_sh%C5%8Dgi
-- Wikipedia.. (n.d.-b). Tenjiku_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tenjiku_sh%C5%8Dgi
+- Wikipedia. (n.d.-a). Tenjiku shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tenjiku_sh%C5%8Dgi
+- Wikipedia. (n.d.-b). Tenjiku_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tenjiku_sh%C5%8Dgi
 
 ### Figure Index
 

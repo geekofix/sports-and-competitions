@@ -1,6 +1,6 @@
 ## Basic Information
 
-Chindro (also stapoo, kidi kada) is a hopscotch-like stone game of the Indian subcontinent: a player tosses or slides a stone across a drawn court of squares, hops through the court on one foot, picks the stone up and continues, trying to cover the whole court. It is played by children — especially girls — across India, Pakistan and Nepal, and related hopscotch games include ekka-dokka in Bengal and dhyakki in Nepal. Within the folk, festival and novelty games on this site, its closest relatives are [Ekka Dokka](ekka-dokka.html), [Tipcat](tipcat.html), [Gutte](gutte.html); the related pages are listed under Important Links.
+Chindro (also stapoo, kidi kada) is a hopscotch-like stone game of the Indian subcontinent: a player tosses or slides a stone across a drawn court of squares, hops through the court on one foot, picks the stone up and continues, trying to cover the whole court (Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d). It is played by children — especially girls — across India, Pakistan and Nepal, and related hopscotch games include ekka-dokka in Bengal and dhyakki in Nepal. Within the folk, festival and novelty games on this site, its closest relatives are [Ekka Dokka](ekka-dokka.html), [Tipcat](tipcat.html), [Gutte](gutte.html); the related pages are listed under Important Links.
 
 ![Chindro (stapoo) playing-court diagram: the stone is slid from X to Y on one foot](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chindro_Playing_Court.jpg?width=420)
 
