@@ -1,6 +1,6 @@
 ## Basic Information
 
-Guts (Guts Frisbee) is the oldest organized disc sport: two five-player teams stand about 15 yards (14 m) apart and hurl a flying disc at each other, scoring when the defending team fails to catch a legal throw with one clean hand (Wikipedia, n (WFDF, n.d.).d.-a; Wikipedia, n.d.-b). It is the paramount event of the International Frisbee Tournament (IFT), the world's oldest frisbee organization, founded at Eagle Harbor, Michigan, in 1958 (Wikipedia, n.d.-b).
+Guts (Guts Frisbee) is the oldest organized disc sport: two five-player teams stand about 15 yards (14 m) apart and hurl a flying disc at each other, scoring when the defending team fails to catch a legal throw with one clean hand (Wikipedia, n.d.-a; WFDF, n.d.; Wikipedia, n.d.-b). It is the paramount event of the International Frisbee Tournament (IFT), the world's oldest frisbee organization, founded at Eagle Harbor, Michigan, in 1958 (Wikipedia, n.d.-b).
 
 Throws in elite guts regularly travel 60–70 mph (97–113 km/h) and have been clocked faster — around 88 mph — and the fastest recorded throw with a one-handed catch was 83.3 mph (Wikipedia, n.d.-b). The receiving line may "bobble" or tip the disc to keep it alive, which frequently involves several defenders in a scramble (Wikipedia, n.d.-a).
 

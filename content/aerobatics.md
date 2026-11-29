@@ -1,8 +1,8 @@
 ## Basic Information
 
-Competition aerobatics is an air sport in which pilots fly judged aerobatic sequences in a 1,000 m × 1,000 m aerobatic box; international competition is sanctioned by CIVA (Commission Internationale de Voltige Aérienne) of the Fédération Aéronautique Internationale (FAI) under the FAI Sporting Code Section 6 (FAI, n (Wikipedia, n.d.).d.; Wikipedia, n.d.-a). Powered categories run from Primary and Sportsman through Intermediate and Advanced to Unlimited, with glider categories Sportsman to Unlimited (IAC, n.d.).
+Competition aerobatics is an air sport in which pilots fly judged aerobatic sequences in a 1,000 m × 1,000 m aerobatic box; international competition is sanctioned by CIVA (Commission Internationale de Voltige Aérienne) of the Fédération Aéronautique Internationale (FAI) under the FAI Sporting Code Section 6 (FAI, n.d.; Wikipedia, n.d.; Wikipedia, n.d.). Powered categories run from Primary and Sportsman through Intermediate and Advanced to Unlimited, with glider categories Sportsman to Unlimited (IAC, n.d.).
 
-Sequences are built from the Aresti catalog of figures, each with a difficulty coefficient (K factor); judges score each figure 0–10 and the total is multiplied by the K factor; programmes are Known (set), Unknown (secret) and Free Known at world championships (Wikipedia, n.d.-a).
+Sequences are built from the Aresti catalog of figures, each with a difficulty coefficient (K factor); judges score each figure 0–10 and the total is multiplied by the K factor; programmes are Known (set), Unknown (secret) and Free Known at world championships (Wikipedia, n.d.).
 
 
 
@@ -10,7 +10,7 @@ Among the air sports on this site, its closest relatives are [Paragliding](parag
 
 ## Rules
 
-The aerobatic box is 1,000 m long and wide, with a minimum height of 100–600 m depending on category; boundary judges penalize excursions (Wikipedia, n.d.-a). At world championships the panel needs at least seven nations in Unlimited/Advanced and five in Intermediate/Yak-52; the Free programme integrates freely chosen figures meeting versatility and total-K requirements (FAI, n.d.).
+The aerobatic box is 1,000 m long and wide, with a minimum height of 100–600 m depending on category; boundary judges penalize excursions (Wikipedia, n.d.). At world championships the panel needs at least seven nations in Unlimited/Advanced and five in Intermediate/Yak-52; the Free programme integrates freely chosen figures meeting versatility and total-K requirements (FAI, n.d.).
 
 ## History
 

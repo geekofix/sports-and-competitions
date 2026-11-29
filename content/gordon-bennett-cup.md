@@ -6,7 +6,7 @@ The Coupe Aéronautique Gordon Bennett is the world’s oldest and most prestigi
 
 *Figure: Unknown authorUnknown author. (1912-10-27). Gordon Bennett Cup balloons, 1912 edition (historical) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Gordon_Bennett_Cup_in_ballooning_1912.jpg*
 
-The 68th edition started from Metz, France, on 5 September 2025: the Swiss team SUI-1 of Kurt Frieden and Pascal Witprächtiger won their fifth title after 67 h 34 min in the air, flying 1,358 km non-stop to Gogosu, Romania (Gordon Bennett 2025, n (Gordon Bennett 2025, n (Gordon Bennett 2025, n.d.).d.).d.). Each national aero club may enter up to three teams of same-nationality pilots, with at least 50 hours of pilot-in-command experience and English-language ATC capability required (Wikipedia, n.d.).
+The 68th edition started from Metz, France, on 5 September 2025: the Swiss team SUI-1 of Kurt Frieden and Pascal Witprächtiger won their fifth title after 67 h 34 min in the air, flying 1,358 km non-stop to Gogosu, Romania (Gordon Bennett 2025, n.d.). Each national aero club may enter up to three teams of same-nationality pilots, with at least 50 hours of pilot-in-command experience and English-language ATC capability required (Wikipedia, n.d.).
 
 ## Rules
 

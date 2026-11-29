@@ -1,6 +1,6 @@
 ## Basic Information
 
-Land speed record (LSR) racing is the pursuit of the highest speed ever achieved by a vehicle on land, over a measured mile or kilometre with two runs in opposite directions within one hour; the FIA and FIM recognize the same absolute record for cars and motorcycles since a 1964 agreement (Wikipedia, n (FIA, n.d.).d.-c). It belongs to the motorsport family and is the ultimate speed discipline.
+Land speed record (LSR) racing is the pursuit of the highest speed ever achieved by a vehicle on land, over a measured mile or kilometre with two runs in opposite directions within one hour; the FIA and FIM recognize the same absolute record for cars and motorcycles since a 1964 agreement (Wikipedia, n.d.-c; FIA, n.d.). It belongs to the motorsport family and is the ultimate speed discipline.
 
 ![ThrustSSC at the Coventry Transport Museum](https://commons.wikimedia.org/wiki/Special:Redirect/file/ThrustSSC_at_Coventry_Transport_Museum.jpg?width=640)
 

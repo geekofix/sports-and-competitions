@@ -1,6 +1,6 @@
 ## Basic Information
 
-Minesweeper is the single-player logic game shipped with Windows since 1990: clear a minefield using number clues (adjacent mine counts) without detonating a mine; speedrunning (beginner/intermediate/expert) has world records (Minesweeper (Wikipedia, n.d.-b).info). Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Nonogram](nonogram.html), [Kakuro](kakuro.html); the related pages are listed under Important Links (Minesweeper.info, n.d.).
+Minesweeper is the single-player logic game shipped with Windows since 1990: clear a minefield using number clues (adjacent mine counts) without detonating a mine; speedrunning (beginner/intermediate/expert) has world records (Minesweeper.info, n.d.; Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Nonogram](nonogram.html), [Kakuro](kakuro.html); the related pages are listed under Important Links (Minesweeper.info, n.d.).
 
 ![A Minesweeper game board (ship-themed variant)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Minesweeper_Mesta.jpg?width=560)
 

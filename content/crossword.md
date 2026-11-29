@@ -1,6 +1,6 @@
 ## Basic Information
 
-The crossword is the word puzzle of interlocking answers in a grid with numbered clues; competitive solving (American-style and cryptic) has world championships (e (Wikipedia, n.d.-a; Wikipedia, n.d.-b).g. the American Crossword Puzzle Tournament since 1978). Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Kakuro](kakuro.html), [Scrabble](scrabble.html); the related pages are listed under Important Links (American Crossword Puzzle Tournament, n.d.).
+The crossword is the word puzzle of interlocking answers in a grid with numbered clues; competitive solving (American-style and cryptic) has world championships (e.g. the American Crossword Puzzle Tournament since 1978) (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Sudoku](sudoku.html), [Kakuro](kakuro.html), [Scrabble](scrabble.html); the related pages are listed under Important Links (American Crossword Puzzle Tournament, n.d.).
 
 ![A Signpost crossword puzzle cover](https://commons.wikimedia.org/wiki/Special:Redirect/file/Signpost_Crossword_puzzle.png?width=560)
 

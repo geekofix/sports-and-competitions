@@ -1,6 +1,6 @@
 ## Basic Information
 
-Para triathlon is swim–bike–run for athletes with physical or visual impairments, governed by World Triathlon (World Triathlon, n (USA Triathlon, 2026, September 25) (USA Triathlon, 2026, September 25).d.-c; Wikipedia, n.d.-b). Classes are PTWC (wheelchair users, who race a handcycle and a racing wheelchair), PTS2–PTS5 (standing athletes with ambulant impairments, 2 = most severe) and PTVI (visually impaired, racing with a sighted guide who also receives a medal) (World Triathlon, n.d.-c). (USA Triathlon, 2026, September 25)
+Para triathlon is swim–bike–run for athletes with physical or visual impairments, governed by World Triathlon (World Triathlon, n.d.-c; USA Triathlon, 2026, September 25; Wikipedia, n.d.-b). Classes are PTWC (wheelchair users, who race a handcycle and a racing wheelchair), PTS2–PTS5 (standing athletes with ambulant impairments, 2 = most severe) and PTVI (visually impaired, racing with a sighted guide who also receives a medal) (World Triathlon, n.d.-c). (USA Triathlon, 2026, September 25)
 
 Para triathlon debuted at the Rio 2016 Paralympics and at Paris 2024 raced the sprint distance (750 m swim, 20 km bike, 5 km run) at the Pont Alexandre III; the 2026 World Triathlon Para Series runs through Yokohama, Montreal (27 June) and Hamburg (11–12 July) before the World Para Championships in Pontevedra, Spain, on 25 September 2026 (Wikipedia, n.d.-c; Olympics, n.d.; World Triathlon, n.d.-a).
 

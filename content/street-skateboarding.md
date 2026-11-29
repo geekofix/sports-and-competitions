@@ -1,6 +1,6 @@
 ## Basic Information
 
-Street skateboarding is the Olympic skateboarding discipline contested on a course of stairs, handrails, benches, ledges and slopes; since Tokyo 2020 it is one of two Olympic skateboarding events alongside park (Olympics (Olympics.com, n.d.-a; Wikipedia, n.d.-a).com, n.d.-b). In competition each skater completes two 45-second runs plus five single-trick attempts; every run and trick is scored 0–100 by five judges, and the final score is the best run plus the best two tricks — maximum 300 points (Olympics.com, n.d.-b).
+Street skateboarding is the Olympic skateboarding discipline contested on a course of stairs, handrails, benches, ledges and slopes; since Tokyo 2020 it is one of two Olympic skateboarding events alongside park (Olympics.com, n.d.-a; Olympics.com, n.d.-b; Wikipedia, n.d.-a). In competition each skater completes two 45-second runs plus five single-trick attempts; every run and trick is scored 0–100 by five judges, and the final score is the best run plus the best two tricks — maximum 300 points (Olympics.com, n.d.-b).
 
 Tokyo 2020 made history with the youngest podiums ever: in the women's event 13-year-old Momiji Nishiya of Japan won gold ahead of 13-year-old Rayssa Leal of Brazil and Funa Nakayama; the men's title went to Yuto Horigome (Olympics.com, n.d.-b). At Paris 2024 Horigome defended the men's gold (Jagger Eaton silver, Nyjah Huston bronze) and 15-year-old Coco Yoshizawa won the women's gold ahead of Liz Akama and Rayssa Leal (Olympedia, n.d.).
 

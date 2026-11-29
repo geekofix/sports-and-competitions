@@ -1,6 +1,6 @@
 ## Basic Information
 
-Compak sporting (also called "skeet universel" or universal trap) is a fast clay-target discipline governed by FITASC: from five stands arranged in a line, eight targets per stand are thrown — five simultaneously plus three on report — for 40 targets per round, with the shooter moving from stand to stand (FITASC, n (FITASC, n.d.-b).d.-a). It is the international cousin of sporting clays and part of the clay-target family.
+Compak sporting (also called "skeet universel" or universal trap) is a fast clay-target discipline governed by FITASC: from five stands arranged in a line, eight targets per stand are thrown — five simultaneously plus three on report — for 40 targets per round, with the shooter moving from stand to stand (FITASC, n.d.-a; FITASC, n.d.-b). It is the international cousin of sporting clays and part of the clay-target family.
 
 ![Compak sporting shooter on the line](https://commons.wikimedia.org/wiki/Special:Redirect/file/Compak_sporting_shooter.jpg?width=640)
 

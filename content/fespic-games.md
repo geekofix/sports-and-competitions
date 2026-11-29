@@ -1,6 +1,6 @@
 ## Basic Information
 
-The FESPIC Games (Far East and South Pacific Games for the Disabled) were the major multi-sport event for athletes with disabilities in Asia and the Pacific from 1975 until 2006, and are considered the precursor of the Asian Para Games (Wikipedia, n (Wikipedia, n.d.-a; Wikipedia, n.d.-b).d.). The first FESPIC Games were held in Oita (and Beppu), Japan, 1–3 June 1975 with 18 nations (Wikipedia, n.d.).
+The FESPIC Games (Far East and South Pacific Games for the Disabled) were the major multi-sport event for athletes with disabilities in Asia and the Pacific from 1975 until 2006, and are considered the precursor of the Asian Para Games (Wikipedia, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-b). The first FESPIC Games were held in Oita (and Beppu), Japan, 1–3 June 1975 with 18 nations (Wikipedia, n.d.).
 
 Nine editions were held in eight countries, the last in Kuala Lumpur, Malaysia, in 2006; the FESPIC Federation was then dissolved and merged with the Asian Paralympic Council to form the Asian Paralympic Committee, which launched the Asian Para Games in 2010 (Wikipedia, n.d.).
 

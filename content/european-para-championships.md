@@ -1,6 +1,6 @@
 ## Basic Information
 
-The European Para Championships are the combined European championships of multiple para sports, held every four years in the year before the Summer Paralympics and offering Paralympic qualification places; the concept was developed by Eric Kersten of the Netherlands in 2019 (EPC, n (European Para Championships, n.d.).d.; Wikipedia, n.d.). The inaugural edition took place in Rotterdam, Netherlands, 8–20 August 2023, with 10 sports — para archery, para badminton, boccia, para cycling, goalball, para judo, para shooting, para taekwondo, wheelchair basketball and wheelchair tennis — 42 nations and about 1,500 athletes (Wikipedia, n.d.).
+The European Para Championships are the combined European championships of multiple para sports, held every four years in the year before the Summer Paralympics and offering Paralympic qualification places; the concept was developed by Eric Kersten of the Netherlands in 2019 (EPC, n.d.; European Para Championships, n.d.; Wikipedia, n.d.). The inaugural edition took place in Rotterdam, Netherlands, 8–20 August 2023, with 10 sports — para archery, para badminton, boccia, para cycling, goalball, para judo, para shooting, para taekwondo, wheelchair basketball and wheelchair tennis — 42 nations and about 1,500 athletes (Wikipedia, n.d.).
 
 The second edition will be held in Geneva, Switzerland, 2–15 August 2027, with 12 disciplines including 3x3 wheelchair basketball, para table tennis, wheelchair rugby, para climbing and blind football (European Para Championships [EPC], n.d.).
 

@@ -6,7 +6,7 @@ Freestyle motocross (FMX) is the acrobatic discipline of motocross: riders perfo
 
 *Figure: Carlos Delgado. (2013-10-06 09:29:23). Maikel Melero mid-trick at the Freestyle GP, Spain 2013 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Maikel_Melero_-_Exhibici%C3%B3n_Freestyle_GP_Cami%C3%B3n_de_Espa%C3%B1a_2013_-_01.jpg*
 
-Competitions (X Games, Nitro Circus, Red Bull X-Fighters, FIM FMX World Championship) run qualification plus final rounds; each rider gets 1–2 runs of 60–90 seconds with 5–8 tricks, judged on difficulty, execution, variety and style (Wikipedia, n (FIM, n.d.).d.).
+Competitions (X Games, Nitro Circus, Red Bull X-Fighters, FIM FMX World Championship) run qualification plus final rounds; each rider gets 1–2 runs of 60–90 seconds with 5–8 tricks, judged on difficulty, execution, variety and style (Wikipedia, n.d.; FIM, n.d.).
 
 ## Rules
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Paramotoring (powered paragliding) is foot-launched motorized paragliding: a backpack engine with propeller drives a paraglider wing, combining the accessibility of paragliding with powered, level flight (FAI, n (Wikipedia, n.d.).d.). It is an FAI air sport under the Microlight and Paramotor Commission (CIMA) and belongs to the air-sports family with paragliding, microlights and gyrocopters.
+Paramotoring (powered paragliding) is foot-launched motorized paragliding: a backpack engine with propeller drives a paraglider wing, combining the accessibility of paragliding with powered, level flight (FAI, n.d.; Wikipedia, n.d.). It is an FAI air sport under the Microlight and Paramotor Commission (CIMA) and belongs to the air-sports family with paragliding, microlights and gyrocopters.
 
 ![Two-seater paramotor in flight over Don Det, Laos](https://commons.wikimedia.org/wiki/Special:Redirect/file/Two-seater_paramotor_-_Powered_paragliding_in_flight_-_3_quarter_view_a_sunny_afternoon_in_Don_Det_Laos.jpg?width=640)
 

@@ -6,7 +6,7 @@ Wok racing is a German novelty winter sport in which modified woks are ridden do
 
 *Figure: Andreas Cappell from Erlangen, Germany. (2006-03-11 22:50). SEAT-Hackl four-person wok team at the finish line, Wok-WM 2006 [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Wok_WM_2006_SEAT-Hackl-4er-Wok-Team_im_Zieleinlauf.jpg*
 
-The public event is the annual "Wok-WM" (World Wok Racing Championship), broadcast since 2003 by ProSieben as a special of Stefan Raab’s TV total — first held at Winterberg on 6 November 2003, with venues including Innsbruck (bobsleigh track, 1,270 m), Altenberg, Oberhof and Königssee (Wikipedia, n (de.wikipedia, n.d.).d.). Champions of the one-person wok include Georg Hackl (three-time Olympic luge champion; record 8 titles), Joey Kelly (2022, 2023) and Stefan Raab (2003) (Wikipedia, n.d.).
+The public event is the annual "Wok-WM" (World Wok Racing Championship), broadcast since 2003 by ProSieben as a special of Stefan Raab’s TV total — first held at Winterberg on 6 November 2003, with venues including Innsbruck (bobsleigh track, 1,270 m), Altenberg, Oberhof and Königssee (Wikipedia, n.d.; de.wikipedia, n.d.). Champions of the one-person wok include Georg Hackl (three-time Olympic luge champion; record 8 titles), Joey Kelly (2022, 2023) and Stefan Raab (2003) (Wikipedia, n.d.).
 
 ## Rules
 

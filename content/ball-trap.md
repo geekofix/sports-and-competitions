@@ -6,7 +6,7 @@ Ball trap — also known as automatic ball trap (ABT) — is a clay discipline i
 
 *Figure: F.Lamiot. (2007-01-07 00:00:19). Ball-trap laser training device at a clay range [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Ball-trap_laser_bl.jpg*
 
-ABT uses the Laporte-style trap mechanism: the target is thrown on the shooter’s call with random angles, so unlike Olympic trap (where five traps fire known angles) every target is a surprise (Wikipedia, n.d.). Internationally, ABT is contested under ISSF/FITASC rules at world-level events, and the ISSF includes it in its rulebook as "automatic ball trap" (Wikipedia, n (ISSF, n.d.).d.).
+ABT uses the Laporte-style trap mechanism: the target is thrown on the shooter’s call with random angles, so unlike Olympic trap (where five traps fire known angles) every target is a surprise (Wikipedia, n.d.). Internationally, ABT is contested under ISSF/FITASC rules at world-level events, and the ISSF includes it in its rulebook as "automatic ball trap" (Wikipedia, n.d.; ISSF, n.d.).
 
 ## Rules
 

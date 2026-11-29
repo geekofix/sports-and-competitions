@@ -6,7 +6,7 @@ Black powder shooting is the competitive use of muzzleloading and black-powder c
 
 *Figure: Jacek Halicki. (2019-09-15 12:05). Shooter firing a black powder firearm at a 2019 competition in Poland [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2019_Strza%C5%82_z_broni_czarnoprochowej_1.jpg*
 
-Internationally the discipline is coordinated by the Muzzle Loaders Associations International Committee (MLAIC), which runs world championships, while in the United States the National Muzzle Loading Rifle Association (NMLRA) and the NSSA’s black-powder events are the major organizers (Wikipedia, n (MLAIC, n.d.).d.). Matches include accuracy events at 50–200 yards with patched round ball or conical bullets, and timed "skirmish" and gong shoots (Wikipedia, n.d.).
+Internationally the discipline is coordinated by the Muzzle Loaders Associations International Committee (MLAIC), which runs world championships, while in the United States the National Muzzle Loading Rifle Association (NMLRA) and the NSSA’s black-powder events are the major organizers (Wikipedia, n.d.; MLAIC, n.d.). Matches include accuracy events at 50–200 yards with patched round ball or conical bullets, and timed "skirmish" and gong shoots (Wikipedia, n.d.).
 
 ## Rules
 

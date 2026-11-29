@@ -6,7 +6,7 @@ Clout archery is a traditional long-distance form of archery in which archers sh
 
 *Figure: Mr Barndoor (talk). (2007-10-20 11:29:27). Archers collecting arrows in the scoring zones at a clout shoot [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Clout_Archery_Collecting_Arrows.jpg*
 
-In the Archery GB version, a single clout round is three dozen arrows in ends of six, and major shoots are double clout rounds of six dozen; flags are set at defined distances by age and gender — for example 180 yd (160 m) for senior men and 140 yd (130 m) for senior women in the imperial round, with corresponding metric distances (Archery GB, n.d.-a). Scoring zones are measured from the flag pole: 18 in (45 cm) scores 5 points, 3 ft (0.9 m) scores 4, 6 ft 3, 9 ft 2 and 12 ft (3.5 m) 1 point, anything wider scores zero (Wikipedia, n.d.). The National Clout Championships are the highlight of the British clout calendar and carry UK record and tassel status (Archery GB, n (Archery GB, n.d.-c).d.-b).
+In the Archery GB version, a single clout round is three dozen arrows in ends of six, and major shoots are double clout rounds of six dozen; flags are set at defined distances by age and gender — for example 180 yd (160 m) for senior men and 140 yd (130 m) for senior women in the imperial round, with corresponding metric distances (Archery GB, n.d.-a). Scoring zones are measured from the flag pole: 18 in (45 cm) scores 5 points, 3 ft (0.9 m) scores 4, 6 ft 3, 9 ft 2 and 12 ft (3.5 m) 1 point, anything wider scores zero (Wikipedia, n.d.). The National Clout Championships are the highlight of the British clout calendar and carry UK record and tassel status (Archery GB, n.d.-b; Archery GB, n.d.-c).
 
 ## Rules
 

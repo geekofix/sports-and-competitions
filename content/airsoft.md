@@ -6,7 +6,7 @@ Airsoft is a team tactical sport in which players eliminate each other with sphe
 
 *Figure: Chriscollins405. (2009-06-25). Airsoft sniper in skirmish gear at Exeter [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Airsoft_Sniper_Skirmish_Exeter.JPG*
 
-Game formats range from short skirmishes (team deathmatch, capture the flag, bomb/defuse scenarios) to multi-day military simulation (MILSim) events with realistic rules, medics and night play (Wikipedia, n.d.-a). Fields are dedicated airsoft sites or woodland areas with safety zones; full-seal goggles or mesh masks are mandatory, and barrel socks and minimum engagement distances are standard safety rules (Wikipedia, n (Wikipedia, n.d.-b).d.-a).
+Game formats range from short skirmishes (team deathmatch, capture the flag, bomb/defuse scenarios) to multi-day military simulation (MILSim) events with realistic rules, medics and night play (Wikipedia, n.d.-a). Fields are dedicated airsoft sites or woodland areas with safety zones; full-seal goggles or mesh masks are mandatory, and barrel socks and minimum engagement distances are standard safety rules (Wikipedia, n.d.-a; Wikipedia, n.d.-b).
 
 ## Rules
 

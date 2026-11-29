@@ -1,6 +1,6 @@
 ## Basic Information
 
-High-power rocketry (HPR) is the branch of model rocketry using motors from H impulse (160 N·s) up to O (large research motors), in rockets that can weigh tens of kilograms and reach several kilometres of altitude (Wikipedia, n (NAR, n.d.).d.-b). It is sanctioned by the Tripoli Rocketry Association and the NAR in the US, with Level 1–3 pilot certifications, and belongs to the rocketry family.
+High-power rocketry (HPR) is the branch of model rocketry using motors from H impulse (160 N·s) up to O (large research motors), in rockets that can weigh tens of kilograms and reach several kilometres of altitude (Wikipedia, n.d.-b; NAR, n.d.). It is sanctioned by the Tripoli Rocketry Association and the NAR in the US, with Level 1–3 pilot certifications, and belongs to the rocketry family.
 
 ![Level 3 high-power rocket on the launch pad](https://commons.wikimedia.org/wiki/Special:Redirect/file/Level_3_high_power_rocket_at_launch_pad.jpg?width=420)
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Competitive Tekken is the esports scene of Bandai Namco's 3D fighting-game series, currently Tekken 8 (2024) — 1v1 matches of best-of-3 rounds (60-second round timer), with health bars, walls, throws and Tekken 8's Heat system (Heat Smash, Heat Burst) deciding sets (Wikipedia, n (Bandai Namco Entertainment, n (Wikipedia, n.d.-a).d.).d.-a; Bandai Namco, n.d.). The premier circuits are the Tekken World Tour (TWT, run by Bandai Namco since 2017), EVO, and the Esports World Cup (Wikipedia, n.d.-b). (Bandai Namco Entertainment, n.d.)
+Competitive Tekken is the esports scene of Bandai Namco's 3D fighting-game series, currently Tekken 8 (2024) — 1v1 matches of best-of-3 rounds (60-second round timer), with health bars, walls, throws and Tekken 8's Heat system (Heat Smash, Heat Burst) deciding sets (Wikipedia, n.d.-a; Bandai Namco Entertainment, n.d.; Bandai Namco, n.d.). The premier circuits are the Tekken World Tour (TWT, run by Bandai Namco since 2017), EVO, and the Esports World Cup (Wikipedia, n.d.-b). (Bandai Namco Entertainment, n.d.)
 
 At EVO 2026 (Las Vegas, 26–28 June) Pakistan's Arslan Ash won the Tekken 8 tournament, beating Korea's Rangchu 3–2 in the grand final — his eighth EVO title overall, tying the all-time record (Wikipedia, n.d.-c). The 2025 TWT Finals in Malmö were won by Korea's LowHigh, and the 2026 TWT Finals are set for the inaugural EVO Singapore (Wikipedia, n.d.-b).
 

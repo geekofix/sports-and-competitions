@@ -1,8 +1,8 @@
 ## Basic Information
 
-Para dance sport is competitive ballroom and Latin dancing for athletes with disabilities — at least one partner has a disability — following the World DanceSport Federation (WDSF) rules; since January 2024 the sport has been governed by World Abilitysport after transfer from the IPC's World Para Dance Sport committee (Wikipedia, n (Wikipedia, n.d.; World DanceSport Federation, n.d.).d.-a; World Abilitysport, n.d.). Couples compete in combi (one wheelchair user with a standing partner), duo (two wheelchair users) and formation (four, six or eight couples) classes, in the ten WDSF dances — standard (waltz, tango, Viennese waltz, slow foxtrot, quickstep) and Latin (samba, cha-cha-cha, rumba, paso doble, jive) (Wikipedia, n.d.-a).
+Para dance sport is competitive ballroom and Latin dancing for athletes with disabilities — at least one partner has a disability — following the World DanceSport Federation (WDSF) rules; since January 2024 the sport has been governed by World Abilitysport after transfer from the IPC's World Para Dance Sport committee (Wikipedia, n.d.; Wikipedia, n.d.; World DanceSport Federation, n.d.; World Abilitysport, n.d.). Couples compete in combi (one wheelchair user with a standing partner), duo (two wheelchair users) and formation (four, six or eight couples) classes, in the ten WDSF dances — standard (waltz, tango, Viennese waltz, slow foxtrot, quickstep) and Latin (samba, cha-cha-cha, rumba, paso doble, jive) (Wikipedia, n.d.).
 
-Athletes are placed in two point classes, LWD 1 (14 points or less) and LWD 2 (more than 14 points), based on the functional classification of the partners; women and men compete together in the same classes (Wikipedia, n.d.-a).
+Athletes are placed in two point classes, LWD 1 (14 points or less) and LWD 2 (more than 14 points), based on the functional classification of the partners; women and men compete together in the same classes (Wikipedia, n.d.).
 
 
 
@@ -10,11 +10,11 @@ Among the gymnastics and performance family on this site, its closest relatives 
 
 ## Rules
 
-Competitions follow the WDSF competition rules for standard and Latin programmes; in combi classes the standing partner may guide by voice or light contact as regulated, and in wheelchair classes the chairs are part of the performance and are judged on movement, frame and floorcraft (Wikipedia, n.d.-a; World Abilitysport, n.d.).
+Competitions follow the WDSF competition rules for standard and Latin programmes; in combi classes the standing partner may guide by voice or light contact as regulated, and in wheelchair classes the chairs are part of the performance and are judged on movement, frame and floorcraft (Wikipedia, n.d.; World Abilitysport, n.d.).
 
 ## History
 
-Wheelchair dancing began in Sweden in 1968 as recreation and rehabilitation, with the first competition in 1975 and the first international competition in Sweden in 1977 (Wikipedia, n.d.-a). The first World Championship was held in Nagano, Japan, in 1998, and the sport was governed by World Para Dance Sport as an IPC subcommittee from 1998 to 2024 before governance transferred to World Abilitysport (Wikipedia, n.d.-a).
+Wheelchair dancing began in Sweden in 1968 as recreation and rehabilitation, with the first competition in 1975 and the first international competition in Sweden in 1977 (Wikipedia, n.d.). The first World Championship was held in Nagano, Japan, in 1998, and the sport was governed by World Para Dance Sport as an IPC subcommittee from 1998 to 2024 before governance transferred to World Abilitysport (Wikipedia, n.d.).
 ## Sources
 
 - Wikipedia. (n.d.). *Wheelchair dancesport*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Wheelchair_dancesport

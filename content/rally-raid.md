@@ -1,12 +1,12 @@
 ## Basic Information
 
-Rally raid is long-distance cross-country rallying over deserts, steppes and mountains — the Dakar Rally is the most famous event — with cars, motorcycles, quads, SxS buggies and trucks racing against the clock over stages of hundreds of kilometres (Wikipedia, n (Dakar, n.d.).d.). It belongs to the rallying family of motorsport, distinct from stage rallying (WRC).
+Rally raid is long-distance cross-country rallying over deserts, steppes and mountains — the Dakar Rally is the most famous event — with cars, motorcycles, quads, SxS buggies and trucks racing against the clock over stages of hundreds of kilometres (Wikipedia, n.d.; Dakar, n.d.). It belongs to the rallying family of motorsport, distinct from stage rallying (WRC).
 
 ![Dakar Rally 2021, stage 10 — car in the dunes](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dakar_Rally_2021_-_Stage_10_%2850831571643%29.jpg?width=640)
 
 *Figure: EKSRX. (2021-01-13 11:49). Dakar Rally 2021, stage 10 — car in the dunes [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Dakar_Rally_2021_-_Stage_10_%2850831571643%29.jpg*
 
-The FIA World Rally-Raid Championship (W2RC) is the top series, with the Dakar Rally (run by ASO since 1979, in South America 2009–2019 and Saudi Arabia since 2020) as its flagship; categories include cars (T1+ Ultimate), SSV (T3/T4), motorcycles and quads, and the new sustainable-fuel Mission 1000 category, won by Spain’s Jordi Juvanteny in 2024, 2025 and 2026 (Wikipedia, n (FIA, n.d.).d.).
+The FIA World Rally-Raid Championship (W2RC) is the top series, with the Dakar Rally (run by ASO since 1979, in South America 2009–2019 and Saudi Arabia since 2020) as its flagship; categories include cars (T1+ Ultimate), SSV (T3/T4), motorcycles and quads, and the new sustainable-fuel Mission 1000 category, won by Spain’s Jordi Juvanteny in 2024, 2025 and 2026 (Wikipedia, n.d.; FIA, n.d.).
 
 ## Rules
 

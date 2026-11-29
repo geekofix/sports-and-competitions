@@ -1,6 +1,6 @@
 ## Basic Information
 
-The E1 Series is the world’s first all-electric offshore powerboat championship, sanctioned by the UIM: identical RaceBird hydrofoil boats race on tight city waterfront circuits (Wikipedia, n (UIM, n.d.).d.). It belongs to the powerboat family with F1H2O and offshore racing, and to the electric-racing family with Formula E and Extreme E.
+The E1 Series is the world’s first all-electric offshore powerboat championship, sanctioned by the UIM: identical RaceBird hydrofoil boats race on tight city waterfront circuits (Wikipedia, n.d.; UIM, n.d.). It belongs to the powerboat family with F1H2O and offshore racing, and to the electric-racing family with Formula E and Extreme E.
 
 ![E1 Series logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/E1_Series_logo.png?width=320)
 

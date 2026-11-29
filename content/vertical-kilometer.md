@@ -6,7 +6,7 @@ The vertical kilometer (VK, Kilomètre Vertical) is a skyrunning race with exact
 
 *Figure: NKBV. (2014-10-24 13:01). Runners on the Kilomètre Vertical de Fully course, 2014 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Vertical_KM_2014_-_ByRyanPhotography.com_%2817_van_105%29_%2816130346480%29.jpg*
 
-The discipline is governed by the International Skyrunning Federation (ISF); the Vertical Kilometer World Circuit, launched in 2017 as a spin-off of the Skyrunner World Series, runs 15–20 races per season from May to October (Wikipedia, n (ISF, n.d.).d.). Trekking poles are allowed as optional equipment (Wikipedia, n.d.).
+The discipline is governed by the International Skyrunning Federation (ISF); the Vertical Kilometer World Circuit, launched in 2017 as a spin-off of the Skyrunner World Series, runs 15–20 races per season from May to October (Wikipedia, n.d.; ISF, n.d.). Trekking poles are allowed as optional equipment (Wikipedia, n.d.).
 
 ## Rules
 

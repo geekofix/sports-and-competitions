@@ -10,7 +10,7 @@ FAI gas balloon classes (BA-1 to BA-10) are defined by envelope volume, from und
 
 ## Rules
 
-Pilots need a balloon pilot licence with a gas rating; flight planning must consider airspace, weather and ballast, and night flying is allowed with the required experience (FAI, n.d.). Men and women compete and hold records equally — the 1784 first manned flight was by Jacques Charles himself, and women have held FAI gas balloon records since the early 20th century (Wikipedia, n (Wikipedia, n.d.-b).d.-a).
+Pilots need a balloon pilot licence with a gas rating; flight planning must consider airspace, weather and ballast, and night flying is allowed with the required experience (FAI, n.d.). Men and women compete and hold records equally — the 1784 first manned flight was by Jacques Charles himself, and women have held FAI gas balloon records since the early 20th century (Wikipedia, n.d.-a; Wikipedia, n.d.-b).
 
 ## History
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-The IBSA World Games (formerly IBSA World Championships and Games, also called the World Blind Games) are the quadrennial multi-sport event of the International Blind Sports Association (IBSA) for blind and partially sighted athletes; the first edition was held in Madrid, Spain, in 1998 with athletics, swimming, goalball and judo (Wikipedia, n (IBSA, n.d.).d.). Editions followed in Quebec 2003, São Paulo 2007, Antalya 2011 and Seoul 2015; the 2019 edition was not held; Birmingham 2023 (18–27 August) featured 11 sports including archery, chess, cricket, blind football, goalball, judo, powerlifting, showdown, tenpin bowling and tennis (Wikipedia, n.d.). The 2027 edition will be held in Tashkent, Uzbekistan, 26 May – 6 June 2027 (Wikipedia, n.d.).
+The IBSA World Games (formerly IBSA World Championships and Games, also called the World Blind Games) are the quadrennial multi-sport event of the International Blind Sports Association (IBSA) for blind and partially sighted athletes; the first edition was held in Madrid, Spain, in 1998 with athletics, swimming, goalball and judo (Wikipedia, n.d.; IBSA, n.d.). Editions followed in Quebec 2003, São Paulo 2007, Antalya 2011 and Seoul 2015; the 2019 edition was not held; Birmingham 2023 (18–27 August) featured 11 sports including archery, chess, cricket, blind football, goalball, judo, powerlifting, showdown, tenpin bowling and tennis (Wikipedia, n.d.). The 2027 edition will be held in Tashkent, Uzbekistan, 26 May – 6 June 2027 (Wikipedia, n.d.).
 
 
 

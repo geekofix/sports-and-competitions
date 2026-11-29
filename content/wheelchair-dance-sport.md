@@ -1,6 +1,6 @@
 ## Basic Information
 
-Wheelchair dance sport is the wheelchair-specific form of para dance sport: competitive ballroom dancing in which at least one dancer uses a sports wheelchair, with a standing partner (combi), a second wheelchair user (duo) or a formation of four to eight couples (Wikipedia, n (World Abilitysport, n.d.).d.). The sport follows the WDSF rules and has been governed since January 2024 by World Abilitysport (formerly IWAS) after the IPC's World Para Dance Sport committee (Wikipedia, n.d.).
+Wheelchair dance sport is the wheelchair-specific form of para dance sport: competitive ballroom dancing in which at least one dancer uses a sports wheelchair, with a standing partner (combi), a second wheelchair user (duo) or a formation of four to eight couples (Wikipedia, n.d.; World Abilitysport, n.d.). The sport follows the WDSF rules and has been governed since January 2024 by World Abilitysport (formerly IWAS) after the IPC's World Para Dance Sport committee (Wikipedia, n.d.).
 
 ![Wheelchair dance sport couple — a woman in a wheelchair and a standing partner dancing together](https://commons.wikimedia.org/wiki/Special:Redirect/file/Py%C3%B6r%C3%A4tuolitanssia.JPG?width=480)
 

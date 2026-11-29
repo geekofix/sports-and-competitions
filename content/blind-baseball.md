@@ -1,8 +1,8 @@
 ## Basic Information
 
-Blind baseball (beep baseball / beep ball) is a baseball variant for visually impaired players: the ball beeps and the bases buzz, so batters and fielders can locate everything by sound; the National Beep Baseball Association (NBBA), founded in 1976 in the United States, governs the sport and runs an annual World Series (Wikipedia, n (Wikipedia, n.d.).d.-a; NBBA, n.d.).
+Blind baseball (beep baseball / beep ball) is a baseball variant for visually impaired players: the ball beeps and the bases buzz, so batters and fielders can locate everything by sound; the National Beep Baseball Association (NBBA), founded in 1976 in the United States, governs the sport and runs an annual World Series (Wikipedia, n.d.; Wikipedia, n.d.; NBBA, n.d.).
 
-The first beep baseball was designed in 1964 by telephone engineer Charles Fairbanks of Colorado; by 1976 about a dozen people had formed the NBBA and held the first World Series (Baseball Hall of Fame, n.d.). The 2026 NBBA World Series — the 50th — was held in Stuart, Florida, with 21 teams and over 300 blind and visually impaired athletes (Wikipedia, n.d.-a).
+The first beep baseball was designed in 1964 by telephone engineer Charles Fairbanks of Colorado; by 1976 about a dozen people had formed the NBBA and held the first World Series (Baseball Hall of Fame, n.d.). The 2026 NBBA World Series — the 50th — was held in Stuart, Florida, with 21 teams and over 300 blind and visually impaired athletes (Wikipedia, n.d.).
 
 
 
@@ -10,11 +10,11 @@ Among the cricket, baseball and bat-and-ball family on this site, its closest re
 
 ## Rules
 
-The game is played on a grass field with six blindfolded fielders and a blindfolded batter; the sighted pitcher and catcher belong to the batting team and call “ready” then “ball” or “pitch” (NBBA, n.d.). Two buzzing foam bases (first and third, about 1.5 m tall, 100 ft from home plate) are activated after a hit; the batter races to the sounding base before a fielder controls the ball — a run scores if he arrives first (Wikipedia, n.d.-a). Four strikes and out; a ball hit at least 170 ft in the air is a home run; six innings per game, with the twelve-run rule (Wikipedia, n.d.-a; NBBA, n.d.).
+The game is played on a grass field with six blindfolded fielders and a blindfolded batter; the sighted pitcher and catcher belong to the batting team and call “ready” then “ball” or “pitch” (NBBA, n.d.). Two buzzing foam bases (first and third, about 1.5 m tall, 100 ft from home plate) are activated after a hit; the batter races to the sounding base before a fielder controls the ball — a run scores if he arrives first (Wikipedia, n.d.). Four strikes and out; a ball hit at least 170 ft in the air is a home run; six innings per game, with the twelve-run rule (Wikipedia, n.d.; NBBA, n.d.).
 
 ## History
 
-Beep baseball began in Colorado in the 1960s; the NBBA was founded in 1976 and has held a World Series every August since, with teams now in the US, Puerto Rico, Canada and Taiwan (Baseball Hall of Fame, n.d.; Wikipedia, n.d.-a). The sport also has a following in France, Germany and Italy (Wikipedia, n.d.-a).
+Beep baseball began in Colorado in the 1960s; the NBBA was founded in 1976 and has held a World Series every August since, with teams now in the US, Puerto Rico, Canada and Taiwan (Baseball Hall of Fame, n.d.; Wikipedia, n.d.). The sport also has a following in France, Germany and Italy (Wikipedia, n.d.).
 ## Sources
 
 - Baseball Hall of Fame. (n.d.). *Sounds of the game make beep baseball a hit*. Retrieved November 28, 2026, from https://baseballhall.org/discover/short-stops/sounds-of-the-game

@@ -1,6 +1,6 @@
 ## Basic Information
 
-EnduroCross (Enduro-X) is indoor motorcycle racing that mixes supercross jumps with hard enduro obstacles — rock beds, log piles, tire walls, water crossings — inside arenas; in Europe the same format is the FIM SuperEnduro World Championship (Wikipedia, n (Wikipedia, n.d.-c) (EnduroCross, n.d.).d.-b). It belongs to the motorcycle racing family with supercross, enduro and motocross.
+EnduroCross (Enduro-X) is indoor motorcycle racing that mixes supercross jumps with hard enduro obstacles — rock beds, log piles, tire walls, water crossings — inside arenas; in Europe the same format is the FIM SuperEnduro World Championship (Wikipedia, n.d.-b; Wikipedia, n.d.-c; EnduroCross, n.d.). It belongs to the motorcycle racing family with supercross, enduro and motocross.
 
 ![Rider on a dirt track during a SuperEnduro round, Kraków 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/Teodor_Kabakchiev_at_FIM_Superenduro_World_Championship_in_Krakow_-_December_2019.jpg?width=640)
 

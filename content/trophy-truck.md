@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Trophy Truck is the premier unlimited off-road racing class of SCORE International and BITD in North America: a tube-frame, long-travel pickup-style truck with 900+ hp, built to race the Baja 1000 and desert events at over 200 km/h (Wikipedia, n (SCORE, n.d.).d.). It belongs to the desert/off-road racing family with rally raid and Ultra4.
+The Trophy Truck is the premier unlimited off-road racing class of SCORE International and BITD in North America: a tube-frame, long-travel pickup-style truck with 900+ hp, built to race the Baja 1000 and desert events at over 200 km/h (Wikipedia, n.d.; SCORE, n.d.). It belongs to the desert/off-road racing family with rally raid and Ultra4.
 
 ![2009 Trophy Truck at speed](https://commons.wikimedia.org/wiki/Special:Redirect/file/2009_Trophy_Truck_-_Flickr_-_exfordy.jpg?width=640)
 

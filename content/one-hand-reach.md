@@ -1,6 +1,6 @@
 ## Basic Information
 
-One-hand reach is an Arctic hanging strength event: the athlete hangs from a bar or frame with one fully extended arm and holds for as long as possible; longest time wins (Arctic Winter Games [AWG], n (Arctic Winter Games, n.d.; World Eskimo Indian Olympics, n.d.).d.). Contested at the Arctic Winter Games in men's and women's divisions. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
+One-hand reach is an Arctic hanging strength event: the athlete hangs from a bar or frame with one fully extended arm and holds for as long as possible; longest time wins (Arctic Winter Games [AWG], n.d.; World Eskimo Indian Olympics, n.d.). Contested at the Arctic Winter Games in men's and women's divisions. Within the Arctic and Indigenous sports on this site, its closest relatives are [Blanket Toss](blanket-toss.html), [Snow Snake](snow-snake.html), [Two-Foot High Kick](two-foot-high-kick.html), [Finger Pull](finger-pull.html), [Hand Games](hand-games.html), [World Eskimo Indian Olympics](world-eskimo-indian-olympics.html); the related pages are listed under Important Links.
 
 ![WEIO 2008, Fairbanks — Arctic sports and cultural events](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dance_at_2008_WEIO.jpg?width=480)
 

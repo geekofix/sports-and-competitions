@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Parapan American Games are the quadrennial multi-sport event for para-athletes from the Americas, organized by Americas Paralympic Committee (APC Americas) and held alongside the Pan American Games since 1999 (Wikipedia, n (Americas Paralympic Committee, n.d.).d.). Editions: 1999 (first, in conjunction with the Winnipeg Pan Am Games), Toronto 2015, Lima 2019, Santiago 2023; Lima hosts the 2027 edition (Wikipedia, n.d.).
+The Parapan American Games are the quadrennial multi-sport event for para-athletes from the Americas, organized by Americas Paralympic Committee (APC Americas) and held alongside the Pan American Games since 1999 (Wikipedia, n.d.; Americas Paralympic Committee, n.d.). Editions: 1999 (first, in conjunction with the Winnipeg Pan Am Games), Toronto 2015, Lima 2019, Santiago 2023; Lima hosts the 2027 edition (Wikipedia, n.d.).
 
 
 

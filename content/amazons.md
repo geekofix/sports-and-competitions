@@ -1,6 +1,6 @@
 ## Basic Information
 
-The Game of the Amazons is a chess-queens-and-arrow game invented in 1988 by Walter Zamkauskas (Argentina): on a 10x10 board each player moves one of four amazons (queens) like a chess queen and then shoots an arrow that blocks a square; the last player able to move wins (Wikipedia, n (Zamkauskas, W, designer).d.-b; Zamkauskas, W, designer). Within the mind, board and card games on this site, its closest relatives are [Chess](chess.html), [Quarto](quarto.html), [Havannah](havannah.html); the related pages are listed under Important Links (Wikipedia, n.d.-a). (Wikipedia, n.d.-b) (Zamkauskas, W, designer)
+The Game of the Amazons is a chess-queens-and-arrow game invented in 1988 by Walter Zamkauskas (Argentina): on a 10x10 board each player moves one of four amazons (queens) like a chess queen and then shoots an arrow that blocks a square; the last player able to move wins (Wikipedia, n.d.-b; Zamkauskas, W, designer). Within the mind, board and card games on this site, its closest relatives are [Chess](chess.html), [Quarto](quarto.html), [Havannah](havannah.html); the related pages are listed under Important Links (Wikipedia, n.d.-a). (Wikipedia, n.d.-b) (Zamkauskas, W, designer)
 
 ![A game at the Dutch Game Garden event](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jules_van_de_Vijver%2C_voorzitter_CvB_HKU%2C_bij_de_Dutch_Game_Garden_%2814177577072%29.jpg?width=560)
 

@@ -14,7 +14,7 @@ Competing required an FAI airship pilot licence, a certified airship, and ground
 
 ## History
 
-Airship racing peaked between 1906 and 1914: the Gordon Bennett Aviation Trophy (for airplanes, from 1909) ran parallel to airship contests, and events such as the 1909 Allentown Fair races and the 1910 races over Paris drew huge crowds (Wikipedia, n (Wikipedia, n.d.-b).d.-a). The 1910s brought disaster — storms, lightning and the losses of the 1920s (including the R101 in 1930) ended airship racing as a sport, and the FAI’s airship records now stand as memorials of the era (Wikipedia, n.d.-a).
+Airship racing peaked between 1906 and 1914: the Gordon Bennett Aviation Trophy (for airplanes, from 1909) ran parallel to airship contests, and events such as the 1909 Allentown Fair races and the 1910 races over Paris drew huge crowds (Wikipedia, n.d.-a; Wikipedia, n.d.-b). The 1910s brought disaster — storms, lightning and the losses of the 1920s (including the R101 in 1930) ended airship racing as a sport, and the FAI’s airship records now stand as memorials of the era (Wikipedia, n.d.-a).
 
 ![Historical print "The Airship Race"](https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Airship_Race_-_DPLA_-_eacdf8b4b9cfd6d252b38e5e5094616d.jpg?width=640)
 

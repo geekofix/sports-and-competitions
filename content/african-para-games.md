@@ -1,6 +1,6 @@
 ## Basic Information
 
-The African Para Games are the quadrennial multi-sport event of the African Paralympic Committee (AfPC) for para-athletes from African nations; the inaugural edition was held in Accra, Ghana, from 3–12 September 2023 with 18 nations and 400 athletes in three sports — wheelchair basketball, amputee football and wheelchair tennis (Wikipedia, n (African Paralympic Committee, n.d.).d.). The 2nd edition will be held in Cairo, Egypt, in 2027 with five or six sports planned, including para athletics, para powerlifting, para taekwondo, goalball, sitting volleyball and blind football (Wikipedia, n.d.).
+The African Para Games are the quadrennial multi-sport event of the African Paralympic Committee (AfPC) for para-athletes from African nations; the inaugural edition was held in Accra, Ghana, from 3–12 September 2023 with 18 nations and 400 athletes in three sports — wheelchair basketball, amputee football and wheelchair tennis (Wikipedia, n.d.; African Paralympic Committee, n.d.). The 2nd edition will be held in Cairo, Egypt, in 2027 with five or six sports planned, including para athletics, para powerlifting, para taekwondo, goalball, sitting volleyball and blind football (Wikipedia, n.d.).
 
 
 

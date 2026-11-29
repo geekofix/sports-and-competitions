@@ -1,6 +1,6 @@
 ## Basic Information
 
-Sudoku is the logic number-placement puzzle on a 9x9 grid: fill each row, column and 3x3 box with 1–9; the World Sudoku Championship (WSC) has been held since 2006 (e (Wikipedia, n.d.-b; World Puzzle Federation, n.d.).g. Sofia 2015, photographed). Within the mind, board and card games on this site, its closest relatives are [Crossword](crossword.html), [Kakuro](kakuro.html), [Nonogram](nonogram.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Sudoku is the logic number-placement puzzle on a 9x9 grid: fill each row, column and 3x3 box with 1–9; the World Sudoku Championship (WSC) has been held since 2006 (e.g. Sofia 2015, photographed) (Wikipedia, n.d.-b; World Puzzle Federation, n.d.). Within the mind, board and card games on this site, its closest relatives are [Crossword](crossword.html), [Kakuro](kakuro.html), [Nonogram](nonogram.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![World Sudoku Championship 2015, Sofia](https://commons.wikimedia.org/wiki/Special:Redirect/file/World_Sudoku_Championship_2015_Sofia_Bulgaria_01.JPG?width=560)
 

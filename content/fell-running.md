@@ -14,7 +14,7 @@ The Ben Nevis Race, run since 1937 (first timed ascent in 1895 by Fort William b
 
 ## History
 
-Fell running has roots in the shepherds’ and miners’ hill races of the Lake District and Pennines in the 19th century; the FRA was founded in 1970 to standardize races and records (Wikipedia, n (Fell Runners Association, n.d.).d.). Legends include Kenny Stuart (6-time Ben Nevis winner, record holder) and Jasmin Paris, whose 2019 Montane Spine Race exploits while breastfeeding made her a global icon of ultra racing (Wikipedia, n.d.).
+Fell running has roots in the shepherds’ and miners’ hill races of the Lake District and Pennines in the 19th century; the FRA was founded in 1970 to standardize races and records (Wikipedia, n.d.; Fell Runners Association, n.d.). Legends include Kenny Stuart (6-time Ben Nevis winner, record holder) and Jasmin Paris, whose 2019 Montane Spine Race exploits while breastfeeding made her a global icon of ultra racing (Wikipedia, n.d.).
 
 ![Runner at the 2015 Dale Head Fell Race](https://commons.wikimedia.org/wiki/Special:Redirect/file/2015_Dale_Head_Fell_Race_Carl_Bell.jpg?width=640)
 

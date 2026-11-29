@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (audit layer 1 batch 3: all Low-C1/C2/C4 fixed — 341 double periods, 123 caption URLs to /wiki/File: form, 206 n.d.-suffix groups re-sorted by title with body cites re-mapped; ~1400 in-text citations added so sources are actually cited (APA 1:1); duplicate/quote-misplaced cites cleaned; QS now 0 High / 54 Medium / 137 Low (residual = screen edge cases + 25 ethics mentions that are mere cross-links); 1351 entries, build idempotent).
+Last updated: 2026-11-29 (audit layer 2 tier 1 batch 1: 12 newest pages audited, report in .vibe/AUDIT_LAYER2_TIER1_BATCH1.md; repaired repo-wide cite corruption left by layer-1 batch 3 C3: 364 interleaved cites + 34 stacked + 21 broken link targets + 8 glued word cites + 467 spurious suffixes; QS now 0 High / 70 Medium / 222 Low; 1351 entries, build idempotent).
 
 ## Project intent — where suggestions come from
 

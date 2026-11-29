@@ -6,7 +6,7 @@ Banger racing is a British oval-track stock-car formula in which drivers deliber
 
 *Figure: Mattbull1. (2019-10-05 20:02:50). Unlimited National Banger World Final at Foxhall Stadium, Ipswich [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Unlimited_National_Banger_World_Final_-_Foxhall_Stadium_-_Ipswich.jpg*
 
-The premier UK series is BriSCA F1 Stock Cars, whose highlight is the Unlimited National Banger World Final at Foxhall Stadium, Ipswich (photo above); other classes include F2 and Ministox (Wikipedia, n (BriSCA, n.d.).d.). Races are points-scored over heats, semi-finals and a final, with points for finishing position and for "contact made" in some formulas (Wikipedia, n.d.).
+The premier UK series is BriSCA F1 Stock Cars, whose highlight is the Unlimited National Banger World Final at Foxhall Stadium, Ipswich (photo above); other classes include F2 and Ministox (Wikipedia, n.d.; BriSCA, n.d.). Races are points-scored over heats, semi-finals and a final, with points for finishing position and for "contact made" in some formulas (Wikipedia, n.d.).
 
 ## Rules
 

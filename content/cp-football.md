@@ -1,6 +1,6 @@
 ## Basic Information
 
-CP football (football 7-a-side) is association football adapted for athletes with cerebral palsy or other neurological impairments, governed internationally by the International Federation of Cerebral Palsy Football (IFCPF); it was a Paralympic sport from Arnhem 1984 to Rio 2016 and is now contested at IFCPF world championships and continental events (IFCPF, n (Wikipedia, n.d.-b).d.; Wikipedia, n.d.-a). Teams have seven players including a goalkeeper on a smaller pitch (up to 75 m × 56 m) with smaller goals (5 m × 2 m), and the offside rule does not apply (Wikipedia, n.d.-a).
+CP football (football 7-a-side) is association football adapted for athletes with cerebral palsy or other neurological impairments, governed internationally by the International Federation of Cerebral Palsy Football (IFCPF); it was a Paralympic sport from Arnhem 1984 to Rio 2016 and is now contested at IFCPF world championships and continental events (IFCPF, n.d.; Wikipedia, n.d.-b; Wikipedia, n.d.-a). Teams have seven players including a goalkeeper on a smaller pitch (up to 75 m × 56 m) with smaller goals (5 m × 2 m), and the offside rule does not apply (Wikipedia, n.d.-a).
 
 ![Football 7-a-side (CP football) match at the 2015 Parapan American Games in Toronto](https://commons.wikimedia.org/wiki/Special:Redirect/file/Football_7-a-side_at_the_2015_Parapan_American_Games_%2819921806764%29.jpg?width=640)
 

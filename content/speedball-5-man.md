@@ -1,6 +1,6 @@
 ## Basic Information
 
-Speedball 5-man is the standard five-a-side tournament paintball format: two teams of five play Xball on a mirrored inflatable-bunker field measuring 150 × 120 ft, with games of 12–15 minutes decided by points scored by pressing the opponent's start-base buzzer (NXL, n (NXL, n.d.-a).d.-b). It is the core format of the NXL's divisional 5v5 play and of most amateur leagues, governed at the top level by the NXL's 2026 rulebooks; the women's professional division (WNXL, since 2021) plays the same 5v5 Xball (NXL, n.d.-b). The annual World Cup in Kissimmee, Florida, crowns the season champions (Wikipedia, n.d.-b).
+Speedball 5-man is the standard five-a-side tournament paintball format: two teams of five play Xball on a mirrored inflatable-bunker field measuring 150 × 120 ft, with games of 12–15 minutes decided by points scored by pressing the opponent's start-base buzzer (NXL, n.d.-b; NXL, n.d.-a). It is the core format of the NXL's divisional 5v5 play and of most amateur leagues, governed at the top level by the NXL's 2026 rulebooks; the women's professional division (WNXL, since 2021) plays the same 5v5 Xball (NXL, n.d.-b). The annual World Cup in Kissimmee, Florida, crowns the season champions (Wikipedia, n.d.-b).
 
 ![Paintball game in Zalesie Górne near Piaseczno, Poland, 2008](https://commons.wikimedia.org/wiki/Special:Redirect/file/20080831_paintball_IMG_4074.jpg?width=480)
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Formula 4 (F4) is the entry level of the FIA Global Pathway from karting to Formula 1: a single-seater category created by the FIA in 2013 (approved by the World Motor Sport Council), with a minimum driver age of 15 (Wikipedia, n (FIA, n.d.).d.). It belongs to the formula-racing family with F1, F2, F3 and F1 Academy.
+Formula 4 (F4) is the entry level of the FIA Global Pathway from karting to Formula 1: a single-seater category created by the FIA in 2013 (approved by the World Motor Sport Council), with a minimum driver age of 15 (Wikipedia, n.d.; FIA, n.d.). It belongs to the formula-racing family with F1, F2, F3 and F1 Academy.
 
 ![Formula 4 Gen2 car at Winfield Racing School](https://commons.wikimedia.org/wiki/Special:Redirect/file/Formule_4_Gen2_-_Winfield_Racing_School.jpg?width=640)
 

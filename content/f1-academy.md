@@ -1,6 +1,6 @@
 ## Basic Information
 
-F1 Academy is an all-female, Formula 4-level single-seater racing championship founded by the Formula One Group and run by Formula Motorsport Limited — a spec series in which all drivers race identical Tatuus F4-T421 chassis on Pirelli tyres at selected Formula 1 Grands Prix (F1 Academy, n (F1 Academy, n (F1 Academy, n.d.).d.).d.). It is part of the formula-racing ladder below F3 and belongs to the motorsport family. (F1 Academy, n.d.)
+F1 Academy is an all-female, Formula 4-level single-seater racing championship founded by the Formula One Group and run by Formula Motorsport Limited — a spec series in which all drivers race identical Tatuus F4-T421 chassis on Pirelli tyres at selected Formula 1 Grands Prix (F1 Academy, n.d.). It is part of the formula-racing ladder below F3 and belongs to the motorsport family. (F1 Academy, n.d.)
 
 ![Shi Wei (Hitech) at qualifying, 2026 F1 Academy Shanghai](https://commons.wikimedia.org/wiki/Special:Redirect/file/2026_F1_Academy_Shanghai_-_Hitech_-_Shi_Wei_-_Qualifying.jpg?width=640)
 

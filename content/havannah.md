@@ -1,6 +1,6 @@
 ## Basic Information
 
-Havannah is a hexagonal connection game invented in 1981 by Christian Freeling: played on a hexagon of 54 cells (side 10), a player wins by forming a ring, a bridge (connecting two opposite sides) or a fork (three corners) (Christian Freeling, designer; Wikipedia, n (Christian Freeling, designer).d.-a; Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Hex](hex.html), [Go](go.html), [Amazons](amazons.html); the related pages are listed under Important Links (Wikipedia, n.d.). (Christian Freeling, designer) (Wikipedia, n.d.-a) (Wikipedia, n.d.-b)
+Havannah is a hexagonal connection game invented in 1981 by Christian Freeling: played on a hexagon of 54 cells (side 10), a player wins by forming a ring, a bridge (connecting two opposite sides) or a fork (three corners) (Christian Freeling, designer; Wikipedia, n.d.-a; Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Hex](hex.html), [Go](go.html), [Amazons](amazons.html); the related pages are listed under Important Links (Wikipedia, n.d.). (Christian Freeling, designer) (Wikipedia, n.d.-a) (Wikipedia, n.d.-b)
 
 ![A hexagonal board (r=6 shown) used for hex-family games](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hex11.PNG?width=560)
 
