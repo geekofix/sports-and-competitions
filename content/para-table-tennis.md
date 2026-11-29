@@ -1,10 +1,6 @@
 ## Basic Information
 
-Para table tennis is the Paralympic version of [table tennis](table-tennis.html) (ITTF, 2025, October 28; Xinhua, 2024, September 8), played under the rules of the International Table Tennis Federation (ITTF) with slight modifications for athletes with impairments (ITTF, n.d.). Athletes are classified into eleven classes: classes 1 to 5 compete in wheelchairs, classes 6 to 10 compete standing, and class 11 is for players with an intellectual disability; within each group, a higher number means more function (Wikipedia, n.d.-b). The sport has been on the Paralympic program since the first Games in Rome 1960, governance moved from the IPC to the ITTF in 2007, and with more than 40 million players in over 100 countries it is the third most played Paralympic sport (International Paralympic Committee, n.d.). Women compete in the same eleven classes as men, and among today's stars are Poland's Karolina Pęk, gold medallist in women's class 9 singles at the Paris 2024 Paralympics, and Egypt's Ibrahim Hamadtou, a two-time Paralympic champion in class 4 — both pictured below (International Paralympic Committee, n.d.). Para table tennis is the adaptive format of [Table Tennis](table-tennis.html) within the racket-sports family — [Tennis](tennis.html), [Badminton](badminton.html), [Para Badminton](para-badminton.html), [Wheelchair Tennis](wheelchair-tennis.html), [Blind Tennis](blind-tennis.html), [Showdown](showdown.html) — listed under Important Links. (ITTF, 2025, October 28) (Xinhua, 2024, September 8)
-
-![Polish para table tennis champion Karolina Pęk](https://commons.wikimedia.org/wiki/Special:Redirect/file/Karolina_Pek1.jpg?width=400)
-
-*Figure: Simko, A. (2013, February 9). Karolina Pęk in 2013 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Karolina_Pek1.jpg*
+Para table tennis is the Paralympic version of [table tennis](table-tennis.html) (ITTF, 2025, October 28; Xinhua, 2024, September 8), played under the rules of the International Table Tennis Federation (ITTF) with slight modifications for athletes with impairments (ITTF, n.d.). Athletes are classified into eleven classes: classes 1 to 5 compete in wheelchairs, classes 6 to 10 compete standing, and class 11 is for players with an intellectual disability; within each group, a higher number means more function (Wikipedia, n.d.-b). The sport has been on the Paralympic program since the first Games in Rome 1960, governance moved from the IPC to the ITTF in 2007, and with more than 40 million players in over 100 countries it is the third most played Paralympic sport (International Paralympic Committee, n.d.). Women compete in the same eleven classes as men, and among today's stars are Poland's Karolina Pęk, gold medallist in women's class 9 singles at the Paris 2024 Paralympics, and Egypt's Ibrahim Hamadtou, a two-time Paralympic champion in class 4 — pictured below (International Paralympic Committee, n.d.). Para table tennis is the adaptive format of [Table Tennis](table-tennis.html) within the racket-sports family — [Tennis](tennis.html), [Badminton](badminton.html), [Para Badminton](para-badminton.html), [Wheelchair Tennis](wheelchair-tennis.html), [Blind Tennis](blind-tennis.html), [Showdown](showdown.html) — listed under Important Links.
 
 ![Egyptian para table tennis champion Ibrahim Hamadtou](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ibrahim_Hamadtou.jpg?width=400)
 
@@ -16,11 +12,7 @@ Among the most compelling stories in today's women's wheelchair classes is that 
 
 Germany's Sandra Mikolaschek (born 18 June 1997) has used a wheelchair since a heart operation went wrong when she was one month old — “I don't know any other life than what you see right now, but table tennis has changed my life,” she says (Xinhua, 2024; Wikipedia, n.d.-c). From the Düsseldorf region, she was world No. 2 in 2024 and world No. 1 heading into 2025, and at Paris 2024 she won her first Paralympic medal — gold in the WS4 singles final, beating the world No. 1 Borislava Perić-Ranković 3–1 in four sets, after fifth places at Rio 2016 and Tokyo 2020 (Xinhua, 2024). She is also a world champion in the mixed doubles and added singles and mixed doubles gold at the 2025 European Para Championships in Helsingborg (ITTF, 2025; Wikipedia, n.d.-c).
 
-Vautier and Mikolaschek meet regularly in the WS4-5 class band at world and European level, where Mikolaschek has usually had the upper hand while Vautier — France's No. 1 — has risen to just behind her in the world rankings (ITTF, 2025). Mikolaschek is pictured below, signing the guest book of the City of Cologne at the reception for the 2024 Paralympians.
-
-![Sandra Mikolaschek signing the guest book of the City of Cologne at the reception for the 2024 Paralympic athletes, Lord Mayor Henriette Reker behind her](https://commons.wikimedia.org/wiki/Special:Redirect/file/Empfang_f%C3%BCr_Paralympics-Athleten_2024_im_Rathaus_K%C3%B6ln-6104.jpg?width=480)
-
-*Figure: Spekking, R. (2024, October 22). Sandra Mikolaschek signs the guest book of the City of Cologne at the reception for the 2024 Paralympic athletes, with Lord Mayor Henriette Reker behind her [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Empfang_f%C3%BCr_Paralympics-Athleten_2024_im_Rathaus_K%C3%B6ln-6104.jpg*
+Vautier and Mikolaschek meet regularly in the WS4-5 class band at world and European level, where Mikolaschek has usually had the upper hand while Vautier — France's No. 1 — has risen to just behind her in the world rankings (ITTF, 2025).
 
 ## Rules
 
@@ -45,8 +37,6 @@ Table tennis for athletes with disabilities dates back to the 1950s in Britain, 
 ### Figure Index
 
 - Marziou, G. (2015, May 8). *Ibrahim Al Husseini Hamadtou, an Egyptian para table tennis champion* [Photograph]. Wikimedia Commons. Retrieved November 28, 2026, from https://commons.wikimedia.org/wiki/File:Ibrahim_Hamadtou.jpg (CC BY 2.0)
-- Simko, A. (2013, February 9). *Karolina Pęk in 2013* [Photograph]. Wikimedia Commons. Retrieved November 28, 2026, from https://commons.wikimedia.org/wiki/File:Karolina_Pek1.jpg (CC BY-SA 3.0)
-- Spekking, R. (2024, October 22). *Sandra Mikolaschek signs the guest book of the City of Cologne at the reception for the 2024 Paralympic athletes* [Photograph]. Wikimedia Commons. Retrieved November 28, 2026, from https://commons.wikimedia.org/wiki/File:Empfang_f%C3%BCr_Paralympics-Athleten_2024_im_Rathaus_K%C3%B6ln-6104.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

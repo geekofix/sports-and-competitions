@@ -2,7 +2,7 @@
 
 The Paralympic Games are the world's premier multi-sport event for athletes with physical, visual and intellectual impairments, organized by the International Paralympic Committee (IPC): Summer and Winter Games are held every four years, in the same host city as the Olympics since 2001 (IPC, n.d.; Wikipedia, n.d.). The Games trace back to the 1948 archery contest at Stoke Mandeville Hospital and were first held as the “Parallel Olympics” in Rome 1960 with 400 athletes from 23 nations (Wikipedia, n.d.).
 
-Paris 2024 featured 22 sports and about 4,400 athletes from around 180 NPCs; Los Angeles 2028 will host the next Summer Paralympics (IPC, n.d.).
+Paris 2024 featured 22 sports and about 4,400 athletes from 168 NPCs; Los Angeles 2028 will host the next Summer Paralympics (IPC, n.d.).
 
 
 

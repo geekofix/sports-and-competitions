@@ -1,6 +1,6 @@
 ## Basic Information
 
-Powerchair hockey (also called power hockey or electric wheelchair hockey) is a fast-paced team sport for athletes who use power wheelchairs, derived from ice hockey and floor hockey but played on a basketball court with a plastic ball instead of a puck (Wikipedia, n.d.-a). Five players per side are on the court at any time — one center, one goaltender, two wingers and one defenseman (Wikipedia, n.d.-a).
+Powerchair hockey (also called power hockey or electric wheelchair hockey) is a fast-paced team sport for athletes who use power wheelchairs, derived from ice hockey and floor hockey but played on a basketball court with a plastic ball instead of a puck (Wikipedia, n.d.-a; International Powerchair Hockey, n.d.). Five players per side are on the court at any time — one center, one goaltender, two wingers and one defenseman (Wikipedia, n.d.-a).
 
 The premier international event is the Powerchair Hockey World Cup: the 2026 edition was held 24 May – 1 June 2026 in Nastola, Finland, and was won by Switzerland, whose Jan Schläublin scored 56 goals; the Netherlands and Italy took silver and bronze (Wikipedia, n.d.-a). Teams are mixed-gender at club level and both men's and women's national teams compete at the World Cup (Wikipedia, n.d.-a).
 
@@ -31,6 +31,7 @@ World Cups followed in Helsinki 2004, Lignano 2010, Munich 2014, Lignano 2018 an
 *Figure: Percita. (2007, November 24). A power hockey game in a gymnasium — players in motorized wheelchairs with sticks and a ball [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Power_hockey_using_wheelchairs.jpg*
 ## Sources
 
+- International Powerchair Hockey. (n.d.). *IPCH — official world governing body for powerchair hockey: rules, events, history, national organizations*. Retrieved November 29, 2026, from https://powerchairhockey.org/
 - Wikipedia. (n.d.-a). *Power hockey — history (1970s special schools, 1998 Utrecht World Games), positions, equipment rules (power wheelchairs, eyewear, seat belt), keeperball, World Cup results incl. 2026 Nastola (Switzerland champion, Jan Schläublin 56 goals)*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Power_hockey
 
 ### Figure Index
@@ -40,6 +41,7 @@ World Cups followed in Helsinki 2004, Lignano 2010, Munich 2014, Lignano 2018 an
 
 ## Important Links
 
+- [International Powerchair Hockey (IPCH)](https://powerchairhockey.org/) — world governing body; rules, events, history
 - [Power hockey — World Cup results and rules overview](https://en.wikipedia.org/wiki/Power_hockey) — incl. 2026 World Cup in Nastola, Finland
 - Related on this site: [Powerchair Floorball](powerchair-floorball.html), [Ice Hockey](ice-hockey.html), [Field Hockey](field-hockey.html), [Indoor Field Hockey](indoor-field-hockey.html), [Roller Hockey](roller-hockey.html), [Street Hockey](street-hockey.html), [Ball Hockey](ball-hockey.html), [Broomball](broomball.html), [Broom Hockey](broom-hockey.html), [Pond Hockey](pond-hockey.html), [Fire Hockey](fire-hockey.html), [Underwater Ice Hockey](underwater-ice-hockey.html), [Unicycle Hockey](unicycle-hockey.html), [Ringette](ringette.html), [Bandy](bandy.html), [Hockey5s](hockey5s.html), [Floorball](floorball.html), [Rinkball](rinkball.html), [Sledge Hockey](sledge-hockey.html), [Genna](genna.html), [Sand Hockey](sand-hockey.html), [Shinny](shinny.html), [Rink Hockey](rink-hockey.html) and [Blind Hockey](blind-hockey.html) — the hockey family (field, ice, roller and variants)
 - Related on this site: [CP Football](cp-football.html), [Para Surfing](para-surfing.html), [Beach Paravolleyball](beach-paravolleyball.html), [Para Dance Sport](para-dance-sport.html), [Wheelchair Dance Sport](wheelchair-dance-sport.html), [Para Golf](para-golf.html), [Torball](torball.html), [Blind Cricket](blind-cricket.html), [Blind Baseball](blind-baseball.html), [Blind Golf](blind-golf.html), [Blind Bowling](blind-bowling.html), [Blind Chess](blind-chess.html), [Blind Futsal](blind-futsal.html), [IBSA World Games](ibsa-world-games.html), [Deaflympics](deaflympics.html), [Deaf Football](deaf-football.html), [Virtus Global Games](virtus-global-games.html), [Special Olympics](special-olympics.html), [World Transplant Games](world-transplant-games.html), [World Dwarf Games](world-dwarf-games.html), [Para Sailing](para-sailing.html), [Para Canoe Sprint](para-canoe-sprint.html), [Wheelchair Softball](wheelchair-softball.html) and [Wheelchair Lacrosse](wheelchair-lacrosse.html) — the Para sports (Paralympic disciplines)

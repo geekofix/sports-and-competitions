@@ -1,12 +1,8 @@
 ## Basic Information
 
-Para powerlifting is the adapted form of powerlifting for athletes with eligible physical impairments (amputation, cerebral palsy, spinal cord injury, dwarfism and others); at the Paralympics only the bench press is contested, governed by World Para Powerlifting within the IPC (World Para Powerlifting, n.d.-c; International Paralympic Committee, 2026, April 13; Olympics, n.d.; Wikipedia, n.d.-c; Wikipedia, n.d.-a). Athletes compete in ten bodyweight categories for each gender (men 49–107+ kg, women 41–86+ kg), take three attempts, and the best valid lift counts; since 2022 the sum of all good lifts is also awarded as a "total lift" medal, and since 2023 total medals and age-group events were added (World Para Powerlifting, n.d.-c; Wikipedia, n.d.-a). (International Paralympic Committee, 2026, April 13) (Olympics, n.d.) (Wikipedia, n.d.-c)
+Para powerlifting is the adapted form of powerlifting for athletes with eligible physical impairments (amputation, cerebral palsy, spinal cord injury, dwarfism and others); at the Paralympics only the bench press is contested, governed by World Para Powerlifting within the IPC (World Para Powerlifting, n.d.-c; International Paralympic Committee, 2026, April 13; Olympics, n.d.; Wikipedia, n.d.-c; Wikipedia, n.d.-a). Athletes compete in ten bodyweight categories for each gender (men 49–107+ kg, women 41–86+ kg), take three attempts, and the best valid lift counts; since 2022 the sum of all good lifts is also awarded as a "total lift" medal, and since 2023 total medals and age-group events were added (World Para Powerlifting, n.d.-c; Wikipedia, n.d.-a).
 
-The biennial World Championships were held in Cairo 2025, World Cups ran in Cairo (8 February 2026) and at the Glasgow 2026 Commonwealth Games, and the 2026 Asia-Oceania Open in Bangkok (7–12 April) saw China's Wenjun Zhu lift 158 kg for an Asian record in +86 kg alongside Paralympic champions Zhe Cui (-41 kg) and Lingling Guo (-45 kg, equalling her 125 kg world record) (World Para Powerlifting, n.d.-a; 2026, April 13). Leading women today are therefore Lingling Guo and Zhe Cui of China; the picture shows Azerbaijan's national para powerlifting team in the gym (World Para Powerlifting, n.d.-c; 2026, April 13).
-
-![Azerbaijani para powerlifting team in the gym](https://commons.wikimedia.org/wiki/Special:Redirect/file/Azerbaijani_para_powerlifting_team_in_2021.jpg?width=480)
-
-*Figure: The National Paralympic Committee of Azerbaijan. (2022, March 15). Azerbaijani para powerlifting team in the gym [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Azerbaijani_para_powerlifting_team_in_2021.jpg*
+The biennial World Championships were held in Cairo 2025, World Cups ran in Cairo (8 February 2026) and at the Glasgow 2026 Commonwealth Games, and the 2026 Asia-Oceania Open in Bangkok (7–12 April) saw China's Wenjun Zhu lift 158 kg for an Asian record in +86 kg alongside Paralympic champions Zhe Cui (-41 kg) and Lingling Guo (-45 kg, equalling her 125 kg world record) (World Para Powerlifting, n.d.-a; International Paralympic Committee, 2026, April 13). Leading women today are therefore Lingling Guo and Zhe Cui of China (World Para Powerlifting, n.d.-c; International Paralympic Committee, 2026, April 13).
 
  Within the strength and lifting family on this site, its closest relatives are [Powerlifting](powerlifting.html), [Powerlifting Bench Press](powerlifting-bench-press.html), [Weightlifting](weightlifting.html), [Olympic Weightlifting Snatch](olympic-weightlifting-snatch.html), [Olympic Weightlifting Clean And Jerk](olympic-weightlifting-clean-and-jerk.html); the related pages are listed under Important Links.
 
@@ -20,11 +16,8 @@ Eligibility requires one of the eight eligible impairment types verified by clas
 
 ## History
 
-Weightlifting for athletes with disabilities has been part of the Paralympic programme since the 1980s and was rebranded Para powerlifting with the "World Para" name in 2016 (Wikipedia, n.d.-a). The discipline's most famous athlete was Siamand Rahman of Iran (1988–2020), the "world's strongest Paralympian": he won gold at London 2012 and Rio 2016 and set the +107 kg world record at 310 kg in Rio before his death from cardiac arrest on 1 March 2020; he is pictured at Rio 2016 (Wikipedia, n.d.-b).
+Weightlifting for athletes with disabilities has been part of the Paralympic programme since the 1980s and was rebranded Para powerlifting with the "World Para" name in 2016 (Wikipedia, n.d.-a). The discipline's most famous athlete was Siamand Rahman of Iran (1988–2020), the "world's strongest Paralympian": he won gold at London 2012 and Rio 2016 and set the +107 kg world record at 310 kg in Rio before his death from cardiac arrest on 1 March 2020 (Wikipedia, n.d.-b).
 
-![Siamand Rahman of Iran with his Rio 2016 medal](https://commons.wikimedia.org/wiki/Special:Redirect/file/Siamand_Rahman_Rio2016.jpg?width=420)
-
-*Figure: Tasnim News Agency. (2016, September 14). Siamand Rahman of Iran with his Rio 2016 medal [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Siamand_Rahman_Rio2016.jpg*
 ## Sources
 
 - International Paralympic Committee. (2026, April 13). *Bangkok 2026: China lead the way with gold medal success — Wenjun Zhu's 158 kg Asian record in +86 kg; Paralympic champions Zhe Cui (-41 kg) and Lingling Guo (-45 kg, 125 kg world record) take golds*. Retrieved November 25, 2026, from https://www.paralympic.org/news/bangkok-2026-china-lead-way-asia-oceania-open-championships
@@ -35,11 +28,6 @@ Weightlifting for athletes with disabilities has been part of the Paralympic pro
 - World Para Powerlifting. (n.d.-a). *Events — World Championships (Cairo 2025), World Cups (incl. Cairo, 8 February 2026), para powerlifting at the Glasgow 2026 Commonwealth Games, Asia-Oceania Open Bangkok 2026 (7–12 April)*. Retrieved November 25, 2026, from https://www.paralympic.org/powerlifting/events
 - World Para Powerlifting. (n.d.-b). *Results, records and rankings database*. Retrieved November 25, 2026, from https://www.paralympic.org/powerlifting/results
 - World Para Powerlifting. (n.d.-c). *World Para Powerlifting (WPPO) — world federation within the IPC; Paralympic powerlifting is the bench press only; 10 weight categories per gender; "total lift" medal since 2022*. Retrieved November 25, 2026, from https://www.paralympic.org/powerlifting
-
-### Figure Index
-
-- The National Paralympic Committee of Azerbaijan. (2022, March 15). *Azerbaijani para powerlifting team in the gym* [Photograph]. Wikimedia Commons. Retrieved November 25, 2026, from https://commons.wikimedia.org/wiki/File:Azerbaijani_para_powerlifting_team_in_2021.jpg (CC BY-SA 4.0)
-- Tasnim News Agency. (2016, September 14). *Siamand Rahman of Iran with his Rio 2016 medal* [Photograph]. Wikimedia Commons. Retrieved November 25, 2026, from https://commons.wikimedia.org/wiki/File:Siamand_Rahman_Rio2016.jpg (CC BY 4.0)
 
 ## Important Links
 

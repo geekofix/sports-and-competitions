@@ -1,10 +1,10 @@
 ## Basic Information
 
-Para snowboard is snowboarding for athletes with physical impairments, governed by the International Ski and Snowboard Federation since July 2022 (previously by the World Snowboard Federation and then World Para Snowboard) (International Ski and Snowboard Federation, n.d.-b; International Paralympic Committee, 2026, March 16; International Paralympic Committee, 2026, March 8; Wikipedia, n.d.-b). Athletes are classified SB-LL1 (more significant lower-limb impairment, e.g. above-knee amputation; prostheses allowed), SB-LL2 (less significant lower-limb impairment) and SB-UL (upper-limb impairment); at Milano Cortina 2026 the women's SB-LL1 riders competed in the SB-LL2 category (International Ski and Snowboard Federation, n.d.-c; Wikipedia, n.d.-c). (International Paralympic Committee, 2026, March 16) (International Paralympic Committee, 2026, March 8) (International Ski and Snowboard Federation, n.d.-b)
+Para snowboard is snowboarding for athletes with physical impairments, governed by the International Ski and Snowboard Federation since July 2022 (previously by the World Snowboard Federation and then World Para Snowboard) (International Ski and Snowboard Federation, n.d.-b; International Paralympic Committee, 2026, March 16; International Paralympic Committee, 2026, March 8; Wikipedia, n.d.-b). Athletes are classified SB-LL1 (more significant lower-limb impairment, e.g. above-knee amputation; prostheses allowed), SB-LL2 (less significant lower-limb impairment) and SB-UL (upper-limb impairment); at Milano Cortina 2026 the women's SB-LL1 riders competed in the SB-LL2 category (International Ski and Snowboard Federation, n.d.-c; Wikipedia, n.d.-c).
 
 The FIS programme lists five events — snowboard cross, team snowboard cross, banked slalom, dual banked slalom and giant slalom; at the Paralympics the programme since PyeongChang 2018 (where the sport became a stand-alone discipline after Sochi 2014 within Para alpine skiing) is snowboard cross and banked slalom per class. Milano Cortina 2026 hosted eight medal events at the Cortina Para Snowboard Park (SBX on 7–8 March, banked slalom on 13 March 2026) (International Ski and Snowboard Federation, n.d.-c; Olympics, n.d.).
 
-Current stars include Italy's Emanuel Perathoner, 39, who won double gold at his Paralympic debut in Milano Cortina 2026 — men's SBX SB-LL2 ahead of Ben Tudhope of Australia and Jehyuk Lee of Korea, then banked slalom SB-LL2 — becoming one of the few athletes to compete at both the Olympics and Paralympics; among the women, Kate Delson of the United States, 20, won the banked slalom SB-LL2 gold ahead of Lisa Bunschoten-Vos and Brenna Huckaby (2026, March 8; 2026, March 16). The picture shows the snowboard cross medallists at Beijing 2022.
+Current stars include Italy's Emanuel Perathoner, 39, who won double gold at his Paralympic debut in Milano Cortina 2026 — men's SBX SB-LL2 ahead of Ben Tudhope of Australia and Jehyuk Lee of Korea, then banked slalom SB-LL2 — becoming one of the few athletes to compete at both the Olympics and Paralympics; among the women, Kate Delson of the United States, 20, won the banked slalom SB-LL2 gold ahead of Lisa Bunschoten-Vos and Brenna Huckaby (International Paralympic Committee, 2026, March 8; International Paralympic Committee, 2026, March 16). The picture shows the snowboard cross medallists at Beijing 2022.
 
 ![Para snowboard cross medallists before the medal presentation at the Beijing 2022 Paralympics](https://commons.wikimedia.org/wiki/Special:Redirect/file/Snowboard_cross_medallists_before_presentation_edit.jpg?width=460)
 
@@ -22,13 +22,10 @@ Riders use standard snowboards; SB-LL1 athletes may race with prostheses. Men an
 
 ## History
 
-Snowboarding itself traces back to 1960s pioneers such as the Snurfer and became an Olympic sport at Nagano 1998; athletes with disabilities campaigned for Paralympic inclusion from the early 2000s, were added within Para alpine skiing at Sochi 2014 and became a separate Paralympic sport at PyeongChang 2018, where Australia's Simon Patmore (pictured) won the men's SBX SB-UL gold (Wikipedia, n.d.-b).
+Snowboarding itself traces back to 1960s pioneers such as the Snurfer and became an Olympic sport at Nagano 1998; athletes with disabilities campaigned for Paralympic inclusion from the early 2000s, were added within Para alpine skiing at Sochi 2014 and became a separate Paralympic sport at PyeongChang 2018, where Australia's Simon Patmore won the men's SBX SB-UL gold (Wikipedia, n.d.-b).
 
 The most decorated Paralympic snowboarders are Brenna Huckaby of the United States (three gold, four medals) and Matti Suur-Hamari of Finland (two gold, four medals); the United States are the most successful nation with 21 medals (Wikipedia, n.d.-b; Wikipedia, n.d.-a).
 
-![Simon Patmore of Australia on the podium after winning snowboard cross gold at PyeongChang 2018](https://commons.wikimedia.org/wiki/Special:Redirect/file/PC18_D3_SBC-_Gold-Patmore_1298.jpg?width=460)
-
-*Figure: Explorer-Media. (2018, March 12). Simon Patmore of Australia on the podium after winning snowboard cross gold at PyeongChang 2018 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:PC18_D3_SBC-_Gold-Patmore_1298.jpg*
 ## Sources
 
 - International Paralympic Committee. (2026, March 16). *Best Para snowboard moments of Milano Cortina 2026 — Kate Delson (20) gold in women's banked slalom SB-LL2, Lisa Bunschoten-Vos silver, Brenna Huckaby bronze; Wu Zhongwei (CHN) and Noah Elliott (USA) men's SB-LL1*. Retrieved November 25, 2026, from https://www.paralympic.org/feature/milano-cortina-2026-para-snowboard-moments
@@ -45,7 +42,6 @@ The most decorated Paralympic snowboarders are Brenna Huckaby of the United Stat
 ### Figure Index
 
 - Kate McLoughlin. (2022, March 7). *Para snowboard cross medallists before the medal presentation at the Beijing 2022 Paralympics* [Photograph]. Wikimedia Commons. Retrieved November 25, 2026, from https://commons.wikimedia.org/wiki/File:Snowboard_cross_medallists_before_presentation_edit.jpg (CC BY-SA 3.0)
-- Explorer-Media. (2018, March 12). *Simon Patmore of Australia on the podium after winning snowboard cross gold at PyeongChang 2018* [Photograph]. Wikimedia Commons. Retrieved November 25, 2026, from https://commons.wikimedia.org/wiki/File:PC18_D3_SBC-_Gold-Patmore_1298.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

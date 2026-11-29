@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (layer 2 tier 1 batch 3: 15 pages audited, report .vibe/AUDIT_LAYER2_TIER1_BATCH3.md; invictus-games dates fixed (launch 6 Mar 2014, London 10-14 Sep 2014 - verified), para-biathlon/para-ccs cite repairs, 4 non-topical images removed (aigner, littlehales, vancouver2010, tesero), mislabeled IPC source entries corrected; QS 0 High / 69 Medium / 224 Low; 1351 entries, 1954 images, build idempotent).
+Last updated: 2026-11-29 (layer 2 tier 1 batch 4: 15 pages audited, report .vibe/AUDIT_LAYER2_TIER1_BATCH4.md; 7 non-topical images removed (para-cycling Storey, para-powerlifting Azerbaijan-gym + Siamand-Rahman, para-swimming Trischa-Zorn, para-table-tennis Pęk + Mikolaschek, para-snowboard Patmore), para-rowing Eton-Dorney image caption corrected after visual check (venue, not medal ceremony), 9 cite/source repairs (incl. powerchair-hockey IPCH source, paralympic-games 168 NPCs), Figure Index headers repaired on 4 pages; QS 0 High / 69 Medium / 225 Low; 1351 entries, 1947 images, build idempotent).
 
 ## Project intent — where suggestions come from
 
