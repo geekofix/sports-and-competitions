@@ -1,29 +1,28 @@
 ## Basic Information
 
-Compak sporting (also called "skeet universel" or universal trap) is a fast clay-target discipline governed by FITASC: from five stands arranged in a line, eight targets per stand are thrown — five simultaneously plus three on report — for 40 targets per round, with the shooter moving from stand to stand (FITASC, n.d.). It is the international cousin of sporting clays and part of the clay-target family.
+Compak sporting (also called "skeet universel" or universal trap) is a fast clay-target discipline governed by FITASC: from five stands arranged in a line, eight targets per stand are thrown — five simultaneously plus three on report — for 40 targets per round, with the shooter moving from stand to stand (FITASC, n.d.-a). It is the international cousin of sporting clays and part of the clay-target family.
 
 ![Compak sporting shooter on the line](https://commons.wikimedia.org/wiki/Special:Redirect/file/Compak_sporting_shooter.jpg?width=640)
 
 *Figure: 23IVAN. (2024-09-07 17:39:45). Compak sporting shooter on the line [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Compak_sporting_shooter.jpg*
 
-The course is compact — five traps in a straight line with a sixth optional trap behind, targets crossing at steep angles — which makes compak the fastest of the clay disciplines and a favourite for TV (FITASC, n.d.). A round is 40 targets (5 stands × 8); at World Championships shooters fire several rounds plus a final (FITASC, n.d.). Scoring is 1 point per broken target, 0 for dead (Wikipedia, n.d.).
+The course is compact — five traps in a straight line with a sixth optional trap behind, targets crossing at steep angles — which makes compak the fastest of the clay disciplines and a favourite for TV (FITASC, n.d.-a). A round is 40 targets (5 stands × 8); at World Championships shooters fire several rounds plus a final (FITASC, n.d.-a). Scoring is 1 point per broken target, 0 for dead (Wikipedia, n.d.).
 
 ## Rules
 
-Rules follow the FITASC sporting rules: 12-gauge shotguns only, maximum 24 g of shot (28 g in some national variants), no more than two shells loaded at a time, and the gun must be mounted before calling "pull" (FITASC, n.d.). Men and women compete in separate individual events plus mixed teams at world championships; junior and veteran categories exist (FITASC, n.d.).
+Rules follow the FITASC sporting rules: 12-gauge shotguns only, maximum 24 g of shot (28 g in some national variants), no more than two shells loaded at a time, and the gun must be mounted before calling "pull" (FITASC, n.d.-a). Men and women compete in separate individual events plus mixed teams at world championships; junior and veteran categories exist (FITASC, n.d.-a).
 
 ## History
 
-Compak sporting was developed in France in the 1980s as a compact, spectator-friendly version of sporting, and FITASC — founded in 1921 as the international federation of clay-target shooting — adopted it as one of its five disciplines alongside universal trap, helice, parcours de chasse and combined (FITASC, n.d.). The 34th World Championship Finale Beretta World Cup was held in 2025, and the FITASC calendar lists more than 60 international competitions per year across five continents (FITASC, n.d.).
+Compak sporting was developed in France in the 1980s as a compact, spectator-friendly version of sporting, and FITASC — founded in 1921 as the international federation of clay-target shooting — adopted it as one of its five disciplines alongside universal trap, helice, parcours de chasse and combined (FITASC, n.d.-a). The 34th World Championship Finale Beretta World Cup was held in 2025, and the FITASC calendar lists more than 60 international competitions per year across five continents (FITASC, n.d.-a).
 
 ![Sequence of a compak sporting shot on the stands](https://commons.wikimedia.org/wiki/Special:Redirect/file/Compak_Sporting_shooting_action_sequence.jpg?width=560)
 
 *Figure: 23IVAN. (2025-04-01 15:54:25). Sequence of a compak sporting shot on the stands [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Compak_Sporting_shooting_action_sequence.jpg*
-
 ## Sources
 
-- FITASC. (n.d.) *Competitions calendar and results*. Retrieved November 27, 2026, from https://www.fitasc.com/en/competitions
-- FITASC. (n.d.) *List of champions*. Retrieved November 27, 2026, from https://www.fitasc.com/en/achievements/champions
+- FITASC. (n.d.-a) *Competitions calendar and results*. Retrieved November 27, 2026, from https://www.fitasc.com/en/competitions
+- FITASC. (n.d.-b) *List of champions*. Retrieved November 27, 2026, from https://www.fitasc.com/en/achievements/champions
 - Wikipedia. (n.d.) *Compak sporting / FITASC*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Compak_sporting
 
 ### Figure Index

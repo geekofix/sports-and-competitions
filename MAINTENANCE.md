@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (AUDIT.md section 3 added: audit plan & log — layer 1 automated full sweep of all 1351 pages incl. Commons license verification of 1908 image files, layer 2 LLM audits in risk tiers with batches of 10–15 pages; new owner rule recorded in AUDIT.md + CONTRIBUTING.md: unclear license/obligations → remove the image; 1351 entries unchanged, build idempotent).
+Last updated: 2026-11-29 (audit layer 1 batch 1 executed: 16 unclearly-licensed images removed incl. their Figure Index entries — 13 UNCLEAR + 3 “No restrictions” — toguzkumalak caption repaired (translate-tool garbage removed), 22 pages got proper APA n.d.-a/-b suffixes; Flickr banned as image source in AUDIT.md + CONTRIBUTING.md; layer-1 High findings now 0; 1351 entries unchanged, build idempotent).
 
 ## Project intent — where suggestions come from
 

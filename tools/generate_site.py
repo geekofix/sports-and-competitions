@@ -636,7 +636,7 @@ def main():
         canonical=SITE_URL,
         og_tags=index_og,
         cats=len(tag_counts),
-        photos=len(IMG_DIMS),
+        photos=len(all_titles),  # actual embedded images, not the (monotonic) cache
         updated=site_reviewed,
         rows="\n".join(build_row(i, r) for i, r in enumerate(rows, 1)),
         tag_chips=tag_chips,

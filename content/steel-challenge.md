@@ -1,6 +1,6 @@
 ## Basic Information
 
-Steel Challenge is a pure speed-shooting sport: competitors race the clock through eight standardized stages of five steel plates each, and only time counts — the fastest total wins (Wikipedia, n.d.). It is governed by the Steel Challenge Shooting Association (SCSA), an organization of USPSA, and is part of the action-shooting family alongside multigun and IPSC (SCSA, n.d.).
+Steel Challenge is a pure speed-shooting sport: competitors race the clock through eight standardized stages of five steel plates each, and only time counts — the fastest total wins (Wikipedia, n.d.). It is governed by the Steel Challenge Shooting Association (SCSA), an organization of USPSA, and is part of the action-shooting family alongside multigun and IPSC (SCSA, n.d.-a).
 
 ![Steel Challenge stage "Outer Limits" at the 2013 Georgia state match](https://commons.wikimedia.org/wiki/Special:Redirect/file/Steel_Challenge_GSM2013_Outer_Limits.jpg?width=640)
 
@@ -10,7 +10,7 @@ The eight official stages — SC-101 "Five to Go" through SC-108 "Outer Limits" 
 
 ## Rules
 
-Competitors start with the firearm in a low-ready position, shoot the five plates in any order until the stop plate is hit, and the timer stops on the last shot; any missed plate adds a 5-second penalty, and a shooter who cannot finish a stage is scored as a DNF for that stage (SCSA, n.d.). Divisions (16 as of 2026) cover centerfire pistol, pistol-caliber carbine, rimfire pistol and rimfire rifle, each with Open, Limited, Production, Single Stack, Optics, Carry Optics and Lady variants; classification is based on percentages of "peak times" derived from world-championship stage results (SCSA, n.d.). Men and women compete in the same divisions with Lady categories recognized separately.
+Competitors start with the firearm in a low-ready position, shoot the five plates in any order until the stop plate is hit, and the timer stops on the last shot; any missed plate adds a 5-second penalty, and a shooter who cannot finish a stage is scored as a DNF for that stage (SCSA, n.d.-a). Divisions (16 as of 2026) cover centerfire pistol, pistol-caliber carbine, rimfire pistol and rimfire rifle, each with Open, Limited, Production, Single Stack, Optics, Carry Optics and Lady variants; classification is based on percentages of "peak times" derived from world-championship stage results (SCSA, n.d.-b). Men and women compete in the same divisions with Lady categories recognized separately.
 
 ## History
 
@@ -22,8 +22,8 @@ The competition was founded in 1981 by Mike Dalton and Mike Fichman; John Shaw w
 
 ## Sources
 
-- SCSA. (n.d.) *Steel Challenge stages*. Retrieved November 27, 2026, from https://steelchallengestages.com/stages/
-- SCSA. (n.d.) *World records and classifications*. Retrieved November 27, 2026, from https://scsa.org/world-records
+- SCSA. (n.d.-a) *Steel Challenge stages*. Retrieved November 27, 2026, from https://steelchallengestages.com/stages/
+- SCSA. (n.d.-b) *World records and classifications*. Retrieved November 27, 2026, from https://scsa.org/world-records
 - SSUSA. (2025) *Results: 2025 World Speed Shooting Championship*. Retrieved November 27, 2026, from https://www.ssusa.org/content/results-2025-world-speed-shooting-championship/
 - Wikipedia. (n.d.) *Steel Challenge*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Steel_Challenge
 

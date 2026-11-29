@@ -6,10 +6,6 @@ Curling is a precision team sport played on ice in which two teams of four slide
 
 *Figure: Gianantonio100. (2026, February 8). Curling Olimpiadi 2026 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Curling_Olimpiadi_2026.jpg*
 
-![Italian President Sergio Mattarella with curlers Stefania Constantini and Amos Mosaner at the Quirinale in 2026](https://commons.wikimedia.org/wiki/Special:Redirect/file/Stefania_Constantini_%28ITA%29_2026.JPG?width=360)
-
-*Figure: Quirinale.it, Presidency of the Italian Republic. (2026, June 20). Stefania Constantini (ITA) 2026 [Photograph]. Wikimedia Commons. Free license (attribution required). https://commons.wikimedia.org/wiki/File:Stefania_Constantini_(ITA)_2026.JPG*
-
  Curling is the ice cousin of the lawn target games: alongside [Ice Stock Sport](ice-stock-sport.html), [Lawn Bowls](lawn-bowls.html), [Crown Green Bowls](crown-green-bowls.html) and [Shuffleboard](shuffleboard.html) it belongs to the target-and-slide family of precision games (see the boules/bowls family pages on this site).
 
 ## Rules
@@ -31,7 +27,6 @@ Curling originated in sixteenth-century Scotland, where games were played on fro
 ### Figure Index
 
 - Gianantonio100. (2026, February 8). *Curling Olimpiadi 2026* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Curling_Olimpiadi_2026.jpg (CC BY-SA 4.0)
-- Quirinale.it, Presidency of the Italian Republic. (2026, June 20). *Stefania Constantini (ITA) 2026* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Stefania_Constantini_(ITA)_2026.JPG (Free license, attribution required)
 
 ## Important Links
 

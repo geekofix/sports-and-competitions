@@ -50,6 +50,7 @@ MAINTENANCE.md). They are **not** audit findings — do not flag them as errors:
   text copied *between our own pages* still needs to stay attributed (link to
   LICENSE) and share-alike; the audit's focus is third-party material.
 - Image **search** may use the Commons API and also **Openverse
+- **Banned image source: Flickr (flickr.com).** Do not take files from Flickr directly — licenses there are often unclear or carry extra obligations. Embed only Commons files whose license is verified on the file page; a Flickr-hosted file is acceptable only if re-hosted on Commons with a clearly whitelisted license. (Owner decision 2026-11-29.)
   (https://openverse.org/)** and **CC Search
   (https://search.creativecommons.org/)** to find candidates — but the embed
   rule stays **Commons-only** via the hotlink above. A promising non-Commons
@@ -104,6 +105,7 @@ The project embeds only images from Wikimedia Commons via the hotlink format des
 - Flag images showing identifiable people if a possible personality-rights restriction is visible on the Commons file page (e.g., a restriction template). Do not assume; say "needs manual check".
 - Flag images that are not Commons-hotlinked, have no file-page link, or missing author/license.
 - **Owner rule (2026-11-29): if a license or its obligations (attribution, share-alike, modification note, personality rights) cannot be verified clearly on the Commons file page, REMOVE the image from the page.** A missing image is always better than an unclearly licensed one.
+  File pages showing only “No restrictions”, “Attribution” or empty license metadata count as UNCLEAR — remove such images too.
 
 # PLAGIARISM AND ORIGINALITY CHECK
 Use only what you can see in the text (plus tool-based checks if available):
@@ -207,3 +209,4 @@ Tiers by risk, alphabetical within a tier:
 | Batch | Tier | Pages (slugs) | Date | Findings H/M/L | Fix commit | Pages build | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | — | — | no batches yet — plan created 2026-11-29 | | | | | |
+| 1 | Layer 1 fix batch (all High + UNCLEAR licenses) | 16 pages with removed images (coreeda, curling, cycling, duck-herding, fistball-beach, gaelic-handball, goanna-pulling, hockey5s, mud-pit-belly-flop, onewheel-racing, outhouse-racing, rugby-league-sevens, slalom-skateboarding, snowshoe-biathlon, spogomi, tipcat) + toguzkumalak caption repair + 22 n.d.-suffix pages | 2026-11-29 | 27 High resolved; 16 images removed (13 UNCLEAR + 3 “No restrictions”); Flickr banned as image source | this commit (Batch 1) | built | done |

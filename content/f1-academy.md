@@ -6,25 +6,24 @@ F1 Academy is an all-female, Formula 4-level single-seater racing championship f
 
 *Figure: Liauzh. (2026-03-13 14:30:41). Shi Wei (Hitech) at qualifying, 2026 F1 Academy Shanghai [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/2026_F1_Academy_Shanghai_-_Hitech_-_Shi_Wei_-_Qualifying.jpg*
 
-Champions so far: Marta García (2023), Abbi Pulling (2024) and Doriane Pin (2025, with Prema Racing also taking the teams’ title) — the 2025 title was decided at the season finale in Las Vegas; the champion receives a fully funded seat in the next step of the ladder (F1 Academy, n.d.). The grid expanded to 18 cars in 2025 with Hitech TGR joining as the sixth team, and wildcard entries at each round bring in local talent — at Shanghai 2026, for example, Chinese driver Shi Wei (photo above) (Wikipedia, n.d.).
+Champions so far: Marta García (2023), Abbi Pulling (2024) and Doriane Pin (2025, with Prema Racing also taking the teams’ title) — the 2025 title was decided at the season finale in Las Vegas; the champion receives a fully funded seat in the next step of the ladder (F1 Academy, n.d.). The grid expanded to 18 cars in 2025 with Hitech TGR joining as the sixth team, and wildcard entries at each round bring in local talent — at Shanghai 2026, for example, Chinese driver Shi Wei (photo above) (Wikipedia, n.d.-a).
 
 ## Rules
 
-Each race weekend runs a qualifying session plus two or three races (opening/reverse-grid race and the feature race on Grand Prix Sunday); in 2026 select rounds add a third race with a new opening-race format (F1 Academy, n.d.). Points follow the F1-style scale; the season champion is crowned F1 Academy Champion. Eligibility is limited (a two-year participation rule applies) and the series is women-only by design, with the goal of building a pipeline of female talent toward F3 and F1 (Wikipedia, n.d.).
+Each race weekend runs a qualifying session plus two or three races (opening/reverse-grid race and the feature race on Grand Prix Sunday); in 2026 select rounds add a third race with a new opening-race format (F1 Academy, n.d.). Points follow the F1-style scale; the season champion is crowned F1 Academy Champion. Eligibility is limited (a two-year participation rule applies) and the series is women-only by design, with the goal of building a pipeline of female talent toward F3 and F1 (Wikipedia, n.d.-a).
 
 ## History
 
-F1 Academy was announced in March 2023 as the successor to the W Series (which folded in 2022) and debuted that year with five teams; it is the only series below F3 that races exclusively as an F1 support series (Wikipedia, n.d.). Its first two champions, García and Pulling, both received funded seats onward — García to the Formula Regional European Championship, Pulling to GB3 — and Pin tested a Mercedes W12 after her 2025 title (Wikipedia, n.d.).
+F1 Academy was announced in March 2023 as the successor to the W Series (which folded in 2022) and debuted that year with five teams; it is the only series below F3 that races exclusively as an F1 support series (Wikipedia, n.d.-b). Its first two champions, García and Pulling, both received funded seats onward — García to the Formula Regional European Championship, Pulling to GB3 — and Pin tested a Mercedes W12 after her 2025 title (Wikipedia, n.d.-a).
 
 ![Chiara Bättig at the 2026 F1 Academy round at Silverstone](https://commons.wikimedia.org/wiki/Special:Redirect/file/Chiara_B%C3%A4ttig_-_2026_F1_Academy_Silverstone.jpg?width=640)
 
 *Figure: Steve Gregory (User:Gasheadsteve). (2026-07-03). Chiara Bättig at the 2026 F1 Academy round at Silverstone [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/Chiara_B%C3%A4ttig_-_2026_F1_Academy_Silverstone.jpg*
-
 ## Sources
 
 - F1 Academy. (n.d.) *The category*. Retrieved November 27, 2026, from https://www.f1academy.com/About/79XbfF862Vdt6jxMtsIzq3/the-category-f1a
-- Wikipedia. (n.d.) *2025 F1 Academy season*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/2025_F1_Academy_season
-- Wikipedia. (n.d.) *F1 Academy*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/F1_Academy
+- Wikipedia. (n.d.-a) *2025 F1 Academy season*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/2025_F1_Academy_season
+- Wikipedia. (n.d.-b) *F1 Academy*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/F1_Academy
 
 ### Figure Index
 

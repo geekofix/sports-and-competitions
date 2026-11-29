@@ -20,10 +20,6 @@ The UCI Constitution and Cycling Regulations are the official rulebook for all d
 
 The UCI was founded in Paris on 14 April 1900 and the first UCI Road World Championships followed in 1927 at the Nürburgring (Wikipedia, n.d.-a). The three Grand Tours anchor the road calendar: the Tour de France began in 1903 and was won by Maurice Garin, the Giro d'Italia began in 1909 and the Vuelta a España in 1935 (Wikipedia, n.d.-b). The most celebrated rider of all time is Belgium's Eddy Merckx, pictured below — winner of a record 525 professional races, five Tours de France, three Giros and one Vuelta, nicknamed "Le Cannibale" (Wikipedia, n.d.-a). Other icons include Jacques Anquetil, Bernard Hinault, Miguel Induráin and, on the women's side, the French champion Jeannie Longo and Britain's Beryl Burton (Wikipedia, n.d.-b).
 
-![Eddy Merckx with the Dutch national archive, 2 August 1973](https://commons.wikimedia.org/wiki/Special:Redirect/file/Eddy_Merckx_Molteni_1973.jpg?width=420)
-
-*Figure: Anefo / Bert Verhoeff via Nationaal Archief. (1973, August 2). Eddy Merckx Molteni 1973 [Photograph]. Wikimedia Commons. No known copyright restrictions. https://commons.wikimedia.org/wiki/File:Eddy_Merckx_Molteni_1973.jpg*
-
 ## Sources
 
 - Union Cycliste Internationale. (n.d.-a). *UCI regulations and 2026 calendar*. Retrieved November 22, 2026, from https://www.uci.org/
@@ -34,7 +30,6 @@ The UCI was founded in Paris on 14 April 1900 and the first UCI Road World Champ
 
 ### Figure Index
 
-- Anefo / Bert Verhoeff via Nationaal Archief. (1973, August 2). *Eddy Merckx Molteni 1973* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Eddy_Merckx_Molteni_1973.jpg (No known copyright restrictions)
 - Cs-wolves. (2026, September 20). *Demi Vollering — 2026 UCI Road World Championships (Women's time trial)* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Demi_Vollering_-_2026_UCI_Road_World_Championships_(Women%27s_time_trial).jpg (CC BY-SA 4.0)
 - Kiril Simeonovski. (2026, July 26). *Tadej Pogačar at 2026 Tour de France (Stage 21) (cropped)* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Tadej_Pogačar_at_2026_Tour_de_France_(Stage_21)_(cropped).jpg (CC BY-SA 4.0)
 

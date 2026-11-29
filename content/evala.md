@@ -12,16 +12,15 @@ Evala is the traditional wrestling of the Kabyè people of Togo, a form of West 
 
 ## Rules
 
-Bouts take place in a circular sand arena; victory by fall, ground touch or ring exit. The traditional Evala tournament runs over several weeks in July with age-group categories, and winners are celebrated as local heroes; international-style lutte traditionnelle (sans frappe) rules apply at Francophonie and African championship events. Men's and women's categories are organised (Wikipedia, n.d.).
+Bouts take place in a circular sand arena; victory by fall, ground touch or ring exit. The traditional Evala tournament runs over several weeks in July with age-group categories, and winners are celebrated as local heroes; international-style lutte traditionnelle (sans frappe) rules apply at Francophonie and African championship events. Men's and women's categories are organised (Wikipedia, n.d.-b).
 
 ## History
 
-Evala is rooted in Kabyè warrior initiation rites; the modern tournament format dates to the mid-20th century and was revived as a cultural festival. It is inscribed in Togo's intangible heritage alongside other lutte traditionnelle forms (Wikipedia, n.d.).
-
+Evala is rooted in Kabyè warrior initiation rites; the modern tournament format dates to the mid-20th century and was revived as a cultural festival. It is inscribed in Togo's intangible heritage alongside other lutte traditionnelle forms (Wikipedia, n.d.-a).
 ## Sources
 
-- Wikipedia. (n.d.-b). *Evala*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Evala
-- Wikipedia. (n.d.-a). *Lutte traditionnelle*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Lutte_Traditionnelle
+- Wikipedia. (n.d.-a). *Evala*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Evala
+- Wikipedia. (n.d.-b). *Lutte traditionnelle*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Lutte_Traditionnelle
 
 ### Figure Index
 

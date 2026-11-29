@@ -17,12 +17,11 @@ Runs last 45–60 seconds (world-championship format: heats, semifinals, final);
 ## History
 
 Kayak rodeo grew out of 1970s US river-running culture; the first unofficial world championships were held in the 1990s and the first ICF-sanctioned event in 2007 on the Ottawa River, with a World Cup series from 2008. Eric Jackson won the first official K1 title in 2007, beginning the Jackson family's dynasty (ICF, n.d.; Wikipedia, n.d.).
-
 ## Sources
 
 - ICF / Paddle Worldwide. (n.d.). *Canoe freestyle — rules, boat classes, world championships*. Retrieved November 26, 2026, from https://www.canoeicf.com/disciplines/canoe-freestyle
-- Wikipedia. (n.d.-b). *Canoeing*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Canoeing
-- Wikipedia. (n.d.-a). *ICF Canoe Freestyle World Championships*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ICF_Canoe_Freestyle_World_Championships
+- Wikipedia. (n.d.-a). *Canoeing*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Canoeing
+- Wikipedia. (n.d.-b). *ICF Canoe Freestyle World Championships*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ICF_Canoe_Freestyle_World_Championships
 
 ### Figure Index
 

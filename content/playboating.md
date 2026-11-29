@@ -17,12 +17,11 @@ In judged competition, playboating follows ICF freestyle rules: short runs on a 
 ## History
 
 Playboating emerged in the late 1980s–1990s as kayakers discovered surfable river features; the sport split from competitive rodeo as the freer, surf-oriented discipline. The Eiskanal in Augsburg and the Ottawa River are iconic venues (Wikipedia, n.d.-b).
-
 ## Sources
 
 - ICF / Paddle Worldwide. (n.d.). *Canoe freestyle / playboating*. Retrieved November 26, 2026, from https://www.canoeicf.com/disciplines/canoe-freestyle
-- Wikipedia. (n.d.-b). *Eiskanal (Augsburg)*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Eiskanal
-- Wikipedia. (n.d.-a). *Playboating*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Playboating
+- Wikipedia. (n.d.-a). *Eiskanal (Augsburg)*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Eiskanal
+- Wikipedia. (n.d.-b). *Playboating*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Playboating
 
 ### Figure Index
 

@@ -18,11 +18,7 @@ The rules were first described scientifically by the Kazakh scholar Sarsen Amanz
 
 ![Togyzkumalak tournament in Kazakhstan, 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/Togyzkumalak_tournament.jpg?width=420)
 
-*Figure: Vysshiy torgovo-ekonomicheskiy kolledzh Kazpotrebsoyuza
-51 / 5000
-Результаты перевода
-
-Higher Trade and Economic College of Kazpotrebsoyuz. (2019-12-19). Togyzkumalak tournament in Kazakhstan, 2019 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Togyzkumalak_tournament.jpg*
+*Figure: Higher Trade and Economic College of Kazpotrebsoyuz (Vysshiy torgovo-ekonomicheskiy kolledzh Kazpotrebsoyuza). (2019-12-19). Togyzkumalak tournament in Kazakhstan, 2019 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Togyzkumalak_tournament.jpg*
 
 ## Sources
 
@@ -35,11 +31,7 @@ Higher Trade and Economic College of Kazpotrebsoyuz. (2019-12-19). Togyzkumalak 
 ### Figure Index
 
 - Erasyl Balkybek. (2016-09-29). *Togyzkumalak board and set, Kazakhstan* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Togyzkumalak.jpg (Public domain)
-- Vysshiy torgovo-ekonomicheskiy kolledzh Kazpotrebsoyuza
-51 / 5000
-Результаты перевода
-
-Higher Trade and Economic College of Kazpotrebsoyuz. (2019-12-19). *Togyzkumalak tournament in Kazakhstan, 2019* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Togyzkumalak_tournament.jpg (Public domain)
+- Higher Trade and Economic College of Kazpotrebsoyuz. (2019-12-19). *Togyzkumalak tournament in Kazakhstan, 2019* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Togyzkumalak_tournament.jpg (Public domain)
 
 ## Important Links
 

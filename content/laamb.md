@@ -17,14 +17,13 @@ Bouts are preceded by ritual (griot drumming, marabout blessings, women's chants
 ## History
 
 Laamb roots in the Serer people's warrior training and initiation rites (the word derives from the Serer 'Fara-Lamb Siin'); the 14th-century wrestler Boukar Djilak Faye of the Kingdom of Sine is among the earliest recorded. It became a mass spectator sport in Dakar in the 20th century and is now Senegal's second most popular sport after football, with megastars such as Yékini (Yakhya Diop), Balla Gaye 2, Bombardier and Modou Lô (Wikipedia, n.d.; Spear, 2024).
-
 ## Sources
 
 - Comité National de Gestion de la Lutte. (n.d.). *Lutte sénégalaise — arenas, Roi des Arènes, season*. Retrieved November 26, 2026, from https://www.cn-lutte.sn/
 - Senegal Activities. (2026). *Senegalese wrestling: experience laamb in Senegal — Sa Thiès crowned Roi des Arènes, 5 April 2026*. Retrieved November 26, 2026, from https://senegal-activities.com/product-category/local-classes-workshops/senegalese-wrestling/
 - Spear, T. (Ed.). (2024). *History of Laamb (Senegalese wrestling)*. Oxford Research Encyclopedia of African History. Retrieved November 26, 2026, from https://academic.oup.com/edited-volume/61663/chapter/553364269
-- Wikipedia. (n.d.-b). *Lutte traditionnelle*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Lutte_Traditionnelle
-- Wikipedia. (n.d.-a). *Senegalese wrestling*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Senegalese_wrestling
+- Wikipedia. (n.d.-a). *Lutte traditionnelle*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Lutte_Traditionnelle
+- Wikipedia. (n.d.-b). *Senegalese wrestling*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Senegalese_wrestling
 
 ### Figure Index
 

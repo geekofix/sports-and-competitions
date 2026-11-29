@@ -17,12 +17,11 @@ Races are mass-start or start-wave events on open-ocean courses, usually downwin
 ## History
 
 The modern surfski evolved in South Africa and Australia in the 1950s–60s from lifeguard rescue craft, with the first dedicated racing skis built in Cape Town; the sport exploded globally in the 2000s with the Molokai–Oahu race and the ICF ocean-racing programme. Dawid Mocke has won a record number of world titles (Wikipedia, n.d.-b).
-
 ## Sources
 
 - ICF / Paddle Worldwide. (n.d.). *Ocean racing — surfski discipline and world championships*. Retrieved November 26, 2026, from https://www.canoeicf.com/disciplines/ocean-racing
-- Wikipedia. (n.d.-b). *ICF Canoe Ocean Racing World Championships*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ICF_Canoe_Ocean_Racing_World_Championships
-- Wikipedia. (n.d.-a). *Surfski*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Surfski
+- Wikipedia. (n.d.-a). *ICF Canoe Ocean Racing World Championships*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/ICF_Canoe_Ocean_Racing_World_Championships
+- Wikipedia. (n.d.-b). *Surfski*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Surfski
 
 ### Figure Index
 

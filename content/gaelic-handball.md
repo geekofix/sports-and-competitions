@@ -12,19 +12,11 @@ In 40 × 20 handball, the ball is served alternately into the service box and mu
 
 Handball courts have existed in Ireland since the Middle Ages — the ball alley at Good Counsel College in New Ross, County Wexford, photographed in 1931, is still standing — and the game was played by all classes of society, with records of matches from the 18th century (Wikipedia, n.d.-a). The Irish Handball Council was founded in 1924 to govern the game and was rebranded as GAA Handball in 2009, moving into the National Handball Centre at Croke Park in December 2021 (Wikipedia, n.d.-a). Internationally, the game spread with the Irish diaspora to the United States, Canada and Australia, and the World Handball Association was founded in 2012 at the World Handball Championships at Citywest in Dublin, which drew more than 2,000 competitors from over 30 countries (Wikipedia, n.d.-a). Subsequent world championships were held in Calgary 2015 and Limerick 2024 (18–23 August), and the 2026 World Wallball Championships in New York City in September 2026 (Wikipedia, n.d.-a).
 
-![Boys playing handball in New Ross, Ireland, 1931](https://commons.wikimedia.org/wiki/Special:Redirect/file/Boys_playing_handball_at_a_handball_court_in_Ireland_in_the_1930s_%285774774659%29.jpg?width=480)
-
-*Figure: Poole, A. H. (National Library of Ireland, Poole Collection). (1931, May 30). Boys playing handball at the handball court of Good Counsel College, New Ross, County Wexford, Ireland [Photograph]. Wikimedia Commons. No known copyright restrictions. https://commons.wikimedia.org/wiki/File:Boys_playing_handball_at_a_handball_court_in_Ireland_in_the_1930s_(5774774659).jpg*
-
 ## Sources
 
 - Gaelic Athletic Association. (n.d.). *GAA Handball — codes, rules and National Handball Centre, Croke Park*. Retrieved November 22, 2026, from https://www.gaa.ie/the-gaa/gaa-handball/
 - Wikipedia. (n.d.-a). *Gaelic handball*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Gaelic_handball
 - Wikipedia. (n.d.-b). *Handball (wallball) — 60 × 30 softball and hardball rules*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Handball_(wallball)
-
-### Figure Index
-
-- Poole, A. H. (National Library of Ireland, Poole Collection). (1931, May 30). *Boys playing handball at a handball court in Ireland in the 1930s (5774774659)* [Photograph]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:Boys_playing_handball_at_a_handball_court_in_Ireland_in_the_1930s_(5774774659).jpg (No known copyright restrictions)
 
 ## Important Links
 
