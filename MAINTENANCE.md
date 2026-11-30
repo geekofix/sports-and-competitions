@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (layer 2 tier 2 batch 3: quote audit of the 12 next-longest-quote pages, report .vibe/AUDIT_LAYER2_TIER2_BATCH3.md; 10 compliant as-is, 2 fixed — khuviin-tamir and zhorgo-salysh quoted WNG program labels now carry in-text citations; repo-wide max quote 94 ch, all quotes marked+cited; QS 0 High / 73 Medium / 249 Low; 1351 entries, 1913 images, build idempotent). Prior: layer 2 tier 2 batch 3 (wiki-only): all 60 remaining wiki-only pages processed, report .vibe/AUDIT_LAYER2_TIER2_BATCH3.md (wiki-only) — see AUDIT.md rows 13-14; wiki-only 61→1 (lelo-burti report-first: wrong-topic page, racing driver on combat-sport slug); 14 non-topical images removed after visual checks; 18 duplicate Wikipedia sources merged; QS 0 High / 73 Medium / 249 Low; 1351 entries, 1913 images, build idempotent).
+Last updated: 2026-11-29 (layer 2 tier 2 batch 4: quote audit of 12 more longest-quote pages, report .vibe/AUDIT_LAYER2_TIER2_BATCH4.md; 10 compliant, 2 fixed — omweso + pizza-dough-throwing quotes now cited in place; QS 0 High / 73 Medium / 249 Low; 1351 entries, 1913 images, build idempotent). Prior: layer 2 tier 2 batch 3 quotes (12 pages, 2 fixed: khuviin-tamir, zhorgo-salysh) and batch 3 wiki-only (60 pages, wiki-only 61→1) — see AUDIT.md rows 13-15.
 
 ## Project intent — where suggestions come from
 

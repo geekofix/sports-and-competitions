@@ -12,7 +12,7 @@ Each player first arranges their 32 seeds in the eight pits nearest them (a stra
 
 ## History
 
-Omweso has been played in Buganda for at least four centuries — European travellers described court officials playing it in the 1860s — and Michael B. Nsimbi's study “Omweso, a Game People Play in Uganda” (Occasional Paper No. 6) documents its rules and history. King Mutesa I (r. 1856–1884) played it with his wives, sisters and ministers in the palace. The game is supposedly of Bachwezi origin (16th century Bunyoro-Kitara). Related East and Southern African games on the same 4×8 equipment include bao (Swahili coast), coro (Lango), aweet (Sudan), hus (Namibia), kombe (Lamu), mongale (Mombasa), mongola (Congo),igisoro (Rwanda) and kiela (Angola).
+Omweso has been played in Buganda for at least four centuries — European travellers described court officials playing it in the 1860s — and Michael B. Nsimbi's study “Omweso, a Game People Play in Uganda” (Occasional Paper No. 6) documents its rules and history (Nsimbi, n.d.). King Mutesa I (r. 1856–1884) played it with his wives, sisters and ministers in the palace. The game is supposedly of Bachwezi origin (16th century Bunyoro-Kitara). Related East and Southern African games on the same 4×8 equipment include bao (Swahili coast), coro (Lango), aweet (Sudan), hus (Namibia), kombe (Lamu), mongale (Mombasa), mongola (Congo),igisoro (Rwanda) and kiela (Angola).
 
 ![Men playing omweso in East Africa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Men_playing_omweso_game%2C_a_game_mostly_players_across_East_Africa.jpg?width=420)
 
