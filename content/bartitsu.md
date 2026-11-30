@@ -1,6 +1,6 @@
 ## Basic Information
 
-Bartitsu is the eclectic self-defence method developed in England 1898–1902 by engineer Edward William Barton-Wright (1860–1951), combining Shinden Fudo Ryu jujutsu and Kodokan judo with British boxing (Queensberry rules), French savate, Swiss schwingen and Pierre Vigny's cane (la canne) fighting — the first Western system to deliberately mix Asian and European arts for civilian street defence (Wikipedia, n.d.-b). The name is a portmanteau of "Barton" and "jujitsu", defined by its creator as "self defence in all its forms". It went dormant after c. 1905 and has been revived since 2002 (Bartitsu Society). Men and women trained from the outset — the club offered women's self-defence classes. Within the combat sports and martial arts on this site, its closest relatives are [Judo](judo.html), [Boxing](boxing.html), [Fencing](fencing.html), [Ninjutsu](ninjutsu.html), [Aikido](aikido.html); the related pages are listed under Important Links (Bartitsu Society, n.d.).
+Bartitsu is the eclectic self-defence method developed in England 1898–1902 by engineer Edward William Barton-Wright (1860–1951), combining Shinden Fudo Ryu jujutsu and Kodokan judo with British boxing (Queensberry rules), French savate, Swiss schwingen and Pierre Vigny's cane (la canne) fighting — the first Western system to deliberately mix Asian and European arts for civilian street defence (Wikipedia, n.d.-b). The name is a portmanteau of "Barton" and "jujitsu", defined by its creator as "self defence in all its forms" (Wikipedia, n.d.-b; Bartitsu Society, n.d.). It went dormant after c. 1905 and has been revived since 2002 (Bartitsu Society). Men and women trained from the outset — the club offered women's self-defence classes. Within the combat sports and martial arts on this site, its closest relatives are [Judo](judo.html), [Boxing](boxing.html), [Fencing](fencing.html), [Ninjutsu](ninjutsu.html), [Aikido](aikido.html); the related pages are listed under Important Links (Bartitsu Society, n.d.).
 
 ![Bartitsu montage from Pearson's Magazine, 1902](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bartitsu_montage.jpg?width=560)
 
@@ -8,7 +8,7 @@ Bartitsu is the eclectic self-defence method developed in England 1898–1902 by
 
 ## Rules
 
-Bartitsu had no sport rule set — it was a self-defence curriculum. Barton-Wright's 1902 "Great Anglo-Japanese Tournament" challenge matches pitted his students (Yukio Tani, Sadakazu Uyenishi, Armand Cherpillod) against experts of other styles under common rules — anticipating MMA by a century. Modern revival (Bartitsu Society, canonical 1899–1902 syllabus vs. neo-Bartitsu) trains kata, sparring and stick fighting; graded ranks follow the koryu/dan tradition (Bartitsu Society, n.d.).
+Bartitsu had no sport rule set — it was a self-defence curriculum. Barton-Wright's 1902 "Great Anglo-Japanese Tournament" challenge matches pitted his students (Yukio Tani, Sadakazu Uyenishi, Armand Cherpillod) against experts of other styles under common rules — anticipating MMA by a century (Wikipedia, n.d.-a). Modern revival (Bartitsu Society, canonical 1899–1902 syllabus vs. neo-Bartitsu) trains kata, sparring and stick fighting; graded ranks follow the koryu/dan tradition (Bartitsu Society, n.d.).
 
 ## History
 
