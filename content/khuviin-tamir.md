@@ -12,7 +12,7 @@ In horseback archery competitions the rider gallops along a course — at the Wo
 
 ## History
 
-Mounted archery was the decisive weapon system of the Mongol armies of Chinggis Khan in the 13th century; contemporary accounts describe Mongol cavalry shooting with deadly accuracy at full gallop. The tradition survives in the mounted archery contests of Naadam and the World Nomad Games (horseback archery appeared as “Traditional Horseback Archery (Mounted Archery)” at the 2018 Games, contested by Turkish and Kyrgyz teams, and with 118 athletes in the Hungarian style in 2026) and in festivals such as Mongolia's Golden Eagle Festival. Illustrations from the Ilkhanid period show Mongol horse archers in action.
+Mounted archery was the decisive weapon system of the Mongol armies of Chinggis Khan in the 13th century; contemporary accounts describe Mongol cavalry shooting with deadly accuracy at full gallop (Wikipedia, n.d.-b; Wikipedia, n.d.-c). The tradition survives in the mounted archery contests of Naadam and the World Nomad Games (horseback archery appeared as “Traditional Horseback Archery (Mounted Archery)” at the 2018 Games, contested by Turkish and Kyrgyz teams, and with 118 athletes in the Hungarian style in 2026) (Wikipedia, n.d.-a; World Nomad Games, n.d.) and in festivals such as Mongolia's Golden Eagle Festival. Illustrations from the Ilkhanid period show Mongol horse archers in action.
 
 ![Ilkhanid horse archer — 15th-century miniature showing Mongol mounted archery](https://commons.wikimedia.org/wiki/Special:Redirect/file/IlkhanidHorseArcher.jpg?width=420)
 

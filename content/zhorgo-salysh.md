@@ -12,7 +12,7 @@ The zhorgo salysh is a timed race over a set course (11 km at the 2026 World Nom
 
 ## History
 
-Pacing races are a celebrated part of Kyrgyz and Kazakh equestrian culture — the zhorgo gait is prized for its comfort and speed over long distances, and pacers are trained from foalhood. Zhorgo salysh (listed as jorgo salysh) has been a medal event at every World Nomad Games since 2014 in Cholpon-Ata, where the equestrian program also included kunan chabysh, alman baige and the flat races at chabysh. The 2016 Games grouped it with the other horse races as “horse racing (at chabysh / jorgo salysh / kunan chabysh)”, and the 2026 edition in Cholpon-Ata again crowned its champions at the Issyk-Kul hippodrome.
+Pacing races are a celebrated part of Kyrgyz and Kazakh equestrian culture — the zhorgo gait is prized for its comfort and speed over long distances, and pacers are trained from foalhood. Zhorgo salysh (listed as jorgo salysh) has been a medal event at every World Nomad Games since 2014 in Cholpon-Ata, where the equestrian program also included kunan chabysh, alman baige and the flat races at chabysh. The 2016 Games grouped it with the other horse races as “horse racing (at chabysh / jorgo salysh / kunan chabysh)”, and the 2026 edition in Cholpon-Ata again crowned its champions at the Issyk-Kul hippodrome (Wikipedia, n.d.-a; Wikipedia, n.d.-b; Times of Central Asia, 2026; World Nomad Games, n.d.).
 
 ![Kyrgyz festivity with horse-race preparations, 1865 (Library of Congress)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Obshchestvenn%27iia_%28sic%29_uveseleniia_Kirgiz._Prigotovlenie_k_skachkie_LCCN2007682883.jpg?width=480)
 
