@@ -72,7 +72,7 @@ entries in this file: the next session reads the current state from the repo
 - 🎲 Random sport button: jumps to a random entry; respects active filters
   (falls back to all entries when the filter yields nothing visible).
 - "Reset filters" control: clears search, A–Z selection and chips in one click.
-- Stats line under the header: categories, photos, last content update.
+- Stats line under the header: last content update only (categories/photos counts removed 2026-11-29, owner request — the chip counts are visible on the chips themselves).
 - Share menu in the header (same position and behavior as on detail pages;
   share text is the site title, not duplicated).
 
@@ -155,6 +155,7 @@ entries in this file: the next session reads the current state from the repo
 - Work through the related-sports groups in `data/related_groups.md` one by one to add cross-links in the texts (boules family, football codes, racket sports, athletics disciplines, para sports, ...).
 
 | Share menu extended to the index header | `78d4913` | identical position/behavior as detail pages |
+| Header stats line reduced to "last content update" | this commit | owner request 2026-11-29: category/photo counts removed from the header |
 
 ## Session prompt templates
 

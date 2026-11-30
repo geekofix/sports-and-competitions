@@ -434,7 +434,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
       <div>
         <h1 class="brand">{site}</h1>
         <p class="subtitle">An open-source encyclopedia of sports and competitions &middot; {total} entries &middot; alphabetical order</p>
-        <p class="stats-line">{cats} categories &middot; {photos} photos &middot; last content update {updated}</p>
+        <p class="stats-line">last content update {updated}</p>
       </div>
       <div class="header-actions">
 {index_share_menu}
@@ -635,8 +635,6 @@ def main():
         index_share_menu=index_share,
         canonical=SITE_URL,
         og_tags=index_og,
-        cats=len(tag_counts),
-        photos=len(all_titles),  # actual embedded images, not the (monotonic) cache
         updated=site_reviewed,
         rows="\n".join(build_row(i, r) for i, r in enumerate(rows, 1)),
         tag_chips=tag_chips,
