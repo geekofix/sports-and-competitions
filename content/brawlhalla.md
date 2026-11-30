@@ -1,6 +1,6 @@
 ## Basic Information
 
-Brawlhalla is Blue Mammoth Games' free-to-play platform fighter (2017), with 2v2 — up to 8-player — modes; its world championship at EVO has been a staple since 2018 (Wikipedia, n.d.) (Blue Mammoth Games, n.d.). Matches: best-of-3 (best-of-5 finals), stock — lives per legend ; open to all genders.
+Brawlhalla is Blue Mammoth Games' free-to-play platform fighter (2017), with 2v2 — up to 8-player — modes; its world championship at EVO has been a staple since 2018 (Wikipedia, n.d.) (Blue Mammoth Games, n.d.). Matches are best-of-3 (best-of-5 in finals), with each legend having a set number of stocks (lives); open to all genders.
 
 ![Brawlhalla 100 million players logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Brawlhalla_Logo_100M.png?width=640)
 
@@ -10,11 +10,11 @@ Within the esports family on this site its closest relatives are [Super Smash Br
 
 ## Rules
 
-Competitive rules: 1v1 and 2v2, best-of-3 sets (best-of-5 grand finals), weapon — gadgets, stocks — three lives ; stage select; double-elimination at EVO and the world championship; open brackets, all genders (Wikipedia, n.d.).
+Competitive rules: 1v1 and 2v2, best-of-3 sets (best-of-5 grand finals), each legend fights with weapons and gadgets and three stocks (lives); stage select; double-elimination at EVO and the world championship; open brackets, all genders (Wikipedia, n.d.).
 
 ## History
 
-Brawlhalla launched in 2017 (early access 2015) and surpassed 100 million players (the 100M logo is commemorated ; its world championship has run at EVO since 2018 (Wikipedia, n.d.).
+Brawlhalla launched in 2017 (early access 2015) and surpassed 100 million players, commemorated by the 100M logo; its world championship has run at EVO since 2018 (Wikipedia, n.d.).
 
 ![Brawlhalla logo](https://commons.wikimedia.org/wiki/Special:Redirect/file/Brawlhalla_Logo.png?width=320)
 
