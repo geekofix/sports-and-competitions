@@ -1,6 +1,6 @@
 ## Basic Information
 
-Power kiting is flying large steerable foil or leading-edge kites to generate traction — for kite buggying, landboarding, snowkiting and kitesurfing — and as a sport of its own it contests kite size/pull records and precision flying: the world's largest kite and the strongest pull are documented record categories (Wikipedia, n.d.). Power kites range from 1 m² training kites to 20+ m² traction kites producing hundreds of kilograms of pull; competitions also include kite-fighting variants where the goal is to cut the opponent's line.
+Power kiting is flying large steerable foil or leading-edge kites to generate traction — for kite buggying, landboarding, snowkiting and kitesurfing — and as a sport of its own it contests kite size/pull records and precision flying: the world's largest kite and the strongest pull are documented record categories (American Kitefliers Association, n.d.; Wikipedia, n.d.). Power kites range from 1 m² training kites to 20+ m² traction kites producing hundreds of kilograms of pull; competitions also include kite-fighting variants where the goal is to cut the opponent's line.
 
 ![Power kite on the beach in Normandy, France](https://commons.wikimedia.org/wiki/Special:Redirect/file/Power_kite_en_Normandie.jpg?width=640)
 
@@ -21,6 +21,7 @@ Power kiting developed from Rogallo's flexible-wing research (1940s–60s, NASA 
 *Figure: AweCrosswind. (2013-06-02). Diagram of crosswind kite power system types [Illustration]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Scheme_of_crosswind_kite_power_system_types.png*
 ## Sources
 
+- American Kitefliers Association. (n.d.). Power kites. Retrieved November 29, 2026, from https://www.kite.org/about-kites/kinds-of-kites/power-kites/
 - Wikipedia. (n.d.) *Power kite — types (foil/LEI), history from Rogallo parawing and Jalbert, pull/size records, safety rules*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Power_kite
 
 ### Figure Index

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Wok racing is a German novelty winter sport in which modified woks are ridden down an Olympic bobsleigh track in timed runs — in one-person woks ("Einer-Wok") or four-person wok sleds ("Vierer-Wok") (Wikipedia, n.d.). It belongs to the folk/festival novelty family with soapbox racing and belongs to the sliding-sports world of bobsleigh tracks.
+Wok racing is a German novelty winter sport in which modified woks are ridden down an Olympic bobsleigh track in timed runs — in one-person woks ("Einer-Wok") or four-person wok sleds ("Vierer-Wok") (Tagesspiegel, 2009; Wikipedia, n.d.). It belongs to the folk/festival novelty family with soapbox racing and belongs to the sliding-sports world of bobsleigh tracks.
 
 ![SEAT-Hackl four-person wok team at the finish line, Wok-WM 2006](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wok_WM_2006_SEAT-Hackl-4er-Wok-Team_im_Zieleinlauf.jpg?width=560)
 
@@ -22,6 +22,7 @@ Wok racing was invented by German TV host Stefan Raab after a bet on the show We
 ## Sources
 
 - de.wikipedia. (n.d.) *Wok-WM*. Retrieved November 27, 2026, from https://de.wikipedia.org/wiki/Wok-WM
+- Tagesspiegel. (2009, January 22). „Wok-WM“: Gestern Panne, heute Pfanne. Retrieved November 29, 2026, from https://www.tagesspiegel.de/gesellschaft/medien/gestern-panne-heute-pfanne-6545239.html
 - Wikipedia. (n.d.) *Wok racing / Wok-WM*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Wok_racing
 
 ### Figure Index

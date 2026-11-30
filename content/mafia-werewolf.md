@@ -1,6 +1,6 @@
 ## Basic Information
 
-Mafia (known as Werewolf in Europe) is the social-deduction party game invented in 1986 by Dimitry Davidoff at Moscow State University: an informed minority (mafia/werewolves) secretly 'kills' a villager each night while the majority votes to eliminate a suspect by day; the mafia wins when they equal the villagers, the villagers when all mafia are eliminated (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Avalon](avalon.html), [The Resistance](the-resistance.html), [Coup](coup.html); the related pages are listed under Important Links (Davidoff, D, 1986).
+Mafia (known as Werewolf in Europe) is the social-deduction party game invented in 1986 by Dimitry Davidoff at Moscow State University: an informed minority (mafia/werewolves) secretly 'kills' a villager each night while the majority votes to eliminate a suspect by day; the mafia wins when they equal the villagers, the villagers when all mafia are eliminated (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Avalon](avalon.html), [The Resistance](the-resistance.html), [Coup](coup.html); the related pages are listed under Important Links (Davidoff, D, 1986).
 
 ![A game of Mafia in progress (suspicion phase)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Playing_mafia_game.jpg?width=560)
 
@@ -12,7 +12,7 @@ A moderator runs the game: night phase (mafia choose a victim secretly), day pha
 
 ## History
 
-Invented by Dimitry Davidoff in 1986 in Moscow; the werewolf variant spread in Europe in the 1990s–2000s; world championships (e.g. the World Werewolf Championship) are held; mafia game photos from Krakow 2024 show modern play (Wikipedia, n.d.-a).
+Invented by Dimitry Davidoff in 1986 in Moscow; the werewolf variant spread in Europe in the 1990s–2000s; world championships (e.g. the World Werewolf Championship) are held; mafia game photos from Krakow 2024 show modern play (Wired, n.d.; Wikipedia, n.d.-a).
 
 ![Werewolf players sitting in a circle](https://commons.wikimedia.org/wiki/Special:Redirect/file/Circle_of_Werewolf_players.jpg?width=420)
 
@@ -20,8 +20,8 @@ Invented by Dimitry Davidoff in 1986 in Moscow; the werewolf variant spread in E
 ## Sources
 - Davidoff, D. (1986). Mafia (inventor). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Dimitry_Davidoff
 - Wikipedia. (n.d.-a). Mafia (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mafia_(party_game)
-- Wikipedia. (n.d.-b). Mafia (party game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mafia_(party_game)
-- Wikipedia. (n.d.-c). Werewolf (social deduction game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Werewolf_(social_deduction_game)
+- Wikipedia. (n.d.-b). Werewolf (social deduction game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Werewolf_(social_deduction_game)
+- Wired. (n.d.). Werewolf: The party game born at Moscow State University. Retrieved November 29, 2026, from https://www.wired.com/story/werewolf/
 
 ### Figure Index
 

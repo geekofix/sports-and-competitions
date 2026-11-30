@@ -1,6 +1,6 @@
 ## Basic Information
 
-Pithoo (pittu, pithu garam, gol garam — “pitcher and stones”) is the Pakistani and North Indian name for the seven-stones game: one team knocks over a pile of seven flat stones with a ball while the other team tries to hit them before the pile is rebuilt (Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d). It is played by boys and girls across Pakistan and the Punjab, and organized pithoo matches are held in schools and clubs. Within the folk, festival and novelty games on this site, its closest relatives are [Seven Stones](seven-stones.html), [Gilli Danda](gilli-danda.html), [Maram Pitti](maram-pitti.html); the related pages are listed under Important Links.
+Pithoo (pittu, pithu garam, gol garam — “pitcher and stones”) is the Pakistani and North Indian name for the seven-stones game: one team knocks over a pile of seven flat stones with a ball while the other team tries to hit them before the pile is rebuilt (Association of Traditional Sports and Games in India, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d). It is played by boys and girls across Pakistan and the Punjab, and organized pithoo matches are held in schools and clubs. Within the folk, festival and novelty games on this site, its closest relatives are [Seven Stones](seven-stones.html), [Gilli Danda](gilli-danda.html), [Maram Pitti](maram-pitti.html); the related pages are listed under Important Links.
 
 ![Children playing lagori (pithoo), the seven-stones game](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lagori_Play.jpg?width=560)
 
@@ -19,6 +19,7 @@ Seven-stones games are among the most ancient games of the subcontinent — the 
 *Figure: Aprabhala. (2011). Children playing dabba kali (seven stones) in Kerala [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Dabba_Kali1.jpg*
 ## Sources
 
+- Association of Traditional Sports and Games in India. (n.d.). Pithoo (lagori, seven stones). Retrieved November 29, 2026, from https://traditionalgamesindia.com/games-list/pithoo/
 - Wikipedia. (n.d.-a). Seven stones. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Seven_stones
 - Wikipedia. (n.d.-b). Traditional games of Nepal (seven stones / game ball). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Traditional_games_of_Nepal
 - Wikipedia. (n.d.-c). Traditional games of Pakistan. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Traditional_games_of_Pakistan

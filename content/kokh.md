@@ -1,10 +1,6 @@
 ## Basic Information
 
-Kokh (Armenian: Exported wrestling) is the Armenian national wrestling style, known since the Early Middle Ages and one of the oldest wrestling forms: two wrestlers on a 7–9 m mat try to throw the opponent onto the mat without a boost or turn, or push him out of the circle; bouts last 5–10 minutes (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Two styles exist — Lori Kokh (wrestlers wear the chokha caftan and grip the clothing) and Shirak Kokh (shalvar trousers, topless, leg grabs allowed). World Kokh championships are held; Armenia fields strong freestyle and Greco-Roman teams alongside the traditional style. Within the combat sports and martial arts on this site, its closest relatives are [Wrestling](wrestling.html), [Guresh](guresh.html), [Kuresh](kuresh.html), [Kurash](kurash.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
-
-![Kokh bout at the Armenian wrestling threshold (porog), 2011](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kokh-porog.jpg?width=560)
-
-*Figure: Vidrik. (2011-05-16). Kokh bout at the Armenian wrestling threshold (porog), 2011 [Photograph]. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Kokh-porog.jpg*
+Kokh (Armenian: Exported wrestling) is the Armenian national wrestling style, known since the Early Middle Ages and one of the oldest wrestling forms: two wrestlers on a 7–9 m mat try to throw the opponent onto the mat without a boost or turn, or push him out of the circle; bouts last 5–10 minutes (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Two styles exist — Lori Kokh (wrestlers wear the chokha caftan and grip the clothing) and Shirak Kokh (shalvar trousers, topless, leg grabs allowed). World Kokh championships are held; Armenia fields strong freestyle and Greco-Roman teams alongside the traditional style. Within the combat sports and martial arts on this site, its closest relatives are [Wrestling](wrestling.html), [Guresh](guresh.html), [Kuresh](kuresh.html), [Kurash](kurash.html); the related pages are listed under Important Links (Mediamax, n.d.; Wikipedia, n.d.-a).
 
 ## Rules
 
@@ -18,13 +14,13 @@ Wrestling was practiced in the Armenian Highlands since antiquity; King Tiridate
 
 *Figure: Post of the Soviet Union (Рис.: В. В. Пименов (1920—2008)).. (1963-08-08). 1963 Soviet stamp depicting Armenian kokh wrestling [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1963_CPA_2912_stamp_(Regional_Sports._Armenian_wrestling_'Kokh').jpg*
 ## Sources
+- Mediamax. (n.d.). National Federation of Kokh in Armenia. Retrieved November 29, 2026, from https://sport.mediamax.am/en/news/articles/24488
 - Wikipedia. (n.d.-a). Kokh. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kokh
 - Wikipedia. (n.d.-b). Wrestling Federation of Armenia. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Wrestling_Federation_of_Armenia
 - Wikipedia. (n.d.-c). Wrestling in Armenia. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Wrestling_in_Armenia
 
 ### Figure Index
 
-- Vidrik. (2011-05-16). *Kokh bout at the Armenian wrestling threshold (porog), 2011* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Kokh-porog.jpg (CC BY 3.0)
 - Post of the Soviet Union (Рис.: В. В. Пименов (1920—2008)).. (1963-08-08). *1963 Soviet stamp depicting Armenian kokh wrestling* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1963_CPA_2912_stamp_(Regional_Sports._Armenian_wrestling_'Kokh').jpg (Public domain)
 
 ## Important Links

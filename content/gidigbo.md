@@ -1,10 +1,6 @@
 ## Basic Information
 
-Gidigbo is a traditional game of West Africa (Nigeria/Benin region) played with stones or seeds on a marked board or ground grid, a member of the widespread sowing-game family that includes mancala variants such as ayoayo and oware (Wikipedia, n.d.). It is played by children and adults at markets and festivals. Within the folk and festival games on this site, its closest relatives are [Ampe](ampe.html), [Asafo Atwele](asafo-atwele.html), [Abula](abula.html), [Langa](langa.html), [Mancala](mancala.html), [Carrom](carrom.html); the related pages are listed under Important Links.
-
-![Children gathered around a traditional board game in Nigeria](https://commons.wikimedia.org/wiki/Special:Redirect/file/Children_gather_over_a_game_of_Ayo.jpg?width=480)
-
-*Figure: Dotun55. (2018). Children gathered around a traditional board game in Nigeria [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Children_gather_over_a_game_of_Ayo.jpg*
+Gidigbo is a traditional game of West Africa (Nigeria/Benin region) played with stones or seeds on a marked board or ground grid, a member of the widespread sowing-game family that includes mancala variants such as ayoayo and oware (Village Math, 2019; Wikipedia, n.d.). It is played by children and adults at markets and festivals. Within the folk and festival games on this site, its closest relatives are [Ampe](ampe.html), [Asafo Atwele](asafo-atwele.html), [Abula](abula.html), [Langa](langa.html), [Mancala](mancala.html), [Carrom](carrom.html); the related pages are listed under Important Links.
 
 ## Rules
 
@@ -15,11 +11,8 @@ Played on a small board or a grid drawn in the sand, with pebbles or seeds as co
 Gidigbo belongs to the ancient West African sowing-game tradition documented by ethnographers since the 19th century; it remains a common children's game in Nigeria and Benin (Wikipedia, n.d.).
 ## Sources
 
+- Village Math. (2019, June 3). The traditional Itche mancala board game of the Orokarm people. Retrieved November 29, 2026, from https://villagemath.net/2019/06/03/the-traditional-itche-mancala-board-game-of-the-orokam-people/
 - Wikipedia. (n.d.). *Mancala-style sowing games of West Africa*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Mancala
-
-### Figure Index
-
-- Dotun55. (2018). *Children gathered around a traditional board game in Nigeria* [Photograph]. Wikimedia Commons. Retrieved November 26, 2026, from https://commons.wikimedia.org/wiki/File:Children_gather_over_a_game_of_Ayo.jpg (CC BY-SA 4.0)
 
 ## Important Links
 

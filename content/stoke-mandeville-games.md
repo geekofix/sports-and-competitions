@@ -1,10 +1,8 @@
 ## Basic Information
 
-The Stoke Mandeville Games were the annual wheelchair sports competition founded by Sir Ludwig Guttmann at Stoke Mandeville Hospital, Buckinghamshire, England — the first event, an archery contest on 29 July 1948 with 16 injured World War II veterans, is regarded as the birth of the Paralympic movement (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Guttmann, a neurosurgeon who had fled Nazi Germany in 1939, used sport as rehabilitation for spinal-cord injuries (Wikipedia, n.d.-b).
+The Stoke Mandeville Games were the annual wheelchair sports competition founded by Sir Ludwig Guttmann at Stoke Mandeville Hospital, Buckinghamshire, England — the first event, an archery contest on 29 July 1948 with 16 injured World War II veterans, is regarded as the birth of the Paralympic movement (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Guttmann, a neurosurgeon who had fled Nazi Germany in 1939, used sport as rehabilitation for spinal-cord injuries (International Paralympic Committee, n.d.; Wikipedia, n.d.-b).
 
 The Games grew annually, opened to international competitors in 1952 (with the Dutch team), and became the “Parallel Olympics” of Rome 1960, which were retrospectively recognized as the first Paralympic Games (Wikipedia, n.d.-b).
-
-
 
 Among the multi-sport events and games festivals on this site, its closest relatives are [Arctic Sports](arctic-sports.html), [Arctic Winter Games](arctic-winter-games.html) and [Dene Games](dene-games.html); the full list of related pages is given under Important Links.
 
@@ -17,6 +15,7 @@ The early Games followed the rules of the sports contested — archery, darts, s
 1948 archery contest at Stoke Mandeville; 1952 first international edition (Netherlands); 1960 Rome “Parallel Olympics” with 400 athletes from 23 nations — retrospectively the first Paralympic Games (Wikipedia, n.d.-b).
 ## Sources
 
+- International Paralympic Committee. (n.d.). History of the Paralympic Movement. Retrieved November 29, 2026, from https://www.paralympic.org/ipc/history
 - Wikipedia. (n.d.-a). *Ludwig Guttmann*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Ludwig_Guttmann
 - Wikipedia. (n.d.-b). *Stoke Mandeville Games*. Retrieved November 28, 2026, from https://en.wikipedia.org/wiki/Stoke_Mandeville_Games
 

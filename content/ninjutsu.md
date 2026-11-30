@@ -1,6 +1,6 @@
 ## Basic Information
 
-Ninjutsu is the art of the shinobi — covert agents of feudal Japan (espionage, infiltration, sabotage, assassination and close combat) — now taught as a martial art by modern schools (Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d; Wikipedia, n.d.-e). The largest organizations are the Bujinkan (founded by Masaaki Hatsumi, 34th soke of Togakure-ryu, who inherited nine ryuha from Toshitsugu Takamatsu in 1972) and the Genbukan (Shoto Tanemura, 1984, 36 divisions, the "ninja sanjurokkei"), plus To-Shin Do, AKBAN and others. Training covers taijutsu (unarmed), weapons (sword, staff, shuriken, kusarigama), stealth and survival; ranks run kyu–dan. Men and women train; international taikai are held yearly. Within the combat sports and martial arts on this site, its closest relatives are [Aikido](aikido.html), [Judo](judo.html), [Bartitsu](bartitsu.html), [Karate](karate.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Ninjutsu is the art of the shinobi — covert agents of feudal Japan (espionage, infiltration, sabotage, assassination and close combat) — now taught as a martial art by modern schools (Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d; Wikipedia, n.d.-e). The largest organizations are the Bujinkan (founded by Masaaki Hatsumi, 34th soke of Togakure-ryu, who inherited nine ryuha from Toshitsugu Takamatsu in 1972) and the Genbukan (Shoto Tanemura, 1984, 36 divisions, the "ninja sanjurokkei"), plus To-Shin Do, AKBAN and others. Training covers taijutsu (unarmed), weapons (sword, staff, shuriken, kusarigama), stealth and survival; ranks run kyu–dan. Men and women train; international taikai are held yearly. Within the combat sports and martial arts on this site, its closest relatives are [Aikido](aikido.html), [Judo](judo.html), [Bartitsu](bartitsu.html), [Karate](karate.html); the related pages are listed under Important Links (Bujinkan, n.d.; Wikipedia, n.d.-a).
 
 ![Modern ninjutsu training moves](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ninja_Moves_%28cropped%29.jpg?width=560)
 
@@ -18,6 +18,7 @@ Ninjutsu traditions (Iga-ryu, Koka-ryu, Togakure-ryu) crystallized in the Iga an
 
 *Figure: Koka ninja clan (Kōka-ryū ("School of Kōka"); occasionally transliterated as "Kōga"). (1748). Page from the 1748 Kanrinseiyo ninja manual (Koka-ryu) [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Kanrinseiyo_Middle_Volume_Ninja_Manual_1748.png*
 ## Sources
+- Bujinkan. (n.d.). The nine ryu-ha schools. Retrieved November 29, 2026, from https://ninjutsu.com/about-us/9-ryu-schools/
 - Wikipedia. (n.d.-a). Bujinkan. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Bujinkan
 - Wikipedia. (n.d.-b). Masaaki Hatsumi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Masaaki_Hatsumi
 - Wikipedia. (n.d.-c). Modern schools of ninjutsu. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Modern_schools_of_ninjutsu

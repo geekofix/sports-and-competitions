@@ -1,6 +1,6 @@
 ## Basic Information
 
-Snowkiting is kite-powered skiing or snowboarding across flat snow, ice and mountain terrain: a steerable power kite pulls the rider on skis or a snowboard, enabling upwind travel, jumps and speed runs on frozen lakes; snowkiting speed records on ice above 100 km/h are documented (Wikipedia, n.d.). Competitions include racing on a marked course, freestyle, and long-distance expeditions and ice crossings, with events such as the Snowkite Masters in Finland (Wikipedia, n.d.).
+Snowkiting is kite-powered skiing or snowboarding across flat snow, ice and mountain terrain: a steerable power kite pulls the rider on skis or a snowboard, enabling upwind travel, jumps and speed runs on frozen lakes; snowkiting speed records on ice above 100 km/h are documented (International Kiteboarding Association, n.d.; Wikipedia, n.d.). Competitions include racing on a marked course, freestyle, and long-distance expeditions and ice crossings, with events such as the Snowkite Masters in Finland (Wikipedia, n.d.).
 
 ![Snowkiter on snow (sprzęt/equipment photo)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Snowkiting_sprzet.jpg?width=640)
 
@@ -21,6 +21,7 @@ Snowkiting emerged in the late 1990s–2000s in Scandinavia, North America and t
 *Figure: Dimitar Ralev. (2015-02-21 13:31:31). Snowkiting on Botev Peak, Bulgaria [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Snowkiting_Botev_Peak.jpg*
 ## Sources
 
+- International Kiteboarding Association. (n.d.). SnowKite WorldCup. Retrieved November 29, 2026, from https://www.snowkiteworldcup.com/
 - Wikipedia. (n.d.) *Snowkiting — history, race/freestyle formats, speed records on ice, Snowkite Masters*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Snowkiting
 
 ### Figure Index

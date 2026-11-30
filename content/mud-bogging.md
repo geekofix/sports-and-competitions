@@ -1,6 +1,6 @@
 ## Basic Information
 
-Mud bogging is an American off-road motorsport in which modified trucks, jeeps and buggies race through a deep mud pit or a muddy course, straightest and fastest line wins — or last vehicle running in circle events (Wikipedia, n.d.). It belongs to the off-road family with rock crawling and monster trucks.
+Mud bogging is an American off-road motorsport in which modified trucks, jeeps and buggies race through a deep mud pit or a muddy course, straightest and fastest line wins — or last vehicle running in circle events (Mud Racers Association, n.d.; Wikipedia, n.d.). It belongs to the off-road family with rock crawling and monster trucks.
 
 ![Truck mud bogging at full spray](https://commons.wikimedia.org/wiki/Special:Redirect/file/Mud_bogging.jpg?width=420)
 
@@ -21,6 +21,7 @@ Mud bogging began in the 1960s–70s at US fairgrounds and farm fields after log
 *Figure: Kev from Filthadelphia,PA. (2007-09-16 12:19). Mud bogging competition, September 2007 [Photograph]. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:MudBoggingSeptember2007%28cropped%29.jpg*
 ## Sources
 
+- Mud Racers Association. (n.d.). Mud bogging. Retrieved November 29, 2026, from https://www.mudracersassociation.org/
 - Wikipedia. (n.d.) *Mud bogging*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Mud_bogging
 
 ### Figure Index

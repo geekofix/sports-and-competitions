@@ -1,6 +1,6 @@
 ## Basic Information
 
-Kyoto shogi is a 5x5 shogi variant of the Kyoto/Osaka region with unusual pieces (including the 'Kyoto piece' that with locally defined moves); it survives in regional play (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Minishogi](minishogi.html), [Dobutsu Shogi](dobutsu-shogi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Kyoto shogi is a 5x5 shogi variant of the Kyoto/Osaka region with unusual pieces (including the 'Kyoto piece' that with locally defined moves); it survives in regional play (Chess Variants Pages, n.d.; Wikipedia, n.d.). Within the mind, board and card games on this site, its closest relatives are [Shogi](shogi.html), [Minishogi](minishogi.html), [Dobutsu Shogi](dobutsu-shogi.html); the related pages are listed under Important Links (Wikipedia, n.d.).
 
 ![Kyoto shogi initial position](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kyoto_Shogi-initial_position.jpg?width=560)
 
@@ -8,14 +8,14 @@ Kyoto shogi is a 5x5 shogi variant of the Kyoto/Osaka region with unusual pieces
 
 ## Rules
 
-5x5 board with Kyoto-specific piece set; drops as in shogi in some rule sets; mate wins (Wikipedia, n.d.-a).
+5x5 board with Kyoto-specific piece set; drops as in shogi in some rule sets; mate wins (Wikipedia, n.d.).
 
 ## History
 
-Kyoto shogi belongs to the family of small-board shogi variants (5x5) that flourished in the Kansai region from the Edo period; modern rule sheets document its initial position (Wikipedia, n.d.-a).
+Kyoto shogi is a modern 5x5 variant devised by Tamiya Katsuya around 1976 within the Kansai tradition of small-board shogi; documented rule sheets record its unusual initial position (Chess Variants Pages, n.d.).
 ## Sources
-- Wikipedia. (n.d.-a). Kyoto shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kyoto_sh%C5%8Dgi
-- Wikipedia. (n.d.-b). Kyoto_sh%C5%8Dgi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kyoto_sh%C5%8Dgi
+- Chess Variants Pages. (n.d.). Kyoto shogi. Retrieved November 29, 2026, from https://www.chessvariants.com/shogivariants.dir/kyotoshogi.html
+- Wikipedia. (n.d.). Kyoto shogi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Kyoto_sh%C5%8Dgi
 
 ### Figure Index
 

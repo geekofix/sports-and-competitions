@@ -1,6 +1,6 @@
 ## Basic Information
 
-Grass track racing is motorcycle speedway on a grass (or sand/clay) oval instead of the classic shale 400 m track — the European short-circuit scene centered on Germany, Poland, the Czech Republic and Britain (Wikipedia, n.d.). It belongs to the speedway family of motorsport.
+Grass track racing is motorcycle speedway on a grass (or sand/clay) oval instead of the classic shale 400 m track — the European short-circuit scene centered on Germany, Poland, the Czech Republic and Britain (FIM Europe, n.d.; Wikipedia, n.d.). It belongs to the speedway family of motorsport.
 
 ![Grasbahnrennen (grass track race) at Bielefeld](https://commons.wikimedia.org/wiki/Special:Redirect/file/Grasbahnrennen_-_Bielefeld.jpg?width=480)
 
@@ -21,6 +21,7 @@ Grass track speedway began in Britain in the 1920s when riders raced on farm fie
 *Figure: Pyeongchang. (2003-05-05 21:30:24). Speedway motorcycle racing on a grass track, 2003 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Trevor_Banks_2003_grasstrack_speedway.jpg*
 ## Sources
 
+- FIM Europe. (n.d.). Grasstrack speedway. Retrieved November 29, 2026, from https://www.fim-europe.com/
 - Wikipedia. (n.d.) *Speedway racing / grass track*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Motorcycle_speedway
 
 ### Figure Index

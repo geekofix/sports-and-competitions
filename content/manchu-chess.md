@@ -1,6 +1,6 @@
 ## Basic Information
 
-Manchu chess (Qing dynasty chess) is the variant of xiangqi played by the Manchu bannermen in the Qing dynasty on a 9x10 board with modified cannon and palace rules (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the mind, board and card games on this site, its closest relatives are [Xiangqi](xiangqi.html), [Minixiangqi](minixiangqi.html), [Banqi](banqi.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Manchu chess (Qing dynasty chess) is the variant of xiangqi played by the Manchu bannermen in the Qing dynasty on a 9x10 board with modified cannon and palace rules (Wikipedia, n.d.-a; Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Xiangqi](xiangqi.html), [Minixiangqi](minixiangqi.html), [Banqi](banqi.html); the related pages are listed under Important Links (Moddable Games, n.d.; Wikipedia, n.d.-a).
 
 ![Chinese chess game cards (xiangqi family)](https://commons.wikimedia.org/wiki/Special:Redirect/file/%E4%B8%AD%E5%9B%BD%E8%B1%A1%E6%A3%8B%E6%B8%B8%E6%88%8F%E7%89%8C.jpg?width=560)
 
@@ -14,9 +14,9 @@ Manchu chess (Qing dynasty chess) is the variant of xiangqi played by the Manchu
 
 Manchu chess was played in the Qing imperial court and banner garrisons from the 17th–19th centuries; it is documented in Qing-era manuals and distinct from standard xiangqi (Wikipedia, n.d.-a).
 ## Sources
+- Moddable Games. (n.d.). Xiangqi — variant library (Manchu chess). Retrieved November 29, 2026, from https://rules.moddable.games/xiangqi/index.html
 - Wikipedia. (n.d.-a). Manchu chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Manchu_chess
-- Wikipedia. (n.d.-b). Manchu_chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Manchu_chess
-- Wikipedia. (n.d.-c). Xiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Xiangqi
+- Wikipedia. (n.d.-b). Xiangqi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Xiangqi
 
 ### Figure Index
 

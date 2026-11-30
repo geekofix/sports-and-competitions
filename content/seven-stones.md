@@ -1,6 +1,6 @@
 ## Basic Information
 
-Seven stones (lagori, sitoliya, pittu, dabba kali, ezhu kallu — depending on region) is a traditional team game of the Indian subcontinent: one team scatters a pile of seven flat stones with a ball, then rebuilds the pile while the opposing team throws the ball to hit them (Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d). It is played by boys and girls in streets, schoolyards and parks across India, Pakistan, Nepal, Bangladesh and Sri Lanka, and it has organized leagues and world cups (Lagori World Cup since 2015, Indian Lagori Premier League 2017). Within the folk, festival and novelty games on this site, its closest relatives are [Pithoo](pithoo.html), [Gutte](gutte.html), [Kancha](kancha.html); the related pages are listed under Important Links.
+Seven stones (lagori, sitoliya, pittu, dabba kali, ezhu kallu — depending on region) is a traditional team game of the Indian subcontinent: one team scatters a pile of seven flat stones with a ball, then rebuilds the pile while the opposing team throws the ball to hit them (Association of Traditional Sports and Games in India, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d). It is played by boys and girls in streets, schoolyards and parks across India, Pakistan, Nepal, Bangladesh and Sri Lanka, and it has organized leagues and world cups (Lagori World Cup since 2015, Indian Lagori Premier League 2017). Within the folk, festival and novelty games on this site, its closest relatives are [Pithoo](pithoo.html), [Gutte](gutte.html), [Kancha](kancha.html); the related pages are listed under Important Links.
 
 ![Seven-stones game (ezhu kallu) for children in Tamil Nadu](https://commons.wikimedia.org/wiki/Special:Redirect/file/Seven_Stone_Game_for_Children%27s_in_Tamilnadu.png?width=480)
 
@@ -19,6 +19,7 @@ The game is ancient — the Bhagavata Purana mentions Krishna playing it — and
 *Figure: Aprabhala. (2011). Children playing dabba kali (seven stones) in Kerala [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Dabba_Kali2.jpg*
 ## Sources
 
+- Association of Traditional Sports and Games in India. (n.d.). Seven stones (lagori). Retrieved November 29, 2026, from https://traditionalgamesindia.com/games-list/seven-stones/
 - Wikipedia. (n.d.-a). Seven stones. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Seven_stones
 - Wikipedia. (n.d.-b). Traditional games of India. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Traditional_games_of_India
 - Wikipedia. (n.d.-c). Traditional games of Nepal. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Traditional_games_of_Nepal

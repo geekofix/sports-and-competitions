@@ -1,10 +1,6 @@
 ## Basic Information
 
-Rock crawling is the off-road discipline of driving purpose-built 4x4s over extreme rock terrain — boulders, ledges and slickrock — at walking pace, judged on clean lines and technical skill (Wikipedia, n.d.). It belongs to the off-road family with Ultra4 and mud bogging.
-
-![4x4 climbing at Moon Rocks OHV Area](https://commons.wikimedia.org/wiki/Special:Redirect/file/Moon_Rocks_OHV_Area_%2854457022863%29.jpg?width=640)
-
-*Figure: BLM Nevada. (Taken on 1 November 2023, 17:10:42). 4x4 climbing at Moon Rocks OHV Area [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Moon_Rocks_OHV_Area_%2854457022863%29.jpg*
+Rock crawling is the off-road discipline of driving purpose-built 4x4s over extreme rock terrain — boulders, ledges and slickrock — at walking pace, judged on clean lines and technical skill (King of the Hammers, n.d.; Wikipedia, n.d.). It belongs to the off-road family with Ultra4 and mud bogging.
 
 Competitions (e.g. the King of the Hammers rock-crawling classes, USRCC events, European RFC-style trials) run on courses with gates; a vehicle is penalized for touching a gate, using a winch in some classes, or failing to complete within the time limit (Wikipedia, n.d.). Vehicles are stripped, tube-framed crawlers with portal axles, big tyres (40+ inches), locking differentials and winches (Wikipedia, n.d.).
 
@@ -21,11 +17,11 @@ Rock crawling grew out of 1940s–50s California "Jeep trials" and the Sierra/Ti
 *Figure: blmcalifornia. (Taken on 6 February 2019, 02:12:58). Rock crawler on the Hammers course, KOH 2019 [Photograph]. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:-KOH2019_%2840109052103%29.jpg*
 ## Sources
 
+- King of the Hammers. (n.d.). About us. Retrieved November 29, 2026, from https://kingofthehammers.com/about-us/
 - Wikipedia. (n.d.) *Rock crawling*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Rock_crawling
 
 ### Figure Index
 
-- BLM Nevada. (Taken on 1 November 2023, 17:10:42). *4x4 climbing at Moon Rocks OHV Area* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:Moon_Rocks_OHV_Area_%2854457022863%29.jpg (Public domain)
 - blmcalifornia. (Taken on 6 February 2019, 02:12:58). *Rock crawler on the Hammers course, KOH 2019* [Photograph]. Wikimedia Commons. Retrieved November 27, 2026, from https://commons.wikimedia.org/wiki/File:-KOH2019_%2840109052103%29.jpg (Public domain)
 
 ## Important Links

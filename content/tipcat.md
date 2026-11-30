@@ -1,6 +1,6 @@
 ## Basic Information
 
-Tipcat (tip-cat, also knurr and spell) is the old English flicking game and a documented precursor of baseball: a small piece of wood tapered at both ends (the “cat”) is balanced on a mark, flipped into the air with a bat, and struck as far as possible while the fielders try to catch it or hit the bat (Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d). The same game family includes gilli danda in South Asia. It was played by children — boys and girls — in England and New England from at least the 17th century and survives in schoolyards and heritage festivals. Within the folk, festival and novelty games on this site, its closest relatives are [Gilli Danda](gilli-danda.html), [Chindro](chindro.html), [Ekka Dokka](ekka-dokka.html); the related pages are listed under Important Links.
+Tipcat (tip-cat, also knurr and spell) is the old English flicking game and a documented precursor of baseball: a small piece of wood tapered at both ends (the “cat”) is balanced on a mark, flipped into the air with a bat, and struck as far as possible while the fielders try to catch it or hit the bat (Encyclopaedia Britannica, n.d.; Wikipedia, n.d.-a; Wikipedia, n.d.-b; Wikipedia, n.d.-c; Wikipedia, n.d.-d). The same game family includes gilli danda in South Asia. It was played by children — boys and girls — in England and New England from at least the 17th century and survives in schoolyards and heritage festivals. Within the folk, festival and novelty games on this site, its closest relatives are [Gilli Danda](gilli-danda.html), [Chindro](chindro.html), [Ekka Dokka](ekka-dokka.html); the related pages are listed under Important Links.
 
 ## Rules
 
@@ -15,6 +15,7 @@ Tip-cat is documented in English children's game books from the 1700s (for examp
 *Figure: Mehrabireza. (2014-07-03). Indoor tip-cat variant played with a soft ball, Gonabad, Iran [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Indoor_Tip-Cat_Game.jpg*
 ## Sources
 
+- Encyclopaedia Britannica. (n.d.). Tip-cat. Retrieved November 29, 2026, from https://www.britannica.com/topic/tip-cat
 - Wikipedia. (n.d.-a). Baseball. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Baseball
 - Wikipedia. (n.d.-b). Gillidanda. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Gillidanda
 - Wikipedia. (n.d.-c). History of baseball. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/History_of_baseball

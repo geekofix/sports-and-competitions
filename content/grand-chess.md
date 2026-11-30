@@ -1,6 +1,6 @@
 ## Basic Information
 
-Grand chess is the 10x10 variant (with chancellor and archbishop) that Capablanca preferred from 1929 and that Christian Freeling refined in 2002; the 10x10 board is used in modern grand chess with world championships (Wikipedia, n.d.-b; Wikipedia, n.d.-c). Within the chess variants and mind games on this site, its closest relatives are [Capablanca Chess](capablanca-chess.html), [Chess](chess.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Grand chess is the 10x10 variant (with chancellor and archbishop) that Capablanca preferred from 1929 and that Christian Freeling refined in 2002; the 10x10 board is used in modern grand chess with world championships (Wikipedia, n.d.-b; Wikipedia, n.d.-b). Within the chess variants and mind games on this site, its closest relatives are [Capablanca Chess](capablanca-chess.html), [Chess](chess.html); the related pages are listed under Important Links (Chess Variants Pages, n.d.; Wikipedia, n.d.-a).
 
 ![Grand chess starting position diagram](https://commons.wikimedia.org/wiki/Special:Redirect/file/Grand_Chess_init_config.PNG?width=560)
 
@@ -18,9 +18,9 @@ Capablanca introduced Grand Chess on a 10x10 board in 1929; Christian Freeling's
 
 *Figure: Schach100. (2015-08-13). A 10x10 grand chess set in play [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Gro%C3%9Fes_Schach_10x10_Bild_MG_0148.jpg*
 ## Sources
+- Chess Variants Pages. (n.d.). Grand chess (Christian Freeling). Retrieved November 29, 2026, from https://www.chessvariants.com/large.dir/freeling.html
 - Wikipedia. (n.d.-a). Christian Freeling. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Christian_Freeling
 - Wikipedia. (n.d.-b). Grand chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Grand_chess
-- Wikipedia. (n.d.-c). Grand chess. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Grand_chess
 
 ### Figure Index
 

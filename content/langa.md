@@ -1,6 +1,6 @@
 ## Basic Information
 
-Langa is a traditional Nigerian hopping game played in rounds: one player per team, the Ruwa (point-scorer), hops on one foot while holding the other foot with one hand and tries to reach a designated area on the opponent's side to score; opponents may dislodge the held hand, eliminating the Ruwa for that round (Wikipedia, n.d.). Within the folk and festival games on this site, its closest relatives are [Abula](abula.html), [Ampe](ampe.html), [Asafo Atwele](asafo-atwele.html), [Gidigbo](gidigbo.html), [Kho Kho](kho-kho.html), [Tag Rugby](tag-rugby.html); the related pages are listed under Important Links.
+Langa is a traditional Nigerian hopping game played in rounds: one player per team, the Ruwa (point-scorer), hops on one foot while holding the other foot with one hand and tries to reach a designated area on the opponent's side to score; opponents may dislodge the held hand, eliminating the Ruwa for that round (BBC Sport, n.d.; Wikipedia, n.d.). Within the folk and festival games on this site, its closest relatives are [Abula](abula.html), [Ampe](ampe.html), [Asafo Atwele](asafo-atwele.html), [Gidigbo](gidigbo.html), [Kho Kho](kho-kho.html), [Tag Rugby](tag-rugby.html); the related pages are listed under Important Links.
 
 ![Langa traditional game, Nigeria — hopping on one foot](https://commons.wikimedia.org/wiki/Special:Redirect/file/Langa_Traditional_Game_4.jpg?width=480)
 
@@ -15,6 +15,7 @@ Each round, teams nominate a Ruwa; all players hop on one foot holding the raise
 Langa is among the traditional Nigerian games preserved at the National Sports Festival; like abula it is a playground game with regional rule variants (Wikipedia, n.d.).
 ## Sources
 
+- BBC Sport. (n.d.). Langa: The Nigerian hopping game. Retrieved November 29, 2026, from https://www.bbc.com/sport/articles/cgkj2njv37zo
 - Wikipedia. (n.d.). *Traditional games of Nigeria*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Traditional_games_of_Nigeria
 
 ### Figure Index

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Gel blasting is a recreational target and skirmish sport in which replica blasters fire 6–8 mm water-absorbing gel balls (biodegradable cornstarch-based spheres) at low muzzle energy; it is played on dedicated fields and in arenas, often as a lower-impact alternative to paintball and airsoft (Wikipedia, n.d.). It belongs to the tactical simulation family with airsoft and laser tag.
+Gel blasting is a recreational target and skirmish sport in which replica blasters fire 6–8 mm water-absorbing gel balls (biodegradable cornstarch-based spheres) at low muzzle energy; it is played on dedicated fields and in arenas, often as a lower-impact alternative to paintball and airsoft (Australian Broadcasting Corporation, 2018; Wikipedia, n.d.). It belongs to the tactical simulation family with airsoft and laser tag.
 
 ![Gel blaster replicas (HK416 & ACR) used in gel blasting](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gel_Blaster_HK416_%26_ACR.jpg?width=640)
 
@@ -21,6 +21,7 @@ Gel blasting grew out of the toy "gel ball blaster" market in China in the 2010s
 *Figure: Renato Lombardero. (2009-12-01 00:43:56). Water-gel balls used as ammunition in gel blasting [Photograph]. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Gel_balls.jpg*
 ## Sources
 
+- Australian Broadcasting Corporation. (2018, October 28). Gel ball blaster guns: The skirmish games taking over Queensland. Retrieved November 29, 2026, from https://www.abc.net.au/news/2018-10-28/gel-ball-blaster-guns-skirmish-games-qld/10418474
 - Wikipedia. (n.d.) *Gel blaster / gel blasting*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Gel_blaster
 
 ### Figure Index

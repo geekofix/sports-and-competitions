@@ -1,6 +1,6 @@
 ## Basic Information
 
-Long track speedway (longtrack, Langbahn) is ice speedway on long ice ovals — 1,000 m and more — instead of the classic 400 m ice track, with speeds well over 100 km/h on the straights (Wikipedia, n.d.). It belongs to the speedway family of motorsport.
+Long track speedway (longtrack, Langbahn) is ice speedway on long ice ovals — 1,000 m and more — instead of the classic 400 m ice track, with speeds well over 100 km/h on the straights (FIM Long Track, n.d.; Wikipedia, n.d.). It belongs to the speedway family of motorsport.
 
 ![Jawa 500 longtrack ice speedway machine, 1980](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jawa_1980_Ice_track_racer_7.jpg?width=420)
 
@@ -21,6 +21,7 @@ Longtrack ice speedway developed in the Netherlands and Germany in the 1960s–7
 *Figure: Piero at Dutch Wikipedia. (5 March 2005 (original upload date)). Jawa ice track racer detail, 1980 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jawa_1980_Ice_track_racer_1.jpg*
 ## Sources
 
+- FIM Long Track. (n.d.). Long track ice speedway. Retrieved November 29, 2026, from https://fim-longtrack.com/
 - Wikipedia. (n.d.) *Ice speedway / longtrack*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Ice_speedway
 
 ### Figure Index

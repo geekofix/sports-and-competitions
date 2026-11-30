@@ -1,10 +1,6 @@
 ## Basic Information
 
-Steinholding (from the German *Stein*, stone, and *halten*, to hold) is a strength sport in which an athlete holds a heavy stone — classically a stone mug or "beer stein" — with a fully extended straight arm for as long as possible, with the heaviest hold or the longest time deciding the winner; it belongs to the "stones of strength" tradition of the Bavarian and Alpine strongman scene and to the heavy athletics of the Highland games (Wikipedia, n.d.-b). There is no single world federation for steinholding; it is contested at Highland games, strongman meets and dedicated steinholding competitions organized by national Highland games associations such as the Scottish Highland Games Association (SHAG) and the North American Scottish Games Association (NASGA), plus promoters of strongman events (Wikipedia, n.d.-a). Both men and women compete, in separate divisions with lighter stones for women, and age classes from junior to masters exist at Highland games (Wikipedia, n.d.-a).
-
-![Athletes after the 2013 Highland Games at the Niagara Celtic Heritage Festival](https://commons.wikimedia.org/wiki/Special:Redirect/file/Highland_Games_Athletes.jpg?width=480)
-
-*Figure: Bbkoda. (2014, June 4). Highland Games Athletes [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Highland_Games_Athletes.jpg*
+Steinholding (from the German *Stein*, stone, and *halten*, to hold) is a strength sport in which an athlete holds a heavy stone — classically a stone mug or "beer stein" — with a fully extended straight arm for as long as possible, with the heaviest hold or the longest time deciding the winner; it belongs to the "stones of strength" tradition of the Bavarian and Alpine strongman scene and to the heavy athletics of the Highland games (U.S. Steinholding Association, n.d.; Wikipedia, n.d.-b). There is no single world federation for steinholding; it is contested at Highland games, strongman meets and dedicated steinholding competitions organized by national Highland games associations such as the Scottish Highland Games Association (SHAG) and the North American Scottish Games Association (NASGA), plus promoters of strongman events (Wikipedia, n.d.-a). Both men and women compete, in separate divisions with lighter stones for women, and age classes from junior to masters exist at Highland games (Wikipedia, n.d.-a).
 
  Within the strength and lifting family on this site, its closest relatives are [Stone Put](stone-put.html), [Strongman](strongman.html), [Weightlifting](weightlifting.html), [Olympic Weightlifting Snatch](olympic-weightlifting-snatch.html), [Olympic Weightlifting Clean And Jerk](olympic-weightlifting-clean-and-jerk.html); the related pages are listed under Important Links.
 
@@ -17,12 +13,9 @@ In the classic steinholding event each competitor gets up to three attempts; the
 Stones of strength have been lifted in Scotland and the Alps for centuries — the "Manhood Stone" (Clach Cuid Fir, over 100 lb) had to be lifted onto a wall or to a set height at Highland games — and the timed hold variant developed in Bavaria, where holding a full *Maß* beer stein at arm's length became a folk test of strength at village festivals (Wikipedia, n.d.-b). The modern competitive form is embedded in the Highland games movement revived in the 19th century and in the strongman contests popularized in the 20th century; one of the most famous strength icons of the era, the Canadian strongman Louis Cyr (1863–1912), who could lift a 4,337 lb stone and was called the strongest man in the world, exemplifies the stones-of-strength tradition from which steinholding grew (Wikipedia, n.d.-a).
 ## Sources
 
+- U.S. Steinholding Association. (n.d.). Official steinholding rules. Retrieved November 29, 2026, from https://www.ussteinholding.com/info/official-steinholding-rules
 - Wikipedia. (n.d.-a). *Highland games — heavy athletics events including steinholding-style holds; SHAG and NASGA; men's and women's divisions, youth classes; Louis Cyr, strongest man of his era (1863–1912)*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Highland_games
 - Wikipedia. (n.d.-b). *Steinholding and stones of strength — timed hold of a heavy stone with a straight arm; Manhood Stone Clach Cuid Fir; Bavarian Maß-hold tradition; three attempts, heaviest or longest wins*. Retrieved November 23, 2026, from https://en.wikipedia.org/wiki/Steinholding
-
-### Figure Index
-
-- Bbkoda. (2014, June 4). *Highland Games Athletes* [Photograph]. Wikimedia Commons. Retrieved November 23, 2026, from https://commons.wikimedia.org/wiki/File:Highland_Games_Athletes.jpg (CC BY-SA 3.0)
 
 ## Important Links
 

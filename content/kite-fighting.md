@@ -1,6 +1,6 @@
 ## Basic Information
 
-Kite fighting is competitive cutting of the opponent's kite line: fighters fly paper- or plastic-covered kites coated with abrasive glass powder (called manja or 'glass line') and try to saw through the rival's line so their kite falls; it is the traditional sport of the Basant festival in Lahore, Pakistan, and of Makar Sankranti in India and of kite festivals in Afghanistan and Bangladesh (Wikipedia, n.d.). Matches are one-on-one; the last kite in the air wins, and festivals draw thousands of participants; men and women both fly at festivals (women's sections exist in Pakistan).
+Kite fighting is competitive cutting of the opponent's kite line: fighters fly paper- or plastic-covered kites coated with abrasive glass powder (called manja or 'glass line') and try to saw through the rival's line so their kite falls; it is the traditional sport of the Basant festival in Lahore, Pakistan, and of Makar Sankranti in India and of kite festivals in Afghanistan and Bangladesh (Al Jazeera, 2025; Wikipedia, n.d.). Matches are one-on-one; the last kite in the air wins, and festivals draw thousands of participants; men and women both fly at festivals (women's sections exist in Pakistan).
 
 ![Kite flying at a Basant festival](https://commons.wikimedia.org/wiki/Special:Redirect/file/A_Basant_festival_Kite_flying.jpg?width=640)
 
@@ -21,6 +21,7 @@ Kite fighting has centuries of history in South Asia — the Mughal-era traditio
 *Figure: Kripa arts 555. (2026-01-08 15:27:44). Kites at the Basant Panchami festival [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Basant_panchmi_kites_festival_l.jpg*
 ## Sources
 
+- Al Jazeera. (2025, February 8). Why has Pakistan’s Punjab province imposed a complete ban on kite flying? Retrieved November 29, 2026, from https://www.aljazeera.com/features/2025/2/8/why-has-pakistans-punjab-province-imposed-a-complete-ban-on-kite-flying
 - Wikipedia. (n.d.) *Kite fighting — patang bazi, Basant Lahore, manja line, Makar Sankranti, rules*. Retrieved November 27, 2026, from https://en.wikipedia.org/wiki/Kite_fighting
 
 ### Figure Index

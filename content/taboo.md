@@ -1,6 +1,6 @@
 ## Basic Information
 
-Taboo (1989, Parker Brothers) is the party guessing game: one player describes a target word without using the listed 'taboo' words while teammates guess within a timer (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [Codenames](codenames.html), [Avalon](avalon.html), [Mafia (Werewolf)](mafia-werewolf.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Taboo (1989, Parker Brothers) is the party guessing game: one player describes a target word without using the listed 'taboo' words while teammates guess within a timer (Hasbro, n.d.; Wikipedia, n.d.-a). Within the mind, board and card games on this site, its closest relatives are [Codenames](codenames.html), [Avalon](avalon.html), [Mafia (Werewolf)](mafia-werewolf.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
 
 ![A Taboo game box](https://commons.wikimedia.org/wiki/Special:Redirect/file/Taboo_02.jpg?width=560)
 
@@ -14,8 +14,8 @@ Cards with a target word and 5 forbidden words; sand timer (60 s); correct guess
 
 Invented in 1989 (patented in 1989); published by Parker Brothers; sold worldwide; the game box photo (2019) documents it (Wikipedia, n.d.-a).
 ## Sources
+- Hasbro. (n.d.). Taboo — game rules and instructions. Retrieved November 29, 2026, from https://instructions.hasbro.com/en-us/instruction/taboo-game-instructions
 - Wikipedia. (n.d.-a). Taboo (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Taboo_(game)
-- Wikipedia. (n.d.-b). Taboo (game). Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Taboo_(game)
 
 ### Figure Index
 

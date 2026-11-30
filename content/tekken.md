@@ -1,6 +1,6 @@
 ## Basic Information
 
-Competitive Tekken is the esports scene of Bandai Namco's 3D fighting-game series, currently Tekken 8 (2024) — 1v1 matches of best-of-3 rounds (60-second round timer), with health bars, walls, throws and Tekken 8's Heat system (Heat Smash, Heat Burst) deciding sets (Wikipedia, n.d.-a; Bandai Namco Entertainment, n.d.; Bandai Namco, n.d.). The premier circuits are the Tekken World Tour (TWT, run by Bandai Namco since 2017), EVO, and the Esports World Cup (Wikipedia, n.d.-b). (Bandai Namco Entertainment, n.d.)
+Competitive Tekken is the esports scene of Bandai Namco's 3D fighting-game series, currently Tekken 8 (2024) — 1v1 matches of best-of-3 rounds (60-second round timer), with health bars, walls, throws and Tekken 8's Heat system (Heat Smash, Heat Burst) deciding sets (Wikipedia, n.d.-a; Bandai Namco Entertainment, n.d.; Bandai Namco, n.d.). The premier circuits are the Tekken World Tour (TWT, run by Bandai Namco since 2017), EVO, and the Esports World Cup (Bandai Namco Studios, n.d.; Wikipedia, n.d.-b). (Bandai Namco Entertainment, n.d.)
 
 At EVO 2026 (Las Vegas, 26–28 June) Pakistan's Arslan Ash won the Tekken 8 tournament, beating Korea's Rangchu 3–2 in the grand final — his eighth EVO title overall, tying the all-time record (Wikipedia, n.d.-c). The 2025 TWT Finals in Malmö were won by Korea's LowHigh, and the 2026 TWT Finals are set for the inaugural EVO Singapore (Wikipedia, n.d.-b).
 
@@ -30,6 +30,7 @@ Legends include Korea's Bae "Knee" Jae-min (multiple EVO and TWT titles), Yoon "
 ## Sources
 
 - Bandai Namco Entertainment. (n.d.). *Tekken World Tour — official circuit, tiers (Master+, Master, Challenger, Dojo), Finals qualification incl. 2026 EVO Singapore*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tekken_World_Tour
+- Bandai Namco Studios. (n.d.). Tekken series. Retrieved November 29, 2026, from https://www.bandainamcostudios.com/en/products/tekken.html
 - Wikipedia. (n.d.-a). *Arslan Ash — eight-time EVO champion; EVO 2026 Tekken 8 win over Rangchu 3–2; 2023 Triple Crown*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Arslan_Ash
 - Wikipedia. (n.d.-b). *Tekken World Tour — seasons and Finals champions 2017–2025 (Qudans, Rangchu, Chikurin, Atif, Arslan Ash, Rangchu, LowHigh); 2026 Finals at EVO Singapore*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tekken_World_Tour
 - Wikipedia. (n.d.-c). *Tekken — series since 1994; rounds, 60-s timer, Heat system in Tekken 8*. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Tekken

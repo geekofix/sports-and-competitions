@@ -1,6 +1,6 @@
 ## Basic Information
 
-The mud pit belly flop is a novelty competition in which contestants leap or dive belly-first into a pit of watery mud, and are judged on the size of the splash, the style of the flop and showmanship rather than on distance or speed (Wikipedia, n.d.-a). It is best known as one of the signature events of the Summer Redneck Games, an annual festival of deliberately silly rural competitions held in East Dublin, Georgia, and of similar events such as the Canadian Redneck Games in Minto, Ontario (Wikipedia, n.d.-a). Both women and men compete in the same heats, and the event has become one of the most photographed novelty contests in the United States.
+The mud pit belly flop is a novelty competition in which contestants leap or dive belly-first into a pit of watery mud, and are judged on the size of the splash, the style of the flop and showmanship rather than on distance or speed (BBC Travel, 2012; Wikipedia, n.d.-a). It is best known as one of the signature events of the Summer Redneck Games, an annual festival of deliberately silly rural competitions held in East Dublin, Georgia, and of similar events such as the Canadian Redneck Games in Minto, Ontario (Wikipedia, n.d.-a). Both women and men compete in the same heats, and the event has become one of the most photographed novelty contests in the United States.
 
  Within the folk and festival games family on this site, its closest relatives are [Cheese Rolling](cheese-rolling.html), [Egg Tapping](egg-tapping.html), [Shovel Racing](shovel-racing.html), [Lawn Mower Racing](lawn-mower-racing.html), [Bed Racing](bed-racing.html); the related pages are listed under Important Links.
 
@@ -13,6 +13,7 @@ Contestants take turns jumping from a platform or the pit edge into a shallow pi
 The Redneck Games were started in 1996 by Mac Davis, general manager of radio station WQZY-FM in East Dublin, Georgia, after commentators said the 1996 Atlanta Olympics would be run by "rednecks" (Wikipedia, n.d.-a). The first Redneck Summer Games drew about 5,000 people — more than double the town's population — and the mud pit belly flop quickly became one of its most photographed events (Wikipedia, n.d.-a). The games ran annually until 2021 and have been revived since, spawning copycat events such as the Canadian Redneck Games; the belly flop contest has been won by both women and men, including winners such as Ron Johnson (2002) and Andrew Fremming (2006) (Wikipedia, n.d.-a; Wikipedia, n.d.-b).
 ## Sources
 
+- BBC Travel. (2012, May 21). Worldwide weird: The summer Redneck Games begin. Retrieved November 29, 2026, from https://www.bbc.com/travel/article/20120521-worldwide-weird-the-summer-redneck-games-begin
 - Wikipedia. (n.d.-a). *Belly flop*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Belly_flop
 - Wikipedia. (n.d.-b). *Redneck Games*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Redneck_Games
 

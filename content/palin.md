@@ -1,6 +1,6 @@
 ## Basic Information
 
-Palín is the traditional stick-and-ball game of the Mapuche people of Chile — a cousin of field hockey and hurling — in which two teams on a long, narrow field (the paliwe) strike a small leather or wooden ball with curved wooden sticks (wiño), aiming to drive it over the opponent's goal line (Wikipedia, n.d.). It is one of the oldest documented team games of the Americas, described by Spanish chroniclers already in the 16th century, and is recognized in Chile as living traditional sport heritage (Wikipedia, n.d.). The game is played by community clubs across south-central Chile, with regional championships and both men's and women's teams keeping the tradition alive as living Mapuche culture (Wikipedia, n.d.).
+Palín is the traditional stick-and-ball game of the Mapuche people of Chile — a cousin of field hockey and hurling — in which two teams on a long, narrow field (the paliwe) strike a small leather or wooden ball with curved wooden sticks (wiño), aiming to drive it over the opponent's goal line (Museo Mapuche de Cañete, n.d.; Wikipedia, n.d.). It is one of the oldest documented team games of the Americas, described by Spanish chroniclers already in the 16th century, and is recognized in Chile as living traditional sport heritage (Wikipedia, n.d.). The game is played by community clubs across south-central Chile, with regional championships and both men's and women's teams keeping the tradition alive as living Mapuche culture (Wikipedia, n.d.).
 
  Within the combat sports and martial arts family on this site, its closest relatives are [Boxing](boxing.html), [Bare Knuckle Boxing](bare-knuckle-boxing.html), [Kickboxing](kickboxing.html), [Muay Thai](muay-thai.html), [Muay Boran](muay-boran.html); the related pages are listed under Important Links.
 
@@ -21,6 +21,7 @@ Palín was played by the Mapuche long before the colonial era — the first Span
 *Figure: Lehmert, F. (1854). Palín o "chueca" Mapuche, Chile — from Claudio Gay's Atlas de la historia física y política de Chile [Illustration]. Memoria Chilena. Public domain. https://commons.wikimedia.org/wiki/File:Palin_mapuche.jpg*
 ## Sources
 
+- Museo Mapuche de Cañete. (n.d.). Palín: un encuentro espiritual, social y político. Retrieved November 29, 2026, from https://www.museomapuchecanete.gob.cl/colecciones/palin-un-encuentro-espiritual-social-y-politico
 - Wikipedia. (n.d.). *Palin (game)*. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Palin_(game)
 
 ### Figure Index

@@ -1,6 +1,6 @@
 ## Basic Information
 
-Latrunculi ('game of the soldiers') is the Roman board game played on a grid (often 8x8 or 7x8): soldiers move orthogonally any distance like a rook until blocked, and capture by custodial enclosure (surrounding an enemy on two opposite sides) (Wikipedia, n.d.-b; Wikipedia, n.d.-c). It is a possible ancestor of tafl games. Within the mind, board and card games on this site, its closest relatives are [Hnefatafl](hnefatafl.html), [Tablut](tablut.html), [Alquerque](alquerque.html); the related pages are listed under Important Links (Wikipedia, n.d.-a).
+Latrunculi ('game of the soldiers') is the Roman board game played on a grid (often 8x8 or 7x8): soldiers move orthogonally any distance like a rook until blocked, and capture by custodial enclosure (surrounding an enemy on two opposite sides) (Wikipedia, n.d.-a; Wikipedia, n.d.-b). It is a possible ancestor of tafl games. Within the mind, board and card games on this site, its closest relatives are [Hnefatafl](hnefatafl.html), [Tablut](tablut.html), [Alquerque](alquerque.html); the related pages are listed under Important Links (Chess Variants Pages, n.d.; Wikipedia, n.d.-a).
 
 ![The Roman board game of Ludus latrunculorum at the British Museum](https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Roman_board_game_of_Ludus_latrunculorum_%2854969066027%29.jpg?width=560)
 
@@ -18,9 +18,9 @@ Played throughout the Roman Empire (boards and pieces found at Complutum, Spain,
 
 *Figure: Wolfgang Sauber. (07.06.2009). Museum Quintana — Roman soldiers game [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Museum_Quintana_-_R%C3%A4uberspiel.jpg*
 ## Sources
+- Chess Variants Pages. (n.d.). Latrunculi and Petteia — rules. Retrieved November 29, 2026, from https://www.chessvariants.com/rules/latrunculi-petteia-xxi
 - Wikipedia. (n.d.-a). Latrunculi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Latrunculi
-- Wikipedia. (n.d.-b). Latrunculi. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Latrunculi
-- Wikipedia. (n.d.-c). Ludus latrunculorum. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ludus_latrunculorum
+- Wikipedia. (n.d.-b). Ludus latrunculorum. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Ludus_latrunculorum
 
 ### Figure Index
 
