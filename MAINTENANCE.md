@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (Tier 4 closed: spot check one page per letter (26 pages, seed 20261129) all compliant; no full alphabet pass needed — only systemic issue found in tiers 1-3 was the mangled-metrics corruption, repaired repo-wide; header stats line now shows only 'last content update' (commit 6200a44); QS 0/0/204, wiki-only 1 (lelo-burti, owner decision pending); 1351 entries, build idempotent). Prior: Tier 3 sample + metrics repair — AUDIT.md row 25.
+Last updated: 2026-11-29 (lelo-burti slug collision resolved: page now covers the Georgian folk game per the list entry; the racing-driver content moved to new entry 'luciano-burti' with corrected facts and non-Wikipedia sources — wiki-only is now 0; QS 0/0/205; 1352 entries, build idempotent; header stats line removed, footer 'Last reviewed' remains; audit layers 1-4 complete — AUDIT.md rows 1-27).
 
 ## Project intent — where suggestions come from
 

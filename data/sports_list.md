@@ -720,6 +720,7 @@
 | Lucha Leonesa                              | https://www.youtube.com/results?search_query=lucha+leonesa                              |
 | Luge                                       | https://www.youtube.com/results?search_query=luge                                       |
 | Luge Doubles                               | https://www.youtube.com/results?search_query=luge+doubles                               |
+| Luciano Burti                             | https://www.youtube.com/results?search_query=Luciano+Burti                              |
 | Lumberjack Championships                   | https://www.youtube.com/results?search_query=lumberjack+championships                   |
 | Lure Coursing                              | https://www.youtube.com/results?search_query=lure+coursing                              |
 | Luta Livre                                 | https://www.youtube.com/results?search_query=luta+livre                                 |
