@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (layer 2 tier 2 batches 9-10: quote audit finished the 120-page longest-quote list — batches 9 (12 pages) + 10 (3 pages) all compliant, no edits; reports .vibe/AUDIT_LAYER2_TIER2_BATCH9/10.md; 8 quote fixes total in tier-2 quote batches 3-8: khuviin-tamir, zhorgo-salysh, omweso, pizza-dough-throwing, dorset-wrestling, bartitsu x2, lancashire-wrestling; QS 0 High / 73 Medium / 249 Low; 1351 entries, 1913 images, build idempotent). Prior: tier 2 batch 8 (lancashire-wrestling quote cited) — AUDIT.md row 19.
+Last updated: 2026-11-29 (layer 2 tier 2 quote work complete: 120 longest-quote pages in batches 1-10 + full sweep of the remaining 497 quote pages in batch 11; 10 quote fixes total: khuviin-tamir, zhorgo-salysh, omweso, pizza-dough-throwing, dorset-wrestling, bartitsu x2, lancashire-wrestling, cammag, mongolian-horse-racing — all now marked+cited, repo-wide max quote 94 ch, 0 quotes over 300; reports .vibe/AUDIT_LAYER2_TIER2_BATCH3..11.md; QS 0 High / 73 Medium / 249 Low; 1351 entries, 1913 images, build idempotent). Prior: batches 9-10 (longest-quote list exhausted, all compliant) — AUDIT.md rows 20-21.
 
 ## Project intent — where suggestions come from
 
