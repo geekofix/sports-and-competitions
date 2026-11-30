@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (layer 2 tier 2 batch 4: quote audit of 12 more longest-quote pages, report .vibe/AUDIT_LAYER2_TIER2_BATCH4.md; 10 compliant, 2 fixed — omweso + pizza-dough-throwing quotes now cited in place; QS 0 High / 73 Medium / 249 Low; 1351 entries, 1913 images, build idempotent). Prior: layer 2 tier 2 batch 3 quotes (12 pages, 2 fixed: khuviin-tamir, zhorgo-salysh) and batch 3 wiki-only (60 pages, wiki-only 61→1) — see AUDIT.md rows 13-15.
+Last updated: 2026-11-29 (layer 2 tier 2 batch 5: quote audit of 12 more longest-quote pages, report .vibe/AUDIT_LAYER2_TIER2_BATCH5.md; 11 compliant, 1 fixed — dorset-wrestling quote now cited; QS 0 High / 73 Medium / 249 Low; 1351 entries, 1913 images, build idempotent). Prior: tier 2 batches 3-4 (24 longest-quote pages audited, 4 fixes total: khuviin-tamir, zhorgo-salysh, omweso, pizza-dough-throwing) — see AUDIT.md rows 14-15.
 
 ## Project intent — where suggestions come from
 
