@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (Tier 3 random 5% sample complete: 68 pages, seed 20261129; systemic mangled-metrics repair across 30 files + brawlhalla rewrite committed; QS stable at 0 High / 0 Medium / 204 Low (accepted artifacts), wiki-only 1 (lelo-burti, owner decision pending); scanner + reports in /workspace/.vibe/; 1351 entries, build idempotent; open: header stats line to be reduced to 'last content update' only (owner request), Tier 4 decision, lelo-burti). Prior: QS fix batches 23-24 — AUDIT.md rows 23-24.
+Last updated: 2026-11-29 (Tier 4 closed: spot check one page per letter (26 pages, seed 20261129) all compliant; no full alphabet pass needed — only systemic issue found in tiers 1-3 was the mangled-metrics corruption, repaired repo-wide; header stats line now shows only 'last content update' (commit 6200a44); QS 0/0/204, wiki-only 1 (lelo-burti, owner decision pending); 1351 entries, build idempotent). Prior: Tier 3 sample + metrics repair — AUDIT.md row 25.
 
 ## Project intent — where suggestions come from
 
