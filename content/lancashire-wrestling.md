@@ -12,7 +12,7 @@ Catch-as-catch-can: any hold is legal (half nelsons, hammerlocks, leg rides, gro
 
 ## History
 
-Lancashire wrestling was the dominant professional style in northern England from the 1700s; the traveling-circus era in 19th-century America turned it into catch wrestling as a spectator sport. Edwin Bibby ("the Napoleon of wrestling") was world champion in the 1880s; the 1889 Pollock/Badminton Library manual illustrated the holds. The style directly influenced catch wrestling, shoot wrestling and the early UFC/Vale tudo rules (Scientific Wrestling, n.d.).
+Lancashire wrestling was the dominant professional style in northern England from the 1700s; the traveling-circus era in 19th-century America turned it into catch wrestling as a spectator sport. Edwin Bibby ("the Napoleon of wrestling") (Wikipedia, n.d.-a) was world champion in the 1880s; the 1889 Pollock/Badminton Library manual illustrated the holds. The style directly influenced catch wrestling, shoot wrestling and the early UFC/Vale tudo rules (Scientific Wrestling, n.d.).
 
 ![Edwin Bibby, catch-as-catch-can world champion — 1888 cigarette card](https://commons.wikimedia.org/wiki/Special:Redirect/file/Edwin_Bibby%2C_Catch_as_Catch_Can-_Wrestler%2C_from_World%27s_Champions%2C_Second_Series_%28N43%29_for_Allen_%26_Ginter_Cigarettes_MET_DP839307.jpg?width=420)
 
