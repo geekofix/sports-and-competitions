@@ -14,7 +14,7 @@ Hex board shaped as a hexagon with 10 cells per side; win by ring around a cell/
 
 Invented by Christian Freeling (Netherlands) in 1981; it belongs to the connection-game family with Hex and Y. The Havannah world championship is held regularly (Wikipedia, n.d.).
 ## Sources
-- Christian Freeling. (designer). Havannah rules. Retrieved November 26, 2026, from https://www.freelinggames.nl
+- Christian Freeling. (designer). (n.d.). *Havannah rules*. Retrieved November 26, 2026, from https://www.freelinggames.nl
 - Wikipedia. (n.d.-a). Havannah. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Havannah
 - Wikipedia. (n.d.-b). Havannah. Retrieved November 26, 2026, from https://en.wikipedia.org/wiki/Havannah
 

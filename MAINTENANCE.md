@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (QS scanner rebuilt after session loss and first fix batch committed: 10 broken `%3Fwidth` image URLs repaired, 8 narrative release-year pseudo-cites rephrased, 2 morabaraba quotes cited; QS now 0 High / 0 Medium / 239 Low (34 uncited sources, 195 parser artifacts, 10 ethics mentions), wiki-only 1 (lelo-burti, owner decision pending); scanner + baseline report in /workspace/.vibe/qs_scan.py + QS_BASELINE.md; 1351 entries, build idempotent). Prior: layer 2 tier 2 quote work complete (batches 1-11, 10 quote fixes, max quote 94 ch) — AUDIT.md rows 11-22.
+Last updated: 2026-11-29 (QS scanner rebuilt and hardened after session loss; fix batches 23-24 committed: 10 broken `%3Fwidth` image URLs repaired, 8 narrative release-year pseudo-cites rephrased, 2 morabaraba quotes cited, havannah source entry APA-repaired; all 34 apparent uncited-source findings were scanner false positives and cleared by matcher improvements; QS now 0 High / 0 Medium / 204 Low (194 parser artifacts + 10 ethics mentions, accepted no-action), wiki-only 1 (lelo-burti, owner decision pending); scanner + baseline in /workspace/.vibe/qs_scan.py + QS_BASELINE.md; 1351 entries, build idempotent; next: Tier 3 random 5% sample). Prior: layer 2 tier 2 quote work complete (AUDIT.md rows 11-23).
 
 ## Project intent — where suggestions come from
 
