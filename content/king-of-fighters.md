@@ -1,6 +1,6 @@
 ## Basic Information
 
-The King of Fighters (KOF) is SNK's crossover fighting series; KOF XV (2022) is the current title and an EVO main-stage game (Wikipedia, n.d.) (SNK, n.d.). Matches: 3v3 team battles, best-of-3 rounds, best-of-3 — sets (best-of-5 finals); open to all genders.
+The King of Fighters (KOF) is SNK's crossover fighting series; KOF XV, released in 2022, is the current title and an EVO main-stage game (Wikipedia, n.d.) (SNK, n.d.). Matches: 3v3 team battles, best-of-3 rounds, best-of-3 — sets (best-of-5 finals); open to all genders.
 
 ![KOF-98 arcade cabinet](https://commons.wikimedia.org/wiki/Special:Redirect/file/KOF-98_arcade_cabinet.jpg?width=640)
 

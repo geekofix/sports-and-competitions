@@ -16,7 +16,7 @@ Competitive freeride rules (FWT): each rider gets one run on the chosen face (tw
 
 Heliskiing began commercially in 1965 in the Bugaboos, British Columbia (Canada Mountain Holidays, CMH), and in the Alps from the 1970s; the first freeride competitions date to the late 1990s and evolved into today's Freeride World Tour, founded in 2008 as the Swatch Freeride World Tour and held across venues in North America, Europe, Japan and New Zealand, with separate men's and women's tours (Wikipedia, n.d.).
 
-![Heliskiing group at Švýcarsko (Czech Republic)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Heliski_%C5%A0v%C3%A9dsko_2.jpg%3Fwidth=640)
+![Heliskiing group at Švýcarsko (Czech Republic)](https://commons.wikimedia.org/wiki/Special:Redirect/file/Heliski_%C5%A0v%C3%A9dsko_2.jpg?width=640)
 
 *Figure: Josef Simunek. (2017-04-14). Heliskiing group at Švýcarsko (Czech Republic) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Heliski_%C5%A0v%C3%A9dsko_2.jpg*
 ## Sources

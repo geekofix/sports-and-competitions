@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (layer 2 tier 2 quote work complete: 120 longest-quote pages in batches 1-10 + full sweep of the remaining 497 quote pages in batch 11; 10 quote fixes total: khuviin-tamir, zhorgo-salysh, omweso, pizza-dough-throwing, dorset-wrestling, bartitsu x2, lancashire-wrestling, cammag, mongolian-horse-racing — all now marked+cited, repo-wide max quote 94 ch, 0 quotes over 300; reports .vibe/AUDIT_LAYER2_TIER2_BATCH3..11.md; QS 0 High / 73 Medium / 249 Low; 1351 entries, 1913 images, build idempotent). Prior: batches 9-10 (longest-quote list exhausted, all compliant) — AUDIT.md rows 20-21.
+Last updated: 2026-11-29 (QS scanner rebuilt after session loss and first fix batch committed: 10 broken `%3Fwidth` image URLs repaired, 8 narrative release-year pseudo-cites rephrased, 2 morabaraba quotes cited; QS now 0 High / 0 Medium / 239 Low (34 uncited sources, 195 parser artifacts, 10 ethics mentions), wiki-only 1 (lelo-burti, owner decision pending); scanner + baseline report in /workspace/.vibe/qs_scan.py + QS_BASELINE.md; 1351 entries, build idempotent). Prior: layer 2 tier 2 quote work complete (batches 1-11, 10 quote fixes, max quote 94 ch) — AUDIT.md rows 11-22.
 
 ## Project intent — where suggestions come from
 

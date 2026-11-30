@@ -1,6 +1,6 @@
 ## Basic Information
 
-ZERTZ (1998) is a marble game by Kris Burm on a board that shrinks as marbles are removed: players place rings on a hexagonal board and remove their own marbles; a player unable to place a ring loses; the goal is to force the opponent into a losing position (zugzwang) (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [Abalone](abalone.html), [DVONN](dvonn.html); the related pages are listed under Important Links (GIPF project, n.d.).
+ZERTZ, released in 1998, is a marble game by Kris Burm on a board that shrinks as marbles are removed: players place rings on a hexagonal board and remove their own marbles; a player unable to place a ring loses; the goal is to force the opponent into a losing position (zugzwang) (Wikipedia, n.d.-b). Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [Abalone](abalone.html), [DVONN](dvonn.html); the related pages are listed under Important Links (GIPF project, n.d.).
 
 ![ZERTZ game at Essen Spiel'07](https://commons.wikimedia.org/wiki/Special:Redirect/file/Zertz_1.jpg?width=560)
 

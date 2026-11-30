@@ -2,7 +2,7 @@
 
 Rink hockey — quad hockey, hardball hockey or, in British English, roller hockey — is the traditional quad-skate form of roller hockey: two teams of five (four skaters plus a goalkeeper) drive a hard ball with curved cane sticks into the opponent’s goal on a smooth rink of about 40 × 20 m, playing two 25-minute halves with a 15-minute halftime, up to two 5-minute golden-goal overtime periods and, if still tied, a penalty shootout (Wikipedia, n.d.). It is a limited-contact sport: excessive contact is forbidden, unlike inline hockey (Wikipedia, n.d.). The world governing body is World Skate (successor of FIRS, founded 21 April 1924); the Rink Hockey World Championship has been held since 1936 in Stuttgart and, since 1989, every two years on odd years, and since 2017 the discipline has been part of the biennial World Skate Games (World Skate, n.d.). More than 44 editions have been played, dominated by Spain (18 titles), Portugal (16), Argentina (6) and Italy (4), and the sport was a demonstration sport at the 1992 Barcelona Olympics (Wikipedia, n.d.).
 
-![Rink hockey Euroleague match Genève vs Hockey Valdagno, 2012–13](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rink-Hockey_Euroleague_2012-2013_-_Gen%C3%A8ve_vs_Hockey_Valdagno_-_16.jpg%3Fwidth=640)
+![Rink hockey Euroleague match Genève vs Hockey Valdagno, 2012–13](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rink-Hockey_Euroleague_2012-2013_-_Gen%C3%A8ve_vs_Hockey_Valdagno_-_16.jpg?width=640)
 
 *Figure: Clément Bucco-Lechat. (2013-02-16 18:10:26). Rink hockey Euroleague match Genève vs Hockey Valdagno, 2012–13 [Photograph]. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Rink-Hockey_Euroleague_2012-2013_-_Gen%C3%A8ve_vs_Hockey_Valdagno_-_16.jpg*
 

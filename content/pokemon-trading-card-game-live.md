@@ -16,7 +16,7 @@ TCG rules: 60-card decks with six prize cards as a win condition (knockout or de
 
 The TCG was created in 1996 by Creatures Inc.; PTCGL replaced Pokémon TCG Online in 2022 and became the official digital qualifier path to the World Championships from 2023 (Wikipedia, n.d.).
 
-![Pokémon TCG QR code event, Rotterdam 2021](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pok%C3%A9mon_Trading_Card_Game_QR_Code,_Hillegersberg,_Rotterdam_%282021%29_01.jpg%3Fwidth=640)
+![Pokémon TCG QR code event, Rotterdam 2021](https://commons.wikimedia.org/wiki/Special:Redirect/file/Pok%C3%A9mon_Trading_Card_Game_QR_Code,_Hillegersberg,_Rotterdam_%282021%29_01.jpg?width=640)
 
 *Figure: Donald Trung Quoc Don. (2021-11-25 09:26:46). Pokémon TCG QR code event, Rotterdam 2021 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Trading_Card_Game_QR_Code,_Hillegersberg,_Rotterdam_(2021)_01.jpg*
 ## Sources

@@ -12,7 +12,7 @@ Three phases: (1) placing — players alternately place one cow on an empty poin
 
 ## History
 
-The earliest known morabaraba diagram is carved in the temple of Kurna, Egypt, c. 1440 BC, and rock-carved boards in Southern Africa are claimed to be at least 800 years old, refuting the old theory of a European origin; mill games reached the region via Indian Ocean trade (boards also found in Sri Lanka, c. AD 10). The Sotho name moraba-raba means “to mill” or “to go round in a circle.” Among Basotho migrant mineworkers the game appears in the difela song-poems. Mind Sports South Africa formalized the “generally accepted rules” and has organized world championships since 1997; South African federations have also campaigned for the game's inclusion in the Olympic programme.
+The earliest known morabaraba diagram is carved in the temple of Kurna, Egypt, c. 1440 BC, and rock-carved boards in Southern Africa are claimed to be at least 800 years old, refuting the old theory of a European origin; mill games reached the region via Indian Ocean trade (boards also found in Sri Lanka, c. AD 10). The Sotho name moraba-raba means “to mill” or “to go round in a circle” (Wikipedia, n.d.-a). Among Basotho migrant mineworkers the game appears in the difela song-poems. Mind Sports South Africa formalized the “generally accepted rules” (Mind Sports South Africa / morabaraba.co.za, n.d.) and has organized world championships since 1997; South African federations have also campaigned for the game's inclusion in the Olympic programme.
 
 ![A game of morabaraba in progress, 2025](https://commons.wikimedia.org/wiki/Special:Redirect/file/Playing_a_game_of_Morabaraba_02.jpg?width=420)
 

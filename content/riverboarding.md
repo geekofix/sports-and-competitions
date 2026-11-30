@@ -6,7 +6,7 @@ Riverboarding is prone river surfing on a bodyboard-style board: the rider lies 
 
 *Figure: Alex Koutzoukis. (2006-10-24). Riverboarder on the Kern River, California [Photograph]. Wikimedia Commons. CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:KernRiverboarding01.jpg*
 
-![Rémi Camus swimming down the Mekong (riverboarding/hydrospeed pioneer)](https://commons.wikimedia.org/wiki/Special:Redirect/file/R%C3%A9mi_Camus_pendant_la_descente_du_fleuve_M%C3%A9kong_%C3%A0_la_nage.jpg%3Fwidth=480)
+![Rémi Camus swimming down the Mekong (riverboarding/hydrospeed pioneer)](https://commons.wikimedia.org/wiki/Special:Redirect/file/R%C3%A9mi_Camus_pendant_la_descente_du_fleuve_M%C3%A9kong_%C3%A0_la_nage.jpg?width=480)
 
 *Figure: Camus Rémi. (2013-11-02). Rémi Camus swimming down the Mekong (riverboarding/hydrospeed pioneer) [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:R%C3%A9mi_Camus_pendant_la_descente_du_fleuve_M%C3%A9kong_%C3%A0_la_nage.jpg*
 

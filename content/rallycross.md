@@ -6,7 +6,7 @@ The top class since 2022 is RX1e: all-electric supercars with two motors produci
 
 Sweden's Johan Kristoffersson is the most decorated driver in the sport's history: eight world titles (2017, 2018 and 2020–2025, six in a row, including a record 11 wins from 12 rounds in 2018), and in 2026 he swept Lousada to win the first European Rallycross title (Wikipedia, n.d.-c). Women compete in the championship alongside men in the same classes (FIA, n.d.).
 
-![A Hyundai i20 rallycross car in action at Lessay, France, during the 2024 season](https://commons.wikimedia.org/wiki/Special:Redirect/file/Juha_Rytk%C3%B6nen_%28Hyundai_i20_II_WRX%29_-_Lessay_2024.jpg%3Fwidth=560)
+![A Hyundai i20 rallycross car in action at Lessay, France, during the 2024 season](https://commons.wikimedia.org/wiki/Special:Redirect/file/Juha_Rytk%C3%B6nen_%28Hyundai_i20_II_WRX%29_-_Lessay_2024.jpg?width=560)
 
 *Figure: Kilyann Le Hen. (2024, April 27). A Hyundai i20 rallycross car in action at Lessay, France, 2024 [Photograph]. Wikimedia Commons. CC BY 4.0. https://commons.wikimedia.org/wiki/File:Juha_Rytk%C3%B6nen_(Hyundai_i20_II_WRX)_-_Lessay_2024.jpg*
 

@@ -1,6 +1,6 @@
 ## Basic Information
 
-TZAAR (2005) is the third GIPF-project game by Kris Burm: on a triangular board players stack their pieces to make them taller; you must either move a stack onto another (capturing it, making yours taller) or pass — but you may not pass; the first unable to move loses (Wikipedia, n.d.-b). TZAAR won the— it is the 2006— it won the Golden Geek— and has a world championship. Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [DVONN](dvonn.html), [ZERTZ](zertz.html); the related pages are listed under Important Links (GIPF project, n.d.).
+TZAAR, released in 2005, is the third GIPF-project game by Kris Burm: on a triangular board players stack their pieces to make them taller; you must either move a stack onto another (capturing it, making yours taller) or pass — but you may not pass; the first unable to move loses (Wikipedia, n.d.-b). TZAAR won the— it is the 2006— it won the Golden Geek— and has a world championship. Within the mind, board and card games on this site, its closest relatives are [GIPF](gipf.html), [DVONN](dvonn.html), [ZERTZ](zertz.html); the related pages are listed under Important Links (GIPF project, n.d.).
 
 ![A TZAAR game in progress](https://commons.wikimedia.org/wiki/Special:Redirect/file/TZAAR_game_in_progress.jpg?width=560)
 
