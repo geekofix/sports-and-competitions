@@ -1,6 +1,7 @@
 | Sportart / Wettbewerb                      | YouTube-Suchlink                                                                        |
 | ------------------------------------------ | --------------------------------------------------------------------------------------- |
 | 10-Ball Pool                               | https://www.youtube.com/results?search_query=10-ball+pool                               |
+| 10000m Race Walk                              | https://www.youtube.com/results?search_query=10000m+race+walk                                                                     |
 | 10000m Run                                 | https://www.youtube.com/results?search_query=10000m+run                                 |
 | 100m Hurdles                               | https://www.youtube.com/results?search_query=100m+hurdles                               |
 | 100m Sprint                                | https://www.youtube.com/results?search_query=100m+sprint                                |
@@ -8,12 +9,14 @@
 | 10m Air Rifle Shooting                     | https://www.youtube.com/results?search_query=10m+air+rifle+shooting                     |
 | 110m Hurdles                               | https://www.youtube.com/results?search_query=110m+hurdles                               |
 | 1500m Run                                  | https://www.youtube.com/results?search_query=1500m+run                                  |
+| 2000m Steeplechase                            | https://www.youtube.com/results?search_query=2000m+steeplechase                                                                   |
 | 200m Sprint                                | https://www.youtube.com/results?search_query=200m+sprint                                |
 | 20km Race Walk                             | https://www.youtube.com/results?search_query=20km+race+walk                             |
 | 24 Hours of Le Mans                        | https://www.youtube.com/results?search_query=24+hours+of+le+mans                        |
 | 25m Pistol Shooting                        | https://www.youtube.com/results?search_query=25m+pistol+shooting                        |
 | 25m Rapid Fire Pistol Shooting             | https://www.youtube.com/results?search_query=25m+rapid+fire+pistol+shooting             |
 | 3-Gun                                        | https://www.youtube.com/results?search_query=3-Gun                                        |
+| 3000m Run                                     | https://www.youtube.com/results?search_query=3000m+run                                                                            |
 | 35km Race Walk                             | https://www.youtube.com/results?search_query=35km+race+walk                             |
 | 360ball                                    | https://www.youtube.com/results?search_query=360ball                                    |
 | 3D Archery                                 | https://www.youtube.com/results?search_query=3d+archery                                 |
@@ -751,6 +754,9 @@
 | Minigolf                                   | https://www.youtube.com/results?search_query=minigolf                                   |
 | Minishogi | https://www.youtube.com/results?search_query=Minishogi |
 | Minixiangqi | https://www.youtube.com/results?search_query=Minixiangqi |
+| Mixed 4x100m Relay                            | https://www.youtube.com/results?search_query=mixed+4x100m+relay                                                                   |
+| Mixed 4x400m Relay                            | https://www.youtube.com/results?search_query=mixed+4x400m+relay                                                                   |
+| Mixed Marathon Race Walk Relay                | https://www.youtube.com/results?search_query=mixed+marathon+race+walk+relay                                                       |
 | Mixed Doubles Curling                      | https://www.youtube.com/results?search_query=mixed+doubles+curling                      |
 | Model Rocketry                               | https://www.youtube.com/results?search_query=Model+Rocketry                               |
 | Modern Pentathlon                          | https://www.youtube.com/results?search_query=modern+pentathlon                          |

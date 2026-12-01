@@ -1,5 +1,6 @@
 slug,description,tags
 10-ball-pool,Pool (pocket billiards) discipline where balls 1 to 10 must be pocketed in order; the called 10-ball last wins the rack.,ball;precision
+10000m-race-walk,"Track race walk over 10000 metres (25 laps), a world record event rarely contested at senior level and standard at junior championships.",athletics
 10000m-run,"Olympic long-distance track race over 10000 metres (25 laps), the longest race on the Olympic track programme.",athletics
 100m-hurdles,Women's Olympic hurdles race over 100 metres with ten 84 cm barriers; the shorter sprint hurdles event.,athletics
 100m-sprint,"Olympic sprint over 100 metres from a crouch start; the shortest outdoor track event, often called the blue-riband race.",athletics
@@ -7,11 +8,13 @@ slug,description,tags
 10m-air-rifle-shooting,Olympic precision shooting event: standing shots from a compressed-air rifle at a target 10 meters away.,precision
 110m-hurdles,Men's Olympic hurdles race over 110 metres with ten 106.7 cm barriers; knocked hurdles do not disqualify.,athletics
 1500m-run,"Olympic middle-distance race over 1500 metres (three and three-quarter laps), known as the metric mile.",athletics
+2000m-steeplechase,"Steeplechase over 2000 metres, a standard youth (U18) event rarely run at senior level; World Athletics keeps top lists.",athletics
 200m-sprint,Olympic sprint over 200 metres on the curve and straight of a 400 m track; also an indoor event.,athletics
 20km-race-walk,Olympic race walking event over 20 km on a road course; walkers must keep one foot on the ground at all times.,athletics
 24-hours-of-le-mans,World-famous 24-hour endurance car race on the Circuit de la Sarthe in France; the car covering the most distance wins.,motorsport
 25m-pistol-shooting,ISSF Olympic pistol event at 25 m: 30 precision shots at a fixed target plus rapid-fire phases at turning targets.,precision
 25m-rapid-fire-pistol-shooting,ISSF shooting event with timed 4-second strings at a turning target 25 meters away; Olympic event since 1896.,precision
+3000m-run,Middle-distance track race over 3000 metres (7.5 laps); Olympic for women 1984-1992 and the longest event at the World Indoor Championships.,athletics
 35km-race-walk,"Long-distance race walk over 35 km, introduced at the 2022 World Championships as the new Olympic long walk.",athletics
 360ball,Young South African racquet sport on a circular court where players bounce the ball off a central disc.,ball
 3d-archery,"Archery on outdoor courses at unmarked distances, shooting at life-size animal replicas in foam; governed by World Archery.",precision
@@ -633,6 +636,9 @@ mini-tennis,"Red, orange and green stage tennis for juniors on scaled courts wit
 minigolf,Miniature golf played competitively on standardized 18-hole courses; the World Minigolf Sport Federation runs world championships.,ball;precision
 minishogi,"5x5 shogi variant (no drops, king starts on board), popular in Japan and schools.",mind
 minixiangqi,"7x7 compact xiangqi variant, quick games, popular in China and Vietnam.",mind
+mixed-4x100m-relay,Mixed-sex sprint relay with two men and two women per team over 4x100 metres; on the World Athletics Relays programme since 2025.,athletics
+mixed-4x400m-relay,Mixed-sex relay over 4x400 metres with two men and two women per team; Olympic since Tokyo 2020.,athletics
+mixed-marathon-race-walk-relay,"Mixed one-man/one-woman race walk relay over the marathon distance (42.195 km); Olympic since Paris 2024, replacing the 50 km walk.",athletics
 mixed-doubles-curling,Curling with teams of one man and one woman alternating shots; world championship since 2015.,winter
 modern-pentathlon,"Olympic multi-sport of fencing, swimming, show jumping, pistol shooting and cross-country running.",water;athletics
 molkky,Finnish throwing game of toppling numbered skittles with a wooden pin to score exactly 50 points.,traditional;precision
