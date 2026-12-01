@@ -2,13 +2,16 @@ slug,description,tags
 10-ball-pool,Pool (pocket billiards) discipline where balls 1 to 10 must be pocketed in order; the called 10-ball last wins the rack.,ball;precision
 10000m-race-walk,"Track race walk over 10000 metres (25 laps), a world record event rarely contested at senior level and standard at junior championships.",athletics
 10000m-run,"Olympic long-distance track race over 10000 metres (25 laps), the longest race on the Olympic track programme.",athletics
+100m-freestyle-swimming,Olympic freestyle sprint over 100 metres (two lengths); the blue-riband event of swimming.,water
 100m-hurdles,Women's Olympic hurdles race over 100 metres with ten 84 cm barriers; the shorter sprint hurdles event.,athletics
 100m-sprint,"Olympic sprint over 100 metres from a crouch start; the shortest outdoor track event, often called the blue-riband race.",athletics
 10m-air-pistol-shooting,Olympic precision shooting event: one-handed shots from a compressed-air pistol at a target 10 meters away.,precision
 10m-air-rifle-shooting,Olympic precision shooting event: standing shots from a compressed-air rifle at a target 10 meters away.,precision
 110m-hurdles,Men's Olympic hurdles race over 110 metres with ten 106.7 cm barriers; knocked hurdles do not disqualify.,athletics
+1500m-freestyle-swimming,"Longest Olympic pool event, 1500 metres freestyle (30 lengths); the only women's event over 1000 m at the Games.",water
 1500m-run,"Olympic middle-distance race over 1500 metres (three and three-quarter laps), known as the metric mile.",athletics
 2000m-steeplechase,"Steeplechase over 2000 metres, a standard youth (U18) event rarely run at senior level; World Athletics keeps top lists.",athletics
+200m-freestyle-swimming,Olympic freestyle race over 200 metres (four lengths).,water
 200m-sprint,Olympic sprint over 200 metres on the curve and straight of a 400 m track; also an indoor event.,athletics
 20km-race-walk,Olympic race walking event over 20 km on a road course; walkers must keep one foot on the ground at all times.,athletics
 24-hours-of-le-mans,World-famous 24-hour endurance car race on the Circuit de la Sarthe in France; the car covering the most distance wins.,motorsport
@@ -20,16 +23,21 @@ slug,description,tags
 3d-archery,"Archery on outdoor courses at unmarked distances, shooting at life-size animal replicas in foam; governed by World Archery.",precision
 3x3-basketball,"Basketball on a half court with one basket, three players per team and a 12-second shot clock; Olympic since 2020.",ball
 3x3-wheelchair-basketball,3x3 basketball adapted for wheelchair athletes and governed by the IWBF; Paralympic event since Tokyo 2020.,ball
+400m-freestyle-swimming,Olympic freestyle race over 400 metres (eight lengths).,water
 400m-hurdles,"One-lap hurdles race over 400 metres with ten barriers, at 91.4 cm for men and 76.2 cm for women.",athletics
 400m-sprint,Olympic one-lap sprint over 400 metres from staggered lane starts; the longest sprint discipline.,athletics
+4x100m-freestyle-relay,Olympic relay in which four swimmers each swim 100 metres freestyle.,water
+4x100m-medley-relay,"Olympic relay over 4x100 metres with backstroke, breaststroke, butterfly and freestyle legs in that order.",water
 4x100m-relay,Olympic sprint relay in which four runners per team each cover 100 metres with a baton; changeovers in 20 m zones.,athletics
 4x400m-relay,Olympic relay over 4 x 400 metres with one lap per runner; also contested as a mixed event since Tokyo 2020.,athletics
 5000m-run,Olympic long-distance track race over 5000 metres (12.5 laps); on the Olympic programme since 1912.,athletics
 50km-race-walk,"Classic long-distance race walk over 50 km, a World Championship event until 2021 and still a major international race.",athletics
+50m-freestyle-swimming,"Olympic sprint freestyle over 50 metres (one length), the shortest individual Olympic swimming event.",water
 50m-pistol-shooting,"ISSF Olympic precision pistol event: 60 shots from 50 m within 75 minutes, one-handed with open sights.",precision
 50m-rifle-3-positions-shooting,"ISSF rifle event with shots from prone, standing and kneeling at 50 meters; Olympic staple since 1960.",precision
 50m-rifle-prone-shooting,ISSF Olympic rifle event: 60 shots from the prone position at 50 m; the only Olympic shooting event without a standing phase.,precision
 8-ball-pool,The classic pool game: players clear their group of seven balls and then pocket the black 8-ball to win.,ball;precision
+800m-freestyle-swimming,"Olympic freestyle race over 800 metres (16 lengths), the women's long-distance pool event.",water
 800m-run,Olympic middle-distance race over 800 metres (two laps) from a standing start; on the Olympic programme since 1896.,athletics
 9-ball-pool,Professional pool game where balls 1 to 9 are played in order and pocketing the yellow 9-ball wins the rack.,ball;precision
 abalone,Marble-pushing game: push six of the opponent's 14 marbles off the hexagonal board; invented 1987 (France).,mind
@@ -753,6 +761,7 @@ piquet,French trick-taking game for two with a 32-card deck; one of the oldest c
 pithoo,Pakistani seven-stones throwing game (pithoo/golli danda variant).,traditional
 pitz,"Classical Maya name of the Mesoamerican ballgame (pok-ta-pok): rubber ball, hips and forearms, stone ring goals.",ball;traditional
 pizza-dough-throwing,"Competitive spinning and tossing of pizza dough, judged on size, roundness and showmanship.",traditional
+platform-diving,"Diving from the 10 metre platform, judged on difficulty, execution and entry; Olympic since 1904.",water
 platform-tennis,"Court tennis on a raised heated platform with wire walls, an autumn-winter sport of the US clubs.",racquet
 playboating,Freestyle kayak surfing on river waves and hydraulic features.,water
 poetry-slam,Competitive spoken-word poetry where poets perform live and are scored by judges; originated in Chicago in the 1980s.,mind
@@ -937,6 +946,7 @@ spogomi,"Japanese sport of picking up litter while jogging, combining running wi
 sport-climbing,"Competitive climbing disciplines lead, boulder and speed; combined Olympic event since Tokyo 2020.",climbing
 sport-stacking,Racing to stack and unstack pyramids of cups in set patterns; world championships since 2005.,precision
 sporthocking,Australian football kicking sport: players punt the ball and can be tackled; a spectacular Aussie rules variant.,traditional
+springboard-diving,"Diving from the 3 metre springboard (1 metre at World Championships), judged on difficulty, execution and entry; Olympic since 1908.",water
 sprint-car-racing,"Dirt-track racing with winged sprint cars on short ovals, very popular in the US Midwest.",motorsport
 sprint-football,"Fast variant of American football with seven players, no kicking and a smaller field.",ball
 sprouts,"Paper-and-pencil game invented by Conway and Paterson (1967): add curves connecting spots, max 3 lines per spot.",mind
