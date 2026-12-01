@@ -1,4 +1,4 @@
-Last updated: 2026-12-01 (gap-analysis batch 3 added: Atlas Stones, Log Lift, Keg Toss, Tyre Flip, Farmer's Walk, Hercules Hold, Stone Lifting, Apollon's Axle, Weight for Distance — 9 strength/Highland pages with verified Commons images; entries 1367 -> 1376, double build idempotent; AUDIT.md row 30).
+Last updated: 2026-12-01 (gap-analysis batch 4 added: Log Rolling, Springboard (Timbersports), Pole Climb, Wood Chopping, Single Buck, Via Ferrata, Caving, Deep Water Soloing — 8 lumberjack/climbing pages with verified Commons images; entries 1376 -> 1384, double build idempotent; AUDIT.md row 31).
 
 ## Project intent — where suggestions come from
 

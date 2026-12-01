@@ -256,6 +256,7 @@
 | Castells                                   | https://www.youtube.com/results?search_query=castells                                   |
 | Casting Sport                                | https://www.youtube.com/results?search_query=Casting+Sport                                |
 | Catch Wrestling                            | https://www.youtube.com/results?search_query=catch+wrestling                            |
+| Caving                                        | https://www.youtube.com/results?search_query=caving+speleology                                                                    |
 | Cerebral Palsy Football                    | https://www.youtube.com/results?search_query=cerebral+palsy+football                    |
 | Chajledab | https://www.youtube.com/results?search_query=Chajledab |
 | Chariot Racing                             | https://www.youtube.com/results?search_query=chariot+racing                             |
@@ -355,6 +356,7 @@
 | Debate                                     | https://www.youtube.com/results?search_query=debate                                     |
 | Decathlon                                  | https://www.youtube.com/results?search_query=decathlon                                  |
 | Deck Tennis                                  | https://www.youtube.com/results?search_query=Deck+Tennis                                  |
+| Deep Water Soloing                            | https://www.youtube.com/results?search_query=deep+water+soloing                                                                   |
 | Demolition Derby                           | https://www.youtube.com/results?search_query=demolition+derby                           |
 | Dene Games                                 | https://www.youtube.com/results?search_query=dene+games                                  |
 | Dhanurveda                                  | https://www.youtube.com/results?search_query=dhanurveda |
@@ -407,9 +409,15 @@
 | Hercules Hold                                 | https://www.youtube.com/results?search_query=hercules+hold                                                                        |
 | Keg Toss                                      | https://www.youtube.com/results?search_query=keg+toss                                                                             |
 | Log Lift                                      | https://www.youtube.com/results?search_query=log+lift                                                                             |
+| Log Rolling                                   | https://www.youtube.com/results?search_query=log+rolling+lumberjack                                                               |
+| Pole Climb                                    | https://www.youtube.com/results?search_query=pole+climb+lumberjack                                                                |
+| Single Buck                                   | https://www.youtube.com/results?search_query=single+buck+lumberjack                                                               |
+| Springboard (Timbersports)                    | https://www.youtube.com/results?search_query=springboard+timbersports                                                             |
 | Stone Lifting                                 | https://www.youtube.com/results?search_query=stone+lifting                                                                        |
 | Tyre Flip                                     | https://www.youtube.com/results?search_query=tyre+flip                                                                            |
+| Via Ferrata                                   | https://www.youtube.com/results?search_query=via+ferrata                                                                          |
 | Weight for Distance                           | https://www.youtube.com/results?search_query=weight+for+distance                                                                  |
+| Wood Chopping                                 | https://www.youtube.com/results?search_query=wood+chopping+lumberjack                                                             |
 | eFootball                                    | https://www.youtube.com/results?search_query=eFootball                                    |
 | Egg Tapping                                | https://www.youtube.com/results?search_query=egg+tapping                                |
 | Ekka Dokka                                  | https://www.youtube.com/results?search_query=ekka+dokka |
@@ -1376,4 +1384,5 @@
 | Zorbing                                    | https://www.youtube.com/results?search_query=zorbing                                    |
 | Zorhana                                     | https://www.youtube.com/results?search_query=zorhana |
 | Zwift                                        | https://www.youtube.com/results?search_query=Zwift                                        |
+
 
