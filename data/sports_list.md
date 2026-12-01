@@ -81,6 +81,7 @@
 | Amputee Football                           | https://www.youtube.com/results?search_query=amputee+football                           |
 | Antichess | https://www.youtube.com/results?search_query=Antichess |
 | Apex Legends                                 | https://www.youtube.com/results?search_query=Apex+Legends                                 |
+| Apollon's Axle                                | https://www.youtube.com/results?search_query=apollon%27s+axle                                                                     |
 | Aquabike                                   | https://www.youtube.com/results?search_query=aquabike                                    |
 | Aquathlon                                  | https://www.youtube.com/results?search_query=aquathlon                                  |
 | Archery                                    | https://www.youtube.com/results?search_query=archery                                    |
@@ -101,6 +102,7 @@
 | Assetto Corsa                                | https://www.youtube.com/results?search_query=Assetto+Corsa                                |
 | Asto Probak | https://www.youtube.com/results?search_query=Asto+Probak |
 | Athletics                                  | https://www.youtube.com/results?search_query=athletics                                  |
+| Atlas Stones                                  | https://www.youtube.com/results?search_query=atlas+stones                                                                         |
 | Atomic Chess | https://www.youtube.com/results?search_query=Atomic+Chess |
 | Atya Patya                                  | https://www.youtube.com/results?search_query=atya+patya |
 | Audaryspak                                 | https://www.youtube.com/results?search_query=audaryspak                                 |
@@ -401,6 +403,13 @@
 | E1 Series                                    | https://www.youtube.com/results?search_query=E1+Series                                    |
 | Ear Pull                                    | https://www.youtube.com/results?search_query=ear+pull |
 | Ear Weight                                  | https://www.youtube.com/results?search_query=ear+weight |
+| Farmer's Walk                                 | https://www.youtube.com/results?search_query=farmer%27s+walk                                                                      |
+| Hercules Hold                                 | https://www.youtube.com/results?search_query=hercules+hold                                                                        |
+| Keg Toss                                      | https://www.youtube.com/results?search_query=keg+toss                                                                             |
+| Log Lift                                      | https://www.youtube.com/results?search_query=log+lift                                                                             |
+| Stone Lifting                                 | https://www.youtube.com/results?search_query=stone+lifting                                                                        |
+| Tyre Flip                                     | https://www.youtube.com/results?search_query=tyre+flip                                                                            |
+| Weight for Distance                           | https://www.youtube.com/results?search_query=weight+for+distance                                                                  |
 | eFootball                                    | https://www.youtube.com/results?search_query=eFootball                                    |
 | Egg Tapping                                | https://www.youtube.com/results?search_query=egg+tapping                                |
 | Ekka Dokka                                  | https://www.youtube.com/results?search_query=ekka+dokka |
@@ -1367,3 +1376,4 @@
 | Zorbing                                    | https://www.youtube.com/results?search_query=zorbing                                    |
 | Zorhana                                     | https://www.youtube.com/results?search_query=zorhana |
 | Zwift                                        | https://www.youtube.com/results?search_query=Zwift                                        |
+

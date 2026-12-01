@@ -1,4 +1,4 @@
-Last updated: 2026-12-01 (gap-analysis batch 2 added: 50m/100m/200m/400m/800m/1500m Freestyle Swimming, 4x100m Freestyle Relay, 4x100m Medley Relay, Springboard Diving, Platform Diving — 10 aquatics pages with verified Commons images; entries 1357 -> 1367, double build idempotent; AUDIT.md row 29).
+Last updated: 2026-12-01 (gap-analysis batch 3 added: Atlas Stones, Log Lift, Keg Toss, Tyre Flip, Farmer's Walk, Hercules Hold, Stone Lifting, Apollon's Axle, Weight for Distance — 9 strength/Highland pages with verified Commons images; entries 1367 -> 1376, double build idempotent; AUDIT.md row 30).
 
 ## Project intent — where suggestions come from
 
@@ -152,6 +152,7 @@ entries in this file: the next session reads the current state from the repo
 | Lure Coursing removed; standing do-not-add ban list in ETHICS-FLAGGED.md | this commit (2026-12-01) | owner decision 2026-12-01: ethics-flagged entry removed completely (list row, CSV row, content page, 14 inbound links); ban list prevents re-review of buzkashi/kok-boru/kokpar, ferret legging, greyhound racing, lure/live-hare coursing in future gap analyses; 1352 -> 1351 entries |
 | Gap-analysis batch 1: 6 athletics discipline entries added | this commit (2026-12-01) | owner-approved candidate list B (athletics part): 3000m Run, Mixed 4x100m/4x400m Relays, Mixed Marathon Race Walk Relay, 10000m Race Walk, 2000m Steeplechase; 8 new Commons images, licenses API-verified; 1351 -> 1357 entries |
 | Gap-analysis batch 2: 10 aquatics entries added | this commit (2026-12-01) | owner-approved candidate list B (aquatics/diving part); 11 new Commons images, licenses API-verified; 1357 -> 1367 entries |
+| Gap-analysis batch 3: 9 strength/Highland entries added | this commit (2026-12-01) | owner-approved candidate list B (strongman + Highland part); slug convention for apostrophes applied (apollon-s-axle, farmer-s-walk); 9 new Commons images, licenses API-verified; 1367 -> 1376 entries |
 
 ## Session prompt templates
 
