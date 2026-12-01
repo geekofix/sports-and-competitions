@@ -8,7 +8,7 @@ Schutzhund — competed internationally today as IGP (Internationale Prüfungsor
 
 Women compete as handlers on equal terms with men at every level, from the BH companion-dog test to the world championships — Dutch handler Sylvia Ozinga was among the starters at the 2025 world championships — and the leading nations are Germany, the Czech Republic, the Netherlands, Slovakia and Ukraine; among the most successful handlers in the sport's history is Germany's Peter Scherk, FCI world champion in 2009 (Schwanenstadt) and 2010 (Hämeenlinna) with his Belgian Malinois Bendix vom Adlerauge (WDSF, n.d.; Wikipedia, n.d.).
 
- Within the dog sports family on this site, its closest relatives are [Agility Dog Sport](agility-dog-sport.html), [Sheep Dog Trials](sheep-dog-trials.html), [Lure Coursing](lure-coursing.html), [Flyball](flyball.html), [Canicross](canicross.html); the related pages are listed under Important Links.
+ Within the dog sports family on this site, its closest relatives are [Agility Dog Sport](agility-dog-sport.html), [Sheep Dog Trials](sheep-dog-trials.html), [Flyball](flyball.html), [Canicross](canicross.html); the related pages are listed under Important Links.
 
 ## Rules
 
@@ -33,5 +33,5 @@ Schutzhund was developed in Germany after Max von Stephanitz (1864–1936) found
 - [FCI — Fédération Cynologique Internationale](https://www.fci.be/) — IGP world championships and international regulations
 - [WUSV — Weltunion der Vereine für Deutsche Schäferhunde](https://www.wusv.org/en/) — WUSV world championship
 - [VDH — Verband für das Deutsche Hundewesen](https://www.vdh.de/) — German national dog-sport association
-- [Mondioring](mondioring.html), [Agility Dog Sport](agility-dog-sport.html), [Sheep Dog Trials](sheep-dog-trials.html), [Lure Coursing](lure-coursing.html), [Disc Dog](disc-dog.html) and [Flyball](flyball.html) on this site — other dog sports
-- Related on this site: [Agility Dog Sport](agility-dog-sport.html), [Canicross](canicross.html), [Bikejoring](bikejoring.html), [Skijoring](skijoring.html), [Flyball](flyball.html), [Weight Pulling Dog Sport](weight-pulling-dog-sport.html), [Sheep Dog Trials](sheep-dog-trials.html), [Lure Coursing](lure-coursing.html), [Dock Diving](dock-diving.html), [Dog Surfing](dog-surfing.html), [Scootering Dog Sport](scootering-dog-sport.html), [Canine Freestyle](canine-freestyle.html), [Dog Sledding](dog-sledding.html) and [Duck Herding](duck-herding.html) — the dog sports
+- [Mondioring](mondioring.html), [Agility Dog Sport](agility-dog-sport.html), [Sheep Dog Trials](sheep-dog-trials.html), [Disc Dog](disc-dog.html) and [Flyball](flyball.html) on this site — other dog sports
+- Related on this site: [Agility Dog Sport](agility-dog-sport.html), [Canicross](canicross.html), [Bikejoring](bikejoring.html), [Skijoring](skijoring.html), [Flyball](flyball.html), [Weight Pulling Dog Sport](weight-pulling-dog-sport.html), [Sheep Dog Trials](sheep-dog-trials.html), [Dock Diving](dock-diving.html), [Dog Surfing](dog-surfing.html), [Scootering Dog Sport](scootering-dog-sport.html), [Canine Freestyle](canine-freestyle.html), [Dog Sledding](dog-sledding.html) and [Duck Herding](duck-herding.html) — the dog sports

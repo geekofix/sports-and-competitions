@@ -5,7 +5,7 @@ workflow). Read it alongside `README.md` and `CONTRIBUTING.md`. Content rules
 live in those two files and stay authoritative; this file adds what happened
 in working sessions and what is still open.
 
-Last updated: 2026-11-29 (lelo-burti slug collision resolved: page now covers the Georgian folk game per the list entry; the racing-driver content moved to new entry 'luciano-burti' with corrected facts and non-Wikipedia sources — wiki-only is now 0; QS 0/0/205; 1352 entries, build idempotent; header stats line removed, footer 'Last reviewed' remains; audit layers 1-4 complete — AUDIT.md rows 1-27).
+Last updated: 2026-12-01 (ethics cleanup: Lure Coursing entry removed per owner decision — row from sports_list.md, descriptions.csv (CRLF kept), content page deleted, 14 inbound links removed; standing do-not-add ban list added to ETHICS-FLAGGED.md covering buzkashi/kok-boru/kokpar, ferret legging, greyhound racing, lure coursing, live hare coursing; 1352 -> 1351 entries, double build idempotent; AUDIT.md rows 1-27 unchanged).
 
 ## Project intent — where suggestions come from
 
@@ -156,6 +156,7 @@ entries in this file: the next session reads the current state from the repo
 | Share menu extended to the index header | `78d4913` | identical position/behavior as detail pages |
 | Header stats line reduced to "last content update" | `6200a44` | owner request 2026-11-29: category/photo counts removed from the header |
 | Header stats line REMOVED entirely | this commit | owner request 2026-11-29: redundant — index footer already shows "Last reviewed: <date>" (same value); .stats-line CSS rule removed too |
+| Lure Coursing removed; standing do-not-add ban list in ETHICS-FLAGGED.md | this commit (2026-12-01) | owner decision 2026-12-01: ethics-flagged entry removed completely (list row, CSV row, content page, 14 inbound links); ban list prevents re-review of buzkashi/kok-boru/kokpar, ferret legging, greyhound racing, lure/live-hare coursing in future gap analyses; 1352 -> 1351 entries |
 
 ## Session prompt templates
 

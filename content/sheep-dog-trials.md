@@ -8,7 +8,7 @@ A sheep dog trial is a timed competition in which a handler directs a working do
 
 Women compete on exactly equal terms with men in open trials — the 2023 World Trials even produced an all-female junior final — and the current leading women handlers include Young Handler world champion Tyler McKinlay with Heatherstane Squiggle, while the men's elite is headed by 2023 world champion Petter Landfald with his dog Max (Wikipedia, n.d.-b).
 
- Within the dog sports family on this site, its closest relatives are [Lure Coursing](lure-coursing.html), [Agility Dog Sport](agility-dog-sport.html), [Schutzhund](schutzhund.html), [Dog Sledding](dog-sledding.html), [Canicross](canicross.html); the related pages are listed under Important Links.
+ Within the dog sports family on this site, its closest relatives are [Agility Dog Sport](agility-dog-sport.html), [Schutzhund](schutzhund.html), [Dog Sledding](dog-sledding.html), [Canicross](canicross.html); the related pages are listed under Important Links.
 
 ## Rules
 
@@ -33,5 +33,5 @@ The International Sheep Dog Society was founded in 1906 and has run an internati
 - [ISDS — International Sheep Dog Society](https://www.isds.org/) — world governing body; Rules for Trials and World Sheepdog Trials
 - [World Sheepdog Trials](https://www.worldsheepdogtrials.org/) — official results of the triennial world championship
 - [USBCHA — United States Border Collie Handlers' Association](https://www.usbcha.com/) — North American trials
-- [Lure Coursing](lure-coursing.html), [Agility Dog Sport](agility-dog-sport.html), [Schutzhund](schutzhund.html), [Disc Dog](disc-dog.html), [Dog Sledding](dog-sledding.html) and [Canicross](canicross.html) on this site — related dog sports
-- Related on this site: [Agility Dog Sport](agility-dog-sport.html), [Canicross](canicross.html), [Bikejoring](bikejoring.html), [Skijoring](skijoring.html), [Flyball](flyball.html), [Weight Pulling Dog Sport](weight-pulling-dog-sport.html), [Lure Coursing](lure-coursing.html), [Schutzhund](schutzhund.html), [Dock Diving](dock-diving.html), [Dog Surfing](dog-surfing.html), [Scootering Dog Sport](scootering-dog-sport.html), [Canine Freestyle](canine-freestyle.html), [Dog Sledding](dog-sledding.html) and [Duck Herding](duck-herding.html) — the dog sports
+- [Agility Dog Sport](agility-dog-sport.html), [Schutzhund](schutzhund.html), [Disc Dog](disc-dog.html), [Dog Sledding](dog-sledding.html) and [Canicross](canicross.html) on this site — related dog sports
+- Related on this site: [Agility Dog Sport](agility-dog-sport.html), [Canicross](canicross.html), [Bikejoring](bikejoring.html), [Skijoring](skijoring.html), [Flyball](flyball.html), [Weight Pulling Dog Sport](weight-pulling-dog-sport.html), [Schutzhund](schutzhund.html), [Dock Diving](dock-diving.html), [Dog Surfing](dog-surfing.html), [Scootering Dog Sport](scootering-dog-sport.html), [Canine Freestyle](canine-freestyle.html), [Dog Sledding](dog-sledding.html) and [Duck Herding](duck-herding.html) — the dog sports

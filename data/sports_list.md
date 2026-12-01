@@ -722,7 +722,6 @@
 | Luge Doubles                               | https://www.youtube.com/results?search_query=luge+doubles                               |
 | Luciano Burti                             | https://www.youtube.com/results?search_query=Luciano+Burti                              |
 | Lumberjack Championships                   | https://www.youtube.com/results?search_query=lumberjack+championships                   |
-| Lure Coursing                              | https://www.youtube.com/results?search_query=lure+coursing                              |
 | Luta Livre                                 | https://www.youtube.com/results?search_query=luta+livre                                 |
 | MLB The Show                                 | https://www.youtube.com/results?search_query=MLB+The+Show                                 |
 | Madden NFL                                   | https://www.youtube.com/results?search_query=Madden+NFL                                   |
