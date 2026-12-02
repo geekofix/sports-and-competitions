@@ -195,6 +195,7 @@
 | Bokator                                    | https://www.youtube.com/results?search_query=bokator                                    |
 | Boomerang Throwing                         | https://www.youtube.com/results?search_query=boomerang+throwing                         |
 | Bossaball                                  | https://www.youtube.com/results?search_query=bossaball                                  |
+| Bosseln                                    | https://www.youtube.com/results?search_query=bosseln+road+bowling                       |
 | Bottle-kicking                             | https://www.youtube.com/results?search_query=bottle-kicking                             |
 | Bouldering                                 | https://www.youtube.com/results?search_query=bouldering                                 |
 | Boule Lyonnaise                            | https://www.youtube.com/results?search_query=boule+lyonnaise                            |
@@ -263,6 +264,7 @@
 | Chariot Racing                             | https://www.youtube.com/results?search_query=chariot+racing                             |
 | Chaturaji | https://www.youtube.com/results?search_query=Chaturaji |
 | Chaza | https://www.youtube.com/results?search_query=Chaza |
+| Checkers                                   | https://www.youtube.com/results?search_query=checkers+board+game                        |
 | Cheerleading                               | https://www.youtube.com/results?search_query=cheerleading                               |
 | Cheese Rolling                             | https://www.youtube.com/results?search_query=cheese+rolling                             |
 | Cherry Pit Spitting                        | https://www.youtube.com/results?search_query=cherry+pit+spitting                        |
@@ -277,6 +279,7 @@
 | Chomp | https://www.youtube.com/results?search_query=Chomp |
 | Chovgan                                    | https://www.youtube.com/results?search_query=chovgan                                    |
 | Chu Shogi | https://www.youtube.com/results?search_query=Chu+Shogi |
+| Chunkey                                    | https://www.youtube.com/results?search_query=chunkey+game                               |
 | Circle Kabaddi                              | https://www.youtube.com/results?search_query=circle+kabaddi |
 | Cirit                                       | https://www.youtube.com/results?search_query=cirit |
 | Cliff Diving                               | https://www.youtube.com/results?search_query=cliff+diving                               |
@@ -345,6 +348,7 @@
 | Dahi Handi                                 | https://www.youtube.com/results?search_query=dahi+handi                                  |
 | Dai Shogi | https://www.youtube.com/results?search_query=Dai+Shogi |
 | Dakar Rally                                | https://www.youtube.com/results?search_query=dakar+rally                                |
+| Dakon                                      | https://www.youtube.com/results?search_query=dakon+mancala                              |
 | Dambe                                       | https://www.youtube.com/results?search_query=dambe |
 | DanceSport                                 | https://www.youtube.com/results?search_query=dancesport                                 |
 | Dara                                        | https://www.youtube.com/results?search_query=dara |
@@ -375,6 +379,7 @@
 | Dodgeball                                  | https://www.youtube.com/results?search_query=dodgeball                                  |
 | Dog Sledding                               | https://www.youtube.com/results?search_query=dog+sledding                               |
 | Dog Surfing                                | https://www.youtube.com/results?search_query=dog+surfing                                |
+| Dominoes                                   | https://www.youtube.com/results?search_query=dominoes+tile+game                         |
 | Donkey Kong                                  | https://www.youtube.com/results?search_query=Donkey+Kong                                  |
 | Donkey Racing                              | https://www.youtube.com/results?search_query=Donkey+Racing                              |
 | Dorset Wrestling | https://www.youtube.com/results?search_query=Dorset+Wrestling |
@@ -406,28 +411,6 @@
 | E1 Series                                    | https://www.youtube.com/results?search_query=E1+Series                                    |
 | Ear Pull                                    | https://www.youtube.com/results?search_query=ear+pull |
 | Ear Weight                                  | https://www.youtube.com/results?search_query=ear+weight |
-| Farmer's Walk                                 | https://www.youtube.com/results?search_query=farmer%27s+walk                                                                      |
-| Hercules Hold                                 | https://www.youtube.com/results?search_query=hercules+hold                                                                        |
-| Hide and Seek World Championship             | https://www.youtube.com/results?search_query=hide+and+seek+world+championship |
-| Keg Toss                                      | https://www.youtube.com/results?search_query=keg+toss                                                                             |
-| Log Lift                                      | https://www.youtube.com/results?search_query=log+lift                                                                             |
-| Log Rolling                                   | https://www.youtube.com/results?search_query=log+rolling+lumberjack                                                               |
-| Mobile Phone Throwing World Championships    | https://www.youtube.com/results?search_query=mobile+phone+throwing+world+championships |
-| Pole Climb                                    | https://www.youtube.com/results?search_query=pole+climb+lumberjack                                                                |
-| Porsche Supercup                             | https://www.youtube.com/results?search_query=porsche+supercup |
-| Redneck Games                                | https://www.youtube.com/results?search_query=redneck+games |
-| Single Buck                                   | https://www.youtube.com/results?search_query=single+buck+lumberjack                                                               |
-| Springboard (Timbersports)                    | https://www.youtube.com/results?search_query=springboard+timbersports                                                             |
-| Stone Lifting                                 | https://www.youtube.com/results?search_query=stone+lifting                                                                        |
-| Tyre Flip                                     | https://www.youtube.com/results?search_query=tyre+flip                                                                            |
-| Via Ferrata                                   | https://www.youtube.com/results?search_query=via+ferrata                                                                          |
-| Weight for Distance                           | https://www.youtube.com/results?search_query=weight+for+distance                                                                  |
-| Wood Chopping                                 | https://www.youtube.com/results?search_query=wood+chopping+lumberjack                                                             |
-| World Conker Championship                    | https://www.youtube.com/results?search_query=world+conker+championship |
-| World Egg Throwing Championship              | https://www.youtube.com/results?search_query=world+egg+throwing+championship |
-| World Stinging Nettle Eating Championship    | https://www.youtube.com/results?search_query=world+stinging+nettle+eating+championship |
-| World Welly Wanging                          | https://www.youtube.com/results?search_query=world+welly+wanging |
-| eFootball                                    | https://www.youtube.com/results?search_query=eFootball                                    |
 | Egg Tapping                                | https://www.youtube.com/results?search_query=egg+tapping                                |
 | Ekka Dokka                                  | https://www.youtube.com/results?search_query=ekka+dokka |
 | Electrician Games                          | https://www.youtube.com/results?search_query=electrician+games                          |
@@ -437,6 +420,7 @@
 | EnduroCross                                  | https://www.youtube.com/results?search_query=EnduroCross                                  |
 | English Billiards                          | https://www.youtube.com/results?search_query=english+billiards                          |
 | Equestrian Vaulting                        | https://www.youtube.com/results?search_query=equestrian+vaulting                        |
+| Er Enish                                   | https://www.youtube.com/results?search_query=er+enish+oodarysh                          |
 | Eskrima                                    | https://www.youtube.com/results?search_query=eskrima                                    |
 | Esports World Cup                            | https://www.youtube.com/results?search_query=Esports+World+Cup                            |
 | Eton Wall Game                             | https://www.youtube.com/results?search_query=eton+wall+game                             |
@@ -449,13 +433,13 @@
 | Extreme Ironing                            | https://www.youtube.com/results?search_query=extreme+ironing                            |
 | Extreme Mountain Unicycling                | https://www.youtube.com/results?search_query=extreme+mountain+unicycling                |
 | Extreme Speed Yodeling                     | https://www.youtube.com/results?search_query=extreme+speed+yodeling                     |
-| Écarté | https://www.youtube.com/results?search_query=Écarté |
 | F-Class Shooting                             | https://www.youtube.com/results?search_query=F-Class+Shooting                             |
 | F1 (video game series)                       | https://www.youtube.com/results?search_query=F1+(video+game+series)                       |
 | F1 Academy                                   | https://www.youtube.com/results?search_query=F1+Academy                                   |
 | FESPIC Games                               | https://www.youtube.com/results?search_query=FESPIC+Games                               |
 | FIFA (video game series)                     | https://www.youtube.com/results?search_query=FIFA+(video+game+series)                     |
 | Face Slapping                              | https://www.youtube.com/results?search_query=face+slapping                              |
+| Farmer's Walk                                 | https://www.youtube.com/results?search_query=farmer%27s+walk                                                                      |
 | Fastpitch Softball                         | https://www.youtube.com/results?search_query=fastpitch+softball                         |
 | Fell Running                                 | https://www.youtube.com/results?search_query=Fell+Running                                 |
 | Fencing                                    | https://www.youtube.com/results?search_query=fencing                                    |
@@ -604,7 +588,9 @@
 | Heliskiing                                   | https://www.youtube.com/results?search_query=Heliskiing                                   |
 | Hemp Olympics                              | https://www.youtube.com/results?search_query=hemp+olympics                              |
 | Heptathlon                                 | https://www.youtube.com/results?search_query=heptathlon                                 |
+| Hercules Hold                                 | https://www.youtube.com/results?search_query=hercules+hold                                                                        |
 | Hex | https://www.youtube.com/results?search_query=Hex |
+| Hide and Seek World Championship             | https://www.youtube.com/results?search_query=hide+and+seek+world+championship |
 | High Diving                                | https://www.youtube.com/results?search_query=high+diving                                |
 | High Jump                                  | https://www.youtube.com/results?search_query=high+jump                                  |
 | High-Power Rocketry                          | https://www.youtube.com/results?search_query=High-Power+Rocketry                          |
@@ -646,7 +632,6 @@
 | International Rules Football               | https://www.youtube.com/results?search_query=international+rules+football               |
 | Invictus Games                             | https://www.youtube.com/results?search_query=Invictus+Games                             |
 | Invisible Dog Show                         | https://www.youtube.com/results?search_query=invisible+dog+show                         |
-| iRacing                                      | https://www.youtube.com/results?search_query=iRacing                                      |
 | Irish Road Bowling                         | https://www.youtube.com/results?search_query=irish+road+bowling                         |
 | Jai Alai                                   | https://www.youtube.com/results?search_query=jai+alai                                   |
 | Janggi                                     | https://www.youtube.com/results?search_query=janggi                                      |
@@ -680,6 +665,7 @@
 | Kathi Khela                                 | https://www.youtube.com/results?search_query=kathi+khela |
 | Kayak Cross                                | https://www.youtube.com/results?search_query=kayak+cross                                |
 | Kayaking                                   | https://www.youtube.com/results?search_query=kayaking                                   |
+| Keg Toss                                      | https://www.youtube.com/results?search_query=keg+toss                                                                             |
 | Kemari                                     | https://www.youtube.com/results?search_query=kemari                                     |
 | Kendo                                      | https://www.youtube.com/results?search_query=kendo                                      |
 | Kenjutsu                                   | https://www.youtube.com/results?search_query=kenjutsu                                   |
@@ -689,6 +675,7 @@
 | Kick Scooter Racing                          | https://www.youtube.com/results?search_query=Kick+Scooter+Racing                          |
 | Kickball                                   | https://www.youtube.com/results?search_query=kickball                                   |
 | Kickboxing                                 | https://www.youtube.com/results?search_query=kickboxing                                 |
+| Kilikiti                                   | https://www.youtube.com/results?search_query=kilikiti                                   |
 | Kin-Ball                                   | https://www.youtube.com/results?search_query=kin-ball                                   |
 | King of Fighters                             | https://www.youtube.com/results?search_query=King+of+Fighters                             |
 | King of the Hill Chess | https://www.youtube.com/results?search_query=King+of+the+Hill+Chess |
@@ -698,6 +685,7 @@
 | Kite Foil                                  | https://www.youtube.com/results?search_query=kite+foil                                  |
 | Kite Landboarding                            | https://www.youtube.com/results?search_query=Kite+Landboarding                            |
 | Kitesurfing                                | https://www.youtube.com/results?search_query=kitesurfing                                |
+| Klootschieten                              | https://www.youtube.com/results?search_query=klootschieten                              |
 | Knattleikr                                 | https://www.youtube.com/results?search_query=knattleikr                                 |
 | Kneel Jump                                  | https://www.youtube.com/results?search_query=kneel+jump |
 | Knife Throwing                             | https://www.youtube.com/results?search_query=knife+throwing                             |
@@ -707,6 +695,7 @@
 | Kokh | https://www.youtube.com/results?search_query=Kokh |
 | Konane | https://www.youtube.com/results?search_query=Konane |
 | Korfball                                   | https://www.youtube.com/results?search_query=korfball                                   |
+| Kourach                                    | https://www.youtube.com/results?search_query=kourach+kurash+wrestling                   |
 | Krabi-Krabong                              | https://www.youtube.com/results?search_query=krabi-krabong                              |
 | Krav Maga                                  | https://www.youtube.com/results?search_query=krav+maga                                  |
 | Kriegsspiel | https://www.youtube.com/results?search_query=Kriegsspiel |
@@ -752,6 +741,8 @@
 | Lethwei                                    | https://www.youtube.com/results?search_query=lethwei                                    |
 | Letterboxing                               | https://www.youtube.com/results?search_query=Letterboxing                               |
 | Lifesaving                                 | https://www.youtube.com/results?search_query=lifesaving                                 |
+| Log Lift                                      | https://www.youtube.com/results?search_query=log+lift                                                                             |
+| Log Rolling                                   | https://www.youtube.com/results?search_query=log+rolling+lumberjack                                                               |
 | Lokotxa | https://www.youtube.com/results?search_query=Lokotxa |
 | Long Jump                                  | https://www.youtube.com/results?search_query=long+jump                                  |
 | Long Track                                   | https://www.youtube.com/results?search_query=Long+Track                                   |
@@ -759,9 +750,9 @@
 | Longue Paume                               | https://www.youtube.com/results?search_query=longue+paume                               |
 | Losing Chess | https://www.youtube.com/results?search_query=Losing+Chess |
 | Lucha Leonesa                              | https://www.youtube.com/results?search_query=lucha+leonesa                              |
+| Luciano Burti                             | https://www.youtube.com/results?search_query=Luciano+Burti                              |
 | Luge                                       | https://www.youtube.com/results?search_query=luge                                       |
 | Luge Doubles                               | https://www.youtube.com/results?search_query=luge+doubles                               |
-| Luciano Burti                             | https://www.youtube.com/results?search_query=Luciano+Burti                              |
 | Lumberjack Championships                   | https://www.youtube.com/results?search_query=lumberjack+championships                   |
 | Luta Livre                                 | https://www.youtube.com/results?search_query=luta+livre                                 |
 | MLB The Show                                 | https://www.youtube.com/results?search_query=MLB+The+Show                                 |
@@ -775,6 +766,7 @@
 | Man versus Horse Marathon                  | https://www.youtube.com/results?search_query=Man+versus+Horse+Marathon                  |
 | Mancala                                    | https://www.youtube.com/results?search_query=mancala                                    |
 | Manchu Chess | https://www.youtube.com/results?search_query=Manchu+Chess |
+| Mangala                                    | https://www.youtube.com/results?search_query=mangala+game                               |
 | Maram Pitti                                 | https://www.youtube.com/results?search_query=maram+pitti |
 | Marathon                                   | https://www.youtube.com/results?search_query=marathon                                   |
 | Marathon Swimming                          | https://www.youtube.com/results?search_query=marathon+swimming                          |
@@ -794,8 +786,10 @@
 | Minixiangqi | https://www.youtube.com/results?search_query=Minixiangqi |
 | Mixed 4x100m Relay                            | https://www.youtube.com/results?search_query=mixed+4x100m+relay                                                                   |
 | Mixed 4x400m Relay                            | https://www.youtube.com/results?search_query=mixed+4x400m+relay                                                                   |
-| Mixed Marathon Race Walk Relay                | https://www.youtube.com/results?search_query=mixed+marathon+race+walk+relay                                                       |
 | Mixed Doubles Curling                      | https://www.youtube.com/results?search_query=mixed+doubles+curling                      |
+| Mixed Marathon Race Walk Relay                | https://www.youtube.com/results?search_query=mixed+marathon+race+walk+relay                                                       |
+| Mixed Martial Arts                         | https://www.youtube.com/results?search_query=mixed+martial+arts                         |
+| Mobile Phone Throwing World Championships    | https://www.youtube.com/results?search_query=mobile+phone+throwing+world+championships |
 | Model Rocketry                               | https://www.youtube.com/results?search_query=Model+Rocketry                               |
 | Modern Pentathlon                          | https://www.youtube.com/results?search_query=modern+pentathlon                          |
 | Mondioring                                 | https://www.youtube.com/results?search_query=mondioring                                 |
@@ -874,6 +868,7 @@
 | PUBG: Battlegrounds                          | https://www.youtube.com/results?search_query=PUBG:+Battlegrounds                          |
 | Pac-Man                                      | https://www.youtube.com/results?search_query=Pac-Man                                      |
 | Pachinko                                   | https://www.youtube.com/results?search_query=pachinko                                   |
+| Pacu Jalur                                 | https://www.youtube.com/results?search_query=pacu+jalur                                 |
 | Paddle Tennis                              | https://www.youtube.com/results?search_query=paddle+tennis                              |
 | Paddleball                                 | https://www.youtube.com/results?search_query=paddleball                                 |
 | Padel                                      | https://www.youtube.com/results?search_query=padel                                      |
@@ -917,6 +912,7 @@
 | Parkour Speed                              | https://www.youtube.com/results?search_query=parkour+speed                              |
 | Pato                                       | https://www.youtube.com/results?search_query=pato                                       |
 | Pea Shooting                               | https://www.youtube.com/results?search_query=pea+shooting                               |
+| Pehlwani                                   | https://www.youtube.com/results?search_query=pehlwani+kushti                            |
 | Pekiti-Tirsia | https://www.youtube.com/results?search_query=Pekiti-Tirsia |
 | Pelota Mixteca | https://www.youtube.com/results?search_query=Pelota+Mixteca |
 | Pelota Purépecha                           | https://www.youtube.com/results?search_query=pelota+pur%C3%A9pecha                      |
@@ -943,6 +939,7 @@
 | Poetry Slam                                | https://www.youtube.com/results?search_query=poetry+slam                                |
 | Pokémon Trading Card Game Live               | https://www.youtube.com/results?search_query=Pokémon+Trading+Card+Game+Live               |
 | Pole Bending                               | https://www.youtube.com/results?search_query=pole+bending                               |
+| Pole Climb                                    | https://www.youtube.com/results?search_query=pole+climb+lumberjack                                                                |
 | Pole Push                                   | https://www.youtube.com/results?search_query=pole+push |
 | Pole Vault                                 | https://www.youtube.com/results?search_query=pole+vault                                 |
 | Polo                                       | https://www.youtube.com/results?search_query=polo                                       |
@@ -952,6 +949,7 @@
 | Pop-A-Shot                                 | https://www.youtube.com/results?search_query=pop-a-shot                                 |
 | Popdarts                                   | https://www.youtube.com/results?search_query=popdarts                                   |
 | Popinjay                                     | https://www.youtube.com/results?search_query=Popinjay                                     |
+| Porsche Supercup                             | https://www.youtube.com/results?search_query=porsche+supercup |
 | Power Kiting                                 | https://www.youtube.com/results?search_query=Power+Kiting                                 |
 | Powerboat Racing                           | https://www.youtube.com/results?search_query=powerboat+racing                            |
 | Powerchair Floorball                       | https://www.youtube.com/results?search_query=Powerchair+Floorball                       |
@@ -988,6 +986,7 @@
 | Rallycross                                 | https://www.youtube.com/results?search_query=rallycross                                 |
 | Real Tennis                                | https://www.youtube.com/results?search_query=real+tennis                                |
 | Recurve Archery                            | https://www.youtube.com/results?search_query=recurve+archery                            |
+| Redneck Games                                | https://www.youtube.com/results?search_query=redneck+games |
 | Reindeer Racing                            | https://www.youtube.com/results?search_query=reindeer+racing                            |
 | Reining                                    | https://www.youtube.com/results?search_query=reining                                    |
 | Renju | https://www.youtube.com/results?search_query=Renju |
@@ -1080,6 +1079,7 @@
 | Sidecarcross                               | https://www.youtube.com/results?search_query=sidecarcross                               |
 | Silambam                                   | https://www.youtube.com/results?search_query=silambam                                   |
 | Silhouette Shooting                          | https://www.youtube.com/results?search_query=Silhouette+Shooting                          |
+| Single Buck                                   | https://www.youtube.com/results?search_query=single+buck+lumberjack                                                               |
 | Sipa                                       | https://www.youtube.com/results?search_query=sipa                                       |
 | Sitting Volleyball                         | https://www.youtube.com/results?search_query=sitting+volleyball                         |
 | Sittuyin | https://www.youtube.com/results?search_query=Sittuyin |
@@ -1152,6 +1152,7 @@
 | Sport Stacking                             | https://www.youtube.com/results?search_query=sport+stacking                             |
 | Sporthocking                               | https://www.youtube.com/results?search_query=sporthocking                               |
 | Sporting Clays                               | https://www.youtube.com/results?search_query=Sporting+Clays                               |
+| Springboard (Timbersports)                    | https://www.youtube.com/results?search_query=springboard+timbersports                                                             |
 | Springboard Diving                            | https://www.youtube.com/results?search_query=springboard+diving                                                                   |
 | Sprint Car Racing                          | https://www.youtube.com/results?search_query=sprint+car+racing                          |
 | Sprint Football                            | https://www.youtube.com/results?search_query=sprint+football                            |
@@ -1171,6 +1172,7 @@
 | Stickball                                  | https://www.youtube.com/results?search_query=stickball                                  |
 | Stock Car Racing                           | https://www.youtube.com/results?search_query=stock+car+racing                           |
 | Stoke Mandeville Games                     | https://www.youtube.com/results?search_query=Stoke+Mandeville+Games                     |
+| Stone Lifting                                 | https://www.youtube.com/results?search_query=stone+lifting                                                                        |
 | Stone Put                                  | https://www.youtube.com/results?search_query=stone+put                                  |
 | Stoolball                                  | https://www.youtube.com/results?search_query=stoolball                                  |
 | Straight Pool                              | https://www.youtube.com/results?search_query=straight+pool                              |
@@ -1290,6 +1292,7 @@
 | Turkey Bowling                             | https://www.youtube.com/results?search_query=turkey+bowling                             |
 | Twister | https://www.youtube.com/results?search_query=Twister |
 | Two-Foot High Kick                          | https://www.youtube.com/results?search_query=two-foot+high+kick |
+| Tyre Flip                                     | https://www.youtube.com/results?search_query=tyre+flip                                                                            |
 | Ulama                                      | https://www.youtube.com/results?search_query=ulama                                      |
 | Ultimate                                   | https://www.youtube.com/results?search_query=ultimate+frisbee                           |
 | Ultimate Tazer Ball                        | https://www.youtube.com/results?search_query=ultimate+tazer+ball                        |
@@ -1312,6 +1315,7 @@
 | Varzesh-e Bastani                          | https://www.youtube.com/results?search_query=zurkhaneh                                   |
 | Vert Skateboarding                         | https://www.youtube.com/results?search_query=vert+skateboarding                         |
 | Vertical Kilometer                           | https://www.youtube.com/results?search_query=Vertical+Kilometer                           |
+| Via Ferrata                                   | https://www.youtube.com/results?search_query=via+ferrata                                                                          |
 | Vinkensport                                | https://www.youtube.com/results?search_query=vinkensport                                |
 | Virtua Fighter                               | https://www.youtube.com/results?search_query=Virtua+Fighter                               |
 | Virtus Global Games                        | https://www.youtube.com/results?search_query=Virtus+Global+Games                        |
@@ -1339,6 +1343,7 @@
 | Watermelon Seed Spitting                   | https://www.youtube.com/results?search_query=watermelon+seed+spitting                   |
 | Weight Over Bar                            | https://www.youtube.com/results?search_query=weight+over+bar                            |
 | Weight Pulling Dog Sport                   | https://www.youtube.com/results?search_query=weight+pulling+dog+sport                   |
+| Weight for Distance                           | https://www.youtube.com/results?search_query=weight+for+distance                                                                  |
 | Weight for Height                          | https://www.youtube.com/results?search_query=weight+for+height                          |
 | Weightlifting                              | https://www.youtube.com/results?search_query=weightlifting                              |
 | Welsh Handball                             | https://www.youtube.com/results?search_query=welsh+handball                             |
@@ -1369,12 +1374,15 @@
 | Winter Triathlon                           | https://www.youtube.com/results?search_query=winter+triathlon                           |
 | Wok Racing                                   | https://www.youtube.com/results?search_query=Wok+Racing                                   |
 | Women's Australian Rules Football          | https://www.youtube.com/results?search_query=women%27s+australian+rules+football        |
+| Wood Chopping                                 | https://www.youtube.com/results?search_query=wood+chopping+lumberjack                                                             |
 | Woodball                                   | https://www.youtube.com/results?search_query=woodball                                   |
 | Working Cow Horse                          | https://www.youtube.com/results?search_query=working+cow+horse                          |
 | World Abilitysport Games                   | https://www.youtube.com/results?search_query=World+Abilitysport+Games                   |
 | World Black Pudding Throwing Championships | https://www.youtube.com/results?search_query=world+black+pudding+throwing+championships |
 | World Chase Tag                            | https://www.youtube.com/results?search_query=world+chase+tag                            |
+| World Conker Championship                    | https://www.youtube.com/results?search_query=world+conker+championship |
 | World Dwarf Games                          | https://www.youtube.com/results?search_query=World+Dwarf+Games                          |
+| World Egg Throwing Championship              | https://www.youtube.com/results?search_query=world+egg+throwing+championship |
 | World Endurance Championship               | https://www.youtube.com/results?search_query=world+endurance+championship               |
 | World Eskimo Indian Olympics                | https://www.youtube.com/results?search_query=world+eskimo+indian+olympics |
 | World Gurning Championships                | https://www.youtube.com/results?search_query=world+gurning+championships                |
@@ -1382,8 +1390,10 @@
 | World Nomad Games                           | https://www.youtube.com/results?search_query=world+nomad+games |
 | World Porridge Eating Championship         | https://www.youtube.com/results?search_query=world+porridge+eating+championship         |
 | World Rally Championship                   | https://www.youtube.com/results?search_query=world+rally+championship                   |
+| World Stinging Nettle Eating Championship    | https://www.youtube.com/results?search_query=world+stinging+nettle+eating+championship |
 | World Stone Skimming Championships         | https://www.youtube.com/results?search_query=world+stone+skimming+championships         |
 | World Transplant Games                     | https://www.youtube.com/results?search_query=World+Transplant+Games                     |
+| World Welly Wanging                          | https://www.youtube.com/results?search_query=world+welly+wanging |
 | Worm Charming                              | https://www.youtube.com/results?search_query=worm+charming                              |
 | Wrestling                                  | https://www.youtube.com/results?search_query=wrestling                                  |
 | Wushu Sanda                                | https://www.youtube.com/results?search_query=wushu+sanda                                |
@@ -1401,6 +1411,10 @@
 | Zhorgo Salysh                               | https://www.youtube.com/results?search_query=zhorgo+salysh |
 | Zorbing                                    | https://www.youtube.com/results?search_query=zorbing                                    |
 | Zorhana                                     | https://www.youtube.com/results?search_query=zorhana |
+| Zurkhaneh                                  | https://www.youtube.com/results?search_query=zurkhaneh+pahlevani                        |
 | Zwift                                        | https://www.youtube.com/results?search_query=Zwift                                        |
+| eFootball                                    | https://www.youtube.com/results?search_query=eFootball                                    |
+| iRacing                                      | https://www.youtube.com/results?search_query=iRacing                                      |
+| Écarté | https://www.youtube.com/results?search_query=Écarté |
 
 

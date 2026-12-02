@@ -1,4 +1,4 @@
-Last updated: 2026-12-01 (gap-analysis batch 6 added: World Conker Championship, World Stinging Nettle Eating Championship, World Egg Throwing Championship, Mobile Phone Throwing World Championships, World Welly Wanging, Hide and Seek World Championship, Redneck Games — 7 obscure-competition pages with verified Commons images; entries 1395 -> 1402, double build idempotent; AUDIT.md row 33).
+Last updated: 2026-12-01 (gap-analysis batch 7 added: Mixed Martial Arts, Pehlwani, Zurkhaneh, Kilikiti, Chunkey, Bosseln, Klootschieten, Er Enish, Kourach, Pacu Jalur, Mangala, Dakon, Dominoes, Checkers — 14 pages with verified Commons images; congklak already covered by existing congkak entry; entries 1402 -> 1416, double build idempotent; AUDIT.md row 34).
 
 ## Project intent — where suggestions come from
 
