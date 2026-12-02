@@ -254,11 +254,13 @@
 | Canyoning                                  | https://www.youtube.com/results?search_query=canyoning                                  |
 | Capablanca Chess | https://www.youtube.com/results?search_query=Capablanca+Chess |
 | Capoeira                                   | https://www.youtube.com/results?search_query=capoeira                                   |
+| Carcassonne World Championship             | https://www.youtube.com/results?search_query=carcassonne+world+championship             |
 | Carjitsu                                   | https://www.youtube.com/results?search_query=carjitsu                                   |
 | Carom Billiards                            | https://www.youtube.com/results?search_query=carom+billiards                            |
 | Carrom                                     | https://www.youtube.com/results?search_query=carrom                                     |
 | Castells                                   | https://www.youtube.com/results?search_query=castells                                   |
 | Casting Sport                                | https://www.youtube.com/results?search_query=Casting+Sport                                |
+| Catan World Championship                   | https://www.youtube.com/results?search_query=catan+world+championship                   |
 | Catch Wrestling                            | https://www.youtube.com/results?search_query=catch+wrestling                            |
 | Caving                                        | https://www.youtube.com/results?search_query=caving+speleology                                                                    |
 | Cerebral Palsy Football                    | https://www.youtube.com/results?search_query=cerebral+palsy+football                    |
@@ -291,6 +293,7 @@
 | Coasteering                                | https://www.youtube.com/results?search_query=coasteering                                |
 | Codenames | https://www.youtube.com/results?search_query=Codenames |
 | Coffin Wars                                | https://www.youtube.com/results?search_query=coffin+wars                                |
+| Cold Water Swimming Championships          | https://www.youtube.com/results?search_query=cold+water+swimming+championships          |
 | Combat Ju-Jitsu                            | https://www.youtube.com/results?search_query=combat+ju-jitsu                            |
 | Combat Sambo                               | https://www.youtube.com/results?search_query=combat+sambo                               |
 | Combined Driving                           | https://www.youtube.com/results?search_query=combined+driving                           |
@@ -588,6 +591,7 @@
 | Head Pull                                   | https://www.youtube.com/results?search_query=head+pull |
 | Headis                                     | https://www.youtube.com/results?search_query=headis                                     |
 | Hearthstone                                  | https://www.youtube.com/results?search_query=Hearthstone                                  |
+| Heavy Metal Knitting World Championship    | https://www.youtube.com/results?search_query=heavy+metal+knitting+world+championship    |
 | Helice                                       | https://www.youtube.com/results?search_query=Helice                                       |
 | Heliskiing                                   | https://www.youtube.com/results?search_query=Heliskiing                                   |
 | Hemp Olympics                              | https://www.youtube.com/results?search_query=hemp+olympics                              |
@@ -785,6 +789,7 @@
 | Matkot                                     | https://www.youtube.com/results?search_query=matkot                                     |
 | Mehen | https://www.youtube.com/results?search_query=Mehen |
 | Memory Sport                               | https://www.youtube.com/results?search_query=memory+championship                         |
+| Mental Calculation World Championship      | https://www.youtube.com/results?search_query=mental+calculation+world+championship      |
 | Mermaid Diving                               | https://www.youtube.com/results?search_query=Mermaid+Diving                               |
 | Mesoamerican Ballgame                      | https://www.youtube.com/results?search_query=mesoamerican+ballgame                      |
 | Microlight (trike)                           | https://www.youtube.com/results?search_query=Microlight+(trike)                           |
@@ -981,6 +986,7 @@
 | Public Speaking                            | https://www.youtube.com/results?search_query=public+speaking                            |
 | Pumpkin Regatta                            | https://www.youtube.com/results?search_query=pumpkin+regatta                            |
 | Pumpkin Toss                               | https://www.youtube.com/results?search_query=pumpkin+toss                               |
+| Punkin Chunkin                             | https://www.youtube.com/results?search_query=punkin+chunkin                             |
 | Puyo Puyo                                    | https://www.youtube.com/results?search_query=Puyo+Puyo                                    |
 | Pétanque                                   | https://www.youtube.com/results?search_query=p%C3%A9tanque                              |
 | Quadball                                   | https://www.youtube.com/results?search_query=quadball                                   |
@@ -1395,16 +1401,20 @@
 | Woodball                                   | https://www.youtube.com/results?search_query=woodball                                   |
 | Working Cow Horse                          | https://www.youtube.com/results?search_query=working+cow+horse                          |
 | World Abilitysport Games                   | https://www.youtube.com/results?search_query=World+Abilitysport+Games                   |
+| World Beard and Moustache Championships    | https://www.youtube.com/results?search_query=world+beard+moustache+championships        |
 | World Black Pudding Throwing Championships | https://www.youtube.com/results?search_query=world+black+pudding+throwing+championships |
 | World Chase Tag                            | https://www.youtube.com/results?search_query=world+chase+tag                            |
 | World Conker Championship                    | https://www.youtube.com/results?search_query=world+conker+championship |
+| World Dominoes Championship                | https://www.youtube.com/results?search_query=world+dominoes+championship                |
 | World Dwarf Games                          | https://www.youtube.com/results?search_query=World+Dwarf+Games                          |
 | World Egg Throwing Championship              | https://www.youtube.com/results?search_query=world+egg+throwing+championship |
 | World Endurance Championship               | https://www.youtube.com/results?search_query=world+endurance+championship               |
 | World Eskimo Indian Olympics                | https://www.youtube.com/results?search_query=world+eskimo+indian+olympics |
 | World Gurning Championships                | https://www.youtube.com/results?search_query=world+gurning+championships                |
+| World Hula Hoop Championship               | https://www.youtube.com/results?search_query=world+hula+hoop+championship               |
 | World Indigenous Games | https://www.youtube.com/results?search_query=World+Indigenous+Games |
 | World Nomad Games                           | https://www.youtube.com/results?search_query=world+nomad+games |
+| World Paper Airplane Championship          | https://www.youtube.com/results?search_query=world+paper+airplane+championship          |
 | World Porridge Eating Championship         | https://www.youtube.com/results?search_query=world+porridge+eating+championship         |
 | World Rally Championship                   | https://www.youtube.com/results?search_query=world+rally+championship                   |
 | World Stinging Nettle Eating Championship    | https://www.youtube.com/results?search_query=world+stinging+nettle+eating+championship |

@@ -1,4 +1,4 @@
-Last updated: 2026-12-02 (gap-analysis batch 9 added: Jereed, Moraingy, IMSA SportsCar Championship, Formula Drift, Spartan Race, Tough Mudder, Highland Games, World's Strongest Man — 8 pages with license-verified Commons images; Donga excluded per ban list; entries 1426 -> 1434, double build idempotent; AUDIT.md row 36).
+Last updated: 2026-12-02 (gap-analysis batch 10 added: Heavy Metal Knitting World Championship, World Beard and Moustache Championships, World Dominoes Championship, World Hula Hoop Championship, Catan World Championship, Carcassonne World Championship, Mental Calculation World Championship, World Paper Airplane Championship, Punkin Chunkin, Cold Water Swimming Championships — 10 pages with license-verified Commons images; entries 1434 -> 1444, double build idempotent; AUDIT.md row 37).
 
 ## Project intent — where suggestions come from
 
