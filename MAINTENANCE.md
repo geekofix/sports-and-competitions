@@ -1,4 +1,4 @@
-Last updated: 2026-12-01 (gap-analysis batch 7 added: Mixed Martial Arts, Pehlwani, Zurkhaneh, Kilikiti, Chunkey, Bosseln, Klootschieten, Er Enish, Kourach, Pacu Jalur, Mangala, Dakon, Dominoes, Checkers — 14 pages with verified Commons images; congklak already covered by existing congkak entry; entries 1402 -> 1416, double build idempotent; AUDIT.md row 34).
+Last updated: 2026-12-02 (gap-analysis batch 8 added: Hobby Horsing, Nouka Baich, Malakhra, Poc Fada, Poohsticks, Marbles, Engolo, Angampora, Ta Kurt Om El Mahag, Akseltag — 10 pages with license-verified Commons images; entries 1416 -> 1426, double build idempotent; AUDIT.md row 35).
 
 ## Project intent — where suggestions come from
 

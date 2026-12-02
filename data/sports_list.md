@@ -66,6 +66,7 @@
 | Airship Racing                               | https://www.youtube.com/results?search_query=Airship+Racing                               |
 | Airsoft                                      | https://www.youtube.com/results?search_query=Airsoft                                      |
 | Aizkolaritza | https://www.youtube.com/results?search_query=Aizkolaritza |
+| Akseltag                                   | https://www.youtube.com/results?search_query=akseltag+sand+hockey                       |
 | Alaskan High Kick                           | https://www.youtube.com/results?search_query=alaskan+high+kick |
 | Alpine Skiing Combined                     | https://www.youtube.com/results?search_query=alpine+skiing+combined                     |
 | Alpine Skiing Downhill                     | https://www.youtube.com/results?search_query=alpine+skiing+downhill                     |
@@ -79,6 +80,7 @@
 | American Handball                          | https://www.youtube.com/results?search_query=american+handball                          |
 | Ampe                                        | https://www.youtube.com/results?search_query=ampe |
 | Amputee Football                           | https://www.youtube.com/results?search_query=amputee+football                           |
+| Angampora                                  | https://www.youtube.com/results?search_query=angampora                                  |
 | Antichess | https://www.youtube.com/results?search_query=Antichess |
 | Apex Legends                                 | https://www.youtube.com/results?search_query=Apex+Legends                                 |
 | Apollon's Axle                                | https://www.youtube.com/results?search_query=apollon%27s+axle                                                                     |
@@ -419,6 +421,7 @@
 | Enduro Mountain Biking                     | https://www.youtube.com/results?search_query=enduro+mountain+biking                     |
 | EnduroCross                                  | https://www.youtube.com/results?search_query=EnduroCross                                  |
 | English Billiards                          | https://www.youtube.com/results?search_query=english+billiards                          |
+| Engolo                                     | https://www.youtube.com/results?search_query=engolo                                     |
 | Equestrian Vaulting                        | https://www.youtube.com/results?search_query=equestrian+vaulting                        |
 | Er Enish                                   | https://www.youtube.com/results?search_query=er+enish+oodarysh                          |
 | Eskrima                                    | https://www.youtube.com/results?search_query=eskrima                                    |
@@ -597,6 +600,7 @@
 | Highlining                                 | https://www.youtube.com/results?search_query=highlining                                 |
 | Hillclimbing                               | https://www.youtube.com/results?search_query=hillclimbing                               |
 | Hnefatafl | https://www.youtube.com/results?search_query=Hnefatafl |
+| Hobby Horsing                              | https://www.youtube.com/results?search_query=hobby+horsing                              |
 | Hockey5s                                   | https://www.youtube.com/results?search_query=hockey5s                                   |
 | Horde Chess | https://www.youtube.com/results?search_query=Horde+Chess |
 | Hornussen                                  | https://www.youtube.com/results?search_query=hornussen                                  |
@@ -761,6 +765,7 @@
 | Magic: The Gathering Arena                   | https://www.youtube.com/results?search_query=Magic:+The+Gathering+Arena                   |
 | Mahjong                                    | https://www.youtube.com/results?search_query=mahjong                                    |
 | Makruk                                     | https://www.youtube.com/results?search_query=makruk                                     |
+| Malakhra                                   | https://www.youtube.com/results?search_query=malakhra                                   |
 | Malla Khamba                               | https://www.youtube.com/results?search_query=malla+khamba                               |
 | Mallakhamb                                  | https://www.youtube.com/results?search_query=mallakhamb |
 | Man versus Horse Marathon                  | https://www.youtube.com/results?search_query=Man+versus+Horse+Marathon                  |
@@ -770,6 +775,7 @@
 | Maram Pitti                                 | https://www.youtube.com/results?search_query=maram+pitti |
 | Marathon                                   | https://www.youtube.com/results?search_query=marathon                                   |
 | Marathon Swimming                          | https://www.youtube.com/results?search_query=marathon+swimming                          |
+| Marbles                                    | https://www.youtube.com/results?search_query=marbles+game                               |
 | Mas-Wrestling                              | https://www.youtube.com/results?search_query=mas-wrestling                              |
 | Mastermind | https://www.youtube.com/results?search_query=Mastermind |
 | Matkot                                     | https://www.youtube.com/results?search_query=matkot                                     |
@@ -842,6 +848,7 @@
 | No-Gi Jiu-Jitsu                            | https://www.youtube.com/results?search_query=no-gi+jiu-jitsu                            |
 | Nonogram | https://www.youtube.com/results?search_query=Nonogram |
 | Nordic Combined                            | https://www.youtube.com/results?search_query=nordic+combined                            |
+| Nouka Baich                                | https://www.youtube.com/results?search_query=nouka+baich+boat+race                      |
 | Novuss                                     | https://www.youtube.com/results?search_query=novuss                                     |
 | Obstacle Course Racing                     | https://www.youtube.com/results?search_query=obstacle+course+racing                     |
 | Offshore Powerboat Racing                    | https://www.youtube.com/results?search_query=Offshore+Powerboat+Racing                    |
@@ -936,6 +943,7 @@
 | Platform Diving                               | https://www.youtube.com/results?search_query=platform+diving                                                                      |
 | Platform Tennis                            | https://www.youtube.com/results?search_query=platform+tennis                            |
 | Playboating                                 | https://www.youtube.com/results?search_query=playboating |
+| Poc Fada                                   | https://www.youtube.com/results?search_query=poc+fada                                   |
 | Poetry Slam                                | https://www.youtube.com/results?search_query=poetry+slam                                |
 | Pokémon Trading Card Game Live               | https://www.youtube.com/results?search_query=Pokémon+Trading+Card+Game+Live               |
 | Pole Bending                               | https://www.youtube.com/results?search_query=pole+bending                               |
@@ -945,6 +953,7 @@
 | Polo                                       | https://www.youtube.com/results?search_query=polo                                       |
 | Polocrosse                                 | https://www.youtube.com/results?search_query=polocrosse                                 |
 | Pond Hockey                                | https://www.youtube.com/results?search_query=pond+hockey                                |
+| Poohsticks                                 | https://www.youtube.com/results?search_query=poohsticks                                 |
 | Pop Tennis                                 | https://www.youtube.com/results?search_query=pop+tennis                                 |
 | Pop-A-Shot                                 | https://www.youtube.com/results?search_query=pop-a-shot                                 |
 | Popdarts                                   | https://www.youtube.com/results?search_query=popdarts                                   |
@@ -1207,6 +1216,7 @@
 | Systema                                    | https://www.youtube.com/results?search_query=systema                                    |
 | T-Rex Racing                               | https://www.youtube.com/results?search_query=t-rex+racing                               |
 | TZAAR | https://www.youtube.com/results?search_query=TZAAR |
+| Ta Kurt Om El Mahag                        | https://www.youtube.com/results?search_query=ta+kurt+om+el+mahag                        |
 | Table Football                             | https://www.youtube.com/results?search_query=table+football                             |
 | Table Shuffleboard                         | https://www.youtube.com/results?search_query=table+shuffleboard                         |
 | Table Tennis                               | https://www.youtube.com/results?search_query=table+tennis                               |

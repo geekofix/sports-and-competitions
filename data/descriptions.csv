@@ -65,6 +65,7 @@ airplane-arctic-games,Airplane: prone plank-hold strength event at the Arctic Wi
 airship-racing,Competitive airship (blimp/dirigible) racing on closed circuits; FAI airship world championships.,air
 airsoft,Tactical skirmish games with replica firearms firing 6 mm plastic BBs; MILSIM events and world championships.,precision
 aizkolaritza,"Competitive wood chopping in the Basque Country (Herri Kirolak): the aizkolari saws through standing logs (aspens/pines, up to 2 m) in timed heats; world championships since the 1980s.",traditional;strength
+akseltag,"Traditional sand hockey (mokhacha/al-mikshah) of nomadic communities around M'Hamid El Ghizlane, Morocco; 7-a-side, wooden sticks, camel-hair ball, played at the Nomads Festival.",ball;traditional
 alaskan-high-kick,"Alaskan high kick: balance on one leg, kick a target overhead with the other foot; WEIO.",traditional
 alpine-skiing-combined,Alpine skiing discipline combining one downhill (or Super-G) run with one slalom run; the aggregate time decides.,winter
 alpine-skiing-downhill,Fastest alpine skiing discipline: one timed run down a steep course at speeds over 130 km/h.,winter
@@ -78,6 +79,7 @@ american-football,Contact team sport where teams score by carrying or passing an
 american-handball,Four-wall handball: players hit a small rubber ball against the front wall of a walled court; world championships since 1968.,ball
 ampe,Ghanaian children's clapping and jumping game.,traditional
 amputee-football,"Football (soccer) adapted for players with limb amputations, played on crutches with modified offside rules.",ball
+angampora,"Ancient Sinhalese martial art of Sri Lanka combining unarmed combat (angam), weapons (illangam) and ritual; pressure-point locks, pit fighting, revived after 1948.",combat;traditional
 antichess,Suicide chess: the goal is to lose all one's pieces; captures are compulsory.,mind
 apex-legends,Free-to-play battle-royale hero shooter by Respawn Entertainment; Apex Legends Global Series (ALGS).,esports
 apollon-s-axle,"Strongman event with the thick Apollon's axle barbell (about 166 kg), scored by max weight or hold time.",strength
@@ -420,6 +422,7 @@ enduro,Motorcycle off-road endurance racing over long courses with timed special
 enduro-mountain-biking,Mountain bike racing of timed downhill special stages linked by untimed transfer stages over one or more days (EMB/Enduro World Series).,cycling
 endurocross,"Indoor stadium endurocross: motorcycles over logs, rocks and water; AMA EnduroCross championship.",motorsport
 english-billiards,"Cue sport on a large snooker-sized table with three balls (white, spotted white, red), scored by cannons and pots.",precision
+engolo,"Ancestral martial art and board-less combat game of southern Angola (Nkhumbi region) of the Ovimbundu, considered the mother art of capoeira; knee strikes.",combat;traditional
 equestrian-vaulting,Gymnastics on a moving horse guided by a lunger; an FEI discipline with world championships.,equestrian;gymnastics
 er-enish,Kyrgyz horseback wrestling (oodarysh) fought in a 30 m circle with weight classes; discipline of the World Nomad Games.,combat;equestrian
 eskrima,"Filipino martial art of stick and blade fighting, also known as arnis or kali; international and world championships are held.",combat
@@ -598,6 +601,7 @@ high-power-rocketry,Certification-based high-power rocketry (H-I motor classes a
 highlining,Slackline walking at great heights without a safety fall; an extreme balance sport of long high lines.,gymnastics
 hillclimbing,"Motorsport timed runs up a hill climb course, one car at a time; famous at Shelsley Walsh and Pikes Peak.",motorsport
 hnefatafl,"Norse tafl game: attacker vs defender king on 11x11, documented since the 8th century.",mind
+hobby-horsing,"Competitive hobby horsing with rocking-horse heads: dressage, show jumping and gymnastics-style runs judged on style and time; Finnish origins, FEI-recognized discipline.",equestrian
 hockey5s,Field hockey with five players per side on a smaller pitch; faster and more skill-based.,ball
 horde-chess,Asymmetric chess: White commands a horde of 36 pawns against Black's full army.,mind
 hornussen,"Swiss team sport hitting a nest ball with a flexible rod toward the opponent field, between golf and baseball.",traditional
@@ -762,6 +766,7 @@ mafia-werewolf,Social-deduction party game: an informed minority (werewolves/maf
 magic-the-gathering-arena,Digital version of Magic: The Gathering by Daybreak Games; MTG World Championship.,esports
 mahjong,"Chinese tile-based game for four players combining luck and strategy, with many regional rule sets.",mind
 makruk,"Thai chess (makruk), a chess variant on an 8x8 board with different queen and pawn moves, governed in Thailand by the Makruk Thai Chess Association.",mind
+malakhra,"Traditional Sindhi wrestling game of Pakistan using a cloth grip (malakhro); practiced at shrines and melas, distinct from kushti.",combat;traditional
 malla-khamba,"Indian sport of wrestling while hanging from a wooden pole (malla), gripped with hands and feet.",traditional;gymnastics
 mallakhamb,"Indian sport of climbing and wrestling on a vertical wooden pole or rope, with its own world championships.",gymnastics
 man-versus-horse-marathon,"Annual ~35 km cross-country race in Llanwrtyd Wells, Wales, where runners compete against horse and rider with vet checks.",equestrian;athletics
@@ -771,6 +776,7 @@ mangala,Turkish mancala on a 2x6 or 2x7 board with 4 seeds per pit; capture pits
 maram-pitti,Pakistani ball game (maram kutti) played in a marked circle.,traditional
 marathon,"Road race over 42.195 km, the classic Olympic endurance event (men since 1896, women since 1984), named after the Greek legend.",athletics
 marathon-swimming,"10 km open-water swimming race in natural venues; Olympic since Beijing 2008, governed by World Aquatics.",water
+marbles,"Children's game of flicking glass marbles to hit and capture opponents' marbles; ring games, lagging and ringer; British and World Marbles Championship since 1932.",ball
 mas-wrestling,Yakutian stick-pulling wrestling from Siberia: two athletes sit on a board and pull a wooden stick.,combat;strength
 mastermind,"Code-breaking game for two (Efraim Halfon, 1970): hidden 4-color code, black/white peg feedback.",mind
 matkot,"Israeli beach paddle game, rallying a small ball between two paddles with no net.",ball;racquet
@@ -844,6 +850,7 @@ ninjutsu,Japanese ninja arts of espionage and close combat; modern schools inclu
 no-gi-jiu-jitsu,"Brazilian jiu-jitsu without the traditional gi, using wrestling-style grips and leg locks.",combat
 nonogram,"Logic picture puzzle (Picross/Nintendo, 1990s): row/column clues give shaded cells forming a picture.",mind
 nordic-combined,Olympic winter event combining ski jumping with a cross-country pursuit race; FIS world championships.,winter;athletics
+nouka-baich,Traditional Bengali boat race on rivers such as the Surma during monsoon floods; crews of 50-100 rowers in long wooden boats (nouka).,water;traditional
 novuss,Latvian cue sport on a billiards table with eight object balls and point-based scoring.,precision
 obstacle-course-racing,"Off-road running races over walls, mud and obstacles; world championships and Hyrox-style series.",athletics
 offshore-powerboat-racing,Class 1 and other offshore classes racing on open sea circuits; UIM offshore world championship.,water;motorsport
@@ -938,6 +945,7 @@ pizza-dough-throwing,"Competitive spinning and tossing of pizza dough, judged on
 platform-diving,"Diving from the 10 metre platform, judged on difficulty, execution and entry; Olympic since 1904.",water
 platform-tennis,"Court tennis on a raised heated platform with wire walls, an autumn-winter sport of the US clubs.",racquet
 playboating,Freestyle kayak surfing on river waves and hydraulic features.,water
+poc-fada,"Irish long-distance hill race from the valley floor to a cairn on top of a mountain (Cooley Mountains classic ~10 km); 'poc' = puck/goat, 'fada' = long.",ball;traditional
 poetry-slam,Competitive spoken-word poetry where poets perform live and are scored by judges; originated in Chicago in the 1980s.,mind
 pokemon-trading-card-game-live,Digital version of the Pokémon Trading Card Game; Pokémon TCG World Championships.,esports
 pole-bending,Rodeo timed event weaving a horse at full speed through six poles set in a line.,equestrian
@@ -947,6 +955,7 @@ pole-vault,Field event in which athletes use a flexible pole to clear a high bar
 polo,Team sport on horseback using a mallet to hit a ball through goal posts; chukkas under HPA and FIP rules.,ball;equestrian
 polocrosse,Equestrian hybrid of polo and lacrosse played with a soft ball and racquet; world cup competitions.,ball;equestrian
 pond-hockey,"Informal shinny hockey played on frozen ponds and lakes with no boards, celebrated by world pond hockey events.",winter
+poohsticks,Children's stream game from Winnie-the-Pooh: drop sticks from a bridge upstream and predict which emerges first downstream.,traditional
 pop-a-shot,"Arcade basketball shooting machines played for score, with optional timed competition.",precision
 pop-tennis,"Tennis variant with a larger, slower ball on a smaller court, easier for beginners.",racquet
 popdarts,"Darts variant with soft-tip darts and a spring-loaded board, safe for pubs and parties.",precision
@@ -1208,6 +1217,7 @@ synchronized-skating,"Figure skating discipline in which teams of 8 to 20 skater
 synchronized-trampoline,"Trampoline gymnastics where two athletes perform identical routines at the same time, judged partly on synchronization.",gymnastics
 systema,"Russian martial art and movement system focused on breathing, relaxation and natural movement.",combat
 t-rex-racing,"Novelty races where people in inflatable T-rex costumes run, popular at charity 5K events.",traditional
+ta-kurt-om-el-mahag,"Berber bat-and-ball game of Libya's Jebel Nefusa ('ball of the pilgrim's mother'), documented in the 1930s; elementary baseball-like rules, possible ancestor of baseball.",ball;traditional
 table-football,Table soccer (foosball) played on a miniature pitch with rod-mounted figures; world championships exist.,ball;precision
 table-shuffleboard,"Sliding pucks down a waxed table into scoring zones, played in bars and leagues (deck and table).",precision
 table-tennis,Racket sport with a small ball over a net on a table; Olympic since 1988 and one of the fastest ball sports.,racquet
