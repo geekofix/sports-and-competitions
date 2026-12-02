@@ -483,6 +483,7 @@
 | Formula 2                                  | https://www.youtube.com/results?search_query=formula+2                                  |
 | Formula 3                                  | https://www.youtube.com/results?search_query=formula+3                                  |
 | Formula 4                                    | https://www.youtube.com/results?search_query=Formula+4                                    |
+| Formula Drift                              | https://www.youtube.com/results?search_query=formula+drift                              |
 | Formula E                                  | https://www.youtube.com/results?search_query=formula+e                                  |
 | Formula One                                | https://www.youtube.com/results?search_query=formula+one                                |
 | Formula Regional                             | https://www.youtube.com/results?search_query=formula+regional |
@@ -597,6 +598,7 @@
 | High Diving                                | https://www.youtube.com/results?search_query=high+diving                                |
 | High Jump                                  | https://www.youtube.com/results?search_query=high+jump                                  |
 | High-Power Rocketry                          | https://www.youtube.com/results?search_query=High-Power+Rocketry                          |
+| Highland Games                             | https://www.youtube.com/results?search_query=highland+games                             |
 | Highlining                                 | https://www.youtube.com/results?search_query=highlining                                 |
 | Hillclimbing                               | https://www.youtube.com/results?search_query=hillclimbing                               |
 | Hnefatafl | https://www.youtube.com/results?search_query=Hnefatafl |
@@ -611,6 +613,7 @@
 | Hydrospeed                                  | https://www.youtube.com/results?search_query=hydrospeed |
 | Hyrox                                      | https://www.youtube.com/results?search_query=hyrox                                      |
 | IBSA World Games                           | https://www.youtube.com/results?search_query=IBSA+World+Games                           |
+| IMSA SportsCar Championship                | https://www.youtube.com/results?search_query=imsa+sportscar+championship                |
 | Iaido                                      | https://www.youtube.com/results?search_query=iaido                                      |
 | Ice Climbing                               | https://www.youtube.com/results?search_query=ice+climbing                               |
 | Ice Cross Downhill                         | https://www.youtube.com/results?search_query=ice+cross+downhill                         |
@@ -642,6 +645,7 @@
 | Japanese Binocular Soccer                  | https://www.youtube.com/results?search_query=japanese+binocular+soccer                  |
 | Javelin Throw                              | https://www.youtube.com/results?search_query=javelin+throw                              |
 | Jenga | https://www.youtube.com/results?search_query=Jenga |
+| Jereed                                     | https://www.youtube.com/results?search_query=jereed+cirit                               |
 | Jet Ski Racing                             | https://www.youtube.com/results?search_query=jet+ski+racing                             |
 | Jeu Provençal                              | https://www.youtube.com/results?search_query=jeu+proven%C3%A7al                         |
 | Jeu de Paume                               | https://www.youtube.com/results?search_query=jeu+de+paume                               |
@@ -805,6 +809,7 @@
 | Monoski                                      | https://www.youtube.com/results?search_query=Monoski                                      |
 | Monster Truck Racing                       | https://www.youtube.com/results?search_query=monster+truck+racing                       |
 | Morabaraba                                  | https://www.youtube.com/results?search_query=morabaraba |
+| Moraingy                                   | https://www.youtube.com/results?search_query=moraingy+madagascar                        |
 | Mortal Kombat                                | https://www.youtube.com/results?search_query=Mortal+Kombat                                |
 | Moto2                                      | https://www.youtube.com/results?search_query=moto2                                      |
 | Moto3                                      | https://www.youtube.com/results?search_query=moto3                                      |
@@ -1143,6 +1148,7 @@
 | Soft Tennis                                | https://www.youtube.com/results?search_query=soft+tennis                                |
 | Softball                                   | https://www.youtube.com/results?search_query=softball                                   |
 | Soulcalibur                                  | https://www.youtube.com/results?search_query=Soulcalibur                                  |
+| Spartan Race                               | https://www.youtube.com/results?search_query=spartan+race                               |
 | Special Olympics                           | https://www.youtube.com/results?search_query=Special+Olympics                           |
 | Speed Climbing                             | https://www.youtube.com/results?search_query=speed+climbing                             |
 | Speed Flying                                 | https://www.youtube.com/results?search_query=Speed+Flying                                 |
@@ -1263,6 +1269,7 @@
 | Torball                                    | https://www.youtube.com/results?search_query=Torball                                    |
 | Touch Rugby                                | https://www.youtube.com/results?search_query=touch+rugby                                |
 | Touchtennis                                | https://www.youtube.com/results?search_query=touchtennis                                |
+| Tough Mudder                               | https://www.youtube.com/results?search_query=tough+mudder                               |
 | Track Cycling                              | https://www.youtube.com/results?search_query=track+cycling                              |
 | Track Cycling 1km Time Trial               | https://www.youtube.com/results?search_query=track+cycling+1km+time+trial               |
 | Track Cycling 500m Time Trial              | https://www.youtube.com/results?search_query=track+cycling+500m+time+trial              |
@@ -1404,6 +1411,7 @@
 | World Stone Skimming Championships         | https://www.youtube.com/results?search_query=world+stone+skimming+championships         |
 | World Transplant Games                     | https://www.youtube.com/results?search_query=World+Transplant+Games                     |
 | World Welly Wanging                          | https://www.youtube.com/results?search_query=world+welly+wanging |
+| World's Strongest Man                      | https://www.youtube.com/results?search_query=world%27s+strongest+man                    |
 | Worm Charming                              | https://www.youtube.com/results?search_query=worm+charming                              |
 | Wrestling                                  | https://www.youtube.com/results?search_query=wrestling                                  |
 | Wushu Sanda                                | https://www.youtube.com/results?search_query=wushu+sanda                                |

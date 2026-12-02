@@ -1,0 +1,40 @@
+## Basic Information
+
+Highland Games (Scottish Gaelic: *geamannan Gàidhealach*) are traditional Scottish athletic competitions held in spring and summer, combining the "heavy events" — stone put, Scottish hammer throw, weight for distance, weight over the bar, sheaf toss and the iconic caber toss — with pipe bands, Highland dancing and clan gatherings as a celebration of Scottish and Celtic culture (Wikipedia, n.d.; F4SA, n.d.). The heavy events are so emblematic of Scotland that they appear alongside the bagpipes and the kilt as national symbols (Wikipedia, n.d.). The oldest continuously running games are the Ceres Games in Fife (since 1314), and the Cowal Highland Gathering in Dunoon and the Braemar Gathering in the Cairngorms are the most prestigious, with the Braemar gathering attended by the Royal Family since Queen Victoria's 1848 visit (F4SA, n.d.; Cultural Diaries, 2026). Women have long taken part in dancing and piping, and in the heavy events they are now breaking through at the highest level: in 2025 the Glenurquhart Highland Games near Loch Ness hosted Scotland's first World Female Heavy Events Championship, won by 16-year-old Juliet Ramsay of Perthshire, while Meagan McKee is a four-time consecutive Women's Scottish Highland Games world champion (BBC, 2025; Inverness Courier, 2025; Highland Games and Festivals, n.d.). On this site, Highland Games sit beside [Strongman](strongman.html) and the athletics [Hammer Throw](hammer-throw.html).
+
+![Caber tossing at the Helensburgh Highland Games 2019](https://commons.wikimedia.org/wiki/Special:Redirect/file/DSCN3694_Caber_tossing_at_Helensburgh_Highland_Games_2019.jpg?width=480)
+
+*Figure: AlasdairW. (2019, June 1). DSCN3694 Caber tossing at Helensburgh Highland Games 2019 [Photograph]. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:DSCN3694_Caber_tossing_at_Helensburgh_Highland_Games_2019.jpg*
+
+## Rules
+
+The eight Scottish heavy events each test a different balance of strength and technique, governed in Scotland by the Scottish Highland Games Association (SHGA, founded 1947), which standardizes rules and judging across member games (Connolly Cove, n.d.; Wikipedia, n.d.). In the stone put — the precursor of the modern shot put — athletes throw a Braemar stone (20–26 lb / 9–12 kg for men) or open stone (16–25 lb / 7.3–11.4 kg) for distance from behind the "trig" (toe board), usually with a glide or spin technique, one hand only, stone cradled at the neck (Wikipedia, n.d.; Scottish Heavy Athletics, n.d.). The Scottish hammer throw uses a 16 lb (7.3 kg) light or 22 lb (10 kg) heavy hammer — a metal ball on a wooden handle — thrown for distance from behind the trig (Connolly Cove, n.d.). The weight for distance uses a 28 lb (12.7 kg) or 56 lb (25.4 kg) weight with handle, thrown one-handed from a marked box for distance (Wikipedia, n.d.). The weight over the bar (weight for height) uses the 56 lb weight thrown one-handed over a rising horizontal bar, three attempts per height, until one athlete remains — professionals now clear over 18 feet (Wikipedia, n.d.; Highlandgames.com, n.d.). The sheaf toss hurls a bound bag of straw over a raised bar with a pitchfork, and the caber toss — the signature event — scores not distance but accuracy: the athlete carries a tapered ~19 ft, 130–175 lb larch pole upright, tosses it to turn end-over-end and land pointing directly away from the thrower, with a judge reading the landing like a clock face, 12 o'clock being the perfect toss (Wikipedia, n.d.; Highlandgames.com, n.d.). Each thrower typically gets three attempts, best counts (Loch Ness Games, n.d.). Alongside the heavy events, games feature track and field, hill races, tug-of-war, piping and drumming competitions and Highland dancing (Wikipedia, n.d.).
+
+## History
+
+Highland Games trace their roots to gatherings held under King Malcolm III in the 11th century — the king is credited with a race up Craig Choinnich in 1040 to select his fastest messenger — where athletic contests tested the practical skills of medieval warfare and farming: lifting stones, throwing the caber, hurling the hammer (Cultural Diaries, 2026; F4SA, n.d.). The games spread through the Scottish Highlands as clan gatherings, and after the 1745 Jacobite rising and the subsequent proscription of Highland dress and culture, they became a powerful expression of Scottish identity; the Ceres Games in Fife (1314) are the oldest continuous games (F4SA, n.d.). The 19th century saw the games codified and exported with the Scottish diaspora — the Glengarry Highland Games in Maxville, Ontario (first held 1948) are now the largest outside Scotland — while Queen Victoria's 1848 visit to the Braemar Gathering made it the most prestigious royal-attended event (Wikipedia, n.d.). In the 20th century the heavy events professionalized, with the SHGA founded in 1947 to standardize rules, and athletes such as American Ryan Vierra — five-time World Highland Games champion with over 340 games records — globalized the sport (Wikipedia, n.d.; Connolly Cove, n.d.). Today more than 60 games run across Scotland each summer, and the women's heavy events, long considered a male preserve, are being formalized with the first world female championship in 2025 (STV News, 2025; BBC, 2025).
+
+## Sources
+
+- BBC. (2025). *World female heavy events contest held at Drumnadrochit games*. Retrieved December 1, 2026, from https://www.bbc.com/news/articles/czxpe1ngk0do
+- Connolly Cove. (n.d.). *The Highland Games of Scotland: events & history*. Retrieved December 1, 2026, from https://www.connollycove.com/the-highland-games-of-scotland/
+- Cultural Diaries. (2026, May 21). *The Scottish Highland Games: culture, competition and ancient tradition*. Retrieved December 1, 2026, from https://culturaldiaries.com/2026/05/21/scottish-highland-games-culture-guide/
+- F4SA. (n.d.). *Highland Games — The Foundation for Scottish Athletics*. Retrieved December 1, 2026, from https://www.f4sa.org/highland-games
+- Highlandgames.com. (n.d.). *Heavy athletics*. Retrieved December 1, 2026, from https://highlandgames.com/heavy-athletics/
+- Highland Games and Festivals. (n.d.). *Athlete spotlight: Meagan McKee — 4x world champion*. Retrieved December 1, 2026, from https://highlandgamesandfestivals.com/athlete-spotlight-meagan-mckee/
+- Inverness Courier. (2025). *Historic first for Scotland as world female heavy events championship held at Glenurquhart games*. Retrieved December 1, 2026, from https://www.inverness-courier.co.uk/news/historic-first-for-scotland-as-world-female-heavy-events-cha-390487/
+- Loch Ness Games. (n.d.). *World Female Heavy Events Championship*. Retrieved December 1, 2026, from https://www.lochnessgames.co.uk/world-female-heavy-events-championship
+- Scottish Heavy Athletics. (n.d.). *Event descriptions*. Retrieved December 1, 2026, from https://www.scottishheavyathletics.com/event-descriptions.html
+- STV News. (2025). *Meet the caber-tossing, hammer throwing female athletes of the Highland Games*. Retrieved December 1, 2026, from https://news.stv.tv/highlands-islands/meet-the-caber-tossing-hammer-throwing-female-athletes-of-the-highland-games
+- Wikipedia. (n.d.). *Highland games*. Retrieved December 1, 2026, from https://en.wikipedia.org/wiki/Highland_games
+
+### Figure Index
+
+- AlasdairW. (2019, June 1). *DSCN3694 Caber tossing at Helensburgh Highland Games 2019* [Photograph]. Wikimedia Commons. Retrieved December 1, 2026, from https://commons.wikimedia.org/wiki/File:DSCN3694_Caber_tossing_at_Helensburgh_Highland_Games_2019.jpg (CC BY-SA 4.0)
+
+## Important Links
+
+- [Scottish Highland Games Association (SHGA)](https://www.shga.co.uk/)
+- [Foundation for Scottish Athletics — Highland Games](https://www.f4sa.org/highland-games)
+- [Glenurquhart Highland Games — World Female Heavy Events Championship](https://www.lochnessgames.co.uk/world-female-heavy-events-championship)
+- Related on this site: [Strongman](strongman.html), [Hammer Throw](hammer-throw.html), [Athletics](athletics.html)

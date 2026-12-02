@@ -1,4 +1,4 @@
-Last updated: 2026-12-02 (gap-analysis batch 8 added: Hobby Horsing, Nouka Baich, Malakhra, Poc Fada, Poohsticks, Marbles, Engolo, Angampora, Ta Kurt Om El Mahag, Akseltag — 10 pages with license-verified Commons images; entries 1416 -> 1426, double build idempotent; AUDIT.md row 35).
+Last updated: 2026-12-02 (gap-analysis batch 9 added: Jereed, Moraingy, IMSA SportsCar Championship, Formula Drift, Spartan Race, Tough Mudder, Highland Games, World's Strongest Man — 8 pages with license-verified Commons images; Donga excluded per ban list; entries 1426 -> 1434, double build idempotent; AUDIT.md row 36).
 
 ## Project intent — where suggestions come from
 

@@ -484,6 +484,7 @@ formula-1-h2o,UIM F1 H2O World Championship: single-seater powerboats racing on 
 formula-2,"Single-seater racing series directly below Formula 1, used as a stepping stone for young drivers.",motorsport
 formula-3,Entry-level single-seater formula racing with regional and international championships.,motorsport
 formula-4,Entry-level single-seater formula with FIA F4 championships in many countries; stepping stone to F3.,motorsport
+formula-drift,"Premier US professional drifting championship (FD), co-founded 2003 by Jim Liaw and Ryan Sage; judged head-to-head tandem battles on line, angle and style; PRO and PROSPEC classes; five-time champion James Deane.",motorsport
 formula-e,"All-electric open-wheel racing series sanctioned by the FIA, racing on city street circuits worldwide since 2014.",motorsport
 formula-one,The pinnacle of single-seater motorsport: the FIA Formula One World Championship with races worldwide.,motorsport
 formula-regional,"FIA-certified regional one-make Formula 3 championships on the Global Pathway between F4 and FIA F3, in Europe, the Americas, Asia, Japan, Oceania and the Middle East.",motorsport
@@ -598,6 +599,7 @@ hide-and-seek-world-championship,"Nascondino World Championship: adult hide-and-
 high-diving,"Diving from platforms up to 27 m (men) and 20 m (women) into water, judged like competitive diving.",water
 high-jump,Field event in which athletes jump over a horizontal bar raised progressively; the Fosbury Flop has dominated since 1968.,athletics
 high-power-rocketry,Certification-based high-power rocketry (H-I motor classes and up) with altitude records; Tripoli/NAR LDRS.,air
+highland-games,"Traditional Scottish summer games combining heavy events (caber toss, stone put, Scottish hammer, weight for distance/height, sheaf toss) with piping and Highland dancing; Ceres Games since 1314, Braemar Gathering since 1848; first world female heavy events championship 2025.",strength;traditional
 highlining,Slackline walking at great heights without a safety fall; an extreme balance sport of long high lines.,gymnastics
 hillclimbing,"Motorsport timed runs up a hill climb course, one car at a time; famous at Shelsley Walsh and Pikes Peak.",motorsport
 hnefatafl,"Norse tafl game: attacker vs defender king on 11x11, documented since the 8th century.",mind
@@ -620,6 +622,7 @@ ice-hockey,Fast contact team sport on ice with skates and a puck; the NHL is the
 ice-speedway,"Motorcycle circuit racing on ice with studded tyres, world championship run since the 1960s.",winter;motorsport
 ice-stock-sport,Alpine ice sport of sliding ice stocks toward a target ring on the ice; German and international championships (DEB/IFI).,winter;precision
 idi-probak,"Basque oxen-pulling contest: a pair of oxen drags a stone sledge (1,500-4,500 kg) over a measured course, heaviest pull wins; classic herri kirolak event.",traditional;strength
+imsa-sportscar-championship,"Premier North American sports car series sanctioned by IMSA since 2014 (merger of ALMS and Rolex Series); classes GTP (LMDh/LMH), LMP2, GTD Pro, GTD; Rolex 24, Sebring 12, Petit Le Mans; WeatherTech title sponsor.",motorsport
 indiaca,"Net game played with a large shuttlecock (indiaca) over a badminton-height net, popular in European federations.",ball
 individual-medley-swimming,"Race in which one swimmer covers butterfly, backstroke, breaststroke and freestyle in that order, over 200 and 400 metres.",water
 indoor-bowls,"Lawn bowls played indoors on a flat carpet, popular in winter in the UK and Canada.",precision
@@ -644,6 +647,7 @@ janggi,Korean chess on a 9x10 board with pieces akin to xiangqi plus the cannon;
 japanese-binocular-soccer,"Japanese novelty sport where players wear binoculars while playing soccer, making coordination very hard.",ball;traditional
 javelin-throw,"Throwing event with a spear-like implement (800 g men, 600 g women) after a run-up; measured within a 30-degree sector.",athletics
 jenga,Stacking/dexterity game (Leslie Scott 1983): pull wooden blocks from a tower without toppling it.,mind
+jereed,"Traditional Turkish equestrian team sport (Cirit): riders on horseback throw blunt wooden javelins at opposing horsemen; brought to Anatolia 1071, Ottoman war game and palace show, revived by the TGSDF since 1996.",equestrian;traditional
 jet-ski-racing,"Racing of personal watercraft (jet skis) on closed circuits and endurance courses, governed by the UIM.",water
 jeu-de-paume,"Ancient French racket game played against a wall, ancestor of tennis; real tennis evolved from it.",ball;racquet
 jeu-provencal,Provencal form of boules played with a run-up and longer throws than petanque; the older Provencal bowl game.,precision
@@ -808,6 +812,7 @@ monobob,Bobsleigh for a single athlete in a one-seat sled; Olympic women's event
 monoski,Adaptive skiing with a single wide ski mounted on a seat and two outrigger crutches; Paralympic discipline and sibling of the sit-ski.,winter
 monster-truck-racing,Racing and freestyle shows with huge pickup trucks crushing cars on obstacle courses.,motorsport
 morabaraba,"Southern African mill game on a 24-point board with 12 ""cows"" per player; world championships since 1997.",mind
+moraingy,"Traditional Malagasy bare-fist boxing from the Sakalava coast (17th c.), ritual one-round village matches with music; spread as moringue/mrengé to Réunion and the Comoros; open to women today.",combat;traditional
 mortal-kombat,Fighting game by NetherRealm Studios; MK Pro League and Combo Breaker.,esports
 moto2,MotoGP support class with identical 765 cc Honda engines; only the chassis differ.,motorsport
 moto3,"MotoGP's lightweight class with 250 cc single-cylinder machines, the entry class for young riders.",motorsport
@@ -1145,6 +1150,7 @@ soccer-tennis,Footbag tennis hybrid: players hit a ball over a net using any bod
 soft-tennis,"Tennis variant from Japan played with a soft rubber ball, popular across East Asia.",racquet
 softball,Bat-and-ball sport like baseball played with a larger ball on a smaller diamond; contested in fastpitch and slowpitch forms (WBSC).,ball
 soulcalibur,Weapon-based 3D fighting game by Bandai Namco; Soulcalibur at EVO.,esports
+spartan-race,"World's largest obstacle race brand, founded 2010 by Joe De Sena in Vermont; Sprint/Super/Beast/Ultra formats, 30-burpee penalty, Trifecta medal, annual World Championship; acquired Tough Mudder in 2020.",athletics
 special-olympics,Special Olympics: year-round training and competitions for people with intellectual disabilities; World Games summer and winter (2027 Santiago).,traditional
 speed-climbing,Sprinting up a standardised 15 m wall against the clock; Olympic combined climbing discipline.,climbing
 speed-flying,"Fast descents on a small high-speed paraglider wing, close to the slope, without a harness seat; speed flying competitions.",air
@@ -1264,6 +1270,7 @@ top-fuel-drag-racing,Top class of drag racing: nitromethane dragsters cover 1000
 torball,"IBSA team ball for blind athletes: three a side, bell ball passed under three cords on a 16 x 7 m court.",ball
 touch-rugby,Non-contact rugby variant where defenders touch the ball carrier instead of tackling; fast and inclusive.,ball
 touchtennis,"Miniature table tennis on a small table with paddles, played close to the body; popular in pubs.",ball;racquet
+tough-mudder,Pioneering 10-12 mile military-style obstacle challenge founded 2010 by Will Dean and Guy Livingstone in Pennsylvania; untimed teamwork event with Arctic Enema and Electroshock Therapy; World's Toughest Mudder 24h race; owned by Spartan since 2020.,athletics
 track-cycling,"Bicycle racing on a steeply banked velodrome: sprints, pursuits, omnium and bunch races.",cycling
 track-cycling-1km-time-trial,Men's track cycling time trial over 1000 m from a standing start; the classic test of pure speed on the track.,cycling
 track-cycling-500m-time-trial,Women's track cycling time trial over 500 m from a standing start; also part of the omnium.,cycling
@@ -1401,6 +1408,7 @@ world-indigenous-games,"World Indigenous Games (Jogos Mundiais dos Povos Indigen
 world-nomad-games,"World Nomad Games: international multi-sport event of nomadic peoples at Issyk-Kul, Kyrgyzstan (since 2014).",traditional
 world-porridge-eating-championship,"Annual porridge-eating speed contest held in Dorking, England.",traditional
 world-rally-championship,"FIA rally series with events on gravel, snow and asphalt worldwide; WRC since 1973.",motorsport
+world-s-strongest-man,"Flagship annual strongman competition since 1979, organized by IMG: heats plus a final of 6-8 events (Atlas Stones, log lift, deadlift, Farmer's Walk, Hercules Hold) for points; icons Sigmarsson, Kazmaier, Magnússon, Savickas, Shaw; women's counterpart World's Strongest Woman (Donna Moore).",strength
 world-stinging-nettle-eating-championship,"Annual one-hour eating contest at the Bottle Inn, Marshwood, Dorset: most leaves stripped from two-foot raw stinging nettle stalks; water or beer only.",traditional
 world-stone-skimming-championships,"Annual competition on the Isle of Easdale, Scotland: skipping stones across water for the most skips.",water
 world-transplant-games,"World Transplant Games of the WTGF: biennial since 1987 for organ transplant recipients, living donors and donor families.",traditional
