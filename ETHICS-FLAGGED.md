@@ -40,6 +40,11 @@ borderline candidates in a GitHub issue instead of adding them.
 | Corgi racing, hen racing, World Hen Racing Championships | Spectators bet on the winning animal; luck, not trained performance, decides | "Novelty betting formats that use animals as a game of chance" | banned — never add (removed 2026-11-24, commit 372cc8e, owner decision issue #1) |
 | Kudu dung spitting | Animal product (kudu dung) as the contest object of a novelty competition | Novelty formats built on animals / animal products | banned — never add (removed 2026-11-24, commit 372cc8e, owner decision issue #1) |
 | Mud cow racing (pacu jawi) | Bulls' tails bitten/pulled and animals dragged through mud; persistent, well-documented animal-welfare controversy | Events built on animal cruelty / welfare controversies | banned — never add (removed 2026-11-24, commit 372cc8e, owner decision issue #1) |
+| World Ugliest Dog Contest and dog-ugliness contests | Dog as object of mockery/spectacle in a novelty contest | Novelty formats built on animals | banned — never add (owner decision 2026-12-02, gap analysis 2026-12) |
+| Baby crying contests | Infants used as the entertainment object of a contest | Competitions that carry fundamental ethical or moral problems | banned — never add (owner decision 2026-12-02, gap analysis 2026-12) |
+| Savika (Madagascar) | Zebu bull provoked and restrained as the contest object | Events built on animal welfare controversies | banned — never add (owner decision 2026-12-02, gap analysis 2026-12) |
+| Camel wrestling (Turkish camel fighting) | Camels forced to wrestle each other; documented animal-welfare controversies | Events with persistent, well-documented animal-welfare controversies | banned for new entries (owner decision 2026-12-02); the existing entry is flagged for owner review — do not duplicate |
+| Donga / Sagenai (Suri stick fighting, Ethiopia) | Ceremonial stick duels with documented serious injuries and deaths | Competitions that carry fundamental ethical or moral problems | banned — never add (owner decision 2026-12-02, gap analysis 2026-12) |
 
 ## Removal 2026-12-01 — Lure Coursing (owner decision)
 
