@@ -1,4 +1,4 @@
-Last updated: 2026-12-01 (gap-analysis batch 5 added: Super GT, Super Formula, British Touring Car Championship, Extreme E, W Series, Formula Regional, Porsche Supercup, Indy NXT, Formula Renault, NASCAR Xfinity, NASCAR Trucks — 11 racing-series pages with verified Commons images; entries 1384 -> 1395, double build idempotent; AUDIT.md row 32).
+Last updated: 2026-12-01 (gap-analysis batch 6 added: World Conker Championship, World Stinging Nettle Eating Championship, World Egg Throwing Championship, Mobile Phone Throwing World Championships, World Welly Wanging, Hide and Seek World Championship, Redneck Games — 7 obscure-competition pages with verified Commons images; entries 1395 -> 1402, double build idempotent; AUDIT.md row 33).
 
 ## Project intent — where suggestions come from
 

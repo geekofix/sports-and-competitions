@@ -408,11 +408,14 @@
 | Ear Weight                                  | https://www.youtube.com/results?search_query=ear+weight |
 | Farmer's Walk                                 | https://www.youtube.com/results?search_query=farmer%27s+walk                                                                      |
 | Hercules Hold                                 | https://www.youtube.com/results?search_query=hercules+hold                                                                        |
+| Hide and Seek World Championship             | https://www.youtube.com/results?search_query=hide+and+seek+world+championship |
 | Keg Toss                                      | https://www.youtube.com/results?search_query=keg+toss                                                                             |
 | Log Lift                                      | https://www.youtube.com/results?search_query=log+lift                                                                             |
 | Log Rolling                                   | https://www.youtube.com/results?search_query=log+rolling+lumberjack                                                               |
+| Mobile Phone Throwing World Championships    | https://www.youtube.com/results?search_query=mobile+phone+throwing+world+championships |
 | Pole Climb                                    | https://www.youtube.com/results?search_query=pole+climb+lumberjack                                                                |
 | Porsche Supercup                             | https://www.youtube.com/results?search_query=porsche+supercup |
+| Redneck Games                                | https://www.youtube.com/results?search_query=redneck+games |
 | Single Buck                                   | https://www.youtube.com/results?search_query=single+buck+lumberjack                                                               |
 | Springboard (Timbersports)                    | https://www.youtube.com/results?search_query=springboard+timbersports                                                             |
 | Stone Lifting                                 | https://www.youtube.com/results?search_query=stone+lifting                                                                        |
@@ -420,6 +423,10 @@
 | Via Ferrata                                   | https://www.youtube.com/results?search_query=via+ferrata                                                                          |
 | Weight for Distance                           | https://www.youtube.com/results?search_query=weight+for+distance                                                                  |
 | Wood Chopping                                 | https://www.youtube.com/results?search_query=wood+chopping+lumberjack                                                             |
+| World Conker Championship                    | https://www.youtube.com/results?search_query=world+conker+championship |
+| World Egg Throwing Championship              | https://www.youtube.com/results?search_query=world+egg+throwing+championship |
+| World Stinging Nettle Eating Championship    | https://www.youtube.com/results?search_query=world+stinging+nettle+eating+championship |
+| World Welly Wanging                          | https://www.youtube.com/results?search_query=world+welly+wanging |
 | eFootball                                    | https://www.youtube.com/results?search_query=eFootball                                    |
 | Egg Tapping                                | https://www.youtube.com/results?search_query=egg+tapping                                |
 | Ekka Dokka                                  | https://www.youtube.com/results?search_query=ekka+dokka |
