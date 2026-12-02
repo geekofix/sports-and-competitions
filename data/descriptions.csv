@@ -17,6 +17,7 @@ slug,description,tags
 24-hours-of-le-mans,World-famous 24-hour endurance car race on the Circuit de la Sarthe in France; the car covering the most distance wins.,motorsport
 25m-pistol-shooting,ISSF Olympic pistol event at 25 m: 30 precision shots at a fixed target plus rapid-fire phases at turning targets.,precision
 25m-rapid-fire-pistol-shooting,ISSF shooting event with timed 4-second strings at a turning target 25 meters away; Olympic event since 1896.,precision
+3-gun,"Practical multi-gun shooting combining rifle, pistol and shotgun stages; IPSC/USPSA 3-Gun world championships.",precision
 3000m-run,Middle-distance track race over 3000 metres (7.5 laps); Olympic for women 1984-1992 and the longest event at the World Indoor Championships.,athletics
 35km-race-walk,"Long-distance race walk over 35 km, introduced at the 2022 World Championships as the new Olympic long walk.",athletics
 360ball,Young South African racquet sport on a circular court where players bounce the ball off a central disc.,ball
@@ -30,12 +31,14 @@ slug,description,tags
 4x100m-medley-relay,"Olympic relay over 4x100 metres with backstroke, breaststroke, butterfly and freestyle legs in that order.",water
 4x100m-relay,Olympic sprint relay in which four runners per team each cover 100 metres with a baton; changeovers in 20 m zones.,athletics
 4x400m-relay,Olympic relay over 4 x 400 metres with one lap per runner; also contested as a mixed event since Tokyo 2020.,athletics
+5-stand,"Five stands with trap machines, shooting 25 targets; part of sporting clays; world championships.",precision
 5000m-run,Olympic long-distance track race over 5000 metres (12.5 laps); on the Olympic programme since 1912.,athletics
 50km-race-walk,"Classic long-distance race walk over 50 km, a World Championship event until 2021 and still a major international race.",athletics
 50m-freestyle-swimming,"Olympic sprint freestyle over 50 metres (one length), the shortest individual Olympic swimming event.",water
 50m-pistol-shooting,"ISSF Olympic precision pistol event: 60 shots from 50 m within 75 minutes, one-handed with open sights.",precision
 50m-rifle-3-positions-shooting,"ISSF rifle event with shots from prone, standing and kneeling at 50 meters; Olympic staple since 1960.",precision
 50m-rifle-prone-shooting,ISSF Olympic rifle event: 60 shots from the prone position at 50 m; the only Olympic shooting event without a standing phase.,precision
+60m-sprint,Sprint over 60 metres on the indoor track; the only sprint on the World Athletics Indoor Championships programme.,athletics
 8-ball-pool,The classic pool game: players clear their group of seven balls and then pocket the black 8-ball to win.,ball;precision
 800m-freestyle-swimming,"Olympic freestyle race over 800 metres (16 lengths), the women's long-distance pool event.",water
 800m-run,Olympic middle-distance race over 800 metres (two laps) from a standing start; on the Olympic programme since 1896.,athletics
@@ -44,10 +47,13 @@ abalone,Marble-pushing game: push six of the opponent's 14 marbles off the hexag
 abula,"Nigerian traditional game similar to volleyball, but the ball is struck with a wooden bat.",traditional
 acrobatic-gymnastics,"Gymnastics discipline where pairs or groups perform acrobatic lifts, throws and balances, judged on difficulty and execution.",gymnastics
 adventure-racing,"Multisport endurance races combining running, mountain biking, paddling and navigation through wilderness over several days.",athletics
+aerobatics,"FAI CIVA competition aerobatics: judged Aresti sequences flown in a 1,000 m aerobatic box, categories from Sportsman to Unlimited.",air
 aerobic-gymnastics,"Gymnastics discipline with high-intensity aerobic routines of strength, flexibility and jumps performed to music.",gymnastics
 aeromodelling,"Sport of designing, building and flying remote-controlled model aircraft, with competitions for flight performance and scale.",air
 afl-9s,"Nine-a-side variant of Australian rules football played on a smaller field, popular in schools and at festivals.",ball
 aflx,"Shortened, faster variant of Australian rules football with six players per side on a smaller oval.",ball
+african-para-games,"African Para Games of the African Paralympic Committee; inaugural Accra 2023, Cairo 2027.",traditional
+age-of-empires,Historical real-time strategy series by Ensemble Studios; Age of Empires World Championship (Red Bull Wololo).,esports
 aggressive-inline-skating,"Roller sport performing grinds, airs and rail tricks on inline skates at skateparks and street spots; contested at X Games and world championships.",skate
 agility-dog-sport,"Dog sport where handlers guide their dogs through a timed obstacle course of jumps, tunnels and contact obstacles.",dog
 aikido,"Japanese martial art emphasizing joint locks, throws and blending with an attacker's movement; founded by Morihei Ueshiba in the 1920s.",combat
@@ -56,6 +62,8 @@ air-hockey,Table game where players use mallets to shoot a puck into the opponen
 air-racing,Aeroplane racing: aircraft race around pylons or circuits at low altitude; FAI classes and pylon racing series since the 1920s.,air
 airbadminton,"Outdoor badminton variant played with a lighter shuttlecock (AirShuttle) that works on grass, sand or hard courts.",racquet
 airplane-arctic-games,Airplane: prone plank-hold strength event at the Arctic Winter Games and WEIO.,traditional
+airship-racing,Competitive airship (blimp/dirigible) racing on closed circuits; FAI airship world championships.,air
+airsoft,Tactical skirmish games with replica firearms firing 6 mm plastic BBs; MILSIM events and world championships.,precision
 aizkolaritza,"Competitive wood chopping in the Basque Country (Herri Kirolak): the aizkolari saws through standing logs (aspens/pines, up to 2 m) in timed heats; world championships since the 1980s.",traditional;strength
 alaskan-high-kick,"Alaskan high kick: balance on one leg, kick a target overhead with the other foot; WEIO.",traditional
 alpine-skiing-combined,Alpine skiing discipline combining one downhill (or Super-G) run with one slalom run; the aggregate time decides.,winter
@@ -63,6 +71,7 @@ alpine-skiing-downhill,Fastest alpine skiing discipline: one timed run down a st
 alpine-skiing-giant-slalom,Alpine skiing race with wide turns around gates on a long course; two runs on different courses.,winter
 alpine-skiing-slalom,Alpine skiing's most technical race: the shortest course with the tightest turns around a series of gates.,winter
 alpine-skiing-super-g,"Alpine skiing speed event between downhill and giant slalom, with fewer but wider turns on a long course.",winter
+alpine-touring,Ski touring races: timed uphill with climbing skins plus downhill sections; ISMF World Championship; Olympic debut at Milano Cortina 2026.,winter
 alquerque,"Ancestor of draughts/checkers on a 5x5 grid, from Moorish Spain (11th century).",mind
 amazons,"Chess-queens + arrow game on 10x10: move a queen, then shoot an arrow; invented 1988 (Argentina).",mind
 american-football,Contact team sport where teams score by carrying or passing an oval ball into the opponent's end zone; the NFL is the top league.,ball
@@ -70,6 +79,7 @@ american-handball,Four-wall handball: players hit a small rubber ball against th
 ampe,Ghanaian children's clapping and jumping game.,traditional
 amputee-football,"Football (soccer) adapted for players with limb amputations, played on crutches with modified offside rules.",ball
 antichess,Suicide chess: the goal is to lose all one's pieces; captures are compulsory.,mind
+apex-legends,Free-to-play battle-royale hero shooter by Respawn Entertainment; Apex Legends Global Series (ALGS).,esports
 apollon-s-axle,"Strongman event with the thick Apollon's axle barbell (about 166 kg), scored by max weight or hold time.",strength
 aquabike,"Personal watercraft racing on jet skis, with runabout and ski sprint classes plus freestyle; UIM Aquabike world championship.",water;cycling
 aquathlon,"Race combining open-water swimming and running, usually a 2.5 km swim followed by a 10 km run.",water;athletics
@@ -84,8 +94,11 @@ arm-wrestling,Strength duel at a table: two athletes lock hands and try to pin t
 arnis-de-mano,"Filipino empty-hand subset of arnis ('harnessed hand'), developed in fights against Spanish fencers.",combat
 artistic-cycling,"Gymnastics on a fixed-gear bicycle performing figures, jumps and balances; official UCI indoor cycling discipline with world championships.",cycling
 artistic-gymnastics,"Olympic gymnastics discipline in which men compete on six and women on four apparatus, judged on difficulty and execution.",gymnastics
+artistic-roller-skating,"Figure skating on quad or inline roller skates: figures, dance and free skating; World Skate Artistic World Championships.",skate
 artistic-swimming,"Aquatic discipline combining swimming, dance and gymnastics in choreographed routines, formerly called synchronized swimming.",water
 asafo-atwele,Ghanaian rhythm clapping game of the Fante asafo companies.,traditional
+asian-para-games,Asian Para Games of the Asian Paralympic Committee since 2010 Guangzhou; Aichi-Nagoya 2026; plus Asian Youth Para Games since 2009.,traditional
+assetto-corsa,Racing simulation by Kunos Simulazioni; Assetto Corsa Competizione with the GT World Challenge esports.,esports
 asto-probak,"Donkey-drawn stone pulling, the lightest of the Basque probak stone-dragging contests (up to ~1,000 kg).",traditional;strength
 athletics,"Track and field: running, jumping and throwing events, from the 100 m sprint to the marathon and the decathlon.",athletics
 atlas-stones,Strongman event lifting five progressively heavier spherical stones (up to over 200 kg) onto platforms for the fastest time.,strength
@@ -104,13 +117,16 @@ badminton,Fast racquet sport with a shuttlecock over a net; smashes can exceed 4
 baiga,"Kazakh horse race over 2 to 9 km, with the alaman baiga long-distance variant up to 25-100 km; a World Nomad Games discipline run under the Baige Federation of Kazakhstan rules.",equestrian
 baja-1000,"Legendary off-road endurance race across Mexico's Baja California peninsula for cars, trucks, ATVs and motorcycles.",motorsport
 ball-hockey,Indoor team sport like ice hockey but played in gym shoes with a ball instead of skates and a puck.,ball
+ball-trap,"Automatic ball trap (ABT): clay targets launched from a bunker, shotgun discipline related to trap; world championships.",precision
 balle-pelote,"Basque pelota variant played with the bare hand, a leather glove or a basket against a wall.",ball;traditional
 banana-ball,"Hybrid of handball and dodgeball played with a soft ball, popular at summer camps.",ball
 bando,"Burmese defensive unarmed martial art (bando thaing), systematized by U Ba Than Gyi; aka forms and nine animal styles.",combat
 bandy,"Ice team sport with 11 players a side, a small ball and football-style rules on a large rink; world championships since 1957 (FIB).",ball;winter
+banger-racing,Demolition-style stock car racing on short ovals where deliberate contact is allowed; BriSCA F1 stock cars in the UK.,motorsport
 banqi,"Dark chess (Chinese 'army chess' light variant): pieces face-down, ranks revealed by capture.",mind
 bao,East African 4x8 sowing game (bao/laizi) of Tanzania and Kenya.,mind
 bare-knuckle-boxing,"Prizefighting boxing without gloves under historical London Prize Ring lineages, revived by sanctioned promotions such as BKFC.",combat
+bareback-riding,PRCA roughstock event: ride a bucking horse for eight seconds holding a rigging with one hand; the rider must mark out.,equestrian
 barebow-archery,"Archery shot without a sight, usually with a simple recurve or longbow, aiming instinctively.",precision
 barefoot-water-skiing,Water skiing on the bare feet at higher speeds (about 35-45 km/h); IWWF tournament discipline with world championships.,water
 barrel-racing,Rodeo timed event where horse and rider race a cloverleaf pattern around three barrels.,equestrian
@@ -123,8 +139,10 @@ basque-pelota,"Basque wall-ball family played with the hand, a leather glove, ba
 bat-and-trap,Historic English shooting sport where clay pigeons are launched by a spring arm and shot with a muzzle-loading gun.,ball;traditional
 battleship,"Hidden-grid guessing game for two (paper or board), commercialized 1931; world championships held.",mind
 beach-basketball,Basketball variant played 3x3 or 4x4 on sand courts; FIBA organizes Beach Basketball World Cups.,ball
+beach-cricket,"Cricket adapted to sand or turf with smaller boundaries, fewer players and shorter games; Beach Cricket World Cup.",ball
 beach-handball,Handball played on sand with smaller teams and goals; faster and more spectacular than the indoor game.,ball
 beach-korfball,"Korfball variant played on sand, usually 4v4 on a smaller court, at beach tournaments.",ball
+beach-paravolleyball,"Beach volleyball for athletes with disabilities under World ParaVolley, in sitting and standing formats on sand.",ball
 beach-rugby,"Rugby on sand between teams of five or seven, with quick taps, high scoring and festival formats such as the Uruguay-hosted world series stops.",ball
 beach-soccer,"Soccer on sand with five players per side, small goals and spectacular overhead kicks.",ball
 beach-sprint-rowing,"Rowing race of 500 m to 1 km on flat water in single sculls, starting and finishing on the beach.",water;athletics
@@ -136,16 +154,27 @@ bed-racing,Novelty team race where crews push decorated wheeled beds around a co
 belote,French trick-taking game for four in partnerships with a 32-card deck; national game of France and very popular in Eastern Europe.,mind
 belt-wrestling,Traditional wrestling variant where competitors grip each other's belts instead of clothing or limbs.,combat;strength
 belt-wrestling-alysh,Kyrgyz belt wrestling ( Alysh ) where wrestlers hold each other's belts and the first to fall loses.,combat;strength
+benchrest-shooting,Precision rifle and pistol shooting from a bench rest at paper targets; World Benchrest Shooting Championship (WRABF).,precision
 bezique,French ace-to-ten trick-taking game for two (or three) with a 64-card double deck; bezigue declarations.,mind
 biathle,"Three-stage competition of swimming, running and shooting, derived from military training.",water;athletics
 biathlon,Olympic winter sport combining cross-country skiing with .22 rifle shooting; IBU world cup and world championships.,winter;precision
+bicycle-jousting,Jousting on bicycles (often tall bikes) with padded PVC or balsa lances; animal-free modern variant of jousting.,combat
 bike-polo,Team sport like field polo but played on bicycles with mallets on a hard-court pitch.,ball;cycling
 bike-trial,Bicycle or motorcycle sport where riders navigate obstacle courses without touching their feet down.,cycling
 bikejoring,Dog sport in which one or two harnessed dogs tow a cyclist along dirt trails; IFSS dryland racing discipline.,cycling;dog
 billiards,"Cue sports played on a cloth-covered table, including snooker, carom and the pool disciplines.",precision
+black-powder-shooting,"Muzzleloading rifle, pistol and shotgun competitions with black powder; MLAIC world championships.",precision;traditional
 blackball,Pool variant popular in the UK and China where the black 8-ball must be pocketed last to win.,ball;precision
 blanket-toss,Inuit blanket toss (nalukataq): athletes tossed high on a seal-hide blanket; Arctic Winter Games and WEIO.,traditional
+blazblue,Fighting game series by Arc System Works; BlazBlue at EVO and ARC Revo.,esports
+blind-baseball,"Beep baseball for visually impaired players: beeping 16-inch ball, buzzing bases, sighted pitcher and catcher; NBBA since 1976.",ball
+blind-bowling,Ten-pin and nine-pin bowling for visually impaired players (B1-B3) with guide rails and sighted assistants; IBSA/IBF championships.,precision
+blind-chess,Chess for visually impaired players on adapted boards under FIDE rules; IBSA world championships since 2015.,mind
+blind-cricket,Cricket for blind and partially sighted players (B1-B3) with a larger bell ball; WBCC World Cups and IBSA World Games.,ball
 blind-football,"Paralympic 5-a-side football for visually impaired players, played with a ball containing bells; governed by IBSA.",ball
+blind-futsal,Futsal for blind (B1) and partially sighted (B2/B3) players under IBSA; FIFA futsal rules with adaptations.,ball
+blind-golf,"Golf for blind and partially sighted players (B1-B3) with a sighted guide; Rules of Golf adaptations, IBSA world championships.",ball;precision
+blind-hockey,"Ice hockey for athletes with vision impairment, played with an audible ball and tactile rink markings; world championships.",winter;ball
 blind-tennis,"Tennis for visually impaired players, using a louder ball and allowing fewer bounces.",racquet
 blokus,Polyomino placement game on a 20x20 board for 1-4 players; invented 1997 (Bernard Tavitian).,mind
 bmx-freestyle,"BMX cycling with acrobatic tricks on ramps, rails and in skateparks; Olympic discipline since 2008.",cycling
@@ -176,22 +205,28 @@ boxing,Combat sport of punches with padded gloves in weight classes and rounds; 
 braemar-gathering,"Braemar Gathering, Scotland's most famous Highland Games, first Saturday of September since 1832; royal patronage since 1848.",traditional
 brandubh,"Celtic tafl variant (king game) on 7x7, Irish, documented in medieval texts.",mind
 brannboll,"Scandinavian bat-and-ball game similar to baseball, played with a soft ball and a flat bat.",ball;traditional
+brawlhalla,Free-to-play platform fighter by Blue Mammoth Games; Brawlhalla World Championship at EVO.,esports
 brazilian-jiu-jitsu,"Ground-fighting martial art emphasizing leverage and submissions (chokes, joint locks) against larger opponents.",combat
+breakaway-roping,"Timed roping event (WPRA, PRCA since 2019): rope the calf and the rope breaks free from the saddle horn.",equestrian
 breaking,"Acrobatic hip hop dance style from the Bronx, contested in b-boy and b-girl battles; Olympic debut at Paris 2024 under the WDSF.",gymnastics
 breaststroke-swimming,"Symmetric stroke with frog kick and simultaneous arm pull, contested over 100 and 200 metres.",water
 briscola,Italian trick-taking game with a 40-card deck and trump suit hierarchy; widespread in Italy.,mind
 british-baseball,"Bat-and-ball game similar to rounders, played mainly in Wales and England with four bases.",ball
+british-touring-car-championship,"The UK's premier touring car championship since 1958, run by BARC (TOCA) on NGTC-spec production-based cars with hybrid power since 2022.",motorsport
 broom-hockey,Informal ice hockey variant played with brooms and a ball instead of sticks and a puck.,ball;winter
 broomball,"Team sport on ice or a gym floor played with a ball and broom-like sticks, no skates required.",ball;winter
 bubble-gum-blowing,"Competition to blow the biggest bubble with chewing gum, judged by diameter; world championships exist.",traditional
 bughouse,Two-board team chess (2v2): captured pieces pass to the partner's board.,mind
 buhurt,Armoured medieval combat in formation or duels with blunted steel weapons; HMBIA world championships (Battle of the Nations).,combat
+bull-riding,PRCA roughstock event: ride a bucking bull for eight seconds holding a flat rope with one hand; rider and bull each scored out of 50.,equestrian
 bullet-racing,"Vintage motorcycle sprint races on straight beach or track courses, popular in the early 20th century.",motorsport
 butterfly-swimming,"Symmetric stroke with dolphin kick and simultaneous overhead arm recovery, contested over 100 and 200 metres.",water
 caber-toss,Scottish Highland Games event: throwing a tall tapered log end over end so it lands aligned with the thrower.,traditional;strength
 cable-wakeboarding,"Wakeboarding towed by an overhead cable system instead of a boat, at cable parks.",water
 calcio-fiorentino,"Historical Florentine football combining football, rugby and wrestling, revived as a tournament in Florence each June.",ball;traditional
+calf-roping,"PRCA timed event: rope a calf, dismount and tie three legs with a pigging string; the tie must hold for six seconds.",equestrian
 calisthenics,"Training and competition based on bodyweight exercises such as pull-ups, dips and muscle-ups; street workout is the competitive form.",strength;gymnastics
+call-of-duty,Military first-person shooter franchise by Activision; Call of Duty League (CDL) World Championship.,esports
 camel-jumping,Traditional sport of the Arabian Peninsula where athletes leap over the backs of standing camels.,traditional
 camel-racing,"Desert racing sport, today with robot jockeys, governed by national federations; major meetings in the Gulf states.",traditional
 cammag,"Traditional stick-and-ball game of the Isle of Man, similar to hurling or shinty.",ball
@@ -218,6 +253,7 @@ carjitsu,"Hybrid martial art combining judo, jiu-jitsu, karate and wrestling tec
 carom-billiards,"Cue sport on a pocketless table: the cue ball must hit both object balls, and a cushion before the second ball in most variants.",precision
 carrom,Indian tabletop game of flicking a striker to sink coins into corner pockets; international federations hold world championships.,precision
 castells,"Catalan tradition of building human towers several stories high, topped by a child called the enxaneta.",traditional;gymnastics
+casting-sport,Fly-casting accuracy and distance competitions with a weighted line; ISSF CastingSport world championships in 10 events.,precision
 catch-wrestling,"Professional wrestling style with unlimited submissions and pinfalls, the basis of modern pro wrestling.",combat
 caving,"Exploring and mapping caves and potholes with ropes, ladders and lights; competitive cave racing under the UIS.",climbing
 cerebral-palsy-football,Football (7-a-side) for players with cerebral palsy under adapted rules; Paralympic sport.,ball
@@ -235,12 +271,14 @@ chin-lone,"Traditional Myanmar bare-knuckle fighting with cloth-wrapped hands, v
 chindro,Hopscotch-like stone-sliding game of the Indian subcontinent (chindro/stapoo/kidi kada).,traditional
 chinese-eight-ball,"Pool variant popular in China and the UK, played on a snooker-sized table with eight-ball rules.",ball;precision
 chinlone,"Traditional Burmese sport where a woven rattan ball is kept in the air by a circle of players using feet, knees and hands.",ball;traditional
+cholita-wrestling,"Exhibition lucha libre by Aymara women in traditional pollera skirts and bowler hats in El Alto, Bolivia.",combat
 chomp,Rectangular chocolate game: players take bites (removing all below/right); poisoned square loses; strategy-stealing argument.,mind
 chovgan,"Ancient Persian polo-like game on horseback, ancestor of modern polo, still played in Azerbaijan.",ball;traditional;equestrian
 chu-shogi,"12x12 medieval Japanese shogi with 46 piece types, played from the Heian period.",mind
 circle-kabaddi,"Circular kabaddi variant played in Punjab, with the raider starting from the centre circle.",traditional
 cirit,Turkish equestrian javelin game: riders throw blunted wooden javelins at each other; IRF world championships since 2011.,equestrian
 cliff-diving,Diving from natural cliffs or platforms up to 27 m (men) and 20 m (women) into open water; World Aquatics high diving and Red Bull series.,water
+clout-archery,Archery discipline shooting at a 13 cm target on a 15 m pole from 180 m (men) / 165 m (women); World Archery clout championships.,precision
 cnapan,Welsh medieval mass ball game of Pembrokeshire/Ceredigion; ball carried to a church door; cited as a rugby antecedent.,ball;traditional
 coastal-rowing,"Rowing in sea-going boats along the coast, in fixed-seat or sliding-seat shells.",water
 coasteering,"Adventure sport combining cliff climbing, scrambling, swimming and jumping along a rocky coastline.",water
@@ -249,13 +287,17 @@ coffin-wars,Novelty grappling format of the Pro League Network: two fighters tak
 combat-ju-jitsu,"Self-defense system combining striking, throwing and ground fighting, used in military and police training.",combat
 combat-sambo,"Martial art and sport derived from sambo, with throws, locks and strikes; international championships exist.",combat
 combined-driving,"Equestrian three-phase event (dressage, marathon, cones) with horse-drawn carriages.",equestrian
+compak-sporting,"Compact sporting clays: 5 stands in a line with 5 traps, 8 targets per stand; FITASC compak world championships.",precision
+company-of-heroes,World War II real-time tactics by Relic Entertainment; Company of Heroes 3 World Championship.,esports
 competitive-eating,Contests to eat the most food in a set time; the Nathan's Hot Dog Contest is the most famous.,traditional
 competitive-sleeping,"Satirical 'sport' of sleeping the longest, occasionally held as a charity event.",traditional
 compound-archery,"Archery with a compound bow using cams, sights and release aids; the Olympic discipline at 70 m.",precision
 congkak,Malaysian and Indonesian mancala (congkak/dakon) played with shells.,mind
 connect-four,"Two-player connection game on a 7x6 vertical grid (Howard Wexler 1974): drop discs, four in a row wins.",mind
 connect6,"Connection game on 19x19: first move one stone, then two; get six in a row; invented 2008 in Taiwan.",mind
+constant-weight-freediving,"Freediving depth discipline: descending and ascending with fins along a line at constant weight; AIDA world championships, records over 130 m.",water
 contract-bridge,"Trick-taking card game for four players in partnerships, played at clubs and world championships.",mind
+control-line-speed,"Model aircraft flown on control lines (tether) for speed; FAI F2A speed world championships, records over 300 km/h.",air
 coreeda,"Australian Aboriginal team wrestling sport combining dance with combat in a 4.5 m circle, revived by the Coreeda Association of Australia.",combat;traditional
 cornhole,American lawn game throwing beanbags at a hole in a raised board; standardized by the ACL with championship tournaments.,precision
 cornish-hurling,"Traditional Cornish game similar to rugby and Irish hurling, played with a small hard ball.",ball;traditional
@@ -265,11 +307,14 @@ counter-strike,Tactical team first-person shooter (CS2) with million-dollar majo
 coup,"Bluffing card game for 2-6 players (Reformation Games 2012): influence cards, coups, Duke/Assassin/Contessa/Captain/Ambassador roles.",mind
 cow-chip-throwing,Distance-throwing of dried cow dung pats; an old US fair event with official championships in Nebraska.,traditional
 cowal-games,"Cowal Highland Gathering in Dunoon, Scotland's largest Highland Games since 1894, with World Highland Dancing Championships.",traditional
+cowboy-action-shooting,"Western-themed practical shooting with lever rifles, revolvers and shotguns in period costumes; SASS world championships.",precision;traditional
+cp-football,Football 7-a-side for players with cerebral palsy under IFCPF rules; Paralympic sport 1984-2016.,ball
 crazyhouse,Chess variant where captured pieces are dropped back onto the board as one's own pieces.,mind
 cribbage,Counting card game with a cribbage board (pegging to 121 points); invented in 17th-century England (Earl of Cumberland legend).,mind
 cricket,"Bat-and-ball game for two teams of eleven on an oval field, played from five-day Tests to 3-hour T20s; governed worldwide by the ICC.",ball
 cricket-odi,One Day International cricket: each team bats one innings of 50 overs; World Cup every four years.,ball
 cricket-t20,Twenty20 cricket: fast three-hour matches with 20 overs per side and big franchise leagues like the IPL.,ball
+crokinole,Canadian flick board game on a circular board: players shoot wooden discs into the center 20-point hole; World Crokinole Championship since 1999.,precision;traditional
 croquet,Lawn game striking balls through hoops with a mallet; world championships governed by the World Croquet Federation.,precision
 cross-country-equestrian,The cross-country phase of eventing: horse and rider gallop over solid fixed obstacles.,equestrian
 cross-country-mountain-biking,"Mountain bike racing on a mass-start circuit with climbs, descents and technical sections.",cycling
@@ -302,13 +347,19 @@ dancesport,"Competitive ballroom and Latin dancing in standard and Latin program
 dara,West African mancala variant played on a 2x6 board.,mind
 darts,Pub game and professional sport where players throw darts at a numbered board to reach exactly zero; PDC and BDO run majors.,precision
 dash-guti,"Indian two-player war game (""game of ten"") on a 21-point board with compulsory leap captures; documented by H. J. R. Murray (1952).",mind
+dead-or-alive,3D fighting game by Team Ninja; Dead or Alive 6 at EVO.,esports
+deaf-football,Football for deaf and hard-of-hearing players under the ICSD; visual referee signals instead of whistles; World Deaf Football Championships.,ball
+deaf-hockey,Ice hockey for deaf and hard-of-hearing athletes with visual start signals; World Deaf Ice Hockey Championships.,winter;ball
+deaflympics,Deaflympics: quadrennial Summer and Winter Games for deaf athletes under the ICSD since Paris 1924; Tokyo 2025 had 21 sports.,traditional
 debate,"Structured competitive argumentation where teams defend or oppose a motion, judged on logic, evidence and rhetoric.",mind
 decathlon,Men's combined athletics event of ten disciplines over two days; the women's indoor equivalent is the heptathlon.,athletics
+deck-tennis,Ring tennis played on a raised deck: partners toss a hollow rubber ring aiming to land it around the opponent's stake; world championships.,precision
 deep-water-soloing,"Free solo climbing over deep water (psicobloc); falls end in the water, with head-to-head competitions.",climbing
 demolition-derby,Motorsport spectacle in which drivers deliberately ram each other on a dirt track until only one car is still running; a staple of county fairs.,motorsport
 dene-games,"Traditional Dene events of the Arctic Winter Games: finger pull, snow snake, stick pull, hand games and pole push.",traditional;strength
 dhanurveda,"Ancient Indian tradition of archery and martial science, codified in the Atharvaveda-era texts.",precision
 diplomacy,Classic strategy board game for seven players (Allan Calhamer 1959): negotiation and simultaneous moves on a map of pre-WWI Europe.,mind
+dirtboarding,Mountainboarding on dirt courses with jumps and berms; Dirtboard series and world cup.,skate
 disc-dog,"Dog sport where handlers throw flying discs and dogs catch them, judged on distance, acrobatics and freestyle routines.",dog
 disc-golf,Disc sport: golf played with flying discs on 9 or 18 hole courses; complete the course in the fewest throws governed by the PDGA,precision
 discus-throw,Throwing event with a 2 kg (men) / 1 kg (women) disc hurled from a circle; one of the ancient Olympic events.,athletics
@@ -321,15 +372,20 @@ dodge-juggle,Team dodgeball variant where players may also catch and throw multi
 dodgeball,Team sport in which players throw balls to eliminate opponents while dodging; world championships held since 2012 (WDBF).,ball
 dog-sledding,Racing sled dogs pulling a sled over snow; famous races include the Iditarod and the Yukon Quest.,winter;dog
 dog-surfing,Novelty sport of dogs riding surfboards to shore; competitions such as the Surf Dog Surf-A-Thon in California.,water;dog
+donkey-kong,Arcade platformer by Nintendo (1981); Donkey Kong high-score world championship.,esports
+donkey-racing,Regulated donkey derbies and races (licensed in the UK with Donkey Sanctuary welfare guidelines); riders are usually children within weight limits.,equestrian
 dorset-wrestling,"West Country catch-hold wrestling of Dorset/Devon (Devon style): jacket grips, back fall or three fouls.",combat
 dota-2,Multiplayer online battle arena esport; The International is one of esports highest-prize tournaments.,mind;esports
 dots-and-boxes,Paper game: connect dots to complete 1x1 boxes and score them; chain strategy.,mind
 dou-dizhu,Chinese 'Fight the Landlord' climbing game for three with a 54-card deck; the most played card game in China.,mind
 double-mini-trampoline,Gymnastics discipline where athletes perform acrobatic bounces on a small double mini-trampoline.,gymnastics
 double-trap-shooting,ISSF shotgun event in which two clay targets are released simultaneously and the shooter may fire twice at each pair.,precision
+down-syndrome-sport,"Sports for athletes with Down syndrome coordinated by SUDS: DSISO swimming, IBA21 football, JUDOWN judo, DSIGO gymnastics, SKIDS skiing.",traditional
 downhill-mountain-biking,"Mountain biking down steep timed courses with jumps, rock gardens and banked turns.",cycling
 downhill-skateboarding,Longboarding or skateboarding down paved mountain roads at high speed with slides and tuck positions.,skate
+downhill-skating,Gravity downhill racing on inline skates; World Skate Downhill and IGSA World Cup.,skate
 drag-racing,Straight-line acceleration race over a quarter mile from a standing start; the NHRA is the top US series.,motorsport
+dragon-ball-fighterz,Anime fighting game by Arc System Works; Dragon Ball FighterZ World Tour.,esports
 dragon-boat-racing,Chinese-origin paddle sport of 10-20 paddlers in a decorated boat with a drummer; world championships (IDBF).,water
 draughts,Two-player board game (checkers in the US) where pieces move diagonally and capture by jumping; world championships exist.,mind
 dressage,"Equestrian 'horse ballet': horse and rider perform precise movements and figures, judged by points.",equestrian
@@ -344,39 +400,53 @@ duplicate-bridge,Competitive contract bridge where the same hands are played at 
 durak,"Russian 'Fool' card game: attack with cards, defender beats them by rank/suit; loser is the fool; most popular Russian card game.",mind
 dvonn,"Connection game with stacked pieces and a red 'dvonn' piece, second GIPF-project game; Kris Burm 2001.",mind
 dwile-flonking,Traditional English pub game where a beer-soaked cloth (dwile) is twirled overhead and thrown between teams.,traditional
+dynamic-apnoea,Freediving distance discipline: swimming horizontally underwater with fins (DNF/DYN) or without (DNF); AIDA world championships.,water
 e-sports,"Competitive video gaming as a sport, with world championships in games like League of Legends, Dota 2 and CS2.",mind;esports
+e1-series,Electric powerboat racing series (RaceBird foiling boats) on water circuits; UIM E1 World Championship since 2024.,water;motorsport
 ear-pull,Ear pull: pull a loop attached to the earlobe against an opponent; WEIO.,traditional
 ear-weight,Ear weight: hold a hanging weight suspended from an ear loop; WEIO.,traditional
 ecarte,"French two-player card game (pinch) with a 32-card deck, precursor of piquet; still played in France.",mind
+efootball,Konami's football simulation (successor of PES); eFootball World Cup and eFootball Open.,esports
 egg-tapping,Easter game and competition where two players tap hard-boiled eggs against each other; the uncracked egg wins.,traditional
 ekka-dokka,Bengali hopscotch variant played on a drawn court.,traditional
 electrician-games,Trade competitions for electricians combining practical installation tasks and theory tests.,traditional
 endurance-riding,"Equestrian long-distance horse racing over 80 to 160 km in one day, with veterinary checks for horse welfare.",equestrian
 enduro,Motorcycle off-road endurance racing over long courses with timed special stages.,motorsport
 enduro-mountain-biking,Mountain bike racing of timed downhill special stages linked by untimed transfer stages over one or more days (EMB/Enduro World Series).,cycling
+endurocross,"Indoor stadium endurocross: motorcycles over logs, rocks and water; AMA EnduroCross championship.",motorsport
 english-billiards,"Cue sport on a large snooker-sized table with three balls (white, spotted white, red), scored by cannons and pots.",precision
 equestrian-vaulting,Gymnastics on a moving horse guided by a lunger; an FEI discipline with world championships.,equestrian;gymnastics
 eskrima,"Filipino martial art of stick and blade fighting, also known as arnis or kali; international and world championships are held.",combat
+esports-world-cup,"Annual multi-game esports festival in Riyadh, Saudi Arabia, organized by the Esports World Cup Foundation.",esports
 eton-wall-game,Traditional Eton College football played against a wall with a scrummage for the ball; contested since the 18th century.,ball;traditional
 euchre,Trick-taking card game for four players in partnerships with a 24/28/32-card deck; the bowers and right/left bauer rules.,mind
+european-para-championships,European Para Championships: combined European championships of para sports since 2023 Rotterdam; Geneva 2027.,traditional
 evala,"Traditional wrestling of Togo ('evala'), a form of West African lutte traditionnelle.",combat
 eventing,"Equestrian triathlon of dressage, cross-country and show jumping on the same horse.",equestrian
 excel-world-championship,Esports competition for Microsoft Excel: solving complex spreadsheet problems against the clock.,mind
+extreme-e,"All-electric off-road X-Prix series (2021-2025) with mandated male/female driver pairings; succeeded by hydrogen-based Extreme H.",motorsport
 extreme-ironing,Novelty activity of ironing in extreme locations such as cliffs and underwater; world championship first held in 2002.,traditional
 extreme-mountain-unicycling,"Unicycling off-road in the mountains with big drops, rock gardens and trials obstacles.",cycling
 extreme-speed-yodeling,"Novelty competition combining fast running with yodeling, held at Swiss alpine events.",traditional
+f-class-shooting,"Long-range precision rifle shooting prone with a bipod at up to 1,000 yards; F-Class World Championship (ICFRA).",precision
+f1-academy,"All-female FIA Formula series (2023-2025), successor to W Series, racing F1 support weekends; champion pipeline to F1.",motorsport
+f1-video-game-series,Official Formula 1 game series by EA/Codemasters; F1 Esports Series (now F1 Sim Racing).,esports
 face-slapping,Combat sport where two competitors slap each other with an open hand; the first to fall or look away loses.,combat
 farmer-s-walk,Strongman carry race over a set distance with heavy handles (125-170 kg per hand); also a Highland games event.,strength
 fastpitch-softball,Softball discipline with fast windmill pitching; the women's form was Olympic 1996-2008 and 2020 with its own WBSC rulebook.,ball
+fell-running,Mountain running over unfenced fells in the UK Lake District and Pennines; Fell Runners Association races incl. Ben Nevis Race.,athletics
 fencing,"Combat sport with épée, foil and sabre on a piste with electronic scoring; Olympic since 1896.",combat
 fencing-epee,"Fencing weapon where the whole body is a valid target, only the point scores, and there is no right-of-way.",combat
 fencing-foil,Fencing weapon where only the torso is a valid target and right-of-way rules decide touches.,combat
 fencing-sabre,Fencing weapon with a cutting and thrusting blade; the whole upper body is valid and attacks are extremely fast.,combat
+fespic-games,FESPIC Games (Far East and South Pacific Games for the Disabled) from 1975 Oita to 2006 Kuala Lumpur; predecessor of the Asian Para Games.,traditional
 field-archery,Archery on outdoor courses over marked or unmarked distances at various target faces.,precision
 field-handball,"Outdoor 11-a-side handball on grass, the Olympic form in 1936; today kept alive by traditional clubs and cup events.",ball
 field-hockey,Olympic team sport played with curved sticks and a hard ball on turf; FIH world cup and pro league for men and women.,ball
 field-lacrosse,"Lacrosse on a large grass field with ten players per side, netted sticks and goals.",ball
 fierljeppen,Frisian sport of vaulting with a pole over a ditch of water; Dutch championships with rankings.,traditional;athletics
+fifa-video-game-series,Football simulation series by EA Sports; FIFAe World Cup / eFootball World Cup on the game.,esports
+figure-8-racing,Racing on a figure-8 track where cars cross paths in the middle; stock car events in the USA and Europe.,motorsport
 figure-skating,"Olympic ice skating discipline of jumps, spins and choreography in singles, pairs, ice dance and synchronized team events.",winter
 finger-pull,Grip-strength duel pulling a small wooden stick; Arctic Winter Games and WEIO.,traditional
 finnish-sauna-olympics,"Satirical Finnish competition with sauna endurance and quirky side events, held in Heinola.",traditional
@@ -391,24 +461,37 @@ five-a-side-football,"Small-sided football with five players per team on a reduc
 fives,"English hand-ball games played against court walls, chiefly Eton fives and Rugby fives with league and schools championships.",ball
 flag-football,Non-contact form of American football in which tackles are replaced by pulling a flag; Olympic from Los Angeles 2028 (IFAF).,ball
 flat-track-racing,"Motorcycle racing on a flat oval dirt track without brakes, sliding through corners; popular in the US and Europe.",motorsport
+flight-archery,"Longest-distance archery: arrows shot for maximum distance with light arrows and heavy bows; world records over 1,800 m; World Archery flight shooting championships.",precision
 floorball,Indoor team hockey with light carbon sticks and a plastic ball; IFF world championships and a fast-growing federation sport.,ball
 flyball,"Dog relay race where dogs jump over hurdles, trigger a box that releases a tennis ball, and race back.",ball;dog
+folk-race,"Scandinavian budget rally class on gravel with Volvo Amazon/940 etc., 2.4 l engines; FIA/CEZ Nordic cup.",motorsport
 foot-orienteering,Orienteering on foot with map and compass through terrain to find control points in the fastest time.,athletics
 footbag,"Game and sport of keeping a small beanbag aloft with feet, knees and head, alone or in a circle; freestyle tricks exist.",precision
+footbag-net,Net footbag game: players volley a footbag over a badminton-style net and score when it lands on the opponent's side; world championships.,precision
 football,The world's most popular team sport (soccer): 11 players per side scoring by getting the ball into the opponent's goal.,ball
 footgolf,Golf played by kicking a football into enlarged holes on a golf course; FIFG world cups since 2016.,precision
 footvolley,"Beach volleyball played with everything but the hands, born on Copacabana; FIFA-linked world circuit.",ball
+formula-1-h2o,UIM F1 H2O World Championship: single-seater powerboats racing on closed water circuits (ran 1984-2023).,water;motorsport
 formula-2,"Single-seater racing series directly below Formula 1, used as a stepping stone for young drivers.",motorsport
 formula-3,Entry-level single-seater formula racing with regional and international championships.,motorsport
+formula-4,Entry-level single-seater formula with FIA F4 championships in many countries; stepping stone to F3.,motorsport
 formula-e,"All-electric open-wheel racing series sanctioned by the FIA, racing on city street circuits worldwide since 2014.",motorsport
 formula-one,The pinnacle of single-seater motorsport: the FIA Formula One World Championship with races worldwide.,motorsport
+formula-regional,"FIA-certified regional one-make Formula 3 championships on the Global Pathway between F4 and FIA F3, in Europe, the Americas, Asia, Japan, Oceania and the Middle East.",motorsport
+formula-renault,"Renault-powered one-make entry-level single-seater championships from 1971; the Eurocup merged into Formula Regional in 2021.",motorsport
+fortnite,Battle-royale building shooter by Epic Games; Fortnite World Cup and FNCS majors.,esports
+forza,Racing simulation series by Turn 10 Studios; Forza Racing Championship.,esports
 four-cross-mountain-biking,Mountain bike race with four riders starting together on a downhill course with jumps and berms.,cycling
 four-man-carry,Four-man carry: relay race carrying a teammate; WEIO.,traditional
+frame-running,CP running discipline on a three-wheeled frame without pedals (RR1-RR3 classes); World Para Athletics discipline since 2017.,athletics
+free-flight-model-aircraft,"Uncontrolled free-flight model planes judged on flight duration and precision; FAI F1 classes, world championships.",air
 free-solo-climbing,Climbing discipline in which a climber ascends a rock face without ropes or protection; the purest and most dangerous form of climbing.,climbing
 freediving,"Breath-hold diving in depth, constant weight apnea and pool disciplines; AIDA and CMAS world championships.",water
 freestyle-football,"Football freestyle: juggling, tricks and acrobatics with a ball, judged in battles.",ball
 freestyle-frisbee,"Flying-disc sport in which players or pairs perform acrobatic catches, spins and routines, judged on difficulty and execution.",precision
 freestyle-kayak,"Kayak rodeo: acrobatic tricks and spins in standing waves or on flat water, judged under ICF freestyle rules.",water
+freestyle-motocross-fmx,Motocross freestyle: acrobatic tricks and jumps on FMX courses; X Games and world championship.,motorsport
+freestyle-scootering,"Trick scooter riding in skateparks: bars, tailwhips, flips; World Scooter Championship / FSS.",skate
 freestyle-skateboarding,"Skateboarding with tricks on ramps, rails and in bowls; Olympic discipline since Tokyo 2020.",skate
 freestyle-skiing-aerials,Skiing discipline of acrobatic flips and twists off jumps onto a steep landing hill.,winter
 freestyle-skiing-big-air,"Skiing or snowboarding off one huge jump with multiple flips and spins, judged on difficulty and landing.",winter
@@ -416,6 +499,7 @@ freestyle-skiing-dual-moguls,Moguls race where two skiers compete head-to-head o
 freestyle-skiing-halfpipe,Freestyle skiing of aerial tricks in a U-shaped snow channel; Olympic discipline since Sochi 2014 (FIS).,winter
 freestyle-skiing-moguls,"Skiing down a bumpy mogul course with two jumps, judged on turns, aerials and speed.",winter
 freestyle-skiing-slopestyle,"Skiing through a terrain park of rails, boxes and jumps, judged on tricks and style.",winter
+freestyle-slalom-skating,Slalom inline skating through cones (timed and freestyle runs); World Slalom Skating Championships by World Skate.,skate
 freestyle-swimming,"The fastest swimming stroke (front crawl), contested at the Olympics over 50 to 1500 metres plus relays.",water
 freestyle-wrestling,"Olympic wrestling style allowing attacks on the whole body, including leg attacks and big throws.",combat
 frontenis,"Basque pelota variant played with the hand against a 30 m wall (fronton), extremely fast.",racquet
@@ -423,9 +507,13 @@ futnet,Brazilian footvolley variant: football played over a net with hands not a
 futsal,"FIFA's indoor football with five players, a smaller low-bounce ball and boards; World Cup every four years.",ball
 gaelic-football,"Irish field sport combining soccer, rugby and volleyball touches; 15-a-side under the GAA, finals at Croke Park.",ball
 gaelic-handball,"Irish handball played against a wall with the hand, in one-wall and four-wall formats with very fast rallies.",ball
+gas-ballooning,"Ballooning with gas (hydrogen/helium) filled balloons, distinct from hot air; FAI gas balloon world championships.",air
+gasing,"Malaysian spinning-top duels: whip-launched tops fight in a circle until one falls, breaks or is knocked out.",traditional
 gateball,"Japanese mallet sport derived from croquet, played by teams of five through three gates and a goal pole; big in Asia.",ball;precision
 gatka,"Sikh martial art of stick and sword fighting from the Punjab, performed and competed at festivals worldwide.",combat;traditional
+gel-blasting,Gel ball (splatterball) games with gelatin-filled projectiles fired from gel blasters; speedball-style scenario play.,precision
 genna,Ethiopian field hockey played with a curved wooden stick and a tennis ball.,ball
+geocaching,"GPS treasure hunt: find hidden waterproof caches worldwide using coordinates on Geocaching.com, sign the logbook and trade items.",athletics
 gidigbo,Traditional strategy game of West Africa.,traditional
 gilli-danda,"South Asian stick-and-ball hitting game (gilli danda), a forerunner of cricket.",traditional
 gillidanda,Traditional Indian street game where a pointed wooden stick (gillidanda) is hit into the air and the batter runs between wickets.,traditional;precision
@@ -443,16 +531,21 @@ goju-ryu-karate,"One of the main karate styles, founded by Chojun Miyagi in Okin
 golf,Club-and-ball sport where players hit balls into a series of holes on a course in as few strokes as possible.,ball;precision
 golf-croquet,"Fast croquet variant of one hoop per turn played worldwide, governed by the World Croquet Federation.",precision
 gomoku,"Five-in-a-row on a 15x15 Go board; world championships (RIF) since 1989, freestyle and overline rules.",mind
+gordon-bennett-cup,Oldest and most prestigious gas balloon race (since 1906); FAI Coupe Aéronautique Gordon Bennett.,air
 gorodki,Russian throwing game of knocking bat pins out of a square with a bat; Russian national championships.,traditional;precision
 gouren,"Breton jacket wrestling in which the first to touch the ground with hip, shoulder or back loses; French federation championships.",combat;traditional
+gran-turismo,"Driving simulation by Polyphony Digital; Gran Turismo World Championship, FIA-certified simulator.",esports
 grand-chess,"10x10 chess variant (Capablanca, 1929), precursor of modern large-board variants.",mind
 grass-skiing,"Skiing on grass-covered slopes with wheeled roller skis, governed by FIS with its own World Cup and World Championships.",winter
+grass-track,"Speedway racing on grass ovals, popular in the UK, Germany and Czech Republic; world longtrack/grass track championships.",motorsport
 gravel-cycling,Off-road road cycling on unpaved gravel roads and trails with drop-bar bikes; a fast-growing race scene.,cycling
 greco-roman-wrestling,Olympic wrestling style where only holds above the waist are allowed and leg attacks are banned.,combat
+guilty-gear,"Anime-style fighting game by Arc System Works; Guilty Gear Strive World Tour, regular EVO slot.",esports
 guresh,"Azerbaijani national wrestling (gulesh), trousers-and-belt grips in zorkhana arenas; World Nomad Games discipline.",combat
 gurning,"Competitive face-pulling: contestants try to pull the ugliest face; the world championship is held in Cumbria, England.",traditional
 guts-frisbee,"Fast throwing game in which players hurl a disc at the opposing line, who try to catch it with one hand; a World Championship exists.",precision
 gutte,"Five-stone juggling game of South Asia (gutte, meergati).",traditional
+gwent,Card game from The Witcher universe by CD Projekt Red; GWENT World Masters.,esports
 gymnastics,"Sport of strength, flexibility and artistry on apparatus such as vault, bars, beam and floor; artistic gymnastics is Olympic.",gymnastics
 gymnastics-balance-beam,"Women's artistic gymnastics apparatus: a 5 m long, 10 cm wide beam on which athletes perform acrobatic series and balances.",gymnastics
 gymnastics-floor-exercise,"Artistic gymnastics event on a sprung 12 x 12 m floor, combining tumbling passes, dance and strength elements to music.",gymnastics
@@ -462,14 +555,17 @@ gymnastics-pommel-horse,Men's artistic gymnastics apparatus: swings and circles 
 gymnastics-rings,"Men's artistic gymnastics apparatus: two rings suspended 2.8 m high, requiring strength holds and swings to a still finish.",gymnastics
 gymnastics-uneven-bars,"Women's artistic gymnastics apparatus: two horizontal bars at different heights for swings, releases and transitions.",gymnastics
 gymnastics-vault,"Artistic gymnastics event in which athletes sprint down a runway and vault over a table (since 2001), judged on a single jump.",gymnastics
+gyrocopter,Autogyro (gyroplane) flying with an unpowered rotor and engine-driven propeller; FAI world gyrocopter championships.,air
 haggis-hurling,"Throwing a haggis for distance at Highland Games gatherings, with world records kept since the event's 1970s revival.",traditional
 haidong-gumdo,"Korean martial art emphasizing powerful sword and bare-hand techniques, with board-breaking demonstrations.",combat
 half-marathon,"Road race over 21.0975 km, half the marathon distance; individual and team World Championships are held by World Athletics.",athletics
 halli-galli,Speed card game (Amos Orban/HaIM Shafir 1983): ring the bell when five identical fruits appear; very popular children's game.,mind
+halo,Science-fiction first-person shooter by Bungie/343 Industries; Halo Championship Series (HCS).,esports
 hammer-throw,Throwing event in which a metal ball on a wire handle is swung and released from a circle; Olympic since 1900.,athletics
 hand-games,Dene hand games: fast dexterity and guessing games; Arctic Winter Games.,traditional
 handball,Fast indoor team sport where players pass and throw a ball into the opponent's goal; Olympic since 1936.,ball
 hang-gliding,Unpowered flight on a rigid wing launched from hills or towed to altitude; FAI world championships.,air
+hantis,Table tennis variant for two teams of two sharing one table in alternating singles rallies; European Hantis championships.,racquet
 hapkido,"Korean martial art with joint locks, throws, strikes and weapon defenses, emphasizing circular movements.",combat
 hard-enduro,Extreme motorcycle enduro on very difficult terrain such as rock fields and steep climbs; events include the Erzbergrodeo.,motorsport
 hardball-squash,"Squash variant played with a harder, faster rubber ball on a smaller court, popular in the US.",ball;racquet
@@ -479,6 +575,9 @@ harri-jasotzaile,"Basque stone lifting: competitors hoist heavy shaped stones (1
 havannah,"Hexagonal connection game on a 10-side hex board (54 cells); connect ring, fork or bridge; 1981.",mind
 head-pull,Arctic head pull: neck-strength duel pulling a loop worn over the ears.,traditional
 headis,German table tennis hybrid heading the ball across a table with a football; world rankings and championships since 2015.,ball;precision
+hearthstone,Digital collectible card game by Blizzard; Hearthstone World Championship and Masters Tour.,esports
+helice,"Live-pigeon shooting (released pigeons) or simulated targets at a helical trajectory; once Olympic (1900), now FITASC helice.",precision
+heliskiing,Freeride skiing and snowboarding reached by helicopter; Freeride World Tour qualifiers and the Swatch Nines.,winter
 hema,"Historical European Martial Arts: competitive reconstruction of medieval longsword, rapier and other weapon systems.",combat
 hema-longsword,HEMA longsword: competitive fencing with the medieval two-handed sword using historical techniques.,combat
 hema-rapier,"HEMA rapier: the thrust-oriented Renaissance dueling sword, fought with historical rapier systems.",combat
@@ -488,6 +587,7 @@ hercules-hold,Strongman static hold between two outward-pulling hinged pillars; 
 hex,Connection game on an 11x11 rhombus board: connect opposite sides; invented 1942 (Piet Hein) and 1948 (Nash).,mind
 high-diving,"Diving from platforms up to 27 m (men) and 20 m (women) into water, judged like competitive diving.",water
 high-jump,Field event in which athletes jump over a horizontal bar raised progressively; the Fosbury Flop has dominated since 1968.,athletics
+high-power-rocketry,Certification-based high-power rocketry (H-I motor classes and up) with altitude records; Tripoli/NAR LDRS.,air
 highlining,Slackline walking at great heights without a safety fall; an extreme balance sport of long high lines.,gymnastics
 hillclimbing,"Motorsport timed runs up a hill climb course, one car at a time; famous at Shelsley Walsh and Pikes Peak.",motorsport
 hnefatafl,"Norse tafl game: attacker vs defender king on 11x11, documented since the 8th century.",mind
@@ -501,6 +601,7 @@ hurling,"Irish field sport played with a curved ash stick and a small ball, ofte
 hydrospeed,Riding river rapids prone on a small foam board; IRF whitewater discipline.,water
 hyrox,Indoor fitness race combining 1 km runs with functional workout stations; billed as the world's biggest indoor race.,athletics;strength
 iaido,Japanese art of drawing the sword in precise solo kata; international federations run world championships.,combat
+ibsa-world-games,IBSA World Games: quadrennial multi-sport event for blind and partially sighted athletes since Madrid 1998; 2027 Tashkent.,traditional
 ice-climbing,Climbing frozen waterfalls and icefalls with crampons and ice tools; UIAA world cup on difficulty and speed routes.,winter;climbing
 ice-cross-downhill,"Four skiers or snowboarders race down an icy course with jumps, berms and rollers at the same time.",winter
 ice-dancing,"Figure skating discipline for pairs combining dance steps, lifts, spins and twirls, judged on rhythm, technique and interpretation.",winter
@@ -512,16 +613,20 @@ indiaca,"Net game played with a large shuttlecock (indiaca) over a badminton-hei
 individual-medley-swimming,"Race in which one swimmer covers butterfly, backstroke, breaststroke and freestyle in that order, over 200 and 400 metres.",water
 indoor-bowls,"Lawn bowls played indoors on a flat carpet, popular in winter in the UK and Canada.",precision
 indoor-cricket,"Cricket adapted for indoor halls with padded walls and a smaller, softer ball; national and world indoor championships exist.",ball
+indoor-cycling,Artistic cycling (Kunstradfahren) and cycle ball played indoors; UCI Indoor Cycling World Championships; World Games 2029.,cycling
 indoor-field-hockey,Field hockey played indoors in a gym on a smaller pitch with five or six players per side.,ball
 indoor-rowing,Ergometer rowing over 2000 m and sprint distances at World Rowing Indoor Championships with world-best times in age classes.,water
 indoor-skydiving,"Human flight in a vertical wind tunnel, with freestyle and formation-flying competitions.",air
 indoor-soccer,"Small-sided soccer played indoors in a gym or arena, usually 5v5 or 6v6 with boards.",ball
+indy-nxt,"IndyCar's development series (formerly Indy Lights, rebranded 2023), spec Dallara IL-15 cars on the Road to Indy.",motorsport
 indycar-series,"Top level of American open-wheel racing on ovals and road courses, famous for the Indianapolis 500.",motorsport
 ingude-altxatzea,Anvil lifting: competitors lift a heavy anvil (50-100+ kg) to chest/shoulder height repeatedly; strength endurance contest.,traditional;strength
 inline-speed-skating,Racing on inline skates on road and track circuits; World Skate world championships over 100 m to marathon distances.,winter;skate
 intercrosse,Canadian lacrosse variant with six players per side on a smaller field with a softer ball.,ball
 international-rules-football,Hybrid of Gaelic football and Australian rules football played 15-a-side on a rectangular pitch; a world series is played against Australia.,ball
+invictus-games,"Invictus Games founded by Prince Harry in 2014 for wounded, injured and sick service personnel and veterans; 2027 Birmingham.",traditional
 invisible-dog-show,"Humorous competition where handlers present invisible dogs, judged on how convincingly they show them.",traditional
+iracing,Subscription sim-racing platform by iRacing.com Motorsport Simulations; iRacing World Championship incl. the Indy 500.,esports
 irish-road-bowling,Irish sport of throwing a 28 oz iron bowl along country roads in the fewest shots; All-Ireland championships.,precision
 jai-alai,"Basque pelota at its fastest, hurling the ball with a long xistera basket against a fronton wall at record speeds.",ball;racquet
 janggi,Korean chess on a 9x10 board with pieces akin to xiangqi plus the cannon; professional Korean leagues and world amateur events.,mind
@@ -538,6 +643,7 @@ jokgu,"Korean foot volleyball, playing a ball over a low net with feet and head;
 jorkyball,"Indoor ball game mixing handball, dodgeball and soccer, played 2v2 on a small court.",ball
 judo,"Olympic martial art of throws, pins and holds founded by Jigoro Kano in 1882; Olympic since Tokyo 1964.",combat
 juego-del-palo,Canarian stick fighting (juego del palo/banot) of Guanche origin; nine modern styles incl. garrote and lata.,combat;traditional
+jugger,"Foam-weapon five-a-side team sport inspired by the 1989 film The Blood of Heroes; padded pompfen, one qwik carries the foam skull to the mound.",ball;combat
 juggling,Skill sport of keeping multiple objects in the air; competitive disciplines include numbers juggling and freestyle.,precision;gymnastics
 jukskei,South African throwing game where players toss a wooden peg to make it land upright in a sandpit.,traditional;precision
 kabaddi,Indian contact team sport of raiding across a line on a single breath; Pro Kabaddi League and world cups.,traditional
@@ -561,13 +667,17 @@ kenjutsu,"Japanese martial art of the sword, practicing kata and controlled spar
 khapsagay,Kazakh traditional wrestling where the only goal is to throw the opponent to the ground; any grip is allowed.,combat
 kho-kho,Indian pursuit and tag team sport of chasing and dodging on a rectangular court; Ultimate Kho Kho league and international championships.,traditional
 khuviin-tamir,Mongolian traditional horseback sport contested at Naadam and the World Nomad Games.,equestrian
+kick-scooter-racing,Racing on non-motorized kick scooters; World Scooter Championship and national federations (e.g. France).,skate
 kickball,Playground-derived team game: a pitched ball is kicked and runners advance around four bases; adult leagues and world cups exist.,ball
 kickboxing,"Stand-up combat sport combining punches and kicks from boxing, karate and muay thai; WAKO and K-1 rule sets.",combat
 kin-ball,Giant-ball team sport invented in Canada in which three teams play simultaneously; IMF world championships.,ball
+king-of-fighters,Crossover fighting game by SNK; The King of Fighters at EVO.,esports
 king-of-the-hill-chess,Chess variant where the king reaching the centre four squares (the 'hill') wins.,mind
 kirkwall-ba-game,"Orkney mass football through the streets of Kirkwall on Christmas and New Year between Uppies and Doonies, recorded since the 1650s.",ball;traditional
 kite-buggying,Land sailing: a three-wheeled buggy is pulled across sand or grass by a large steerable kite.,water;air
+kite-fighting,"Competitive cutting of the opponent's kite line; traditional at the Basant festival in Lahore, Pakistan, and in India/Afghanistan.",air;traditional
 kite-foil,Foil water sport: a hydrofoil board is lifted above the water and propelled by a kite.,water
+kite-landboarding,Mountainboarding pulled across land by a power kite; Kite Landboarding World Championship (KLB).,skate
 kitesurfing,Water sport riding a board while flying a large steerable kite; world tour and freestyle world championships.,water
 knattleikr,"Viking ball game from Iceland, a mix of rugby and handball played on ice or grass with a ball.",ball;traditional
 kneel-jump,Arctic kneel jump: broad jump from a kneeling start; Arctic Winter Games.,traditional
@@ -601,6 +711,8 @@ ladies-gaelic-football,"Gaelic football played by women under the same rules as 
 lagori,Indian game of knocking down a pile of seven flat stones with a ball and rebuilding it before the fielding team tags the hitters.,ball;traditional
 lancashire-wrestling,"Lancashire catch-as-catch-can wrestling, the holds-barred ancestor of American catch wrestling.",combat
 land-sailing,Sailing on land: a three-wheeled buggy with a sail is raced across dry lake beds and beaches.,air
+land-speed-record-racing,"Piston, jet and rocket cars competing for the absolute land speed record on measured miles; Bonneville and Black Rock Desert.",motorsport
+landboarding,Riding a mountainboard (all-terrain skateboard) on asphalt and paths; World Landboarding Federation championships.,skate
 langa,Nigerian hopping game: one-footed 'Ruwa' point-scorers try to reach the opponents' side.,traditional
 langdi,One-legged hopping tag game from Maharashtra played on a square court; international championships since 2014.,traditional
 lapta,"Traditional Russian bat-and-ball game similar to baseball, played with a wooden bat.",ball;traditional
@@ -612,30 +724,37 @@ latigo-y-cadena,Filipino flexible-weapon art: whip (latigo) and chain/bola of th
 latrones,"Roman ""game of little soldiers"" (ludus latrunculorum) on a grid board with custodial capture, described by Varro in the 1st century BC.",mind
 latrunculi,"Roman board game (soldiers) on a grid, possibly the ancestor of tafl games and draughts.",mind
 lawn-bowls,Precision sport rolling asymmetric bowls toward a jack on a flat green; World Bowls world championships.,precision
+lawn-darts,Lawn game of throwing weighted darts at a target ring on the ground (soft-tip Jarts under modern safety rules); world championships.,precision
 lawn-mower-racing,"Racing modified lawn mowers on a track, a popular amateur motorsport in the UK and US.",motorsport
 lead-climbing,Sport climbing where the climber clips the rope into quickdraws while ascending a graded route.,climbing
 league-of-legends,5v5 MOBA esports title; the annual World Championship is one of the most-watched esports events.,mind;esports
+legends-of-runeterra,Digital card game by Riot Games; Legends of Runeterra seasonal World Championship.,esports
 lelo-burti,"Georgian traditional football-wrestling game between village halves, played at Easter with a large ball pushed in a mass struggle.",ball;traditional
 lethwei,Burmese bare-knuckle boxing where headbutts are allowed; an extremely tough traditional sport.,combat
+letterboxing,Clue-based treasure hunt for hidden letterboxes containing a rubber stamp; Dartmoor tradition since 1854.,athletics
 lifesaving,"Competitive surf lifesaving: swimming, board and tube rescue races and relays on the beach.",water
 log-lift,"Strongman overhead press with a large wooden log (150 kg and more), scored by max weight, reps or time.",strength
 log-rolling,Lumberjack discipline racing across a floating log (boom) while keeping balance; also called birling in Scotland.,traditional;strength
 lokotxa,Corn-cob collecting race: teams strip as many corn cobs from a pile within a time limit.,traditional;strength
 long-jump,Horizontal jump event: athletes sprint down a runway and jump from a board into a sand pit; measured from the take-off line.,athletics
+long-track,"Ice speedway on long ovals (over 400 m) with spiked tires, mainly Russia and Scandinavia; FIM world championship.",motorsport;winter
 longboarding,"Skateboarding on longer boards for cruising, downhill racing and sliding; international downhill federation events.",skate
 longue-paume,"French outdoor handball game played over long distances, an ancestor of modern handball and tennis.",ball;racquet
 losing-chess,"Giveaway chess: normal moves, but capturing is compulsory and the aim is to lose all pieces.",mind
 lucha-leonesa,"Wrestling tradition of Castile and Leon fought in a sand circle, where the first to touch the ground loses.",combat
+luciano-burti,"Brazilian racing driver (born 1975): Formula One 2000-2001 with Jaguar and Prost, long-time Stock Car Pro Series competitor, 2008 Race of Champions winner, later TV Globo commentator.",motorsport
 luge,Olympic sliding sport racing feet first on a sled down an ice track at up to 140 km/h; FIL world cups.,winter
 luge-doubles,"Luge discipline in which two riders steer one sled down the ice track together; open to men, women and mixed teams.",winter
-luciano-burti,"Brazilian racing driver (born 1975): Formula One 2000-2001 with Jaguar and Prost, long-time Stock Car Pro Series competitor, 2008 Race of Champions winner, later TV Globo commentator.",motorsport
 lumberjack-championships,"Competitions for forestry workers: axe throwing, log rolling, chainsaw speed cuts and tree climbing.",traditional;strength
 luta-livre,"Brazilian catch wrestling without the gi, a precursor of MMA and no-gi jiu-jitsu.",combat
+madden-nfl,NFL football simulation by EA Sports; Madden Championship Series (MUT Champs).,esports
 mafia-werewolf,Social-deduction party game: an informed minority (werewolves/mafia) deceives the majority (villagers); invented 1986 in Moscow (Dimitry Davidoff).,mind
+magic-the-gathering-arena,Digital version of Magic: The Gathering by Daybreak Games; MTG World Championship.,esports
 mahjong,"Chinese tile-based game for four players combining luck and strategy, with many regional rule sets.",mind
 makruk,"Thai chess (makruk), a chess variant on an 8x8 board with different queen and pawn moves, governed in Thailand by the Makruk Thai Chess Association.",mind
 malla-khamba,"Indian sport of wrestling while hanging from a wooden pole (malla), gripped with hands and feet.",traditional;gymnastics
 mallakhamb,"Indian sport of climbing and wrestling on a vertical wooden pole or rope, with its own world championships.",gymnastics
+man-versus-horse-marathon,"Annual ~35 km cross-country race in Llanwrtyd Wells, Wales, where runners compete against horse and rider with vet checks.",equestrian;athletics
 mancala,Family of counting games played with seeds or stones in rows of pits on a wooden board; competitive play includes the World Oware Championship.,mind;traditional
 manchu-chess,Qing-dynasty xiangqi variant played on a 9x10 board with special cannon rules.,mind
 maram-pitti,Pakistani ball game (maram kutti) played in a marked circle.,traditional
@@ -646,7 +765,9 @@ mastermind,"Code-breaking game for two (Efraim Halfon, 1970): hidden 4-color cod
 matkot,"Israeli beach paddle game, rallying a small ball between two paddles with no net.",ball;racquet
 mehen,"Ancient Egyptian snake/coil game played on a coiled serpent board, Old Kingdom era.",mind
 memory-sport,"Competitive memorization of cards, digits and words under timed disciplines; World Memory Championships since 1991 and world rankings.",mind
+mermaid-diving,Mermaid swimming: monofin swimming in a mermaid tail with choreographed routines; CMAS mermaid world championships.,water
 mesoamerican-ballgame,"Ancient ball game of the Maya and Aztec civilizations played with the hips on a stone court; part ritual, part sport.",ball;traditional
+microlight-trike,Ultralight aviation with a flex-wing trike carriage under a wing; FAI microlight world championships and record attempts.,air
 midget-car-racing,"Racing of small open-wheel cars on short dirt or asphalt tracks, popular in the US from the 1930s.",motorsport
 minesweeper,"Single-player logic game (1989, Microsoft): clear a minefield using number clues; speedrun and esport rankings exist.",mind
 mini-tennis,"Red, orange and green stage tennis for juniors on scaled courts with low-compression balls; ITF play-and-stay programme.",racquet
@@ -655,38 +776,50 @@ minishogi,"5x5 shogi variant (no drops, king starts on board), popular in Japan 
 minixiangqi,"7x7 compact xiangqi variant, quick games, popular in China and Vietnam.",mind
 mixed-4x100m-relay,Mixed-sex sprint relay with two men and two women per team over 4x100 metres; on the World Athletics Relays programme since 2025.,athletics
 mixed-4x400m-relay,Mixed-sex relay over 4x400 metres with two men and two women per team; Olympic since Tokyo 2020.,athletics
-mixed-marathon-race-walk-relay,"Mixed one-man/one-woman race walk relay over the marathon distance (42.195 km); Olympic since Paris 2024, replacing the 50 km walk.",athletics
 mixed-doubles-curling,Curling with teams of one man and one woman alternating shots; world championship since 2015.,winter
+mixed-marathon-race-walk-relay,"Mixed one-man/one-woman race walk relay over the marathon distance (42.195 km); Olympic since Paris 2024, replacing the 50 km walk.",athletics
+mlb-the-show,MLB baseball simulation by Sony San Diego Studio; MLB The Show World Series.,esports
+model-rocketry,Sport rocketry: building and launching model rockets; NAR/Tripoli competitions incl. altitude and scale.,air
 modern-pentathlon,"Olympic multi-sport of fencing, swimming, show jumping, pistol shooting and cross-country running.",water;athletics
 molkky,Finnish throwing game of toppling numbered skittles with a wooden pin to score exactly 50 points.,traditional;precision
 mondioring,"International dog protection sport (IPO): tracking, obedience and protection phases with a decoy.",traditional;dog
 mongolian-archery,"Traditional Mongolian foot archery (sur kharvaa) of Naadam, with distance classes for men and women.",precision;traditional
 mongolian-horse-racing,Mongolian cross-country horse race over 15-30 km by age class with child jockeys; headline event of Naadam.,equestrian
 monobob,Bobsleigh for a single athlete in a one-seat sled; Olympic women's event since Beijing 2022.,winter
+monoski,Adaptive skiing with a single wide ski mounted on a seat and two outrigger crutches; Paralympic discipline and sibling of the sit-ski.,winter
 monster-truck-racing,Racing and freestyle shows with huge pickup trucks crushing cars on obstacle courses.,motorsport
 morabaraba,"Southern African mill game on a 24-point board with 12 ""cows"" per player; world championships since 1997.",mind
+mortal-kombat,Fighting game by NetherRealm Studios; MK Pro League and Combo Breaker.,esports
 moto2,MotoGP support class with identical 765 cc Honda engines; only the chassis differ.,motorsport
 moto3,"MotoGP's lightweight class with 250 cc single-cylinder machines, the entry class for young riders.",motorsport
 motoball,"Football played on motorcycles by teams of five, the ball advanced only by bike or foot; a 1930s European motorsport.",ball
 motocross,Off-road motorcycle racing on enclosed dirt circuits with jumps; FIM Motocross World Championship.,motorsport
 motogp,Pinnacle of motorcycle road racing: prototype 1000 cc bikes in the MotoGP World Championship since 1949.,motorsport
+motogp-video-game-series,Official MotoGP game by Milestone; MotoGP esports World Championship (eMotoGP).,esports
 motorcycle-racing,"All motorcycle racing: MotoGP, Superbike, motocross, enduro, trials and road racing.",motorsport
+motosurf,Jet surfing: motorized surfboards on water; MotoSurf world championship (ISSA).,water;motorsport
 mountain-bike-marathon,Cross-country mountain bike race (XCM) over 60 to 120 km on natural trails; UCI holds annual World Championships.,cycling
 mountain-bike-orienteering,Mountain biking race with map and compass across trail networks with checkpoint controls; MTBO world championships.,cycling;athletics
 mountain-bike-trials,"Mountain bike trials: riding over obstacles without putting a foot down, scored by clean sections.",cycling
 mountain-biking,"Off-road cycling on trails and mountains; disciplines include cross-country, downhill, enduro and trials.",cycling
+mountainboarding,"Off-road mountainboarding on downhill grass, dirt and gravel courses; ATB UK / International Mountainboard World Championships.",skate
 mountaineering,"Climbing mountains on foot over rock, ice and snow, including alpinism; competitive expeditions exist.",climbing
 mounted-archery,Archery shot from a galloping horse at targets along a track; IHAA grand prix and world championships.,equestrian;precision
 mounted-games,"Equestrian sports on horseback with weapons: tent pegging, sword fighting and mounted archery.",equestrian
 muay-boran,"Ancient Thai martial art, ancestor of muay thai, with weapon forms and traditional choreography.",combat
 muay-thai,"Thai boxing using fists, elbows, knees and shins, the 'art of eight limbs'; famous stadiums in Bangkok.",combat
+mud-bogging,Straight-line deep-mud drag racing with modified trucks; US national championships.,motorsport
 mud-pit-belly-flop,"Novelty contest of belly-flopping into a mud pit for the biggest splash, at US festival games.",traditional
 mud-snorkeling,"Swimming a 60 m trench through a peat bog in Wales with snorkel and flippers, against the clock.",water;traditional
 mullet-championships,"Novelty competition celebrating the mullet haircut: business in the front, party in the back.",traditional
+multiversus,Crossover platform fighter by Player First Games; MultiVersus at EVO.,esports
 naadam,"Mongolian festival of the 'three manly games' (wrestling, horse racing, archery); UNESCO intangible cultural heritage.",traditional
 naginata,"Japanese polearm martial art of the naginata, with kata and armoured bogu sparring; international federation championships.",combat
 nascar,American stock-car racing on oval and road courses; the Cup Series is the top division.,motorsport
+nascar-trucks,"NASCAR's third national division since 1995: pickup truck stock car racing on ovals and road courses.",motorsport
+nascar-xfinity,"NASCAR's second-tier stock car series (Busch/Nationwide/Xfinity, O'Reilly Auto Parts from 2026), feeder to the Cup Series.",motorsport
 natural-track-luge,"Luge on a natural ice track without artificial refrigeration, on specially shaped curves.",winter
+nba-2k,NBA basketball simulation by Visual Concepts/2K; NBA 2K League.,esports
 netball,"Seven-a-side team sport derived from basketball, without dribbling; INF world cups since 1963.",ball
 newcomb-ball,Beach game invented in New Orleans where players hit a ball over a net into the opponent's side.,ball
 nguni-stick-fighting,Zulu and Xhosa stick fighting with wooden sticks and shields.,combat
@@ -700,11 +833,14 @@ nonogram,"Logic picture puzzle (Picross/Nintendo, 1990s): row/column clues give 
 nordic-combined,Olympic winter event combining ski jumping with a cross-country pursuit race; FIS world championships.,winter;athletics
 novuss,Latvian cue sport on a billiards table with eight object balls and point-based scoring.,precision
 obstacle-course-racing,"Off-road running races over walls, mud and obstacles; world championships and Hyrox-style series.",athletics
+offshore-powerboat-racing,Class 1 and other offshore classes racing on open sea circuits; UIM offshore world championship.,water;motorsport
 oil-wrestling,Traditional Turkish yağlı güreş: wrestlers covered in olive oil try to pin each other at the Kırkpınar festival.,combat
 oina,"Traditional Romanian game similar to rugby, played with an oval ball and revived as a modern sport.",ball;traditional
+olympic-esports-games,IOC-sanctioned multi-game esports event; first edition announced for 2027 in Riyadh.,esports
 olympic-weightlifting-clean-and-jerk,Weightlifting's second lift: the barbell is cleaned to the shoulders and then jerked overhead in one motion.,strength
 olympic-weightlifting-snatch,Weightlifting's first lift: the barbell is lifted from the floor to overhead in one continuous motion.,strength
 omegaball,"Team sport combining handball, basketball and dodgeball with four goals on a hexagonal court.",ball
+omniball,Four-team ball game played on a circular field with a central trampoline; world championships.,ball
 omok,"Korean gomoku variant (five-in-a-row with overline wins), professional league in Korea.",mind
 omweso,Ugandan 4x8 mancala of the Buganda kingdom; national and world championships.,mind
 one-foot-high-kick,"Inuit one-foot high kick: jump on one foot, strike a suspended target, land on the same foot.",traditional
@@ -716,11 +852,14 @@ orienteering,Race of navigation with map and compass across unknown terrain; IOF
 othello,Two-player strategy board game (Reversi) on an 8x8 board where discs are flipped by outflanking the opponent.,mind
 outhouse-racing,Novelty team race pushing wheeled outhouse cabins down a course; famous at US winter festivals.,traditional
 outrigger-canoeing,"Paddling multi-hull outrigger canoes (va'a) on flat water or the ocean, popular in Polynesia.",water
+overwatch,Team-based hero shooter (5v5) by Blizzard Entertainment; top circuit is the Overwatch Champions Series (OWCS).,esports
 oware,West African sowing game (oware/wari) played in Ghana and the Caribbean; Oware Society world tournaments since 2010.,mind
+pac-man,Maze-chase arcade game by Namco (1980); Pac-Man World Championship high-score competition.,esports
 pachinko,Japanese mechanical game where steel balls are shot into a vertical playfield full of pins; also a gambling machine.,mind
 paddle-tennis,Tennis variant on a smaller enclosed court with solid paddles and a depressurized ball.,racquet
 paddleball,American handball variant played with a solid rubber ball against one or four walls.,ball;racquet
 padel,"Racket sport mixing tennis and squash, played in doubles on an enclosed court with glass walls.",racquet
+paintball,Team tactical game with paintball markers (capped at 10.5 bps and 300 fps in tournaments) on speedball or woodsball fields; NXL and pro leagues.,precision
 palin,"Mapuche stick and ball game of Chile, kin to shinty and hurling, with community leagues and recognition as Chilean traditional sport heritage.",ball;traditional
 pankration,"Ancient Greek all-in combat of boxing and wrestling, revived today as a ring sport with federations.",combat
 panna,Street football game from the Netherlands played 1v1 or 2v2 in a small cage; nutmegs (panna) are key.,ball
@@ -729,14 +868,22 @@ para-archery,"Paralympic archery for athletes with physical impairments, shot st
 para-athletics,"Paralympic athletics covering track, road and field events in classification classes (T/F/S numbers); governed by World Para Athletics.",athletics
 para-badminton,Badminton for athletes with disabilities in six sport classes; Paralympic since Tokyo 2020.,racquet
 para-biathlon,Paralympic winter sport combining cross-country skiing and rifle shooting for athletes with physical or visual impairments; governed by the IBU.,winter
+para-canoe-marathon,ICF para canoe marathon over 18.4 km in KL1-KL3 classes; World Games 2029 debut.,water
+para-canoe-sprint,ICF paracanoe sprint over 200 m in kayak (KL1-KL3) and va'a (VL1-VL3); Paralympic since Rio 2016.,water
+para-climbing,"IFSC para climbing disciplines (lead, speed, boulder) in vision-impaired and physical-impairment classes; Paralympic debut at Los Angeles 2028.",climbing
 para-cross-country-skiing,Paralympic cross-country skiing in sitting and standing classes over 1 to 20 km; governed by FIS.,winter
 para-cycling,"Paralympic cycling on road and track with road bikes, tandems, handbikes and tricycles in classification classes; governed by the UCI.",cycling
+para-dance-sport,"Competitive ballroom and Latin dancing for athletes with disabilities (combi, duo, formation); governed by World Abilitysport since 2024.",gymnastics
 para-equestrian-dressage,"Dressage for riders with disabilities, with compensatory movements and adapted tack; Paralympic sport.",equestrian
+para-golf,"Golf for players with disabilities in EDGA sport classes (standing, seated, visual, intellectual); WR4GD rankings and the G4D Open.",ball;precision
 para-judo,Paralympic judo for athletes with visual impairments in weight classes; governed by the International Blind Sport Association.,combat
+para-karate,WKF para karate kata in classes K21/K22 (intellectual) and K30 (physical); World Para Karate Championships; World Games 2029.,combat
 para-powerlifting,"Paralympic strength sport with bench press only, for athletes with physical impairments in ten weight classes; governed by World Para Powerlifting.",strength
 para-rowing,"Paralympic rowing in single sculls and mixed coxed four, in PR1, PR2 and PR3 boat classes; governed by World Rowing.",water
+para-sailing,"Sailing for athletes with disabilities under World Sailing; Paralympic 1996-2016; Hansa 303, 2.4mR and RS Venture Connect classes.",water
 para-shooting,Paralympic shooting with air and small-bore rifles and pistols in SH1 and SH2 classes; governed by World Para Shooting.,precision
 para-snowboard,"Paralympic snowboarding (snowboard cross and big air) for athletes with physical impairments, plus banked slalom; governed by FIS.",winter
+para-surfing,"Surfing for athletes with disabilities in nine ISA classes (stand, kneel, sit, prone, visual impairment); ISA world championships since 2015.",water
 para-swimming,"Paralympic swimming in all strokes and distances in S, SB and SM classification classes; governed by World Para Swimming.",water
 para-table-tennis,Table tennis for athletes with disabilities in several sport classes; Paralympic since 1960.,racquet
 para-taekwondo,Paralympic taekwondo for athletes with upper-limb impairments and visual impairments in K44 and P20 classes; governed by World Taekwondo.,combat
@@ -744,6 +891,9 @@ para-triathlon,"Paralympic triathlon (750 m swim, 20 km bike, 5 km run) for athl
 para-va-a,"Para outrigger canoe sprint in KL1 to KL3 classes; ICF para canoe, on the Paralympic programme since Paris 2024.",water
 paracanoe,Paralympic paddling in kayaks (KL) and va outrigger canoes (VL) over 200 m sprints at world championships since 2010 (ICF).,water
 paragliding,"Foot-launched free flight with a fabric wing; competitions for distance, accuracy and acrobatics.",air
+paralympic-games,"Summer and Winter Paralympic Games of the IPC since Rome 1960, forerunner Stoke Mandeville 1948; LA28 Los Angeles.",traditional
+paramotoring,Powered paragliding with a backpack motor and propeller; FAI world championships and cross-country (paramotor) racing.,air
+parapan-american-games,Parapan American Games held alongside the Pan American Games since 1999; 2027 Lima.,traditional
 parkour,Discipline of efficient movement over urban obstacles; parkour world series competitions.,athletics;gymnastics
 parkour-freestyle,"Parkour with acrobatic flips and stylish lines through urban environments, judged in competitions.",athletics;gymnastics
 parkour-speed,Competitive parkour focused on the fastest time between two points through an obstacle course.,athletics;gymnastics
@@ -774,6 +924,7 @@ platform-diving,"Diving from the 10 metre platform, judged on difficulty, execut
 platform-tennis,"Court tennis on a raised heated platform with wire walls, an autumn-winter sport of the US clubs.",racquet
 playboating,Freestyle kayak surfing on river waves and hydraulic features.,water
 poetry-slam,Competitive spoken-word poetry where poets perform live and are scored by judges; originated in Chicago in the 1980s.,mind
+pokemon-trading-card-game-live,Digital version of the Pokémon Trading Card Game; Pokémon TCG World Championships.,esports
 pole-bending,Rodeo timed event weaving a horse at full speed through six poles set in a line.,equestrian
 pole-climb,Timed speed climb up a 60-foot (18 m) pole with spikes; also called tree climbing in lumberjack sports.,traditional;strength
 pole-push,Dene pole push: seated pushing duel with a wooden pole; Arctic Winter Games.,traditional
@@ -784,7 +935,11 @@ pond-hockey,"Informal shinny hockey played on frozen ponds and lakes with no boa
 pop-a-shot,"Arcade basketball shooting machines played for score, with optional timed competition.",precision
 pop-tennis,"Tennis variant with a larger, slower ball on a smaller court, easier for beginners.",racquet
 popdarts,"Darts variant with soft-tip darts and a spring-loaded board, safe for pubs and parties.",precision
+popinjay,"Traditional archery shooting at a bird-shaped wooden target (the 'popinjay') on top of a pole, 30 m away; English and Scottish championships.",precision;traditional
+porsche-supercup,"International one-make series with identical Porsche 911 GT3 Cup cars, F1 support race every season since 1993.",motorsport
+power-kiting,"Flying large traction kites for power, lift and size; power kiting world records (largest kite, strongest pull).",air
 powerboat-racing,"Circuit, offshore and river powerboat racing classes governed by the UIM, crowned by the F1H2O world championship series.",water;motorsport
+powerchair-floorball,Floorball played by power wheelchair users; SPFA Sweden and the International Committee of Wheelchair Floorball run World Cups.,ball
 powerchair-football,"Football (soccer) played by athletes in motorized wheelchairs, four per side on a basketball-sized court.",ball
 powerchair-hockey,"Team sport for athletes in motorized wheelchairs, played four-a-side with a ball on a basketball-sized court; world championships exist.",ball
 powered-paragliding,"Paragliding with a backpack motor (paramotor) for distance, endurance and precision tasks.",air
@@ -796,9 +951,11 @@ practical-shooting-ipsc,"Dynamic shooting sport with realistic scenarios, moveme
 pradal-serey,"Khmer martial art from Cambodia with strikes, kicks, elbows, knees and weapon techniques.",combat
 preferans,Russian trick-taking bidding game for three players with a 32-card deck; invented in the 19th century.,mind
 prisonball,Prison dodgeball variant in which hit players go behind the opponent line and can re-enter by tagging.,ball
+pubg-battlegrounds,"Battle-royale shooter by Krafton; PUBG Esports circuit (PGS, PCS, PUBG World Cup).",esports
 public-speaking,"Competitive speech contests (Toastmasters, debating) judged on content, structure and delivery.",mind
 pumpkin-regatta,"Races in hollowed-out giant pumpkins used as boats, popular in the US and Europe.",water;traditional
 pumpkin-toss,"Punkin chunkin: throwing pumpkins for distance with catapults, air cannons and slings at US festivals.",traditional
+puyo-puyo,Chain-matching puzzle game by Sega; Puyo Puyo World Championship at EVO.,esports
 quadball,Mixed-gender team sport inspired by quidditch: dodgeball with bludgers and a broom between the legs.,ball
 quadrathlon,"Combined event of four disciplines, for example canoeing, running, shooting and riding.",water;athletics
 quarto,4x4x4x4 deduction game: place pieces with shared attributes; invented 1991 (Roland Siegwalt).,mind
@@ -809,8 +966,10 @@ racing-kings,Chess variant where the first king to reach the eighth rank wins.,m
 racketlon,"Combined racket sport: table tennis, badminton, squash and tennis in one match, starting with table tennis.",racquet
 rackets,"Indoor racket sport played in a walled court, the precursor of squash; world championships are held at Queen's Club in London.",racquet
 racquetball,"Indoor racket sport in a walled court with a small bouncy ball; very fast rallies, PSA World Tour.",ball;racquet
+radio-control-combat,RC model aircraft dogfights where each tries to cut the opponent's paper streamer; world championships.,air
 rafting,"Navigating whitewater rapids on an inflatable raft, as recreation and competition.",water
 rainbow-six-siege,Tactical esports shooter built on destructible environments; annual world invitationals.,mind;esports
+rally-raid,"Long-distance off-road rally raids (Dakar-style) with cars, bikes, quads and trucks; FIA Cross-Country Rally World Cup.",motorsport
 rallycross,Rally cars race head-to-head on mixed-surface circuits of asphalt and gravel; the FIA World Rallycross Championship has run since 2014.,motorsport
 real-tennis,"The original form of tennis, played indoors on asymmetric courts with sloped roofs; still played at a few historic courts.",racquet
 recurve-archery,"Olympic archery with a recurve bow and sight, shot at 70 m in individual, team and mixed events.",precision
@@ -820,14 +979,18 @@ renju,Strictly regulated gomoku with forbidden double-threes for Black; world ch
 rhythmic-gymnastics,"Gymnastics with apparatus (ribbon, hoop, ball, clubs, rope) performed to music with dance elements.",gymnastics
 riichi-mahjong,Japanese mahjong variant with dora tiles and riichi declarations; the most common competitive form in Japan.,mind
 ringette,Ice team sport played with a rubber ring and straight sticks; mostly women and girls in Canada and Scandinavia.,ball
+rink-hockey,"Quad-skate roller rink hockey played with a ball on a flat rink, governed by World Skate; Rink Hockey World Cup and club competitions.",skate;ball
 rinkball,"Finnish ice team sport of six skaters using a straight stick and ball, close to bandy with ice hockey speed.",ball;winter
 risk,"World-conquest dice/card board game for 2-6 players (Albert Lamorisse 1957), with world championships.",mind
+rivals-of-aether,Indie platform fighter by Aether Studios; Rivals of Aether at Genesis/Riptide.,esports
 river-surfing,Surfing standing river waves such as the Munich Eisbach spot; river boatercross and wave competitions.,water
 riverboarding,Prone river surfing on a bodyboard-style river board down rapids.,water
 road-cycling,"Bicycle racing on roads: one-day classics and stage races such as the Tour de France, Giro and Vuelta.",cycling
 road-cycling-time-trial,Cycling race against the clock on a closed road course (40 km at the Olympics); also a World Championship discipline.,cycling
+road-skating,Inline skating road races from 100 m sprint to marathon; World Skate road disciplines and World Inline Cup.,skate
 robot-fighting,"Competitions where remote-controlled or autonomous robots battle in an arena, e.g. BattleBots.",combat
 rock-climbing,"Climbing rock faces, boulders and walls with or without ropes; sport climbing is Olympic.",climbing
+rock-crawling,"Technical off-road driving over rocks with modified 4x4s, judged on lines and penalties; world championships.",motorsport
 rock-paper-scissors,Hand game of chance and psychology; competitive tournaments and world championships exist.,mind
 rocket-league,Esports hybrid of football played by rocket cars in 3v3 matches; RLCS world championship.,mind;esports
 rodeo,"Competitive equestrian sport born from cattle-ranch work, with timed events (roughstock, barrel racing) and judged events; the PRCA is the main professional body.",equestrian
@@ -848,14 +1011,19 @@ rugby-league-sevens,Seven-a-side rugby league played 7- or 13-minute halves in f
 rugby-sevens,"Rugby union with seven players per side on a full-size pitch; Olympic since Rio 2016, World Rugby Sevens Series.",ball
 rugby-tens,"Ten-a-side rugby variant between sevens and the full 15-a-side game, with world championships.",ball
 rugby-union,"Rugby with 15 players per side, contested rucks, mauls and scrums; Rugby World Cup every four years.",ball
+rugby-x,"Fast, continuous 10-a-side rugby variant with quick restarts and no rucks or line-outs, launched by the RFU in 2022; Rugby X World Cup.",ball
 rummy,Family of melding games: form sets/runs of three or more cards from a drawn/discarded pool.,mind
 run-archery,"World Archery discipline combining cross country running with target shooting, run-and-shoot loops with penalty laps for misses.",athletics;precision
+running-target,ISSF shooting discipline: shooting at a moving target on a 10 m (or 50 m) range; world championships and World Cup.,precision
 russian-pyramid,"Russian pocket billiards on a large table with 15 white balls and a red cue ball, dominant in the former USSR.",precision
 rustic-race,"100 m rustic sprint of the World Indigenous Games, run in simple footwear.",athletics;traditional
+saddle-bronc-riding,PRCA classic roughstock event: ride a bucking horse in a bronc saddle with a single rein for eight seconds.,equestrian
 sailing,Racing sailboats on courses marked by buoys; Olympic classes range from dinghies to yachts.,water
 salburun,Eagle hunting (burkut saluu) at the World Nomad Games: a fox-skin lure is released behind a galloping horse for the eagle.,equestrian;traditional
 sambo,Soviet jacket-wrestling and self-defence system; FIAS world championships and an Olympic-recognised sport.,combat
+samurai-shodown,Samurai weapon-based fighter by SNK; Samurai Shodown at EVO.,esports
 sand-hockey,Desert hockey played on sand at Morocco's Nomads Festival.,ball;traditional
+sand-skiing,"Skiing on sand dunes, e.g. Monte Kaolino in Hirschau, Germany; FIS sand ski World Cup.",winter
 sandboarding,Board sport of sliding down sand dunes standing or lying on a board.,skate
 savate,"French kickboxing worn with shoes, combining boxing punches and elegant kicks; world championships exist.",combat
 schlagball,"German school sport similar to baseball, played with a ball and a flat bat on a large field.",ball;traditional
@@ -880,6 +1048,7 @@ sheaf-toss,Scottish Highland Games event: throwing a weighted sheaf (bundle) ove
 sheep-dog-trials,Competitions where sheep dogs herd sheep through pens and obstacles on the handler's whistles and commands.,traditional;dog
 sheepshead,American trick-taking/melding game with a 32-card deck (7-A); 'the national card game of America' in the 19th century.,mind
 shin-kicking,Cotswold contest of kicking shins to bring the opponent down; part of the Robert Dover Games tradition.,combat;traditional
+shinny,"Informal outdoor ice hockey played on frozen ponds, lakes and outdoor rinks without full protective gear; pickup games with a ball, tape-ball or puck, mainly in Canada.",winter;ball
 shinty,"Scottish stick-and-ball field sport akin to hurling, played 12-a-side under the Camanachd Association.",ball
 shito-ryu-karate,"Major karate style founded by Kenwa Mabuni, combining techniques from Shuri-te and Naha-te.",combat
 shogi,Japanese chess on a 9x9 board where captured pieces can be reused; professional shogi has a league.,mind
@@ -895,6 +1064,7 @@ shuffleboard,Cue-sport-like game on a court where players slide discs into scori
 sidecar-road-racing,"Motorcycle road racing with a passenger in a sidecar, cornering at high speed on closed roads.",motorsport
 sidecarcross,Motocross with a sidecar: driver and passenger navigate a dirt track with jumps.,motorsport
 silambam,"Tamil stick-fighting art of the long bamboo staff with forms and competitive sparring, taught and competed worldwide, India recognised.",combat;traditional
+silhouette-shooting,"Shooting at metal animal silhouettes at long ranges (chicken 100 m, pig 150 m, turkey 175 m, ram 200 m); NRA and IHMSA world championships.",precision
 single-buck,Timed cut through an 18-20 inch white pine log with a one-person crosscut saw.,traditional;strength
 sipa,"Thai kicking game where players keep a rattan ball in the air with feet, knees and head in a circle.",ball;traditional
 sitting-volleyball,Paralympic volleyball played seated on a smaller court; world championships under World ParaVolley.,ball
@@ -915,6 +1085,8 @@ ski-orienteering,Orienteering on skis with map and compass to find control point
 skiing,"Travelling over snow on skis, from alpine downhill lifts to cross-country touring; a way into many snow disciplines.",winter
 skijoring,"Winter sport of a skier pulled by a dog, horse or vehicle over set courses; sprint and distance racing families.",winter;dog
 skimboarding,Board sport of gliding on a thin board across wet sand or shallow shorebreak waves.,water
+skullgirls,Indie fighting game by Lab Zero Games; Skullgirls at EVO.,esports
+skwalk,Downhill ski walking: racers ski downhill using walking poles for propulsion; FIS Skwalk World Cup.,winter
 skydiving,"Sport of jumping from an aircraft with a parachute; disciplines include formation skydiving, wingsuit flying and canopy piloting.",air
 skyrunning,"Mountain running at high altitude on steep trails and summits, often above 2000 m.",athletics;climbing
 skyscraper-running,"Stair-climbing races up skyscrapers, for example the Empire State Building Run-Up.",athletics
@@ -940,14 +1112,21 @@ snowboard-parallel-giant-slalom,Two snowboarders race head-to-head on mirrored g
 snowboard-parallel-slalom,Snowboard race in which two riders race down parallel courses with gates; the fastest time advances in a knockout bracket.,winter
 snowboard-slopestyle,Snowboard run through a terrain park of rails and jumps judged for tricks; Olympic since Sochi 2014.,winter
 snowboarding,"Descend snow slopes with both feet fixed to a board: park, freeride and race disciplines.",winter
+snowkiting,Kite-powered skiing or snowboarding across snow and ice; Snowkite Masters and world speed records on ice.,air;winter
 snowshoe-biathlon,"Snowshoe running paired with rifle shooting between laps, an emerging winter race format.",winter;precision
 snowshoe-racing,Running on snowshoes over trails from 5 km sprints to mountain marathons; world snowshoe championships.,winter;athletics
+soapbox-racing,Gravity-powered unpowered soapbox car racing downhill; Red Bull Soapbox Race and world championships.,motorsport
 soccer-tennis,Footbag tennis hybrid: players hit a ball over a net using any body part except the hands.,ball
 soft-tennis,"Tennis variant from Japan played with a soft rubber ball, popular across East Asia.",racquet
 softball,Bat-and-ball sport like baseball played with a larger ball on a smaller diamond; contested in fastpitch and slowpitch forms (WBSC).,ball
+soulcalibur,Weapon-based 3D fighting game by Bandai Namco; Soulcalibur at EVO.,esports
+special-olympics,Special Olympics: year-round training and competitions for people with intellectual disabilities; World Games summer and winter (2027 Santiago).,traditional
 speed-climbing,Sprinting up a standardised 15 m wall against the clock; Olympic combined climbing discipline.,climbing
+speed-flying,"Fast descents on a small high-speed paraglider wing, close to the slope, without a harness seat; speed flying competitions.",air
 speed-pool,Pool discipline where the rack must be cleared as fast as possible against the clock.,precision
+speed-riding,Hybrid of skiing and paragliding: a skier launches off and flies with a small paraglider wing; speed riding world cup.,air;winter
 speed-skating,"Olympic long-track racing on a 400 m ice oval, distances from 500 m to 10,000 m.",winter
+speed-skiing,FIS speed skiing: timed km/h record runs on specially prepared steep courses; Speed Ski World Cup and World Championships (classes S1-S7).,winter
 speedball,Paintball airball format on a small sup-air field where two teams of 3-7 contest the flag.,precision
 speedball-5-man,Five-a-side speedball paintball format; league standard of many national federations.,precision
 speedball-7-man,Seven-a-side speedball paintball format with dorito and snake bunkers across the 40 m field.,precision
@@ -955,8 +1134,10 @@ speedcubing,Solving 3x3x3 and other twisty puzzles at speed under WCA regulation
 spelling-bee,Competition where contestants spell words aloud; the Scripps National Spelling Bee is the famous US event.,mind
 spogomi,"Japanese sport of picking up litter while jogging, combining running with environmental cleanup.",traditional;athletics
 sport-climbing,"Competitive climbing disciplines lead, boulder and speed; combined Olympic event since Tokyo 2020.",climbing
+sport-parachuting,"Competitive skydiving under the FAI: accuracy landing, formation skydiving, canopy piloting, wingsuit, speed and artistic events.",air
 sport-stacking,Racing to stack and unstack pyramids of cups in set patterns; world championships since 2005.,precision
 sporthocking,Australian football kicking sport: players punt the ball and can be tackled; a spectacular Aussie rules variant.,traditional
+sporting-clays,"Clay pigeon shooting course with many different trap presentations, mimicking game shooting; FITASC world championships.",precision
 springboard-diving,"Diving from the 3 metre springboard (1 metre at World Championships), judged on difficulty, execution and entry; Olympic since 1908.",water
 springboard-timbersports,Lumberjack axe event: climb a 9-foot pole using two springboards and chop through a block on top.,traditional;strength
 sprint-car-racing,"Dirt-track racing with winged sprint cars on short ovals, very popular in the US Midwest.",motorsport
@@ -968,11 +1149,15 @@ ssireum,Traditional Korean wrestling where two wrestlers grapple by belts around
 stand-up-paddleboarding,Water sport of paddling a board while standing with a long paddle; SUP racing and surfing world tours.,water
 standing-volleyball,"Volleyball for players with disabilities who play standing, with a lower net and adapted rules.",ball
 starcraft-ii,Esports real-time strategy standard of Korean pro leagues and world championship system.,mind;esports
+static-apnoea,"Freediving breath-hold discipline: holding breath at the surface, timed; AIDA world championships, records over 11 minutes.",water
+steel-challenge,Speed shooting at steel targets in fixed courses; Steel Challenge World Championship (SSA) in USA.,precision
 steeplechase,Olympic athletics event over 3000 m of barriers and a water jump on the track.,athletics
+steer-wrestling,"PRCA timed event: leap from a horse onto a running steer and wrestle it to the ground, helped by a hazer.",equestrian
 steinholding,Bavarian strength sport: holding a heavy stone mug with a fully straight arm for as long as possible.,traditional;strength
 stick-pull,"Dene stick pull: two athletes try to pull a greased, tapered stick from each other's grip.",traditional
 stickball,"Traditional Choctaw stick game, ancestor of modern lacrosse, with two sticks used to carry and throw a ball; world championships are held.",ball;traditional
 stock-car-racing,"Closed-circuit oval racing with production-based silhouette cars, best known from Brazil's Stock Car Pro Series.",motorsport
+stoke-mandeville-games,"1948 archery contest of Sir Ludwig Guttmann at Stoke Mandeville Hospital, forerunner of the Paralympic Games.",traditional
 stone-lifting,Strongman event lifting a natural stone (100-200 kg) to shoulder or onto a platform; max weight or reps.,strength
 stone-put,"Swiss-Alpine stone throwing for distance, a heavy event of the Unspunnen festival traditions.",traditional;strength
 stoolball,"Traditional English bat-and-ball game, ancestor of baseball and cricket, still played around Easter.",ball;traditional
@@ -989,6 +1174,8 @@ subbuteo,"Flick football table game (1920s, England): flick disc-shaped players 
 sudoku,Logic number-placement puzzle on 9x9 (WSC world championships since 2006); popularized by Nikoli and Wayne Gould from 1980s.,mind
 sumo,"Japanese national sport of pushing, throwing or forcing the opponent out of the ring; six annual honbasho.",combat
 sungka,Filipino mancala played with cowrie shells on a wooden board.,mind
+super-formula,"Japan's top single-seater championship (since 1973 via F2000/F2/F3000, Formula Nippon 1996, Super Formula 2013) with spec Dallara SF23 cars.",motorsport
+super-gt,"Japan's top GT series (JGTC 1993, Super GT since 2005) with GT500 and GT300 classes racing together and Success Weight ballast.",motorsport
 super-smash-bros,Nintendo's platform-fighting series (Super Smash Bros. Ultimate) with a large grassroots and professional tournament scene.,mind;esports
 superbike,Motorcycle road racing on modified production bikes; FIM Superbike World Championship (WorldSBK).,motorsport
 supercars-championship,"Australian touring car series, famous for the Bathurst 1000 mountain endurance race.",motorsport
@@ -1021,6 +1208,7 @@ tamburello,Italian field racquet sport striking a small ball with a round tambou
 tang-soo-do,"Korean martial art influenced by karate and Chinese arts, with forms (hyung) and sparring.",combat
 target-archery,"Archery at a fixed target, usually 70 m for recurve, scored by rings up to the 10-ring; the Olympic core event.",precision
 tchoukball,Team ball sport rebounding the ball off frame-mounted nets with no interception of passes; FITB worlds.,ball
+team-roping,"PRCA timed event for two riders: the header ropes the steer's horns or head, the heeler catches both hind legs.",equestrian
 teddy-bear-toss,"Ice hockey tradition where fans throw teddy bears onto the ice after the home team's first goal, for charity.",traditional
 tejo,Colombian target sport of throwing a metal disc to hit gunpowder-filled mechas on a target board.,traditional;precision
 tekken,Bandai Namco's 3D 1-vs-1 fighting game series; the Tekken World Tour crowns a world champion every year.,mind;esports
@@ -1032,6 +1220,7 @@ tent-pegging,Equestrian sport where riders at full gallop pick up a small ground
 teqball,Football-based sport of bouncing a ball over a curved table without hands; FITEQ world championships.,ball
 teqvoly,"Teqball variant played like volleyball over a curved table using feet, head and chest.",ball
 test-cricket,"Cricket's longest format, up to five days per match with two innings per side; considered the ultimate test.",ball
+tetris,Tile-matching puzzle game by Alexey Pajitnov (1984); World Tetris Championship and Tetris Effect competitions.,esports
 texas-hold-em-poker,The most popular poker variant: two hole cards plus five community cards with betting rounds; the WSOP main event.,mind
 thang-ta,"Martial art of the Manipur region in India with sword, spear and dagger techniques.",combat;traditional
 the-resistance,Social-deduction game (2009) of resistance members vs spies on mission success/failure votes.,mind
@@ -1046,6 +1235,7 @@ toguz-korgool,Kyrgyz 9x9 sowing board game (mancala family) with 81 pebbles; Wor
 toguzkumalak,Kazakh and Kyrgyz sowing game on a 2x9 board with 81 stones; world championships.,mind
 tomahawk-throwing,"Sport of throwing axes and tomahawks at a wooden target so they stick, scored by spins and distance.",traditional;precision
 top-fuel-drag-racing,Top class of drag racing: nitromethane dragsters cover 1000 ft in under 4 seconds at over 500 km/h.,motorsport
+torball,"IBSA team ball for blind athletes: three a side, bell ball passed under three cords on a 16 x 7 m court.",ball
 touch-rugby,Non-contact rugby variant where defenders touch the ball carrier instead of tackling; fast and inclusive.,ball
 touchtennis,"Miniature table tennis on a small table with paddles, played close to the body; popular in pubs.",ball;racquet
 track-cycling,"Bicycle racing on a steeply banked velodrome: sprints, pursuits, omnium and bunch races.",cycling
@@ -1076,7 +1266,10 @@ triathlon,Swim-bike-run endurance race from sprint to Ironman distance; Olympic 
 tricking,"Acrobatic sport combining martial arts kicks, gymnastics flips and trampoline skills, often outdoors.",gymnastics
 tricklining,"Slacklining with acrobatic tricks: flips, bounces and poses on a tensioned webbing.",gymnastics
 triple-jump,"Horizontal jump event combining hop, bound and jump into the sand pit; Olympic since 1896.",athletics
+trisome-games,Trisome Games: international multi-sport event for athletes with Down syndrome since 2016; 2024 Antalya.,traditional
 trontza,Two-man crosscut sawing: pairs saw through a log of set diameter; fastest cut wins.,traditional;strength
+trophy-truck,"Unlimited off-road trophy trucks racing in the USA (SCORE, Best in the Desert); King of the Hammers class.",motorsport
+truck-pulling,Modified tractors/trucks pulling a weighted sled over a measured track; world championships (EPTTP).,motorsport;strength
 truco,South American trick-taking/bluffing game with a Spanish 40-card deck (values envido/truco); extremely popular in Argentina/Brazil/Uruguay.,mind
 tug-of-war,Team rope-pull strength contest of eight per side; TWIF world championships and former Olympic sport.,traditional;strength
 tumbling,Acrobatic gymnastics along a sprung track; world championship and World Games discipline.,gymnastics
@@ -1089,6 +1282,7 @@ tzaar,"Stacking/height game on a triangular board, third GIPF-project game; Kris
 ulama,"Prehispanic Mesoamerican hip-ball game descended from the Aztec ullamaliztli, still played in Mexican communities.",ball;traditional
 ultimate,"Non-contact team sport played with a flying disc; players may not run with the disc and the game is self-refereed (Spirit of the Game, WFDF).",athletics
 ultimate-tazer-ball,"Team ball game with an electrified ball that players must carry, pass and score with.",ball;athletics
+ultra4,"Ultra4 Racing: independent-suspension off-road rock-racing machines, King of the Hammers and national series.",motorsport
 ultramarathon,"Foot race longer than the marathon (50 km, 100 km, 100 miles and more) on roads or trails; World Athletics recognizes world bests.",athletics
 underwater-cycling,Novelty sport of riding a bicycle at the bottom of a swimming pool in diving gear.,water;cycling
 underwater-hockey,Breath-hold team sport pushing a puck along the pool bottom with short sticks; CMAS world championships.,water
@@ -1106,11 +1300,15 @@ valorant,Tactical esports shooter from Riot Games with character abilities; worl
 varpa,Gotland (Sweden) throwing game where players throw stones to knock over or hit a wooden peg (varpa) at distance.,traditional;precision
 varzesh-e-bastani,"Iranian ritual athletics of the zurkhaneh with meels, sang and kabadeh, fused with Persian heroic poetry; UNESCO intangible heritage.",traditional;strength
 vert-skateboarding,"Skateboarding on a giant U-shaped halfpipe (vert ramp), judged on aerial tricks, height, difficulty and grabs.",skate
+vertical-kilometer,"1,000 m elevation gain foot races on steep terrain; ISF (now World Mountain Running Association) Vertical KM world cup.",athletics
 via-ferrata,"Climbing on fixed steel cables, rungs and ladders bolted into rock; Italian for 'iron path'.",climbing
 vinkensport,Belgian bird sport (vinkenzetting): male chaffinches compete to make the most calls in one hour.,traditional
+virtua-fighter,3D arcade fighting game by Sega AM2; Virtua Fighter 5 Ultimate at EVO Japan.,esports
+virtus-global-games,"Virtus Global Games: quadrennial world championships for elite athletes with intellectual impairment (ex-INAS, since 1986); 2027 Cairo.",traditional
 volata,"Traditional game of the Aosta Valley in Italy, similar to calcio storico, played with an oval ball.",traditional
 volleyball,"Team sport over a net where players hit the ball into the opponent's court; Olympic since 1964, 6v6 indoors.",ball
 vovinam,"Vietnamese martial art combining hard and soft techniques with forms, sparring and weapon training.",combat
+w-series,"All-female Formula Regional-level championship (2019, 2021-2022) on Tatuus F3 cars at F1 weekends; Jamie Chadwick won all three titles.",motorsport
 wado-ryu-karate,"Japanese karate style founded by Hironori Otsuka, combining jujutsu with karate and emphasizing evasion.",combat
 waka-ama,Maori outrigger canoe racing (W1 to W12) under the International Va'a Federation; World Sprints championships.,water
 wakeboarding,Water board sport riding the boat wake with airs and flips; world wake championships.,water
@@ -1119,6 +1317,9 @@ wakesurfing,"Surfing on the wake of a boat with a small surf-style board, withou
 walking-football,"Football for older players: walking only, no running, no contact; growing rapidly worldwide.",ball
 walking-rugby,"Non-contact rugby where players walk and are tagged instead of tackled, for older or less mobile players.",ball
 wallyball,Volleyball variant played in a racquetball or squash court using all four walls; very fast rallies.,ball
+warcraft-iii,Fantasy real-time strategy by Blizzard; Warcraft III esports scene with Warcraft III Champions Cup.,esports
+warrior-dash,"Obstacle course race series with mud pits, fire and barbed wire; 5K-16K events and world championship.",athletics
+warrior-games,"US Department of Defense Warrior Games since 2010 for wounded, ill and injured US service members and veterans; 2026 San Antonio.",traditional
 washer-toss,"Lawn game of tossing washers at a cup, can or stake to score points within sets to 11 or 21.",precision
 water-polo,Team sport in a pool where players swim and throw a ball into the opponent's goal; Olympic since 1900.,water
 water-ski-slalom,Water skiing discipline: the skier weaves around a course of buoys on one ski while the tow rope is shortened after each pass.,water
@@ -1131,18 +1332,24 @@ weight-over-bar,Highland Games heavy event throwing a 56 lb weight over a rising
 weight-pulling-dog-sport,Dog sport in which harnessed dogs pull a weighted cart or sled over a short course for percentage records.,strength;dog
 weightlifting,"Olympic strength sport with two lifts, snatch and clean and jerk, across weight classes.",strength
 welsh-handball,Traditional Welsh handball (pela Gymreig) played against a wall in one-wall and four-wall formats.,ball
+western-pleasure,"AQHA/APHA judged class evaluating a horse's manners and smooth four-beat walk, two-beat jog and three-beat lope on the rail.",equestrian
 wheel-gymnastics,"Gymnastics on the German wheel (rhönrad): rolling, vaulting and balancing inside a large hoop.",gymnastics
 wheelbarrow-olympics,"Festival team races pushing wheelbarrows through obstacle and cargo challenges, for charity events.",traditional
 wheelchair-basketball,Paralympic basketball played in sports wheelchairs by teams of five with a points classification system.,ball
 wheelchair-curling,"Curling adapted for wheelchair athletes, delivering stones from a fixed position without a push.",winter;precision
+wheelchair-dance-sport,"Ballroom dancing for wheelchair users in combi, duo and formation classes with LWD1/LWD2 point classes; first world championship 1998.",gymnastics
 wheelchair-fencing,Fencing for wheelchair athletes on a fixed frame; épée and foil are Paralympic events.,combat
 wheelchair-handball,"Handball adapted for wheelchair athletes, played on a smaller court with four players per side.",ball
+wheelchair-lacrosse,"Lacrosse for wheelchair athletes under Wheelchair Lacrosse USA and USA Lacrosse; 7v7 on a rink with a no-bounce ball, or non-contact 3v3.",ball
 wheelchair-racing,Para athletics track discipline in which athletes race in lightweight racing wheelchairs over 100 m to the marathon.,athletics
 wheelchair-rugby,"Paralympic coed contact sport for quadriplegic athletes mixing rugby, basketball and handball elements.",ball
+wheelchair-slalom,"Timed wheelchair slalom through a cone course, a World Abilitysport developing sport and former Paralympic demonstration event.",athletics
+wheelchair-softball,Softball for wheelchair athletes under the NWSA since 1976; 16-inch ball on hard courts; International Wheelchair Softball World Series.,ball
 wheelchair-tennis,Paralympic tennis in which the ball may bounce twice before being hit; ITF majors include Wimbledon.,racquet
 whist,"Classic trick-taking card game for four in two partnerships, ancestor of bridge; plain, bid, etc.",mind
 whitewater-rafting-race,Competitive raft racing down whitewater courses; IRF Rafting World Championships.,water
 wife-carrying,"Obstacle race carrying a partner, world championships against the clock at Sonkajarvi, Finland since 1992.",traditional;athletics
+wiffle-ball,Backyard baseball variant played with a perforated hollow plastic ball that curves in flight; official Wiffle Ball tournaments in the USA.,ball;traditional
 wildwater-canoeing,"Canoeing or kayaking down fast-flowing whitewater rivers, racing through rapids.",water
 windsurfing,Sailing sport combining a board and a sail; windsurfers ride waves and race; Olympic since 1984.,water
 wine-slinging,"Competition to sling or spit wine the farthest, held at wine festivals in Spain and elsewhere.",traditional
@@ -1150,12 +1357,15 @@ wing-chun,"Chinese martial art famous for close-range strikes, 'sticky hands' tr
 wing-foiling,Foil board sport where the rider holds a handheld wing that propels the hydrofoil board over the water.,water
 wingsuit-flying,Skydiving in a fabric wingsuit that greatly increases glide; includes proximity flying and acrobatics.,air
 winter-triathlon,"Winter triathlon variant: running, mountain biking and cross-country skiing on snow.",winter;athletics
+wok-racing,Racing down an ice track lying in a wok (or wok-like sled) at up to 80 km/h; European and world championships on ice tracks.,winter
 women-s-australian-rules-football,Australian rules football played by women; the AFLW is the top professional league since 2017.,ball
 wood-chopping,Timed lumberjack axe events chopping through standing or horizontal logs (standing block / underhand chop).,traditional;strength
 woodball,"Sport from Taiwan played with a wooden ball through gates on fairways, between golf and croquet.",ball;precision
 working-cow-horse,"Rodeo event testing a horse's 'cow sense': separating, turning and holding a single cow.",equestrian
+world-abilitysport-games,"World Abilitysport Games (ex-IWAS World Games, rooted in the 1948 Stoke Mandeville Games) for wheelchair users and amputees; 2023 Nakhon Ratchasima.",traditional
 world-black-pudding-throwing-championships,"Annual competition in Ramsbottom, England: throwing black puddings to knock over stacks of Yorkshire puddings.",traditional
 world-chase-tag,Competitive tag league with one-on-one chases on a parkour quadrangle; WCT championships.,athletics;gymnastics
+world-dwarf-games,"World Dwarf Games of the IDSF: quadrennial since 1993, the largest sport event exclusively for athletes of short stature; 2027 Australia.",traditional
 world-endurance-championship,"FIA endurance racing series for prototypes and GT cars, including the 24 Hours of Le Mans.",motorsport
 world-eskimo-indian-olympics,"World Eskimo Indian Olympics (WEIO): annual Fairbanks, Alaska multi-sport event of traditional Arctic sports since 1961.",traditional
 world-gurning-championships,Face-pulling world championship held at the Egremont Crab Fair in Cumbria since the fair began in 1267.,traditional
@@ -1164,7 +1374,9 @@ world-nomad-games,"World Nomad Games: international multi-sport event of nomadic
 world-porridge-eating-championship,"Annual porridge-eating speed contest held in Dorking, England.",traditional
 world-rally-championship,"FIA rally series with events on gravel, snow and asphalt worldwide; WRC since 1973.",motorsport
 world-stone-skimming-championships,"Annual competition on the Isle of Easdale, Scotland: skipping stones across water for the most skips.",water
+world-transplant-games,"World Transplant Games of the WTGF: biennial since 1987 for organ transplant recipients, living donors and donor families.",traditional
 worm-charming,"Vibrating worms from a marked plot of earth in the shortest time; world championships in Nantwich, UK.",traditional
+wrc-video-game-series,Official FIA World Rally Championship game by Codemasters/EA; WRC Esports Championship (eWRC).,esports
 wrestling,"Olympic combat sport of grappling, throws and pins in weight classes; freestyle and Greco-Roman styles.",combat
 wushu-sanda,"Full-contact Chinese wushu sparring with punches, kicks and throws; world championships exist.",combat
 wushu-taolu,"Choreographed wushu forms with acrobatic jumps and weapon routines, judged like gymnastics.",gymnastics
@@ -1173,6 +1385,7 @@ xare,Basque pelota variant (joko garbi) played with a basket (xare) on the hand;
 xiangqi,Chinese chess on a 9x10 board with cannons and a river; one of the most played board games in the world.,mind
 xikunahati,Head-only football (xikunahati/jikunahati) of Brazil's indigenous peoples; World Indigenous Games event.,ball;traditional
 yak-racing,"Traditional races with decorated yaks at festivals in Mongolia, Kyrgyzstan and China.",traditional
+yu-gi-oh-video-game,Digital Yu-Gi-Oh! Trading Card Game by Konami; Yu-Gi-Oh! World Championship on Master Duel.,esports
 yukigassen,Japanese competitive snowball fight of seven-a-side teams played on a snow court with helmets.,winter;traditional
 zaku-lasterka,"Sack race: competitors run a course inside 81 kg grain sacks (individual or relay), a staple of Basque village festivals.",traditional;strength
 zaldi-probak,Horse-drawn stone pulling: one or two horses drag a heavy stone sledge over a course; timed or distance contests.,traditional;strength
@@ -1180,206 +1393,4 @@ zertz,"Marble game on a shrinking board, fourth GIPF-project game; Kris Burm 199
 zhorgo-salysh,Kyrgyz endurance horse race ridden by child jockeys; World Nomad Games discipline (11 km in 2026).,equestrian
 zorbing,Rolling downhill inside a giant transparent plastic sphere for fun at commercial adventure sites.,traditional
 zorhana,"Zorkhana tradition of Azerbaijan and Iran (wrestling, strength feats, ball game); World Nomad Games discipline.",combat;traditional
-overwatch,Team-based hero shooter (5v5) by Blizzard Entertainment; top circuit is the Overwatch Champions Series (OWCS).,esports
-apex-legends,Free-to-play battle-royale hero shooter by Respawn Entertainment; Apex Legends Global Series (ALGS).,esports
-fortnite,Battle-royale building shooter by Epic Games; Fortnite World Cup and FNCS majors.,esports
-pubg-battlegrounds,"Battle-royale shooter by Krafton; PUBG Esports circuit (PGS, PCS, PUBG World Cup).",esports
-call-of-duty,Military first-person shooter franchise by Activision; Call of Duty League (CDL) World Championship.,esports
-halo,Science-fiction first-person shooter by Bungie/343 Industries; Halo Championship Series (HCS).,esports
-age-of-empires,Historical real-time strategy series by Ensemble Studios; Age of Empires World Championship (Red Bull Wololo).,esports
-company-of-heroes,World War II real-time tactics by Relic Entertainment; Company of Heroes 3 World Championship.,esports
-warcraft-iii,Fantasy real-time strategy by Blizzard; Warcraft III esports scene with Warcraft III Champions Cup.,esports
-fifa-video-game-series,Football simulation series by EA Sports; FIFAe World Cup / eFootball World Cup on the game.,esports
-efootball,Konami's football simulation (successor of PES); eFootball World Cup and eFootball Open.,esports
-nba-2k,NBA basketball simulation by Visual Concepts/2K; NBA 2K League.,esports
-madden-nfl,NFL football simulation by EA Sports; Madden Championship Series (MUT Champs).,esports
-mlb-the-show,MLB baseball simulation by Sony San Diego Studio; MLB The Show World Series.,esports
-gran-turismo,"Driving simulation by Polyphony Digital; Gran Turismo World Championship, FIA-certified simulator.",esports
-forza,Racing simulation series by Turn 10 Studios; Forza Racing Championship.,esports
-iracing,Subscription sim-racing platform by iRacing.com Motorsport Simulations; iRacing World Championship incl. the Indy 500.,esports
-assetto-corsa,Racing simulation by Kunos Simulazioni; Assetto Corsa Competizione with the GT World Challenge esports.,esports
-f1-video-game-series,Official Formula 1 game series by EA/Codemasters; F1 Esports Series (now F1 Sim Racing).,esports
-motogp-video-game-series,Official MotoGP game by Milestone; MotoGP esports World Championship (eMotoGP).,esports
-wrc-video-game-series,Official FIA World Rally Championship game by Codemasters/EA; WRC Esports Championship (eWRC).,esports
 zwift,Virtual cycling and running world on a subscription platform; UCI Cycling Esports World Championships are held on Zwift.,esports
-tetris,Tile-matching puzzle game by Alexey Pajitnov (1984); World Tetris Championship and Tetris Effect competitions.,esports
-puyo-puyo,Chain-matching puzzle game by Sega; Puyo Puyo World Championship at EVO.,esports
-pac-man,Maze-chase arcade game by Namco (1980); Pac-Man World Championship high-score competition.,esports
-donkey-kong,Arcade platformer by Nintendo (1981); Donkey Kong high-score world championship.,esports
-hearthstone,Digital collectible card game by Blizzard; Hearthstone World Championship and Masters Tour.,esports
-magic-the-gathering-arena,Digital version of Magic: The Gathering by Daybreak Games; MTG World Championship.,esports
-legends-of-runeterra,Digital card game by Riot Games; Legends of Runeterra seasonal World Championship.,esports
-gwent,Card game from The Witcher universe by CD Projekt Red; GWENT World Masters.,esports
-yu-gi-oh-video-game,Digital Yu-Gi-Oh! Trading Card Game by Konami; Yu-Gi-Oh! World Championship on Master Duel.,esports
-pokemon-trading-card-game-live,Digital version of the Pokémon Trading Card Game; Pokémon TCG World Championships.,esports
-mortal-kombat,Fighting game by NetherRealm Studios; MK Pro League and Combo Breaker.,esports
-guilty-gear,"Anime-style fighting game by Arc System Works; Guilty Gear Strive World Tour, regular EVO slot.",esports
-blazblue,Fighting game series by Arc System Works; BlazBlue at EVO and ARC Revo.,esports
-soulcalibur,Weapon-based 3D fighting game by Bandai Namco; Soulcalibur at EVO.,esports
-dead-or-alive,3D fighting game by Team Ninja; Dead or Alive 6 at EVO.,esports
-virtua-fighter,3D arcade fighting game by Sega AM2; Virtua Fighter 5 Ultimate at EVO Japan.,esports
-king-of-fighters,Crossover fighting game by SNK; The King of Fighters at EVO.,esports
-samurai-shodown,Samurai weapon-based fighter by SNK; Samurai Shodown at EVO.,esports
-dragon-ball-fighterz,Anime fighting game by Arc System Works; Dragon Ball FighterZ World Tour.,esports
-skullgirls,Indie fighting game by Lab Zero Games; Skullgirls at EVO.,esports
-brawlhalla,Free-to-play platform fighter by Blue Mammoth Games; Brawlhalla World Championship at EVO.,esports
-rivals-of-aether,Indie platform fighter by Aether Studios; Rivals of Aether at Genesis/Riptide.,esports
-multiversus,Crossover platform fighter by Player First Games; MultiVersus at EVO.,esports
-esports-world-cup,"Annual multi-game esports festival in Riyadh, Saudi Arabia, organized by the Esports World Cup Foundation.",esports
-olympic-esports-games,IOC-sanctioned multi-game esports event; first edition announced for 2027 in Riyadh.,esports
-para-climbing,"IFSC para climbing disciplines (lead, speed, boulder) in vision-impaired and physical-impairment classes; Paralympic debut at Los Angeles 2028.",climbing
-para-karate,WKF para karate kata in classes K21/K22 (intellectual) and K30 (physical); World Para Karate Championships; World Games 2029.,combat
-para-canoe-marathon,ICF para canoe marathon over 18.4 km in KL1-KL3 classes; World Games 2029 debut.,water
-indoor-cycling,Artistic cycling (Kunstradfahren) and cycle ball played indoors; UCI Indoor Cycling World Championships; World Games 2029.,cycling
-speed-skiing,FIS speed skiing: timed km/h record runs on specially prepared steep courses; Speed Ski World Cup and World Championships (classes S1-S7).,winter
-skwalk,Downhill ski walking: racers ski downhill using walking poles for propulsion; FIS Skwalk World Cup.,winter
-alpine-touring,Ski touring races: timed uphill with climbing skins plus downhill sections; ISMF World Championship; Olympic debut at Milano Cortina 2026.,winter
-heliskiing,Freeride skiing and snowboarding reached by helicopter; Freeride World Tour qualifiers and the Swatch Nines.,winter
-monoski,Adaptive skiing with a single wide ski mounted on a seat and two outrigger crutches; Paralympic discipline and sibling of the sit-ski.,winter
-sand-skiing,"Skiing on sand dunes, e.g. Monte Kaolino in Hirschau, Germany; FIS sand ski World Cup.",winter
-landboarding,Riding a mountainboard (all-terrain skateboard) on asphalt and paths; World Landboarding Federation championships.,skate
-mountainboarding,"Off-road mountainboarding on downhill grass, dirt and gravel courses; ATB UK / International Mountainboard World Championships.",skate
-dirtboarding,Mountainboarding on dirt courses with jumps and berms; Dirtboard series and world cup.,skate
-kite-landboarding,Mountainboarding pulled across land by a power kite; Kite Landboarding World Championship (KLB).,skate
-power-kiting,"Flying large traction kites for power, lift and size; power kiting world records (largest kite, strongest pull).",air
-kite-fighting,"Competitive cutting of the opponent's kite line; traditional at the Basant festival in Lahore, Pakistan, and in India/Afghanistan.",air;traditional
-snowkiting,Kite-powered skiing or snowboarding across snow and ice; Snowkite Masters and world speed records on ice.,air;winter
-artistic-roller-skating,"Figure skating on quad or inline roller skates: figures, dance and free skating; World Skate Artistic World Championships.",skate
-freestyle-slalom-skating,Slalom inline skating through cones (timed and freestyle runs); World Slalom Skating Championships by World Skate.,skate
-road-skating,Inline skating road races from 100 m sprint to marathon; World Skate road disciplines and World Inline Cup.,skate
-downhill-skating,Gravity downhill racing on inline skates; World Skate Downhill and IGSA World Cup.,skate
-freestyle-scootering,"Trick scooter riding in skateparks: bars, tailwhips, flips; World Scooter Championship / FSS.",skate
-kick-scooter-racing,Racing on non-motorized kick scooters; World Scooter Championship and national federations (e.g. France).,skate
-shinny,"Informal outdoor ice hockey played on frozen ponds, lakes and outdoor rinks without full protective gear; pickup games with a ball, tape-ball or puck, mainly in Canada.",winter;ball
-rink-hockey,"Quad-skate roller rink hockey played with a ball on a flat rink, governed by World Skate; Rink Hockey World Cup and club competitions.",skate;ball
-blind-hockey,"Ice hockey for athletes with vision impairment, played with an audible ball and tactile rink markings; world championships.",winter;ball
-deaf-hockey,Ice hockey for deaf and hard-of-hearing athletes with visual start signals; World Deaf Ice Hockey Championships.,winter;ball
-rugby-x,"Fast, continuous 10-a-side rugby variant with quick restarts and no rucks or line-outs, launched by the RFU in 2022; Rugby X World Cup.",ball
-wiffle-ball,Backyard baseball variant played with a perforated hollow plastic ball that curves in flight; official Wiffle Ball tournaments in the USA.,ball;traditional
-beach-cricket,"Cricket adapted to sand or turf with smaller boundaries, fewer players and shorter games; Beach Cricket World Cup.",ball
-hantis,Table tennis variant for two teams of two sharing one table in alternating singles rallies; European Hantis championships.,racquet
-footbag-net,Net footbag game: players volley a footbag over a badminton-style net and score when it lands on the opponent's side; world championships.,precision
-deck-tennis,Ring tennis played on a raised deck: partners toss a hollow rubber ring aiming to land it around the opponent's stake; world championships.,precision
-crokinole,Canadian flick board game on a circular board: players shoot wooden discs into the center 20-point hole; World Crokinole Championship since 1999.,precision;traditional
-lawn-darts,Lawn game of throwing weighted darts at a target ring on the ground (soft-tip Jarts under modern safety rules); world championships.,precision
-flight-archery,"Longest-distance archery: arrows shot for maximum distance with light arrows and heavy bows; world records over 1,800 m; World Archery flight shooting championships.",precision
-clout-archery,Archery discipline shooting at a 13 cm target on a 15 m pole from 180 m (men) / 165 m (women); World Archery clout championships.,precision
-popinjay,"Traditional archery shooting at a bird-shaped wooden target (the 'popinjay') on top of a pole, 30 m away; English and Scottish championships.",precision;traditional
-casting-sport,Fly-casting accuracy and distance competitions with a weighted line; ISSF CastingSport world championships in 10 events.,precision
-3-gun,"Practical multi-gun shooting combining rifle, pistol and shotgun stages; IPSC/USPSA 3-Gun world championships.",precision
-steel-challenge,Speed shooting at steel targets in fixed courses; Steel Challenge World Championship (SSA) in USA.,precision
-cowboy-action-shooting,"Western-themed practical shooting with lever rifles, revolvers and shotguns in period costumes; SASS world championships.",precision;traditional
-benchrest-shooting,Precision rifle and pistol shooting from a bench rest at paper targets; World Benchrest Shooting Championship (WRABF).,precision
-f-class-shooting,"Long-range precision rifle shooting prone with a bipod at up to 1,000 yards; F-Class World Championship (ICFRA).",precision
-silhouette-shooting,"Shooting at metal animal silhouettes at long ranges (chicken 100 m, pig 150 m, turkey 175 m, ram 200 m); NRA and IHMSA world championships.",precision
-running-target,ISSF shooting discipline: shooting at a moving target on a 10 m (or 50 m) range; world championships and World Cup.,precision
-black-powder-shooting,"Muzzleloading rifle, pistol and shotgun competitions with black powder; MLAIC world championships.",precision;traditional
-sporting-clays,"Clay pigeon shooting course with many different trap presentations, mimicking game shooting; FITASC world championships.",precision
-compak-sporting,"Compact sporting clays: 5 stands in a line with 5 traps, 8 targets per stand; FITASC compak world championships.",precision
-5-stand,"Five stands with trap machines, shooting 25 targets; part of sporting clays; world championships.",precision
-helice,"Live-pigeon shooting (released pigeons) or simulated targets at a helical trajectory; once Olympic (1900), now FITASC helice.",precision
-ball-trap,"Automatic ball trap (ABT): clay targets launched from a bunker, shotgun discipline related to trap; world championships.",precision
-airsoft,Tactical skirmish games with replica firearms firing 6 mm plastic BBs; MILSIM events and world championships.,precision
-gel-blasting,Gel ball (splatterball) games with gelatin-filled projectiles fired from gel blasters; speedball-style scenario play.,precision
-paramotoring,Powered paragliding with a backpack motor and propeller; FAI world championships and cross-country (paramotor) racing.,air
-microlight-trike,Ultralight aviation with a flex-wing trike carriage under a wing; FAI microlight world championships and record attempts.,air
-gyrocopter,Autogyro (gyroplane) flying with an unpowered rotor and engine-driven propeller; FAI world gyrocopter championships.,air
-speed-flying,"Fast descents on a small high-speed paraglider wing, close to the slope, without a harness seat; speed flying competitions.",air
-speed-riding,Hybrid of skiing and paragliding: a skier launches off and flies with a small paraglider wing; speed riding world cup.,air;winter
-gordon-bennett-cup,Oldest and most prestigious gas balloon race (since 1906); FAI Coupe Aéronautique Gordon Bennett.,air
-gas-ballooning,"Ballooning with gas (hydrogen/helium) filled balloons, distinct from hot air; FAI gas balloon world championships.",air
-airship-racing,Competitive airship (blimp/dirigible) racing on closed circuits; FAI airship world championships.,air
-control-line-speed,"Model aircraft flown on control lines (tether) for speed; FAI F2A speed world championships, records over 300 km/h.",air
-radio-control-combat,RC model aircraft dogfights where each tries to cut the opponent's paper streamer; world championships.,air
-free-flight-model-aircraft,"Uncontrolled free-flight model planes judged on flight duration and precision; FAI F1 classes, world championships.",air
-model-rocketry,Sport rocketry: building and launching model rockets; NAR/Tripoli competitions incl. altitude and scale.,air
-high-power-rocketry,Certification-based high-power rocketry (H-I motor classes and up) with altitude records; Tripoli/NAR LDRS.,air
-land-speed-record-racing,"Piston, jet and rocket cars competing for the absolute land speed record on measured miles; Bonneville and Black Rock Desert.",motorsport
-f1-academy,"All-female FIA Formula series (2023-2025), successor to W Series, racing F1 support weekends; champion pipeline to F1.",motorsport
-formula-4,Entry-level single-seater formula with FIA F4 championships in many countries; stepping stone to F3.,motorsport
-figure-8-racing,Racing on a figure-8 track where cars cross paths in the middle; stock car events in the USA and Europe.,motorsport
-banger-racing,Demolition-style stock car racing on short ovals where deliberate contact is allowed; BriSCA F1 stock cars in the UK.,motorsport
-folk-race,"Scandinavian budget rally class on gravel with Volvo Amazon/940 etc., 2.4 l engines; FIA/CEZ Nordic cup.",motorsport
-rally-raid,"Long-distance off-road rally raids (Dakar-style) with cars, bikes, quads and trucks; FIA Cross-Country Rally World Cup.",motorsport
-trophy-truck,"Unlimited off-road trophy trucks racing in the USA (SCORE, Best in the Desert); King of the Hammers class.",motorsport
-ultra4,"Ultra4 Racing: independent-suspension off-road rock-racing machines, King of the Hammers and national series.",motorsport
-rock-crawling,"Technical off-road driving over rocks with modified 4x4s, judged on lines and penalties; world championships.",motorsport
-mud-bogging,Straight-line deep-mud drag racing with modified trucks; US national championships.,motorsport
-truck-pulling,Modified tractors/trucks pulling a weighted sled over a measured track; world championships (EPTTP).,motorsport;strength
-endurocross,"Indoor stadium endurocross: motorcycles over logs, rocks and water; AMA EnduroCross championship.",motorsport
-grass-track,"Speedway racing on grass ovals, popular in the UK, Germany and Czech Republic; world longtrack/grass track championships.",motorsport
-long-track,"Ice speedway on long ovals (over 400 m) with spiked tires, mainly Russia and Scandinavia; FIM world championship.",motorsport;winter
-offshore-powerboat-racing,Class 1 and other offshore classes racing on open sea circuits; UIM offshore world championship.,water;motorsport
-formula-1-h2o,UIM F1 H2O World Championship: single-seater powerboats racing on closed water circuits (ran 1984-2023).,water;motorsport
-e1-series,Electric powerboat racing series (RaceBird foiling boats) on water circuits; UIM E1 World Championship since 2024.,water;motorsport
-motosurf,Jet surfing: motorized surfboards on water; MotoSurf world championship (ISSA).,water;motorsport
-freestyle-motocross-fmx,Motocross freestyle: acrobatic tricks and jumps on FMX courses; X Games and world championship.,motorsport
-mermaid-diving,Mermaid swimming: monofin swimming in a mermaid tail with choreographed routines; CMAS mermaid world championships.,water
-static-apnoea,"Freediving breath-hold discipline: holding breath at the surface, timed; AIDA world championships, records over 11 minutes.",water
-dynamic-apnoea,Freediving distance discipline: swimming horizontally underwater with fins (DNF/DYN) or without (DNF); AIDA world championships.,water
-constant-weight-freediving,"Freediving depth discipline: descending and ascending with fins along a line at constant weight; AIDA world championships, records over 130 m.",water
-fell-running,Mountain running over unfenced fells in the UK Lake District and Pennines; Fell Runners Association races incl. Ben Nevis Race.,athletics
-vertical-kilometer,"1,000 m elevation gain foot races on steep terrain; ISF (now World Mountain Running Association) Vertical KM world cup.",athletics
-warrior-dash,"Obstacle course race series with mud pits, fire and barbed wire; 5K-16K events and world championship.",athletics
-omniball,Four-team ball game played on a circular field with a central trampoline; world championships.,ball
-soapbox-racing,Gravity-powered unpowered soapbox car racing downhill; Red Bull Soapbox Race and world championships.,motorsport
-wok-racing,Racing down an ice track lying in a wok (or wok-like sled) at up to 80 km/h; European and world championships on ice tracks.,winter
-jugger,"Foam-weapon five-a-side team sport inspired by the 1989 film The Blood of Heroes; padded pompfen, one qwik carries the foam skull to the mound.",ball;combat
-bicycle-jousting,Jousting on bicycles (often tall bikes) with padded PVC or balsa lances; animal-free modern variant of jousting.,combat
-man-versus-horse-marathon,"Annual ~35 km cross-country race in Llanwrtyd Wells, Wales, where runners compete against horse and rider with vet checks.",equestrian;athletics
-cp-football,Football 7-a-side for players with cerebral palsy under IFCPF rules; Paralympic sport 1984-2016.,ball
-para-surfing,"Surfing for athletes with disabilities in nine ISA classes (stand, kneel, sit, prone, visual impairment); ISA world championships since 2015.",water
-beach-paravolleyball,"Beach volleyball for athletes with disabilities under World ParaVolley, in sitting and standing formats on sand.",ball
-para-dance-sport,"Competitive ballroom and Latin dancing for athletes with disabilities (combi, duo, formation); governed by World Abilitysport since 2024.",gymnastics
-wheelchair-dance-sport,"Ballroom dancing for wheelchair users in combi, duo and formation classes with LWD1/LWD2 point classes; first world championship 1998.",gymnastics
-para-golf,"Golf for players with disabilities in EDGA sport classes (standing, seated, visual, intellectual); WR4GD rankings and the G4D Open.",ball;precision
-torball,"IBSA team ball for blind athletes: three a side, bell ball passed under three cords on a 16 x 7 m court.",ball
-60m-sprint,Sprint over 60 metres on the indoor track; the only sprint on the World Athletics Indoor Championships programme.,athletics
-bull-riding,PRCA roughstock event: ride a bucking bull for eight seconds holding a flat rope with one hand; rider and bull each scored out of 50.,equestrian
-bareback-riding,PRCA roughstock event: ride a bucking horse for eight seconds holding a rigging with one hand; the rider must mark out.,equestrian
-saddle-bronc-riding,PRCA classic roughstock event: ride a bucking horse in a bronc saddle with a single rein for eight seconds.,equestrian
-steer-wrestling,"PRCA timed event: leap from a horse onto a running steer and wrestle it to the ground, helped by a hazer.",equestrian
-team-roping,"PRCA timed event for two riders: the header ropes the steer's horns or head, the heeler catches both hind legs.",equestrian
-calf-roping,"PRCA timed event: rope a calf, dismount and tie three legs with a pigging string; the tie must hold for six seconds.",equestrian
-breakaway-roping,"Timed roping event (WPRA, PRCA since 2019): rope the calf and the rope breaks free from the saddle horn.",equestrian
-western-pleasure,"AQHA/APHA judged class evaluating a horse's manners and smooth four-beat walk, two-beat jog and three-beat lope on the rail.",equestrian
-paintball,Team tactical game with paintball markers (capped at 10.5 bps and 300 fps in tournaments) on speedball or woodsball fields; NXL and pro leagues.,precision
-sport-parachuting,"Competitive skydiving under the FAI: accuracy landing, formation skydiving, canopy piloting, wingsuit, speed and artistic events.",air
-aerobatics,"FAI CIVA competition aerobatics: judged Aresti sequences flown in a 1,000 m aerobatic box, categories from Sportsman to Unlimited.",air
-geocaching,"GPS treasure hunt: find hidden waterproof caches worldwide using coordinates on Geocaching.com, sign the logbook and trade items.",athletics
-letterboxing,Clue-based treasure hunt for hidden letterboxes containing a rubber stamp; Dartmoor tradition since 1854.,athletics
-gasing,"Malaysian spinning-top duels: whip-launched tops fight in a circle until one falls, breaks or is knocked out.",traditional
-cholita-wrestling,"Exhibition lucha libre by Aymara women in traditional pollera skirts and bowler hats in El Alto, Bolivia.",combat
-donkey-racing,Regulated donkey derbies and races (licensed in the UK with Donkey Sanctuary welfare guidelines); riders are usually children within weight limits.,equestrian
-blind-cricket,Cricket for blind and partially sighted players (B1-B3) with a larger bell ball; WBCC World Cups and IBSA World Games.,ball
-blind-baseball,"Beep baseball for visually impaired players: beeping 16-inch ball, buzzing bases, sighted pitcher and catcher; NBBA since 1976.",ball
-blind-golf,"Golf for blind and partially sighted players (B1-B3) with a sighted guide; Rules of Golf adaptations, IBSA world championships.",ball;precision
-blind-bowling,Ten-pin and nine-pin bowling for visually impaired players (B1-B3) with guide rails and sighted assistants; IBSA/IBF championships.,precision
-blind-chess,Chess for visually impaired players on adapted boards under FIDE rules; IBSA world championships since 2015.,mind
-blind-futsal,Futsal for blind (B1) and partially sighted (B2/B3) players under IBSA; FIFA futsal rules with adaptations.,ball
-ibsa-world-games,IBSA World Games: quadrennial multi-sport event for blind and partially sighted athletes since Madrid 1998; 2027 Tashkent.,traditional
-deaflympics,Deaflympics: quadrennial Summer and Winter Games for deaf athletes under the ICSD since Paris 1924; Tokyo 2025 had 21 sports.,traditional
-deaf-football,Football for deaf and hard-of-hearing players under the ICSD; visual referee signals instead of whistles; World Deaf Football Championships.,ball
-virtus-global-games,"Virtus Global Games: quadrennial world championships for elite athletes with intellectual impairment (ex-INAS, since 1986); 2027 Cairo.",traditional
-special-olympics,Special Olympics: year-round training and competitions for people with intellectual disabilities; World Games summer and winter (2027 Santiago).,traditional
-world-transplant-games,"World Transplant Games of the WTGF: biennial since 1987 for organ transplant recipients, living donors and donor families.",traditional
-world-dwarf-games,"World Dwarf Games of the IDSF: quadrennial since 1993, the largest sport event exclusively for athletes of short stature; 2027 Australia.",traditional
-para-sailing,"Sailing for athletes with disabilities under World Sailing; Paralympic 1996-2016; Hansa 303, 2.4mR and RS Venture Connect classes.",water
-para-canoe-sprint,ICF paracanoe sprint over 200 m in kayak (KL1-KL3) and va'a (VL1-VL3); Paralympic since Rio 2016.,water
-wheelchair-softball,Softball for wheelchair athletes under the NWSA since 1976; 16-inch ball on hard courts; International Wheelchair Softball World Series.,ball
-wheelchair-lacrosse,"Lacrosse for wheelchair athletes under Wheelchair Lacrosse USA and USA Lacrosse; 7v7 on a rink with a no-bounce ball, or non-contact 3v3.",ball
-powerchair-floorball,Floorball played by power wheelchair users; SPFA Sweden and the International Committee of Wheelchair Floorball run World Cups.,ball
-paralympic-games,"Summer and Winter Paralympic Games of the IPC since Rome 1960, forerunner Stoke Mandeville 1948; LA28 Los Angeles.",traditional
-stoke-mandeville-games,"1948 archery contest of Sir Ludwig Guttmann at Stoke Mandeville Hospital, forerunner of the Paralympic Games.",traditional
-world-abilitysport-games,"World Abilitysport Games (ex-IWAS World Games, rooted in the 1948 Stoke Mandeville Games) for wheelchair users and amputees; 2023 Nakhon Ratchasima.",traditional
-invictus-games,"Invictus Games founded by Prince Harry in 2014 for wounded, injured and sick service personnel and veterans; 2027 Birmingham.",traditional
-warrior-games,"US Department of Defense Warrior Games since 2010 for wounded, ill and injured US service members and veterans; 2026 San Antonio.",traditional
-asian-para-games,Asian Para Games of the Asian Paralympic Committee since 2010 Guangzhou; Aichi-Nagoya 2026; plus Asian Youth Para Games since 2009.,traditional
-parapan-american-games,Parapan American Games held alongside the Pan American Games since 1999; 2027 Lima.,traditional
-african-para-games,"African Para Games of the African Paralympic Committee; inaugural Accra 2023, Cairo 2027.",traditional
-european-para-championships,European Para Championships: combined European championships of para sports since 2023 Rotterdam; Geneva 2027.,traditional
-fespic-games,FESPIC Games (Far East and South Pacific Games for the Disabled) from 1975 Oita to 2006 Kuala Lumpur; predecessor of the Asian Para Games.,traditional
-trisome-games,Trisome Games: international multi-sport event for athletes with Down syndrome since 2016; 2024 Antalya.,traditional
-down-syndrome-sport,"Sports for athletes with Down syndrome coordinated by SUDS: DSISO swimming, IBA21 football, JUDOWN judo, DSIGO gymnastics, SKIDS skiing.",traditional
-frame-running,CP running discipline on a three-wheeled frame without pedals (RR1-RR3 classes); World Para Athletics discipline since 2017.,athletics
-wheelchair-slalom,"Timed wheelchair slalom through a cone course, a World Abilitysport developing sport and former Paralympic demonstration event.",athletics

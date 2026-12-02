@@ -211,6 +211,7 @@
 | Breaststroke Swimming                      | https://www.youtube.com/results?search_query=breaststroke+swimming                      |
 | Briscola | https://www.youtube.com/results?search_query=Briscola |
 | British Baseball                           | https://www.youtube.com/results?search_query=british+baseball                           |
+| British Touring Car Championship             | https://www.youtube.com/results?search_query=british+touring+car+championship |
 | Broom Hockey                               | https://www.youtube.com/results?search_query=broom+hockey                               |
 | Broomball                                  | https://www.youtube.com/results?search_query=broomball                                  |
 | Brännboll                                  | https://www.youtube.com/results?search_query=br%C3%A4nnboll                             |
@@ -411,6 +412,7 @@
 | Log Lift                                      | https://www.youtube.com/results?search_query=log+lift                                                                             |
 | Log Rolling                                   | https://www.youtube.com/results?search_query=log+rolling+lumberjack                                                               |
 | Pole Climb                                    | https://www.youtube.com/results?search_query=pole+climb+lumberjack                                                                |
+| Porsche Supercup                             | https://www.youtube.com/results?search_query=porsche+supercup |
 | Single Buck                                   | https://www.youtube.com/results?search_query=single+buck+lumberjack                                                               |
 | Springboard (Timbersports)                    | https://www.youtube.com/results?search_query=springboard+timbersports                                                             |
 | Stone Lifting                                 | https://www.youtube.com/results?search_query=stone+lifting                                                                        |
@@ -436,6 +438,7 @@
 | Evala                                       | https://www.youtube.com/results?search_query=evala |
 | Eventing                                   | https://www.youtube.com/results?search_query=eventing                                   |
 | Excel World Championship                   | https://www.youtube.com/results?search_query=excel+world+championship                   |
+| Extreme E                                    | https://www.youtube.com/results?search_query=extreme+e |
 | Extreme Ironing                            | https://www.youtube.com/results?search_query=extreme+ironing                            |
 | Extreme Mountain Unicycling                | https://www.youtube.com/results?search_query=extreme+mountain+unicycling                |
 | Extreme Speed Yodeling                     | https://www.youtube.com/results?search_query=extreme+speed+yodeling                     |
@@ -488,6 +491,8 @@
 | Formula 4                                    | https://www.youtube.com/results?search_query=Formula+4                                    |
 | Formula E                                  | https://www.youtube.com/results?search_query=formula+e                                  |
 | Formula One                                | https://www.youtube.com/results?search_query=formula+one                                |
+| Formula Regional                             | https://www.youtube.com/results?search_query=formula+regional |
+| Formula Renault                              | https://www.youtube.com/results?search_query=formula+renault |
 | Fortnite                                     | https://www.youtube.com/results?search_query=Fortnite                                     |
 | Forza                                        | https://www.youtube.com/results?search_query=Forza                                        |
 | Four-Cross Mountain Biking                 | https://www.youtube.com/results?search_query=four-cross+mountain+biking                 |
@@ -626,6 +631,7 @@
 | Indoor Rowing                              | https://www.youtube.com/results?search_query=indoor+rowing                               |
 | Indoor Skydiving                           | https://www.youtube.com/results?search_query=indoor+skydiving                           |
 | Indoor Soccer                              | https://www.youtube.com/results?search_query=indoor+soccer                              |
+| Indy NXT                                     | https://www.youtube.com/results?search_query=indy+nxt |
 | IndyCar Series                             | https://www.youtube.com/results?search_query=indycar+series                             |
 | Ingude Altxatzea | https://www.youtube.com/results?search_query=Ingude+Altxatzea |
 | Inline Speed Skating                       | https://www.youtube.com/results?search_query=inline+speed+skating                       |
@@ -818,6 +824,8 @@
 | MultiVersus                                  | https://www.youtube.com/results?search_query=MultiVersus                                  |
 | Mölkky                                     | https://www.youtube.com/results?search_query=m%C3%B6lkky                                |
 | NASCAR                                     | https://www.youtube.com/results?search_query=nascar                                     |
+| NASCAR Trucks                                | https://www.youtube.com/results?search_query=nascar+trucks |
+| NASCAR Xfinity                               | https://www.youtube.com/results?search_query=nascar+xfinity |
 | NBA 2K                                       | https://www.youtube.com/results?search_query=NBA+2K                                       |
 | Naadam                                      | https://www.youtube.com/results?search_query=naadam |
 | Naginata                                   | https://www.youtube.com/results?search_query=naginata                                   |
@@ -1171,6 +1179,8 @@
 | Sudoku | https://www.youtube.com/results?search_query=Sudoku |
 | Sumo                                       | https://www.youtube.com/results?search_query=sumo                                       |
 | Sungka                                      | https://www.youtube.com/results?search_query=sungka |
+| Super Formula                                | https://www.youtube.com/results?search_query=super+formula |
+| Super GT                                     | https://www.youtube.com/results?search_query=super+gt |
 | Super Smash Bros                           | https://www.youtube.com/results?search_query=super+smash+bros                           |
 | Superbike                                  | https://www.youtube.com/results?search_query=superbike                                  |
 | Supercars Championship                     | https://www.youtube.com/results?search_query=supercars+championship                     |
@@ -1301,6 +1311,7 @@
 | Volata                                     | https://www.youtube.com/results?search_query=volata                                     |
 | Volleyball                                 | https://www.youtube.com/results?search_query=volleyball                                 |
 | Vovinam                                    | https://www.youtube.com/results?search_query=vovinam                                    |
+| W Series                                     | https://www.youtube.com/results?search_query=w+series |
 | WRC (video game series)                      | https://www.youtube.com/results?search_query=WRC+(video+game+series)                      |
 | Wado-Ryu Karate                            | https://www.youtube.com/results?search_query=wado-ryu+karate                            |
 | Waka Ama                                    | https://www.youtube.com/results?search_query=waka+ama |

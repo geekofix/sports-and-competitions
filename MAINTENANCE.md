@@ -1,4 +1,4 @@
-Last updated: 2026-12-01 (gap-analysis batch 4 added: Log Rolling, Springboard (Timbersports), Pole Climb, Wood Chopping, Single Buck, Via Ferrata, Caving, Deep Water Soloing — 8 lumberjack/climbing pages with verified Commons images; entries 1376 -> 1384, double build idempotent; AUDIT.md row 31).
+Last updated: 2026-12-01 (gap-analysis batch 5 added: Super GT, Super Formula, British Touring Car Championship, Extreme E, W Series, Formula Regional, Porsche Supercup, Indy NXT, Formula Renault, NASCAR Xfinity, NASCAR Trucks — 11 racing-series pages with verified Commons images; entries 1384 -> 1395, double build idempotent; AUDIT.md row 32).
 
 ## Project intent — where suggestions come from
 
