@@ -1,4 +1,4 @@
-Last updated: 2026-12-02 (gap-analysis batch 10 added: Heavy Metal Knitting World Championship, World Beard and Moustache Championships, World Dominoes Championship, World Hula Hoop Championship, Catan World Championship, Carcassonne World Championship, Mental Calculation World Championship, World Paper Airplane Championship, Punkin Chunkin, Cold Water Swimming Championships — 10 pages with license-verified Commons images; entries 1434 -> 1444, double build idempotent; AUDIT.md row 37).
+Last updated: 2026-12-02 (bughouse page corrected after owner report: Bughouse Square debate content/photo removed, history and sources fixed with verified facts, PD photo of a bughouse game added; entries unchanged at 1444, double build idempotent; AUDIT.md row 38).
 
 ## Project intent — where suggestions come from
 
